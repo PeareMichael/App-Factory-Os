@@ -186,3 +186,19 @@ The Progress Tracker's legacy combined “AUTO + SPEED” status label is supers
 The Full AUTO Controller Specification's older separate AUTO/SPEED menu terminology is likewise superseded by the later two-control rule: AUTO SPEED and FULL AUTO are the only independent automation ON/OFF controls. FULL AUTO remains the distinct goal-orchestration controller; SPEED remains a non-toggle action alongside CONTINUE. Approval, authority, safety and stop conditions are unchanged.
 
 The current startup sequence and primary button appearance/order are consolidated in Unified Operating System Specification v1.1 Section 21 and the Dedicated Work Mode Specification. Persistent state, executable handlers and repeatable interaction tests remain unverified.
+
+
+## 8.5 User-approved SPEED rule and Work Mode startup revision — 18 December 2026
+
+**Decision:** ACCEPTED by the user after reviewing the Work Mode preview. The Dedicated Work Mode specification is authoritative for this mode-specific exception.
+
+- SPEED is an always-applied Work Mode rule: use the fastest practical route while preserving quality, safety, accuracy, verification and approval requirements.
+- Remove SPEED as a separate Work Mode button and startup action.
+- Work Mode startup is **CONTINUE → STATUS → PROGRESS TRACKER**, then display the independent AUTO SPEED and FULL AUTO ON/OFF states without enabling either.
+- CONTINUE proceeds under the SPEED rule until essential input, approval or a genuine blocker is required.
+- AUTO SPEED and FULL AUTO remain independent toggles. SPEED is not a toggle.
+- This exception applies only to Dedicated Work Mode. The global CONTINUE/SPEED paired-button rule and other Factory OS menu layouts remain unchanged outside this mode.
+- The earlier sequence in Sections 8.3 and related documents is superseded only for Dedicated Work Mode; preserve it as historical traceability.
+
+The change is recorded in the Dedicated Work Mode, Command System, Control Panel, Unified OS, Quick Start, Progress Tracker and Full AUTO specifications. Runtime implementation and interaction testing remain unverified.
+
