@@ -164,3 +164,8 @@ After giving a recommendation, show a green clickable button labelled with the *
 - This setting never grants authority or bypasses Factory OS rules. Show its ON/OFF state in the Work Menu.
 - Persistence across sessions remains unverified until durable software storage is implemented and tested. In the ChatGPT operating layer, honour ON while this context is available.
 
+
+
+## 3.3 Current Work Mode startup order
+
+On /work, complete the established hidden context/integrity checks, then follow: **CONTINUE** (keep SPEED alongside it) → **SPEED** (non-toggle fastest-safe-route action) → **STATUS** → **PROGRESS TRACKER**. Then show **AUTO SPEED** and **FULL AUTO** as separate ON/OFF controls with truthful states. Do not perform a separate AUTO startup activation step or silently enable either toggle. SPEED is an action; AUTO SPEED is the ON/OFF preference. Unverified states must be labelled NOT VERIFIED/UNAVAILABLE. All existing approval gates remain unchanged.
