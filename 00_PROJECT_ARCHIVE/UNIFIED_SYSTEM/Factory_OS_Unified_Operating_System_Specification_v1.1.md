@@ -931,7 +931,8 @@ The command definition is durable specification only. Runtime implementation and
 
 ## 18. Accepted `yo` command — deep Factory OS work and conversation recovery
 
-**Command:** `yo`  
+**Canonical command:** `yo`  
+**Accepted alias:** `/yo` (same command and identical recovery behaviour; not a separate workflow)  
 **Category:** Navigation and continuity  
 **Status:** CONFIRMED BY USER — 18 December 2026  
 **Implementation status:** SPECIFIED / PLANNED; cross-chat retrieval and runtime behaviour are not yet implemented or verified.
@@ -969,7 +970,7 @@ The command definition is durable specification only. Runtime implementation and
 
 When the user enters `yo` as a standalone Factory OS command:
 
-1. **Resolve identity:** treat `yo` as Factory OS only. Do not trigger it for `yoyo`, which remains MYAI-only. Do not treat the retired `/yo` as a separate command.
+1. **Resolve identity:** treat standalone `yo` and `/yo` as equivalent entry points to this same Factory OS recovery procedure. Do not trigger either form for `yoyo`, which remains MYAI-only. `/yo` is an alias, not a separate startup workflow.
 2. **Recover available context:** use the current conversation, available saved Factory OS context and prior-chat retrieval where available. If the user refers to a specific earlier discussion that is not sufficiently present, retrieve relevant personal context before asking the user to repeat it. Do not claim access to a full prior transcript unless it is actually available.
 3. **Verify durable project state:** inspect the current Factory OS repository branch and the relevant authoritative documents/commits. Re-fetch records before relying on their latest status. A memory summary is a recovery aid, not proof of a repository write. Inspect `00_PROJECT_ARCHIVE/CHECKPOINTS/` for the latest available recovery checkpoint, verify its source references and reconcile it against current authoritative records before resuming.
 4. **Reconcile:** separate confirmed decisions, proposals, retired/superseded items, implemented changes, test evidence and unknowns. Identify the active goal, exact interruption point, outstanding task, dependencies, blockers and next safe action.
@@ -984,9 +985,9 @@ This procedure is the interim ChatGPT-native operating path. It does not represe
 This command definition is a durable specification requirement only. It does not claim that an automated cross-chat recovery engine or standalone Factory OS command runtime exists. Runtime implementation and testing remain outstanding.
 
 
-## Command retirement record — `/yo`
+## Command history and alias clarification — `/yo`
 
-- 18 December 2026 — Retired at the user's direction. The separate `/yo` startup command that combined recovery with automatic SPEED/AUTO activation is removed. Use `yo` for Factory OS conversation-and-work recovery. `yoyo` remains reserved for MYAI recovery. No automation setting is to be enabled by a recovery command unless separately specified and authorised.
+- 18 December 2026 — The former separate `/yo` startup workflow that combined recovery with automatic SPEED/AUTO activation was retired. The `/yo` spelling is now restored solely as an alias for the canonical `yo` deep-recovery procedure. It has no separate startup sequence and must never enable AUTO SPEED or FULL AUTO. `yoyo` remains reserved for MYAI recovery.
 
 
 ## 16.5 CONTINUE-first interaction and clickable work controls — accepted user instruction
