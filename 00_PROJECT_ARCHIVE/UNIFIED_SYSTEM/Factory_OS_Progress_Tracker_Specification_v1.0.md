@@ -188,3 +188,11 @@ Software implementation and runtime testing remain separate work requiring a fut
 Do not use the legacy combined label “AUTO + SPEED” or infer either state from the other. **SPEED** is a separate non-toggle route-selection action and is not an automation state. Displaying tracker state never changes a setting. Neither setting may be silently enabled by /work. These controls do not grant permission or bypass approval gates.
 
 The specification's earlier combined AUTO + SPEED status wording is superseded by this clarification. Persistent state and runtime display remain unimplemented/unverified in the inspected repository.
+
+
+## 14. Dedicated Work Mode SPEED rule — current clarification
+
+Within Dedicated Work Mode, SPEED is an always-applied route-selection rule, not a separate button or startup action. It means choosing the fastest practical route while preserving quality, safety, accuracy, verification and approval requirements. CONTINUE progresses eligible work under that rule until essential input, approval or a genuine blocker is required.
+
+The Work Mode startup sequence is CONTINUE → STATUS → PROGRESS TRACKER, followed by display of AUTO SPEED and FULL AUTO as independent ON/OFF states. Neither is silently enabled. SPEED is not an automation state. Other Factory OS menu presentations retain their existing SPEED controls unless separately changed.
+
