@@ -512,3 +512,27 @@ EEPC-06 review work is complete. The discrepancies are assigned for controlled, 
 **Overall status:** PARTIAL. Conversational roadmap review and safe no-change recommendation were exercised. Full REALIGN ROADMAP control acceptance remains pending native runtime tests and EEPC-11 resolution of known documentation discrepancies.
 
 **Next task:** EEPC-10 — test /work and continuation, preserving silent context application and the existing approval boundaries.
+
+
+## 24. EEPC-10 — `/work` and continuation conversational behaviour test
+
+**Task:** EEPC-10 — Exercise `/work` and continuation against the approved operating rules.  
+**Result:** PARTIALLY TESTED — specification/context reconciliation and conversational continuation passed; native activation, state retrieval and command-runtime behaviour remain untested.
+
+**Test performed (18 December 2026):** Reconciled the latest Dedicated Work Mode, Control Panel Integration, Command System, Progress Tracker and roadmap instructions. The additive `/work` requirement is silent internal application of the established Factory OS context; it does not display a separate `/factory-os` activation, change project context, grant permission or enable automation. The approved startup order is CONTINUE → STATUS → PROGRESS TRACKER, followed by truthful display of the actual independent AUTO SPEED and FULL AUTO states. SPEED remains an always-applied fastest-practical-safe-route policy within Dedicated Work Mode, not a separate startup action or toggle.
+
+**Conversational continuation check:** The current `/next` progression selected EEPC-10 only after EEPC-09 was recorded, verified and identified as partially tested. This demonstrates the available conversational task progression and preservation of the authorised milestone order. The documented CONTINUE contract requires reconciliation of active task, tracker, checkpoint, dependencies, approvals and blockers; RESUME requires checkpoint/state reconciliation and prerequisite/approval rechecks. These contracts were inspected against the current command specification. A live persistent command dispatcher/checkpoint runtime was not available to exercise end-to-end.
+
+**Automation state check:** No authoritative runtime state source for AUTO SPEED or FULL AUTO was available in the inspected repository/context. Their actual ON/OFF states therefore remain NOT VERIFIED; neither is assumed enabled or disabled, and no setting was changed.
+
+**Checks:**
+- Silent `/work` context requirement and no duplicate activation: PASS for specification reconciliation; actual command activation untested.
+- Startup order CONTINUE → STATUS → PROGRESS TRACKER: PASS for specification reconciliation; native startup sequence untested.
+- AUTO SPEED/FULL AUTO independence and no silent enablement: PASS for rule reconciliation; actual states NOT VERIFIED.
+- CONTINUE sequencing and approval/blocker boundaries: PASS for conversational task progression and specification review; dispatcher/runtime scenarios untested.
+- RESUME checkpoint recovery and prerequisite/approval rechecks: SPECIFICATION REVIEWED; live recovery test untested.
+- Native handlers, persistent state, hidden startup integrity/recovery execution and cross-chat runtime: NOT TESTED / NOT VERIFIED.
+
+**Overall status:** PARTIAL. The available conversational route and current specifications are aligned on the approved `/work` and continuation rules. Full EEPC-10 acceptance requires executable runtime and authoritative state/checkpoint sources that are not present in the inspected repository.
+
+**Next task:** EEPC-11 — reconcile and correct the recorded specification discrepancies, preserve authority boundaries, verify each repository write and retest affected behaviour.
