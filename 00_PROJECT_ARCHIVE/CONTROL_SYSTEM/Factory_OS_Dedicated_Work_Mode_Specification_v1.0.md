@@ -276,3 +276,73 @@ The Dedicated Work Menu must always display one prominent **green recommended-ac
 ## 12. Change history — recommended next-action control
 
 - 2026-12-18 — user-authorised addition — permanent green recommended next-action button added to the Work Menu contract; it dynamically names and invokes the best eligible next action while remaining separate from CONTINUE and subject to all existing approval gates.
+
+
+## 3.10 Timed Work Session setup and profiles — accepted addition
+
+The Dedicated Work Menu must include a **WORK SESSION** setup area so the user can configure a focused session before starting work. Place the controls in this order:
+
+1. **Duration input** — a clearly labelled numeric text-entry field where the user specifies the session length in minutes.
+2. **Session profile selector** — selectable presets displayed directly below the duration input:
+   - **Quick** — short, focused task completion.
+   - **Deep Work** — sustained, uninterrupted work on the current task.
+   - **Full Work** — progress through the current goal and eligible dependencies within the session.
+   - **Review** — inspect, review, verify and test within existing permissions.
+   - **Planning** — organise goals, tasks, priorities and dependencies.
+3. **Work intensity selector**:
+   - **Normal** — balanced pace and context switching.
+   - **Focused** — minimise distractions and unnecessary context switching.
+   - **Intensive** — maximise useful progress within the approved scope.
+4. **START WORK** button — starts the configured timed session only after the user selects it.
+
+The duration input must be visible above the profile choices, with all five profiles selectable before START WORK. The selected duration, profile and intensity must be visible in the session summary before the session begins. Validate that the duration is a positive, supported value; reject empty, invalid or out-of-range entries with a clear explanation.
+
+### Session behaviour
+
+- FOCUS is a distinct timed session mode managed by the Work Session Controller. It does not replace or merge the independent AUTO and SPEED settings.
+- The selected profile configures the session's work strategy; it must not silently toggle AUTO, SPEED or FULL AUTO, change permissions, expand scope or bypass approval gates.
+- In particular, **Full Work** is a session profile, not FULL AUTO and not permission to perform restricted actions.
+- The selected intensity controls work pacing and context-switching preference; it does not grant autonomy or permission.
+- Once started, the session should maintain a truthful remaining-time display and continue eligible work until the time limit, a genuine blocker, a required approval/input, a user stop/pause request or completion of eligible work.
+- When the time limit is reached, stop scheduling new work and finish only the current safe operation boundary. Create/verify a checkpoint where supported, then provide a concise session report and exact next action. Never abandon an operation in an unsafe intermediate state.
+- If a safe milestone can be completed within the remaining time, prioritise it; do not extend the session automatically.
+- Preserve unfinished work and the exact next action for a later session.
+
+### Session controls and commands
+
+The active session should provide:
+- **PAUSE** — pause at a safe operation boundary and preserve session state.
+- **RESUME** — resume the same configured session and remaining duration where the runtime can verify it.
+- **EXTEND** — let the user add time explicitly.
+- **STOP** — end the session safely, checkpoint and report.
+- **CHECKPOINT** — record the verified current position.
+- **REPORT** — show session outcomes and outstanding work.
+
+Proposed command forms:
+- `/focus <minutes>` — configure/start a timed focus session using the default profile and intensity, unless supplied through the menu.
+- `/focus stop` — request safe session termination.
+- `/focus status` — show verified session state and remaining time.
+- `/focus pause` and `/focus resume` — pause/resume the configured session.
+- `/focus extend <minutes>` — request an explicit duration extension.
+
+Menu buttons and typed commands must invoke the same registered operations. A button press or command request is not proof that the session started or that a timer is running.
+
+### Acceptance criteria
+
+Future implementation must verify that:
+1. The duration input appears above the profile selector.
+2. All five profiles and all three intensity levels can be selected before START WORK.
+3. Invalid durations are rejected.
+4. START WORK starts the exact displayed configuration and reports the authoritative session state.
+5. AUTO, SPEED and FULL AUTO retain their independent states.
+6. Full Work profile does not activate FULL AUTO or bypass permissions.
+7. Pause, resume, extend, stop, checkpoint and report behave as specified.
+8. Timer expiry safely stops new task scheduling, preserves a verified checkpoint and reports unfinished work.
+9. Remaining time is based on a real, reliable timer source; no fabricated countdown or background activity is shown.
+10. If persistent timing or background execution is unavailable, the interface labels the capability unavailable and does not claim a timed autonomous session is running.
+
+**Runtime note:** This is an accepted Work Menu design requirement. The visible configuration can be represented in the ChatGPT interaction surface, but a persistent countdown, reliable session timer, automatic expiry handling and background continuity are not implemented or verified until the Factory OS runtime passes the acceptance tests.
+
+## 12. Change history — timed Work Session setup
+
+- 2026-12-18 — user-authorised addition — duration input, five selectable session profiles, three work-intensity levels and START WORK control added to the Dedicated Work Menu specification. Timed session lifecycle, controls, command forms, safe expiry and runtime acceptance criteria recorded.
