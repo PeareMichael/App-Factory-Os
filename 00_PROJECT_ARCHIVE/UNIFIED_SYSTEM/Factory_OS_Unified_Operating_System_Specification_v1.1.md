@@ -931,6 +931,11 @@ The command definition is durable specification only. Runtime implementation and
 5. If the exact interruption point or a necessary source cannot be recovered, state what is missing and the last verified position. Ask only the most useful focused question, with actionable answer buttons wherever supported.
 6. Report recovered work and conversation context sufficiently to establish continuity, but do not substitute a generic recap for resuming the task.
 
+
+7. **Present the Work Mode choices immediately after recovery:** once the recovery position and next action are established, finish the startup response by displaying the three primary Work Mode choices in this exact order: **NEXT STEP**, **RECOMMENDATIONS**, **REALIGN ROADMAP**. NEXT STEP resumes the clear, authorised unfinished action; RECOMMENDATIONS reviews the current work and proposes improvements without applying them; REALIGN ROADMAP reviews the milestone → goal → task hierarchy and proposes corrections without changing authoritative records absent approval.
+8. Each choice must invoke its corresponding behaviour, not merely print a label. Typed commands remain supported. If a choice cannot be made functional in the current interface, state that limitation honestly and provide the supported typed command fallback.
+9. Do not substitute CONTINUE, MAIN MENU or PROGRESS TRACKER for these three required post-recovery choices. They are the required recovery landing options; other menu features remain available through their normal entry points.
+
 **Project separation and command distinction:**
 - `yo` is reserved for Factory OS deep work-and-conversation recovery.
 - `yoyo` is reserved for MYAI work-and-conversation recovery.
@@ -1051,3 +1056,12 @@ AUTO and SPEED are independent and must be preserved when confirming a session. 
 Where the earlier session-only SESSION GOAL selector proposal conflicts with this later approved design, this Section 16.9 and the Component Master govern: CHANGE GOAL changes the current programme priority, not merely a session-local target. The earlier proposal remains historical source material.
 
 This section records approved design, not implementation, testing, verification or runtime acceptance.
+
+
+## 20. Accepted `yo` recovery landing interface — three Work Mode choices
+
+**Status:** USER-CONFIRMED REQUIREMENT — 18 December 2026.
+
+After `yo` completes deep Factory OS conversation-and-work recovery, the new-chat landing interface must present exactly these three primary choices, in order: NEXT STEP, RECOMMENDATIONS, REALIGN ROADMAP. Their meanings and authority boundaries are defined in the accepted Work Mode button specification. Each choice must route to its corresponding behaviour; no option may silently apply recommendations or make unauthorised roadmap changes. This supersedes the older post-recovery navigation wording that called for CONTINUE as the primary recovery button. The retired `/yo` command is not reinstated. `yoyo` remains reserved for MYAI.
+
+**Implementation status:** Specification updated; ChatGPT cross-chat retrieval and executable handlers remain subject to actual platform access and verification.
