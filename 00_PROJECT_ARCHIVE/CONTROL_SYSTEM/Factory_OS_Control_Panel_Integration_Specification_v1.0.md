@@ -191,3 +191,21 @@ The integrated control panel design is acceptable when:
 ## 12. Relationship to existing specifications
 
 This document supplements the existing Control System Specification v1.0 and Quick Reference v1.0. It does not overwrite them. Where the documents overlap, preserve existing approved command definitions and approval boundaries; record and resolve genuine conflicts through a reviewed version update.
+
+
+## 13. Dedicated Work Mode integration
+
+Dedicated Work Mode is a permanent, session-scoped working mode activated by `/work`. Its detailed requirements are authoritative in `Factory_OS_Dedicated_Work_Mode_Specification_v1.0.md`.
+
+### Work Mode menu
+
+The Work Mode control surface must be button-first and contextual. It should expose the persistent core controls where relevant: **CONTINUE**, **SPEED**, **STATUS**, **PROGRESS TRACKER**, **WORK MENU**, **CHECKPOINT**, **HOLD / PAUSE** and **RESUME**. Whenever CONTINUE appears, SPEED must appear separately alongside it.
+
+The menu must also offer task-specific actions when useful, such as inspecting the current repository/files, reviewing a specification, recording an accepted decision, checking dependencies, reviewing build readiness, inspecting a diff, running an authorised test, reviewing evidence or preparing a handover. Show only actions relevant to the current task, stage, permissions and blockers; do not overcrowd the primary menu. Consequential actions retain their separate approval steps.
+
+Keep the response/input box at the bottom where supported. The green activity indicator and its state transitions are defined in the Dedicated Work Mode Specification. Do not claim persistent UI or background execution until implemented and verified.
+
+### Working mode catalogue
+
+Add **Dedicated Work Mode (`/work`)** to the working-mode catalogue. It is distinct from behaviour profiles, workstreams, commands and workflows. It changes interaction and authorised work progression, not the user's permissions or the active project. The mode is session-scoped and must preserve the current checkpoint on pause or exit.
+
