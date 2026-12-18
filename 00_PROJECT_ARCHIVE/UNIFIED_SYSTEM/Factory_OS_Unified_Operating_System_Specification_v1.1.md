@@ -313,6 +313,7 @@ Commands are named entry points into the control system. Each command must have 
 | `/tasks` | Show active, planned, blocked and completed tasks. |
 | `/progress` | Open the evidence-backed Progress Tracker for the active Factory OS project. |
 | `/roadmap` | Show milestones, dependencies and current position. |
+| `/reorder/` | Reorganise the roadmap and task sequence into the current-goal format; an optional argument identifies a different goal. |
 | `/requirements` | Capture, organise and review requirements and acceptance criteria. |
 
 ### 6.3 Specification, architecture and governance
@@ -874,3 +875,40 @@ Sections 16.1 and 16.2 apply across all Factory OS behaviours, commands, workstr
 - Amendment 01 — Mandatory Stop, Idle and Next-Action Prompt — integrated without changing its meaning.
 - Amendment 02 — Visible Work and Activity Indicator — integrated without changing its meaning.
 - The original v1.0 specification and both standalone amendments remain preserved. This v1.1 revision is a new consolidated document; it does not overwrite the protected Master Specification v1.0 or the original Unified Operating System Specification v1.0.
+
+
+## 17. Accepted /reorder/ command — current-goal roadmap and task organisation
+
+**Command:** `/reorder/`  
+**Example:** `/reorder/New current goal`  
+**Category:** Planning and tracking  
+**Status:** ACCEPTED SYSTEM COMMAND — 18 December 2026  
+**Implementation status:** SPECIFIED / PLANNED; runtime behaviour is not yet implemented or tested.
+
+**Purpose:** Reorganise the Factory OS roadmap and task presentation around the current goal so the active work is clear, correctly sequenced and easy to continue.
+
+**Default behaviour:** With no argument, use the verified active/current goal. An argument may identify the goal to organise, for example `/reorder/New current goal`. If the intended goal cannot be resolved unambiguously, ask one focused clarification rather than guessing.
+
+**Required organisation:**
+1. Current goal and its intended outcome.
+2. Milestones belonging to that goal, in their approved sequence.
+3. Relevant workstreams and workflows under the appropriate milestone.
+4. Tasks under the relevant workstream/workflow, ordered by dependencies and practical execution sequence.
+5. For each task, preserve its actual status, priority, dependencies, blocker, required approval, acceptance criteria, evidence reference and exact next action where those fields exist.
+6. Show the immediate next actionable task clearly.
+7. Keep future goals and deferred work separate from the current goal; do not mix them into the active task sequence.
+
+**Safeguards and invariants:**
+- Reordering changes organisation and presentation, not the underlying approval state, task completion state, accepted decisions, scope or priorities.
+- Do not mark work complete, change task status, invent progress, silently reprioritise approved goals or remove records merely to make the sequence look tidy.
+- Preserve dependencies and approval gates; blocked or approval-gated tasks must not be presented as ready to execute.
+- Preserve historical roadmap entries and traceability. If a genuine conflict or missing dependency is found, flag it rather than silently resolving an approved decision.
+- Use the authoritative Roadmap and Progress Tracker records as sources; do not create competing task lists or duplicate sources of truth.
+- Factory OS and MYAI goals, tasks and records remain separate.
+- The command is an organisation/planning operation. It does not authorise source-code changes, builds, execution, data collection, installations, merges or other gated actions.
+
+**Expected output:** A goal-first roadmap/task view, a concise ordered task sequence, dependencies and blockers, pending approvals, the next actionable task, and any inconsistencies requiring user input.
+
+**Acceptance checks:** The command resolves the active goal; groups milestones and tasks correctly; preserves statuses and dependencies; separates future goals; identifies blockers/approval gates; does not invent or delete records; and reports unresolved ambiguities.
+
+The command definition is durable specification only. Runtime implementation and testing remain outstanding.
