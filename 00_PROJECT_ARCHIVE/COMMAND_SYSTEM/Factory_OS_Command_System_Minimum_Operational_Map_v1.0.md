@@ -73,10 +73,13 @@ The first operational registry should contain only the commands needed to naviga
 | `/resume` | Restore the latest verified checkpoint | Session control |
 | `/review` | Review without assuming permission to edit | Read/review |
 | `/approve` | Present and record a specific pending approval decision | Governance |
-| `yo` and `/yo` | Factory OS deep recovery; `/yo` additionally activates SPEED + AUTO | Recovery |
+| `yo` and `/yo` | Identical Factory OS deep conversation-and-work recovery; `/yo` is an alias only and never activates AUTO SPEED or FULL AUTO | Recovery |
 | `/reorder/` | Reorganise roadmap/tasks around the current goal without changing progress or approvals | Planning |
 
 The exact final aliases and canonical names must be reconciled before implementation. This list is a proposed minimum, not a claim that the commands are implemented. The MYAI command `yoyo` is outside this registry.
+
+**Accepted alias correction — 18 December 2026:** The earlier proposed `/yo` side effect of activating SPEED + AUTO is superseded and must not be implemented. `yo` is the canonical Factory OS deep-recovery command; `/yo` invokes exactly the same procedure. Neither changes AUTO SPEED or FULL AUTO state. `yoyo` remains MYAI-only. The former separate `/yo` startup workflow is retired; only the alias spelling is restored.
+
 
 ### 4.4 Operating policies, not duplicate handlers
 
