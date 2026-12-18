@@ -117,6 +117,14 @@ The main view should present:
 8. Next recommended action and fastest safe route.
 9. Last verified update/checkpoint.
 
+The status header must additionally show:
+- Confirmed active operating modes (AUTO + SPEED shown in green only when both are actually active).
+- Current task/activity and current goal/milestone.
+- Next task and next/future goal from the approved roadmap, distinguished from current work.
+- Current operating state (working, waiting for user, blocked, paused, idle or completed) and last verified update.
+
+The tracker and Notification Manager must share authoritative state and event records. Notify the user when work starts/resumes, meaningful progress occurs, the next task/future goal changes, user input or approval is required, a blocker/failure occurs, a task/milestone is completed, or work pauses/ends. Consolidate routine updates to avoid notification noise. ChatGPT responses may provide conversational status updates, but must not claim OS push notifications or background execution; persistent/native notifications are a future application capability.
+
 ## 9. Integration
 
 The Progress Tracker is a shared system capability integrated with:
