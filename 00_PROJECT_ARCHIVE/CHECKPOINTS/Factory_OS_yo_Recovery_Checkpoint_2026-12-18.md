@@ -32,8 +32,8 @@
 
 - Unified Operating System Specification update for three-choice recovery landing: commit `75c438d8f4e49d7d3fff074f6ff58b21b003c5ac`.
 - Specification Index and Document Register alignment: commit `c89c6c53de7210a70ba61ae8750e287e5ef895d7`.
-- ChatGPT-native `yo` procedure update: commit `69cccf6fa44c8a3f7eae2cfd261c2d1c57c17555`; verified current file blob SHA `6b07d56b5bf79e61819256bdd17a6b7b36ecea28`.
-- Manual recovery test record: commit `48e6b37e3c47041e1309475e829ed4ffee5a4d88`; verified current file blob SHA `ddb0aaec3085b7da11fb1daf5a7e896641c3025c`.
+- ChatGPT-native `yo` procedure and checkpoint-discovery update: latest commit `8aa7f339af39d8603ac71f42af761ffa8a94dbe3`; verified current file blob SHA `49b651887de7eeca67817aecb2fe05723cf60f87`.
+- Manual recovery test record: latest amendment commit `6f8e3127d58a87bdeb03a7adb72edecd32ae8bbf`; verified current file blob SHA `1c897be428fbe507550983131583a700c1e6e1b2`.
 - Relevant URE specification: `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Universal_Recovery_Engine_Specification_v1.0.md`, current status: documentation specification; governance review pending; implementation not started or verified.
 - Repository tree inspection found 28 Markdown files and no executable application source, command dispatcher, persistent state store or menu runtime.
 
