@@ -588,3 +588,26 @@ Recovery does not grant permission to edit source code, run commands/builds, dow
 **Next status:** command specification recorded; automated cross-chat recovery/runtime implementation and tests remain outstanding.
 
 - 2026-12-18 — FACTORY-DEC-CMD-YO-001 — CONFIRMED — SYSTEM RULE / COMMAND DESIGN — `yo` restores Factory OS work and the preceding conversation in depth; `yoyo` remains MYAI recovery.
+
+
+## 25. Accepted post-recovery navigation requirement
+
+**Decision ID:** FACTORY-DEC-UI-003  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE / INTERACTION DESIGN  
+**Status:** ACCEPTED  
+**Implementation status:** RECORDED / PLANNED — runtime presentation and behaviour remain to be implemented or verified.
+
+After every successful Factory OS `yo` or `/yo` deep recovery, the recovery response must end with a clearly visible, actionable button or compact set of buttons at the bottom. The user must be able to move directly from recovery into the next useful Factory OS action without having to ask for the controls again.
+
+- The post-recovery control must be placed at the bottom of the recovery response, after the recovered context and current position.
+- The recommended primary action is **CONTINUE**, which resumes the unfinished, already-authorised Factory OS work.
+- Where useful, provide secondary navigation choices such as **MAIN MENU** and **PROGRESS TRACKER**. Keep the set concise and relevant to the recovered state.
+- Buttons must invoke the action named by their labels. CONTINUE must not exceed the approved scope or bypass required user input or approval.
+- If there is no safe or unambiguous task to continue, the control must instead lead to a useful next step or request the one necessary clarification with clickable choices.
+- Accept ordinary typed responses as well as button selections.
+- Do not claim this interaction is persistently implemented until runtime behaviour has been built and tested.
+
+The exact final button set and presentation may be refined in the Button Layout / Control Panel Component Master. This global requirement belongs in the System Master. It extends FACTORY-DEC-UI-001 and FACTORY-DEC-UI-002; it does not change the meaning of `yo` or `/yo` recovery and does not grant implementation or execution approval.
+
+- 2026-12-18 — FACTORY-DEC-UI-003 — ACCEPTED — After every Factory OS `yo` or `/yo` deep recovery, show actionable next-step button(s) at the bottom; CONTINUE is the recommended primary action, with concise navigation alternatives where useful. Runtime implementation remains unverified.
