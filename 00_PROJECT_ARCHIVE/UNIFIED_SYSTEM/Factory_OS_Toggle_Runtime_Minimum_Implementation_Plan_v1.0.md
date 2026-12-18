@@ -133,8 +133,18 @@ The detailed host capability and integration map is recorded in:
 - **Actual AUTO SPEED state:** NOT VERIFIED.
 - **Actual FULL AUTO state:** NOT VERIFIED.
 
-The proposed Stage A interaction and state contract has now been prepared for user review at:
-`00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Stage_A_ChatGPT_Prototype_Interaction_and_State_Contract_v1.0.md`.
+The Stage A interaction and state contract was reviewed and accepted by the user on 18 December 2026, with all five review decisions accepted and no amendments. The accepted review outcome is recorded in:
+00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Stage_A_ChatGPT_Prototype_Interaction_and_State_Contract_v1.0.md
 
-Its status is PROPOSED FOR USER REVIEW — NOT APPROVED FOR IMPLEMENTATION. The next authorised step is user review of that contract, resolution of any requested amendments, and a separate exact Stage A implementation-scope proposal and explicit approval. No implementation action is implied. In parallel, Stage B remains at read-only host discovery; do not select a framework, database, storage provider or execution environment without evidence. No implementation action is implied by approval of the two-stage direction.
+The final bounded implementation proposal is recorded in:
+00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Stage_A_ChatGPT_Prototype_Implementation_Scope_v1.0.md
 
+- **Stage A design contract:** USER REVIEWED AND ACCEPTED — NO AMENDMENTS.
+- **Stage A implementation scope:** FINAL PROPOSAL PRESENTED — AWAITING SEPARATE EXPLICIT APPROVAL.
+- **Stage A implementation:** NOT STARTED.
+- **Stage A acceptance tests:** NOT RUN.
+- **Stage B standalone host:** NOT IDENTIFIED.
+- **Actual AUTO SPEED state:** NOT VERIFIED.
+- **Actual FULL AUTO state:** NOT VERIFIED.
+
+No implementation, activation or testing is authorised until the user separately approves the exact Stage A implementation scope. Stage B remains a later, separately scoped standalone-runtime phase.
