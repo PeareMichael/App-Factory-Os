@@ -423,3 +423,36 @@ System Master consolidation, canonical command registry/dispatcher, persistent t
 ### 19.3 Verification
 
 The updated crosswalk was fetched again from the target branch. Seven read-back checks passed for the new section, authoritative document mapping, approved green RECOMMENDATIONS style, current startup sequence, conflict register XW-013–XW-018, runtime limitations and preservation of Master/architecture gaps.
+
+
+## 20. Cross-document consistency review — EEPC-06
+
+**Milestone:** FACTORY-MILESTONE-EEPC-001  
+**Task:** EEPC-06 — Read-only cross-document consistency review.  
+**Status:** REVIEW COMPLETED — discrepancies recorded for authorised correction under EEPC-11 (2026-12-18).  
+**Review scope:** Progress Tracker, Unified Operating System, Command System Minimum Operational Map, Dedicated Work Mode, Control Panel Integration, Button Layout Component Master, Requirements-to-Document Crosswalk and Roadmap.
+
+### 20.1 Checks that align
+
+- The one-foreground-session default and coordination of logical workstreams are consistent across the Unified OS, Progress Tracker, Command System and crosswalk; separate foreground sessions require explicit user intent.
+- CONTINUE/RESUME dependency, blocker, checkpoint, approval and evidence rules are represented consistently in the Command System and crosswalk.
+- The current Dedicated Work Mode startup and SPEED rule are consistently recorded in the latest Work Mode, Command System §15, Control Panel Integration §13–14, Unified OS §22, Progress Tracker and Crosswalk §10.
+- The current primary action order is NEXT STEP → RECOMMENDATIONS → REALIGN ROADMAP. The latest Work Mode and Button Layout superseding sections use green RECOMMENDATIONS styling; older blue wording in earlier sections is explicitly superseded by those later sections and is identified in the crosswalk.
+- The AUTO-SELECT RECOMMENDED ACTION toggle is marked historical/superseded in Unified OS §16.8 and the crosswalk. Runtime, persistent state and native UI limitations are stated rather than represented as implemented.
+
+### 20.2 Discrepancies requiring EEPC-11 correction
+
+**D-EEPC06-01 — Legacy independent-setting terminology in Work Mode startup integrity check.**  
+Dedicated Work Mode Specification §3.8, item 4, still says to recover operating settings for AUTO, SPEED and FULL AUTO. Its later §3.14 defines exactly two independent automation ON/OFF controls: AUTO SPEED and FULL AUTO, and prohibits separate AUTO or SPEED toggles. Later §3.19/§3.21 startup rules also treat SPEED as an always-applied policy, not a setting. The earlier §3.8 wording is ambiguous about whether AUTO and SPEED are separately stored settings or toggle states. The crosswalk XW-017 does not explicitly identify this exact clause. **Required correction:** clarify §3.8 to recover the authoritative AUTO SPEED and FULL AUTO states; treat SPEED as a policy and do not infer a separate AUTO or SPEED toggle. Preserve unrelated hidden integrity checks.
+
+**D-EEPC06-02 — Legacy independent-control wording in Command System FULL AUTO section.**  
+Command System Minimum Operational Map §12, sentence “FULL AUTO, AUTO, SPEED and CONTINUE are independent controls,” predates the later /work startup rule in §§14–15. The later rule says AUTO SPEED and FULL AUTO are the only independent automation ON/OFF controls in Work Mode, SPEED is a non-toggle/global route action outside the Work Mode exception, and CONTINUE is progression. The earlier sentence is too broad and can be read as exposing separate AUTO and SPEED controls/toggles. **Required correction:** clarify the terminology and scope: FULL AUTO and AUTO SPEED are the two independent automation toggles; SPEED is a separate non-toggle route-selection action where applicable (always-applied policy in Dedicated Work Mode); CONTINUE is a progression command. Do not change global menu behaviour beyond this clarification.
+
+**D-EEPC06-03 — Historical roadmap next-task pointers.**  
+Earlier execution entries in Roadmap §35.7–§35.9 retain historical “Next task” lines that point to EEPC-02/EEPC-04. The current ordered task table and latest execution record point to EEPC-06/EEPC-07. These are traceable historical snapshots, but should be labelled explicitly as historical at EEPC-11 to avoid being mistaken for the live next action.
+
+### 20.3 Review outcome and boundaries
+
+The review confirms the main approved operating decisions but does **not** pass the no-material-contradiction exit criterion yet because D-EEPC06-01 and D-EEPC06-02 remain ambiguous in their source clauses. D-EEPC06-03 is a historical-record clarity issue. The source specifications were inspected read-only and were not changed during this review.
+
+EEPC-06 review work is complete. The discrepancies are assigned for controlled, minimal, user-approved correction and read-back verification under EEPC-11 after the planned interaction exercises. No runtime implementation or native interaction test is claimed by this review.
