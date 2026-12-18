@@ -611,3 +611,25 @@ After every successful Factory OS `yo` or `/yo` deep recovery, the recovery resp
 The exact final button set and presentation may be refined in the Button Layout / Control Panel Component Master. This global requirement belongs in the System Master. It extends FACTORY-DEC-UI-001 and FACTORY-DEC-UI-002; it does not change the meaning of `yo` or `/yo` recovery and does not grant implementation or execution approval.
 
 - 2026-12-18 — FACTORY-DEC-UI-003 — ACCEPTED — After every Factory OS `yo` or `/yo` deep recovery, show actionable next-step button(s) at the bottom; CONTINUE is the recommended primary action, with concise navigation alternatives where useful. Runtime implementation remains unverified.
+
+
+## 26. Confirmed Factory OS user-command distinction — yo and /yo
+
+**Decision ID:** FACTORY-DEC-CMD-YO-002  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE / COMMAND DESIGN  
+**Status:** CONFIRMED BY USER  
+**Implementation status:** RECORDED / PLANNED — command semantics are saved; automated runtime behaviour remains unimplemented or unverified.
+
+The user has explicitly confirmed the distinction between the two Factory OS startup commands:
+
+- **`yo`** — deep recovery of the immediately preceding Factory OS conversation and associated work only. It does not automatically activate SPEED or AUTO.
+- **`/yo`** — perform the same deep recovery, then activate **SPEED and AUTO** for the resumed Factory OS work.
+
+SPEED and AUTO remain distinct operating behaviours with their existing meanings and approval boundaries. Their activation through `/yo` does not grant permission for source-code edits, builds, execution, installations, toolchain changes, destructive actions, merges or any other gated activity. AUTO remains limited to routine, reversible work within approved scope; SPEED must not weaken quality, security, verification or approval requirements.
+
+The separate `yoyo` command remains reserved for MYAI recovery. Do not merge Factory OS and MYAI command contexts.
+
+This decision clarifies and extends FACTORY-DEC-CMD-YO-001; it does not supersede the meaning of `yo` recorded there. Runtime implementation and testing remain outstanding.
+
+- 2026-12-18 — FACTORY-DEC-CMD-YO-002 — CONFIRMED — SYSTEM RULE / COMMAND DESIGN — `yo` means deep Factory OS recovery only; `/yo` means deep recovery with SPEED and AUTO activated; `yoyo` remains MYAI recovery.
