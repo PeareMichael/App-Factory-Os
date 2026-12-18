@@ -176,3 +176,15 @@ Software implementation and runtime testing remain separate work requiring a fut
 ---
 
 **End of Factory OS — Progress Tracker Specification v1.0**
+
+
+## 13. Work Mode automation-state display — current rule
+
+**User-approved clarification — 18 December 2026:** The Progress Tracker status header must show the two current Work Mode automation controls independently:
+
+- **AUTO SPEED:** actual authoritative ON/OFF state, or NOT VERIFIED/UNAVAILABLE.
+- **FULL AUTO:** actual authoritative ON/OFF state, or NOT VERIFIED/UNAVAILABLE.
+
+Do not use the legacy combined label “AUTO + SPEED” or infer either state from the other. **SPEED** is a separate non-toggle route-selection action and is not an automation state. Displaying tracker state never changes a setting. Neither setting may be silently enabled by /work. These controls do not grant permission or bypass approval gates.
+
+The specification's earlier combined AUTO + SPEED status wording is superseded by this clarification. Persistent state and runtime display remain unimplemented/unverified in the inspected repository.
