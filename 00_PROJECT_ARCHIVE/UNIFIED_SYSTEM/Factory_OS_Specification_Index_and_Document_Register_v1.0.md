@@ -76,32 +76,50 @@ The full specification-package audit is **not complete**. The following remain r
 **Status:** Register created as a navigation and verification aid. It is not a replacement for any source specification and does not declare Factory OS fully ready.
 
 
-## 7. Permanent system-master register — accepted four-master structure
+## 7. Historical master proposal — superseded
 
 **Decision:** FACTORY-DEC-MASTER-004  
+**Status:** SUPERSEDED by FACTORY-DEC-MASTER-005  
+**Reason:** The initial proposal treated four broad areas as peer top-level masters. The user clarified that Factory OS as a whole is **the System**, governed by one System Master, with individual permanent parts represented by Component Masters. This section is retained only as decision history and is not the active master register.
+
+The earlier four proposed peer masters (Core Operating System, Technical Architecture, Android App Builder and AI Build Brain) must not be treated as the current hierarchy.
+
+## 8. Accepted master structure — System Master and Component Masters
+
+**Decision:** FACTORY-DEC-MASTER-005  
 **Status:** ACCEPTED — 2026-12-18  
-**Meaning:** A master is the single authoritative document for an entire named Factory OS system, including its subsystems, features and applicable development rules. It is not a separate document for each button or small feature.
+**Implementation status:** RECORDED / PLANNED — structure approved; component inventory, canonical document consolidation and verification remain outstanding.
 
-| Master ID | Permanent system master | Canonical role | Consolidation status |
-|---|---|---|---|
-| FOS-MASTER-001 | Core Operating System Master | Behaviour, workstreams, workflows, commands, modes, sessions, Control Panel/layout, Decision Assistant, Progress Tracker, governance, approvals, records, continuity and general development rules | To be consolidated |
-| FOS-MASTER-002 | Technical Architecture Master | Architecture, services, interfaces, modular extensibility, integrations, dependencies, technical standards, security, privacy, reliability and recovery | Existing architecture documents identified; canonical content reconciliation required |
-| FOS-MASTER-003 | Android App Builder Master | Product scope, product-specific development rules, project handling, build environment, toolchain, APK pipeline, diagnostics, testing and acceptance | To be consolidated |
-| FOS-MASTER-004 | AI Build Brain Master | AI Build Brain requirements, architecture, operating/development rules, orchestration, diagnostics, automation, verification and recovery | Existing Goal 2 document is source material; master consolidation deferred with implementation |
+### Terminology and hierarchy
 
-### Master rules
-
-- Exactly one permanent authoritative master per system.
-- Update the canonical master in place for accepted changes; do not create duplicate numbered master copies.
-- Git history and an internal change log preserve revisions.
-- General Factory OS operating/development rules belong in FOS-MASTER-001.
-- Detailed technical rules belong in FOS-MASTER-002; product-specific rules belong in FOS-MASTER-003 or FOS-MASTER-004.
-- Each rule has one authoritative home; other masters cross-reference it rather than copy it.
-- Existing specifications, guides and drafts are source material or supporting references, not competing masters.
+- **The System** means Factory OS as a whole: all permanent parts, their relationships, rules, workflows, records and supporting capabilities.
+- **System Master** is the single authoritative master document governing the whole System.
+- **Component Masters** are authoritative master documents for substantial, named and permanent parts of the System.
+- The System Master governs the overall structure, global behaviour, system-wide operating and development rules, component relationships, governance, quality, approvals, change control, records, continuity, integration and acceptance.
+- Component Masters define their component's requirements, behaviour, interfaces, dependencies, acceptance criteria and change history, consistently with the System Master.
+- All general Factory OS development rules belong in the System Master and apply across all components. Component Masters may reference or explain application of those rules but must not create competing copies.
+- The Button Layout / Control Panel is explicitly identified as a permanent component that warrants its own Component Master. Other candidate component subjects to inventory include Behaviour, Workstreams, Workflows, Command System, Modes and Session Management, Progress Tracker, Decision Assistant, Technical Architecture, Android App Builder and AI Build Brain. This list is a mapping guide, not a final declaration that every item must be a separate master.
+- Create masters for substantial permanent parts, not every button, minor feature or temporary task. Review related subjects together and avoid unnecessary fragmentation.
+- Each requirement has one authoritative home. Use references rather than duplicate competing copies.
+- Maintain one canonical file per master and update it in place for accepted changes. Preserve prior states through Git history and an internal dated change record.
+- Existing specifications, amendments, guides and drafts remain source/history material until reconciled; do not delete or silently supersede them.
 - Protected Master Specification v1.0 remains unchanged.
-- Documentation consolidation does not authorise source-code implementation or execution.
+- Documentation approval does not authorise source-code implementation, builds, execution, installations, toolchain changes or merges.
 
-### Source-document disposition
+### Master inventory and consolidation status
 
-Existing Control System, Behaviour, Control Panel, Unified Operating System, Progress Tracker, Development Rules, Goal 0 and Goal 2 documents must be mapped to the appropriate master. Retain source/history documents where needed for traceability, but mark their relationship and authority clearly after consolidation. Do not delete or silently supersede them.
+| Master level | Subject | Intended role | Status |
+|---|---|---|---|
+| System Master | Factory OS — The System | Single top-level authority for the complete System and all global rules, including general development rules | To be mapped and consolidated |
+| Component Master | Button Layout / Control Panel | Permanent interface layout, controls, labels, order, navigation and behaviour | Explicitly identified; canonical master not yet consolidated |
+| Component Master | Other permanent named components | To be determined by the full component inventory and boundary review | Inventory and mapping outstanding |
+
+### Required next documentation work
+
+1. Inventory all named permanent Factory OS parts and map each to the System Master or a Component Master.
+2. Decide sensible boundaries for closely related subjects before creating masters.
+3. Map existing repository documents to the proposed masters and identify authoritative source material.
+4. Reconcile conflicts, omissions, duplication, dependencies, protected documents and unapproved drafts.
+5. Establish stable canonical paths and update this register as each master is consolidated and verified.
+6. Preserve the protected Master Specification v1.0 unchanged and keep implementation outside this documentation scope.
 
