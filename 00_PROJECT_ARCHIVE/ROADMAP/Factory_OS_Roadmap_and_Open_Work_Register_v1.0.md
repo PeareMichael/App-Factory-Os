@@ -352,3 +352,24 @@ The user's long-term intention is for Factory OS to become **one integrated syst
 
 **Scope clarification:** This principle establishes the intended end state and architecture direction. It does not require every component to be implemented immediately, does not override the staged delivery roadmap, and does not authorise source-code changes, builds, execution, installation or repository merges. The first working Android App Builder remains the immediate delivery priority.
 
+## 16. Accepted implementation principle — keep the integrated System simple until needed
+
+**Decision ID:** FACTORY-DEC-SIMPLE-001  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE  
+**Status:** ACCEPTED  
+**Implementation status:** RECORDED / PLANNED.
+
+Although Factory OS is intended to become one integrated system program, its architecture and implementation must remain as simple as practical until real requirements justify additional complexity.
+
+- Build only the capabilities and structure needed for the current approved milestone.
+- Prefer straightforward component boundaries and direct, understandable integration.
+- Introduce shared services, abstractions, frameworks, extension mechanisms or additional infrastructure only when a concrete requirement or demonstrated problem justifies them.
+- Avoid speculative features, premature optimisation, unnecessary layers and architecture built solely for hypothetical future expansion.
+- Preserve clear ownership and interfaces where they help current development, without turning them into heavyweight ceremony.
+- Keep the system maintainable, secure, testable and capable of evolving; simplicity must not mean careless coupling or removal of essential safeguards.
+- Revisit and extend the architecture incrementally when actual use, scale, reliability or new requirements make it necessary.
+- Do not let future integration ambitions delay the immediate delivery priority: the first genuine working Factory OS Android App Builder.
+
+This rule qualifies how FACTORY-DEC-INT-001 is to be achieved; it does not cancel the long-term integrated-system goal or authorise implementation, builds, execution, installation or merges.
+
