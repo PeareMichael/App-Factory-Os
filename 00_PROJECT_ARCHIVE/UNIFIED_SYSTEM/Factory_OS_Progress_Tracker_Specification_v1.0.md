@@ -592,3 +592,24 @@ The EEPC-06 review originally identified three issues and correctly withheld the
 5. User acceptance of the milestone has not yet been given.
 
 **Disposition:** EEPC-12 evidence review is complete and presented. Do not mark EEPC-001 complete or accepted. The documentation portion is reconciled and verified, but the overall milestone remains **OPEN — AWAITING NATIVE RUNTIME IMPLEMENTATION/TESTING AND USER ACCEPTANCE**. No runtime implementation, live setting state, background work or native interaction success is claimed.
+
+## 27. User-approved Work Mode milestone checklist operating rule — 18 December 2026
+
+**Decision:** User approved the milestone checklist as a standing way of working in Dedicated Work Mode.
+
+**Authoritative source:** Dedicated Work Mode Specification v1.0, §3.22. The Progress Tracker remains the sole authoritative source for milestone/task status, dependencies, blockers, acceptance criteria and evidence; Work Mode presents a concise checklist derived from it and must not create a competing task store.
+
+**Required operating behaviour:**
+- Display task IDs and short descriptions, with the current task identified.
+- Status markers: ✓ green = completed and evidence-verified; ● amber = partial; ○ grey = not started; ! red = blocked.
+- Update the checklist and tracker after meaningful status/evidence changes.
+- Count only completed-and-verified tasks as complete; show partial, blocked and not-started separately.
+- Keep updates compact: checklist, current task/next action, and material blockers or approval requests.
+- Perform a final checklist/evidence review against all exit criteria before recommending milestone acceptance. User acceptance remains a separate explicit state.
+- Keep specification/documentation completion distinct from native runtime implementation and testing.
+
+**Implementation state:** APPROVED AND RECORDED IN SPECIFICATION/TRACKER. Native persistent checklist UI and automatic synchronisation are NOT IMPLEMENTED / NOT VERIFIED by this documentation change.
+
+**Current milestone preservation:** This operating-rule decision does not alter EEPC-001 task results or disposition. EEPC-12 evidence review remains complete; EEPC-001 remains OPEN / NOT COMPLETE / NOT ACCEPTED pending native runtime implementation/testing and explicit user acceptance.
+
+**Verification:** Work Mode §3.22 was committed and fetched back successfully before this tracker entry was added. This tracker update must likewise be fetched back and checked before it is reported as persisted.
