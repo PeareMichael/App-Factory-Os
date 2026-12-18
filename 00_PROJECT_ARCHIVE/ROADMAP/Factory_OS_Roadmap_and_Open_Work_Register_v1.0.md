@@ -678,3 +678,31 @@ The investigation identified an unreconciled register: the Control System Specif
 
 **Authority:** investigation and documentation only. This result is a recommendation, not an accepted final design or implementation approval. Source-code changes, builds, execution, toolchain changes and other gated actions remain subject to separate explicit approval.
 
+
+
+## 19. Dedicated Work Mode — accepted system rule
+
+**Decision ID:** FACTORY-DEC-WORK-001  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE / DESIGN CHANGE  
+**Status:** ACCEPTED  
+**Implementation status:** RECORDED / PLANNED — detailed specification saved; runtime implementation and capability verification remain outstanding.
+
+The user accepted Dedicated Work Mode as a permanent Factory OS system capability, activated by `/work`. It is a session-scoped operating mode, not merely a chat formatting preference.
+
+### Accepted requirements
+
+- Button-first, low-interruption interface with a contextual Work Menu containing useful actions for the current task, workflow stage, progress, blockers and available permissions.
+- Keep a response/input box at the bottom where the interface supports it.
+- Ask questions only when essential user input, a decision or approval is needed; show relevant answer buttons and accept typed replies.
+- Recommended startup sequence: **/work → CONTINUE → SPEED → STATUS → PROGRESS TRACKER → AUTO**.
+- Run a continuous authorised work loop: consult authoritative task records, select the next eligible task, use the shortest safe route, check authority, perform routine approved work, verify results, checkpoint/update records, then repeat.
+- Stop for missing input, explicit approval, material blockers, user pause/stop or no eligible authorised work. Resume from a verified checkpoint when the blocker is resolved.
+- Provide a persistent green **FACTORY OS WORKING** indicator at the bottom of the work surface while genuine work is active; change it truthfully to waiting, approval, blocked, paused, completed or idle states.
+- Before an impending idle/timeout, ask at the last practical moment when a reliable platform signal makes that transition knowable. Do not invent a timeout prediction or promise a prompt where the platform exposes no signal.
+- Do not claim background execution after timeout/closure, or allow AUTO, SPEED, CONTINUE, `/work` or menu buttons to bypass approval.
+
+Detailed requirements and acceptance criteria: `00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Dedicated_Work_Mode_Specification_v1.0.md`.
+
+This is a documented system requirement only. It does not claim that the ChatGPT UI/runtime already implements these behaviours and does not authorise source-code changes, builds, execution, installation, toolchain changes or merges.
+
