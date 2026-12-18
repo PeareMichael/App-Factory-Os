@@ -515,3 +515,22 @@ This addition specifies the presence and placement of the field only. Its purpos
 This section supersedes the behavioural assumptions in §3.10 that the text is automatically included with the next selected action, routed through command/policy checks, or retained until submission/clearing. Preserve §3.10 as historical context; this later clarification controls.
 
 The addition does not alter the existing button order, styling, geometry, mode-state rules or authority boundaries. Persistent native rendering and functional input behaviour remain NOT IMPLEMENTED / NOT VERIFIED.
+
+## 3.9 Current Work Mode primary-action styling — precedence clarification
+
+**Status:** ACCEPTED CURRENT DESIGN — 18 December 2026.
+
+The current Work Mode primary-action group is governed by the later accepted Work Mode interface requirements and is fixed as follows:
+
+1. **NEXT STEP** — green outline, black centre, white/silver lettering; unchanged.
+2. **RECOMMENDATIONS** — directly underneath NEXT STEP; green recommended-action outline/style, black centre, white/silver lettering.
+3. **REALIGN ROADMAP** — subtle-orange standard outline, black centre, white/silver lettering.
+
+Keep the three full-size rounded/pill-shaped controls directly below the verified active-milestone checklist. Keep the active milestone header and compact checklist above the controls. The three controls remain present on every response while Dedicated Work Mode is active, including blockers, approval/input requests and completion reports.
+
+**Precedence:** This section and §3.8 define the current approved styling. The earlier blue RECOMMENDATIONS description in §3.6 is retained as historical wording only and is superseded for the current Work Mode interface. The separate green recommendation item within SESSION's Recommended Next Task view remains a distinct component and is not the Work Mode RECOMMENDATIONS button.
+
+This clarification does not change action meanings, button order, canonical routing, AUTO SPEED/FULL AUTO independence, approval boundaries or the permanent base appearance profile.
+
+**Implementation status:** Design clarification recorded. The repository contains no executable Work Mode menu runtime or persistent button handlers; native rendering and handler execution remain NOT IMPLEMENTED / NOT VERIFIED. ChatGPT Work Mode responses must provide the three conversational action controls wherever the interface supports them, without claiming native persistence.
+
