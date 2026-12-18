@@ -1056,7 +1056,7 @@ This is the ordered delivery path for this milestone. The roadmap records the go
 | 8 | EEPC-08 | Exercise RECOMMENDATIONS incrementally. Verify recommendations are grounded in current project state, distinguish suggestions from approved work, appear directly below NEXT STEP and preserve the approved green recommended-action style. | EEPC-04; available conversational control | PARTIALLY TESTED — grounded conversational recommendation passed; native UI/runtime untested |
 | 9 | EEPC-09 | Exercise REALIGN ROADMAP incrementally. Verify it reviews goals, milestones, tasks, dependencies, duplication and priority without silently changing accepted scope or bypassing approval. | EEPC-04; available conversational control | PARTIALLY TESTED — conversational review and no-change recommendation passed; native control untested |
 | 10 | EEPC-10 | Exercise /work and continuation behaviour against the agreed startup and operating rules: silent context application, CONTINUE → STATUS → PROGRESS TRACKER, actual independent AUTO SPEED/FULL AUTO state reporting, and CONTINUE/RESUME dependency-aware coordination. Do not claim unimplemented native runtime features. | EEPC-02 to EEPC-04 | PARTIALLY TESTED — conversational/specification checks passed; runtime activation, state retrieval and recovery untested |
-| 11 | EEPC-11 | Record every defect, ambiguity, conflict, failed test and user-approved correction in the appropriate authoritative record; make authorised fixes incrementally, fetch back and verify each repository write, then retest affected behaviour. | EEPC-06 to EEPC-10 | QUEUED |
+| 11 | EEPC-11 | Record every defect, ambiguity, conflict, failed test and user-approved correction in the appropriate authoritative record; make authorised fixes incrementally, fetch back and verify each repository write, then retest affected behaviour. | EEPC-06 to EEPC-10 | COMPLETED — three recorded documentation discrepancies corrected; four repository writes read-back verified; targeted consistency retests passed; native runtime remains unverified |
 | 12 | EEPC-12 | Conduct the final evidence review: confirm all affected documents and roadmap references, repository commits/read-backs, button and command test outcomes, outstanding defects, limitations and approval boundaries. Mark the milestone complete only when all exit criteria are evidenced and present it to the user for acceptance. | EEPC-01 to EEPC-11 | QUEUED |
 
 ### 35.4 Incremental persistence and testing rule
@@ -1248,3 +1248,24 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 **Repository evidence:** Progress Tracker Section 24 and this roadmap record were saved and fetched back. This is a partial conversational/specification test only.
 
 **Next task:** EEPC-11 — reconcile and correct the recorded specification discrepancies, verify each authorised repository write and retest affected behaviour.
+
+
+### 35.16 EEPC-11 execution record — discrepancy corrections and retesting
+
+**Task:** EEPC-11 — Correct recorded documentation discrepancies, verify each repository write and retest affected requirements.  
+**Status:** COMPLETED — three recorded documentation discrepancies corrected; four repository writes read-back verified; targeted consistency retests passed. Native runtime remains unverified.  
+**Progress Tracker evidence:** Section 25 of `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md`.
+
+**Corrections:**
+- D-EEPC06-01: corrected Dedicated Work Mode §3.8 to recover the two independent automation states, AUTO SPEED and FULL AUTO; SPEED remains a policy, not a separate toggle.
+- D-EEPC06-02: corrected Command System §12 to distinguish the two automation toggles, SPEED route selection and CONTINUE progression.
+- D-EEPC06-03: explicitly labelled the four historical next-task pointers in the EEPC-01, EEPC-03, EEPC-04 and EEPC-05 execution records as historical, not current instructions.
+- Updated Crosswalk XW-017 to trace the exact Work Mode §3.8 discrepancy and corrected interpretation.
+
+**Repository verification:** Each of the four affected files was fetched before editing, updated using its latest SHA, then fetched again. Exact read-back checks passed. The commits and detailed checks are recorded in Progress Tracker Section 25.
+
+**Retest outcome:** The Work Mode setting taxonomy, Command System control taxonomy, crosswalk traceability and historical roadmap pointer labels all passed targeted textual consistency checks. No unlabelled stale EEPC-02/04/05/06 next-task pointer remains in the reviewed execution-record section.
+
+**Limitations:** This completes the documented discrepancy correction and retest scope only. Native Work Mode buttons, command dispatcher, persistent automation states, startup recovery and live CONTINUE/RESUME runtime remain unimplemented or unverified. EEPC-07 to EEPC-10 remain partially tested; this correction task does not upgrade those tests to full native acceptance.
+
+**Next task:** EEPC-12 — final evidence review, outstanding limitation reconciliation and milestone acceptance report.
