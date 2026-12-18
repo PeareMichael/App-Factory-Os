@@ -269,3 +269,66 @@ Design approval is recorded. Implementation, repeatable tests, verification and 
 
 - **2026-12-18 — v1.0:** Created as the canonical Button Layout & Control Panel Component Master. Consolidates the approved permanent appearance profile, Main Menu, SESSION layout, Current Goal editing, goal-driven task recommendation refresh, accept-recommendation behaviour and session controls.
 - **2026-12-18 — additive menu design update:** Added the DECISIONS & APPROVALS Main Menu entry and reusable Decision Checklist view. Added the nine-item URE Interface Decision Checklist as its initial proposed checklist. Selections remain distinct from implementation approval; runtime persistence and execution remain unverified.
+
+
+## 3.2 Priority-goal-driven Decisions & Approvals
+
+**DECISIONS & APPROVALS is a permanent Main Menu and Control Panel component.** It is not a temporary checklist or a separate utility. The existing approved visual layout, dimensions, spacing, typography, button geometry and colour profile remain unchanged. This update adds behaviour and content inside the existing layout only.
+
+### Active priority goal
+
+- The default decision view is generated from the **currently verified active programme-priority goal** and its authoritative roadmap, milestones, tasks, dependencies, blockers and approval gates.
+- Display the active goal clearly at the top of the view.
+- Show only decisions relevant to progressing that goal. Keep other decision sets, such as the URE Interface Decision Review, available as separate named lists rather than mixing unrelated decisions into the active-goal list.
+- If the active goal or its records cannot be verified, show that they are unavailable and request the missing information. Never invent a goal, decision, task or progress state.
+
+### Goal path and decision structure
+
+For the active goal, present the ordered steps needed to reach it. Where a step requires a decision, show a decision card at that point in the path. Each decision must include:
+- a stable identifier, concise title and explanation of why it matters to the active goal;
+- the milestone or step it unlocks or affects;
+- exactly three routes, in this order: **RECOMMENDED**, **SPEED**, **FULL SAFE**;
+- route-specific **GOOD POINTS** and **BAD POINTS** directly under each route's explanation;
+- an independent selection control, with no route preselected;
+- any dependency, blocker, risk or approval requirement that affects the choice.
+
+**RECOMMENDED** is the assistant's reasoned best balance for the current evidence and constraints. **SPEED** is the quickest practical route and must disclose what is deferred or accepted as a trade-off. **FULL SAFE** is the most cautious route, with additional checks and safeguards. These are alternative ways to proceed, not different permission levels. Each route's advantages and disadvantages must be specific to that route, neutral and understandable.
+
+The goal path must distinguish:
+1. completed and verified steps;
+2. current step;
+3. upcoming steps;
+4. blocked steps and the reason;
+5. decisions awaiting the user's choice;
+6. approval gates that require explicit authorisation.
+
+Do not mark a step complete merely because its decision was selected. Completion requires the relevant work and evidence to meet its stated exit criteria.
+
+### Decision progression and safeguards
+
+- Decisions may be presented in dependency order. Independent decisions may be considered in parallel where safe.
+- Selecting a route records the user's chosen design direction only when the authoritative decision-recording operation confirms success.
+- A decision selection is not approval to edit source code, build, execute, deploy, release, change permissions, perform destructive actions or exceed scope.
+- If the chosen route reaches a separately gated action, stop and present a precise approval request naming the action and scope.
+- Unselected decisions remain undecided. Silence is never consent.
+- The user may add notes, propose an alternative or revise an unsent selection.
+- The existing checklist selection counter, notes area, submit and clear controls remain in place.
+- After a decision is recorded, refresh the goal path and show which steps are now ready, unchanged, blocked or awaiting approval. Do not silently discard prior choices or evidence.
+- If durable decision storage is unavailable, identify the selection as session-local; do not claim cross-session persistence.
+
+### Layout preservation
+
+The existing Decisions & Approvals menu appearance is retained exactly: black background and button centres, square controls, subtle orange standard outlines, white/silver lettering and green outline for the recommended route. The three route choices and their GOOD POINTS/BAD POINTS are content added within each existing decision item; they do not introduce a new visual theme or redesign the control panel.
+
+### Acceptance criteria
+
+1. DECISIONS & APPROVALS is permanently listed in the Main Menu and Control Panel.
+2. Opening it shows decisions relevant to the verified active priority goal.
+3. The goal path displays the steps and milestones required to reach the goal.
+4. Each decision offers RECOMMENDED, SPEED and FULL SAFE, in that order.
+5. Each route has its own GOOD POINTS and BAD POINTS.
+6. No route is preselected and no selection is mistaken for implementation approval.
+7. Dependencies, blockers, completion evidence and approval gates are visible.
+8. The goal path refreshes after confirmed decision updates without losing recorded history.
+9. The existing approved layout and appearance remain unchanged.
+10. Unknown goal or task data is reported as unavailable rather than fabricated.
