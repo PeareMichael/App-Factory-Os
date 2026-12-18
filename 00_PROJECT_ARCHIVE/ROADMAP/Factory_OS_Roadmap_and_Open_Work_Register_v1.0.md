@@ -407,4 +407,59 @@ This rule governs Factory OS interaction design. The detailed button layout, vis
 This decision records an approved specification requirement; it does not claim that every Factory OS interface currently implements it, and it does not authorise source-code changes, builds, execution, installation or repository merges.
 
 
+## 18. Mandatory Rule 1 enforcement — pre-send validation and testing
+
+**Decision ID:** FACTORY-DEC-UI-002  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE  
+**Status:** ACCEPTED  
+**Implementation status:** RECORDED / PLANNED — specification requirement saved; runtime enforcement and tests are not yet implemented or verified.
+
+**Rule 1: ALWAYS SHOW BUTTONS.** This is a mandatory system-wide interaction requirement, not an optional style preference. Whenever Factory OS asks the user a question, requests a decision, presents a recommendation requiring a choice, or asks how to proceed, it must show relevant clickable answer buttons wherever the active interface supports them. A text-only choice question is not compliant when a practical button control can be presented.
+
+### Mandatory pre-send validation
+
+Before any assistant response is released, the response-generation/presentation layer must evaluate whether it contains a question, decision request, recommendation requiring user selection, approval request or request for direction. If it does, the validator must check that:
+
+1. Relevant, actionable clickable answer buttons are present for the meaningful choices wherever supported.
+2. A recommended option is clearly identified and selectable when a recommendation is made.
+3. An **Other / type my own answer** choice is included when useful, while ordinary typed replies remain accepted independently.
+4. Approval controls state the exact action and scope; ordinary choices, acknowledgements and navigation are not misrepresented as approvals.
+5. Buttons invoke the stated action and are not decorative or inert; no success is claimed before the action result is confirmed.
+6. Buttons do not bypass policy, permission, safety or approval gates.
+
+If validation fails, the response must be corrected before release by adding the missing controls or, only when clickable controls are genuinely unsupported, by using the documented concise fallback and explicitly recognising the platform limitation. The validator must not silently waive Rule 1 merely because the response is short, AUTO/SPEED/CONTINUE is active, or the assistant has already asked the question in prose.
+
+### Enforcement behaviour and failure handling
+
+- Treat Rule 1 as a highest-priority Factory OS interaction invariant across all modes, components, workflows and sessions.
+- Apply the same validation to follow-up questions and confirmation prompts, not only the first question in a workflow.
+- Where response composition and UI rendering are separate, validate the final rendered interaction payload or its closest available representation, not merely an earlier draft.
+- If a required button cannot be rendered or its action cannot be bound, do not present it as functional. State the limitation and use the safest available fallback; record the failure for diagnostics.
+- Keep validation proportionate and lightweight. It must prevent omission without adding unnecessary forms or delaying ordinary responses that contain no user choice request.
+- Preserve typed replies as an alternative; buttons are mandatory when supported, not the only permitted input method.
+
+### Required tests and acceptance criteria
+
+The implementation must include repeatable checks covering at least:
+
+- A direct question produces relevant clickable answer buttons.
+- A recommendation includes the recommended option as a button.
+- A question with an unanticipated answer includes Other/free-text where appropriate.
+- Typed replies remain accepted when buttons are shown.
+- A short follow-up question is caught by the same pre-send validator.
+- A response with a missing required button is rejected or corrected before release.
+- A platform that genuinely cannot render buttons uses the explicit fallback without falsely claiming button compliance.
+- Approval buttons identify exact action and scope and cannot bypass the approval engine.
+- Buttons are actionable and their success/failure feedback reflects the actual result.
+- Responses without a question, decision or direction request are not forced to display irrelevant buttons.
+- Rule 1 remains enforced with AUTO, SPEED and CONTINUE enabled and across all supported modes/components.
+
+Record test cases, platform/interface, actual results, failures and evidence. A specification entry or successful manual demonstration in chat is not proof that the standalone runtime has implemented the validator. Mark the rule IMPLEMENTED, TESTED or VERIFIED only when the corresponding evidence exists.
+
+This rule strengthens FACTORY-DEC-UI-001. It does not authorise source-code implementation, builds, execution, installation or repository merges; those remain separately approval-gated.
+
+
 - 2026-12-18 — FACTORY-DEC-UI-001 — ACCEPTED — SYSTEM RULE — Clickable choices by default: when Factory OS asks the user to decide or choose how to proceed, show clear actionable buttons wherever practical; identify recommended choices, offer Other/type-your-own-answer where useful, preserve typed replies, and keep approval boundaries explicit. Detailed rule in Section 17. Implementation remains to be verified.
+
+- 2026-12-18 — FACTORY-DEC-UI-002 — ACCEPTED — SYSTEM RULE — Mandatory Rule 1 enforcement: pre-send validation must ensure clickable answer buttons accompany questions, decisions, recommendations requiring a choice and requests for direction wherever supported; add repeatable enforcement and regression tests. Specification recorded; runtime implementation remains pending.
