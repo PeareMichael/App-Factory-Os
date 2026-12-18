@@ -381,3 +381,20 @@ Preserve the exact existing order, labels, full-size rounded/pill-shaped geometr
 NEXT STEP must remain unchanged. Do not move, rename, resize or redesign any of the three controls. The change is limited to the RECOMMENDATIONS outline treatment. All other Factory OS controls retain the permanent appearance profile and existing exceptions.
 
 The labels, action meanings, shared canonical routing, policy checks and approval boundaries remain unchanged. This is an approved design/documentation clarification, not evidence of native runtime implementation or interaction testing.
+
+
+## 3.6 Always-present Work Mode primary action group — accepted update
+
+**Status:** ACCEPTED — standing Work Mode presentation requirement.
+
+Whenever Dedicated Work Mode is active, the primary action group must be supplied on every Work Mode response, not only on request or at selected workflow stages. Keep all three controls visible together, normally at the end of the response, in this exact order:
+
+1. **NEXT STEP** — unchanged; full-size rounded/pill-shaped button, black centre, green outline, white/silver lettering.
+2. **RECOMMENDATIONS** — directly underneath NEXT STEP; full-size rounded/pill-shaped button, black centre, green recommended-action outline/style, white/silver lettering.
+3. **REALIGN ROADMAP** — third; full-size rounded/pill-shaped button, black centre, standard subtle-orange outline, white/silver lettering.
+
+All three remain available during ordinary progress updates, explanations, blockers, approval/input requests and completion reports. Their existing meanings and canonical action routing remain unchanged. A blocked NEXT STEP must surface the blocker or exact approval/input request; it must not bypass the gate. RECOMMENDATIONS remains advisory. REALIGN ROADMAP remains review-first and subject to existing change control.
+
+This requirement applies only within active Dedicated Work Mode. It does not add the buttons to ordinary conversation or change other menus and controls.
+
+If persistent/native buttons are not supported by the current interface, present the three labelled conversational action choices and state the limitation truthfully. This design rule does not claim native persistent UI or executable handlers have been implemented.
