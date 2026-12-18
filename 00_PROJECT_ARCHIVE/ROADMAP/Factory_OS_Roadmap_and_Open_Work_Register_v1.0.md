@@ -167,3 +167,84 @@ Every new Factory OS system rule, accepted system change and important project d
 - 2026-12-18 — ACCEPTED — Factory OS Master Start Layout v1.0: CONTINUE, SPEED, STATUS and Progress Tracker, provisionally adopted as the reference layout.
 - 2026-12-18 — ACCEPTED — Save-and-persist: accepted Factory OS system changes must be saved to durable project records and verified by retrieving them.
 - 2026-12-18 — ACCEPTED — Delivery priority: prioritise the fastest practical route to a buildable, working Factory OS Android App Builder without weakening essential quality, security, testing or approval requirements.
+
+## 11. Permanent Decision & Change Control Rule v1.1
+
+Status: ACCEPTED by the user on 2026-12-18
+Supersedes: Section 10's recording procedure only; Section 10 and all earlier decision history are preserved.
+Purpose: ensure important Factory OS rules, changes and decisions are durable, traceable, consistent and not mistaken for implemented functionality.
+
+### 11.1 What must be recorded
+
+Record promptly whenever the user establishes or approves:
+- a new Factory OS system rule;
+- a change to an existing rule, command, button, menu, layout, workflow or architecture;
+- an important decision affecting objectives, scope, priorities, delivery sequence, dependencies, approvals, project boundaries or acceptance;
+- an explicit decision to defer, reject, pause, resume or supersede an important item.
+
+Do not clutter the roadmap with casual conversation, temporary preferences or minor details that do not affect the project.
+
+### 11.2 Four decision categories
+
+Every entry must use one primary category:
+1. SYSTEM RULE — how Factory OS must operate.
+2. DESIGN CHANGE — changes to controls, menus, workflows, product design or architecture.
+3. PROJECT DECISION — objectives, scope, priorities, sequencing, dependencies or acceptance.
+4. RECOMMENDATION — a suggested improvement awaiting the user's approval.
+
+Recommendations must remain visibly unapproved until the user accepts them. Assistant suggestions are not user decisions.
+
+### 11.3 Central record and detailed specifications
+
+- The permanent roadmap is the central index and decision/change register.
+- Record a concise entry in the roadmap and update the relevant detailed specification, register or control document when technical detail is needed.
+- Cross-reference related records so the roadmap entry can be traced to the authoritative detail.
+- Avoid conflicting duplicate copies: the roadmap records what was decided and its status; the detailed specification defines the full requirements.
+
+### 11.4 Required fields for each important entry
+
+Where applicable, record:
+- unique decision/change ID;
+- date;
+- category;
+- status: PROPOSED, ACCEPTED, REJECTED, DEFERRED or SUPERSEDED;
+- concise decision statement and rationale;
+- affected feature, document or workflow;
+- implementation status: RECORDED, PLANNED, IMPLEMENTED, TESTED, VERIFIED or ACCEPTED;
+- dependencies, risks, approval requirements and follow-up action;
+- links or paths to related records and evidence.
+
+Do not imply that a decision's approval status means its implementation is complete. Use implementation states only when supported by evidence; not every decision needs every stage.
+
+### 11.5 Preserve history and manage conflicts
+
+- Never silently overwrite or delete an earlier important decision.
+- When a decision changes, retain the original entry, mark it SUPERSEDED, record why, and link the replacement.
+- Before recording a new decision, check relevant existing roadmap entries and specifications for conflicts, dependencies, duplication and unintended scope changes.
+- If a conflict or ambiguity is found, flag it and seek clarification where necessary; do not silently choose which approved requirement to discard.
+- Keep rejected and deferred recommendations distinguishable from accepted requirements.
+
+### 11.6 Immediate recording and session-end reconciliation
+
+- Record an accepted important decision as soon as practical after it is made; do not wait until the end of the session.
+- Before a session handover or completion, review the conversation's important decisions and changes against the roadmap log. Record any missed accepted items or clearly identify unresolved/unsaved items.
+- If immediate saving is unavailable, keep the item explicitly marked UNSAVED / PENDING RECORDING in the handover until it is successfully saved and verified.
+
+### 11.7 Save and verification procedure
+
+1. Inspect the current branch, latest commit and existing target document before editing.
+2. Preserve protected baselines and existing content/history.
+3. Save the roadmap entry and any necessary detailed-document updates to the correct Factory OS repository and branch.
+4. Retrieve the saved file from the repository after the write.
+5. Verify the new entry, category, status and relevant content are present.
+6. Report the exact document path, branch, commit and whether the save was verified.
+7. If saving or verification fails, disclose the failure and do not claim permanent recording.
+
+### 11.8 Approval and execution boundaries
+
+Recording a decision documents it; it does not grant permission to implement it. Source-code changes, builds, execution, installations, downloads, toolchain changes, merges and other gated or consequential actions still require the applicable explicit approval for their exact scope. SPEED, AUTO, CONTINUE and workflow selection do not bypass these controls.
+
+### 11.9 Existing decision history preserved
+
+The earlier v1.0 recording rule and its entries remain in Section 10 as historical baseline. The v1.1 rule strengthens and formalises that process; it does not erase prior decisions.
+
