@@ -1049,7 +1049,7 @@ This is the ordered delivery path for this milestone. The roadmap records the go
 | 1 | EEPC-01 | Align the Progress Tracker specification with coordinated logical workstreams: canonical registry/view, per-stream scope and owner/context, task state, dependencies, readiness, priority/critical path, blockers, checkpoint, evidence, acceptance criteria and exact next action; duplicate/conflict handling; safe parallel-versus-sequential rules; incremental updates. Preserve one authoritative state model and existing tracker hierarchy. | Work Mode §3.20 already recorded | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
 | 2 | EEPC-02 | Reconcile the Unified Operating System specification: distinguish multiple logical workstreams inside one coordinated foreground session from separate parallel foreground sessions; preserve the one-foreground-session default and explicit-intent rule for separate sessions; clarify safe parallel-by-default coordination. | EEPC-01 | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
 | 3 | EEPC-03 | Reconcile the Command System Minimum Operational Map: define CONTINUE and RESUME coordination, dependency-aware sequencing, independent-stream continuation around blockers, checkpoint/recovery behaviour and stop conditions; do not add /parallel or duplicate commands. | EEPC-02 | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
-| 4 | EEPC-04 | Reconcile Work Mode and Control Panel specifications with the approved silent /work context application, startup order, independent AUTO SPEED/FULL AUTO states, SPEED route-selection rule, three-button order, names, styling and meanings. Preserve existing controls and approval gates. | Existing Work Mode decisions and §3.20 | QUEUED |
+| 4 | EEPC-04 | Reconcile Work Mode and Control Panel specifications with the approved silent /work context application, startup order, independent AUTO SPEED/FULL AUTO states, SPEED route-selection rule, three-button order, names, styling and meanings. Preserve existing controls and approval gates. | Existing Work Mode decisions and §3.20 | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
 | 5 | EEPC-05 | Update the Requirements-to-Document Crosswalk and roadmap references: map every accepted rule to its authoritative document, identify superseded/conflicting wording, distinguish approved/planned/implemented/tested/verified states, and record unresolved ownership or runtime gaps. | EEPC-01 to EEPC-04 | QUEUED |
 | 6 | EEPC-06 | Perform a read-only cross-document consistency review across the affected Progress Tracker, Unified Operating System, Command System, Dedicated Work Mode, Control Panel Integration and Requirements-to-Document Crosswalk documents. Check terminology, session/workstream distinction, status model, dependencies, approvals, button behaviour, startup, persistence and runtime limitations. Resolve or record discrepancies. | EEPC-05 | QUEUED |
 | 7 | EEPC-07 | Exercise NEXT STEP incrementally using the existing Work Mode action route. Verify it advances only the next authorised task, respects dependencies and approval gates, reports blockers accurately and preserves the existing button identity and position. | EEPC-04; available conversational control | QUEUED |
@@ -1137,3 +1137,20 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 - **Scope:** Documentation only; command runtime, persistent automatic recovery and autonomous/background execution remain unimplemented/unverified.
 
 **Next task:** EEPC-04 — align Work Mode and Control Panel requirements while preserving the approved button order, styling, startup sequence and independent AUTO SPEED/FULL AUTO states.
+
+
+### 35.9 EEPC-04 execution record
+
+**Task:** EEPC-04 — Align Work Mode and Control Panel specifications with approved startup, control order, styling and independent automation-state requirements.  
+**Status:** COMPLETED — documentation updates saved and read-back verified.
+
+**Authoritative documents updated:**
+- `00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Dedicated_Work_Mode_Specification_v1.0.md`, Section 3.21; commit `68821c9fcd7851f7e5d0006a2302e3ee44ec9d0f`.
+- `00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Control_Panel_Integration_Specification_v1.0.md`, Section 14; commit `9a8bdb4a18eaee545d2fb47201da87bb8f906715`.
+- `00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Button_Layout_and_Control_Panel_Component_Master_v1.0.md`, Section 3.5; commit `d8d665198e02b4e209c04c9f8a6ca3da0b26a4b1`.
+
+**Alignment recorded:** NEXT STEP remains unchanged; RECOMMENDATIONS is directly beneath it and uses the approved green recommended-action outline/style, superseding earlier blue wording; REALIGN ROADMAP remains third with standard subtle-orange styling. Dedicated Work Mode startup is CONTINUE → STATUS → PROGRESS TRACKER, followed by truthful display of independent AUTO SPEED and FULL AUTO states. SPEED remains an always-applied route-selection rule within Work Mode. Silent /work context activation and all approval boundaries are preserved.
+
+**Verification:** All three files were fetched after writing. Relevant section, button-order and styling checks passed. Work Mode and Control Panel Integration startup checks passed. No persistent native UI, runtime handler or software interaction test is claimed.
+
+**Next task:** EEPC-05 — update the Requirements-to-Document Crosswalk and roadmap references.
