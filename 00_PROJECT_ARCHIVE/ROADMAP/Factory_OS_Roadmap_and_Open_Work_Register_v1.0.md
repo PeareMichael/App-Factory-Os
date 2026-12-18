@@ -549,3 +549,21 @@ This goal records planning scope only. It does not authorise source-code changes
 
 - 2026-12-18 — FACTORY-GOAL-003 — ACCEPTED / PLANNED — Update the authoritative System Master and relevant component specifications; define Factory OS data collection workflows. Detailed scope in the linked Goal 3 document.
 
+
+
+## 23. Accepted /reorder/ command — current-goal roadmap and task organisation
+
+**Decision ID:** FACTORY-DEC-CMD-REORDER-001  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE / COMMAND DESIGN  
+**Status:** ACCEPTED  
+**Implementation status:** RECORDED / PLANNED — command definition saved in the Unified Operating System Specification; runtime implementation and testing remain outstanding.  
+**Authoritative command specification:** 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Unified_Operating_System_Specification_v1.1.md, Section 17.
+
+The user has established the Factory OS command `/reorder/`, with the example invocation `/reorder/New current goal`.
+
+The command reorganises the roadmap and task sequence into a current-goal-first format. With no argument it uses the verified active/current goal; an argument can identify another goal. It groups the current goal's milestones, relevant workstreams/workflows and tasks, orders tasks by dependencies and practical sequence, preserves task statuses/approvals/evidence, identifies blockers and the next actionable task, and keeps future goals separate.
+
+Reordering is organisational only. It must not invent progress, mark tasks complete, silently change approved scope or priorities, remove historical records, bypass dependencies or approval gates, or mix Factory OS and MYAI records. Ambiguous goal references must be clarified. The command does not authorise implementation, builds, execution, external data collection, installations or merges.
+
+- 2026-12-18 — FACTORY-DEC-CMD-REORDER-001 — ACCEPTED — SYSTEM RULE / COMMAND DESIGN — Add `/reorder/` to reorganise roadmap and tasks around the current goal; example `/reorder/New current goal`. Detailed behaviour in the Unified Operating System Specification, Section 17.
