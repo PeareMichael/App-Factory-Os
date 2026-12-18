@@ -239,3 +239,10 @@ The selected duration, profile and intensity must be visible before the session 
 The Work Session Controller manages FOCUS as a timed session mode. AUTO and SPEED remain independent settings. The **Full Work** profile must not be confused with **FULL AUTO** and must not activate it. Profiles and intensity settings change work strategy only; they do not grant permissions, expand scope or bypass approval gates.
 
 The START WORK button and typed focus commands must use the same canonical handlers. The interface must not claim a countdown, session start, automatic expiry or background continuation unless the runtime can verify those capabilities. Until implementation and acceptance testing, this remains a recorded design requirement.
+
+
+### Main Work Menu — Work Session launcher
+
+Add a **WORK SESSION** button to the main Dedicated Work Menu. It opens the separate timed-session configuration view, where the user can enter a duration, select a session profile and intensity, and then explicitly select **START WORK**.
+
+The launcher is navigation only: it does not start a session or timer and does not change AUTO, SPEED or FULL AUTO. The user can return to the main Work Menu without losing the active task or checkpoint. Provide **`/work-session`** as the matching command to open the same configuration view. The detailed configuration and session rules remain defined in the Dedicated Work Mode Specification.
