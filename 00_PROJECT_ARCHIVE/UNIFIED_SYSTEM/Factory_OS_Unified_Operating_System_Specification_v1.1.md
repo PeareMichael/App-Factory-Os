@@ -1085,3 +1085,20 @@ This section records approved design, not implementation, testing, verification 
 After `yo` completes deep Factory OS conversation-and-work recovery, the new-chat landing interface must present exactly these three primary choices, in order: NEXT STEP, RECOMMENDATIONS, REALIGN ROADMAP. Their meanings and authority boundaries are defined in the accepted Work Mode button specification. Each choice must route to its corresponding behaviour; no option may silently apply recommendations or make unauthorised roadmap changes. This supersedes the older post-recovery navigation wording that called for CONTINUE as the primary recovery button. The retired `/yo` command is not reinstated. `yoyo` remains reserved for MYAI.
 
 **Implementation status:** Specification updated; ChatGPT cross-chat retrieval and executable handlers remain subject to actual platform access and verification.
+
+
+## 21. Current Work Mode control and startup contract
+
+**Status:** User-approved current operating contract — 18 December 2026. This section supersedes older Work Mode wording in this document wherever it conflicts with the later Dedicated Work Mode decisions.
+
+### Primary Work Mode actions
+The recovery/Work Mode landing actions remain exactly: **NEXT STEP**, **RECOMMENDATIONS**, **REALIGN ROADMAP**, in that order. They use full-size rounded/pill-shaped buttons with black centres and white/silver lettering: NEXT STEP green outline, RECOMMENDATIONS blue outline, REALIGN ROADMAP subtle orange outline. This is a narrow exception to the general square-control baseline; other controls are unchanged.
+
+### Startup sequence
+On /work, silently apply the established Factory OS context and perform the existing hidden startup integrity/recovery checks. Then use this startup order: **CONTINUE** (with SPEED available alongside it) → **SPEED** (non-toggle fastest-safe-route action) → **STATUS** → **PROGRESS TRACKER**. Then display **AUTO SPEED** and **FULL AUTO** as the only independent automation ON/OFF controls, with their actual authoritative states. Do not perform a separate AUTO activation step or silently enable either control. If state is unavailable, show NOT VERIFIED/UNAVAILABLE.
+
+### Control distinction and authority
+SPEED is a separate non-toggle route-selection action; AUTO SPEED is the ON/OFF efficiency preference. FULL AUTO is the separate end-to-end orchestration controller. CONTINUE remains a separate progression action. No control, mode or startup step grants permission or bypasses approval. All existing hidden checks, secondary Work Menu items, recovery/continuity features and approval boundaries remain unchanged.
+
+### Platform status
+These are approved conversational/design requirements. The repository remains documentation-only for this interface: persistent menu runtime, canonical command dispatcher, authoritative toggle storage and repeatable interaction tests are not established by this documentation update.
