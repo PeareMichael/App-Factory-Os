@@ -728,3 +728,20 @@ Keep the active Work Mode milestone checklist compact and scannable. Use short t
 Use the actual semantic status from the authoritative Progress Tracker. Do not convert unknown or unverified state into a tick or cross. If status cannot be verified, label it **? NOT VERIFIED** rather than guessing. Keep deferred/paused work outside the active checklist.
 
 This is a presentation refinement only. It does not change task state, acceptance criteria, tracker authority, milestone scope, approval boundaries or the three primary action controls and their order/style. The active milestone header remains above the compact checklist, and NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP remain directly below it.
+## 3.25 Permanent `/work` → Work Menu binding — accepted clarification
+
+**Status:** USER-CONFIRMED — 18 December 2026. This clarification makes the existing activation/menu requirement explicit; it does not create a new command or menu.
+
+Every invocation of `/work` must activate Dedicated Work Mode **and automatically present its Dedicated Work Menu in the same startup response**. The command and menu are permanently bound as one startup behaviour:
+
+1. Run the existing hidden startup integrity/recovery checks.
+2. Silently apply the Factory OS operating context internally. “Silently” applies only to this internal context activation; it must never suppress, defer or make optional the user-facing Work Menu.
+3. Restore the active Factory OS task, milestone, checkpoint and relevant session state where authoritative sources are available.
+4. Present the Dedicated Work Menu automatically, including the active milestone checklist and the three always-present primary actions required by §§3.23–3.24.
+5. Continue the established startup sequence and authorised work loop, respecting all existing approval and capability boundaries.
+
+The Work Menu must remain available throughout the active Work Mode session. Every response while Work Mode is active must retain the three primary action controls required by §3.23; the contextual Work Menu must be directly available from the menu/navigation control. Do not require the user to issue a second command such as `/menu` to see the Work Menu after `/work`.
+
+A response that merely states “Work Mode active”, gives a status report, or silently applies context without presenting the menu is **not compliant** with this requirement.
+
+This is a conversational operating requirement and approved UI specification. It does not claim that ChatGPT provides a persistent native menu between messages; persistent/native rendering and executable handlers remain subject to implementation and verification.
