@@ -468,3 +468,18 @@ This is a narrow, explicit exception to the general square-control appearance ba
 ## 12. Change history — rounded primary action buttons
 
 - 2026-12-18 — user-confirmed clarification — primary Work Mode action buttons specified as full-size rounded/pill-shaped controls; NEXT STEP green, RECOMMENDATIONS blue, REALIGN ROADMAP standard orange; other controls unchanged.
+
+
+## 3.17 Silent Factory OS context activation through `/work`
+
+**Status:** USER-APPROVED ADDITIVE REQUIREMENT.  
+**Scope:** The existing `/work` command only; its name and established startup sequence remain unchanged.
+
+When `/work` is invoked, it must silently apply/activate the Factory OS operating environment as an internal context reminder. This includes the established Factory OS architecture, shared infrastructure, commands, terminology, approved decisions, operating rules and authority/approval boundaries relevant to the current task.
+
+- Do not display a separate `/factory-os` activation message or create a second activation command/system.
+- Preserve the existing `/work` behaviour, hidden startup integrity/recovery checks and startup sequence, except where a later explicitly approved decision changes a specific item.
+- Silent context activation is not permission to perform an action, does not change the active project, and does not enable AUTO SPEED or FULL AUTO.
+- Continue to report unavailable context or sources honestly; do not claim that inaccessible records or runtime state were recovered.
+
+**Implementation status:** Approved conversational operating rule recorded; automated cross-chat context retrieval and persistent runtime activation are not established by this documentation change.
