@@ -177,3 +177,12 @@ The user approved the following current /work startup arrangement. The earlier C
 - Then display AUTO SPEED and FULL AUTO as the two independent ON/OFF controls with truthful authoritative states; do not activate either during startup.
 
 SPEED (action) and AUTO SPEED (ON/OFF preference) are distinct. There is no separate SPEED toggle or AUTO startup activation. Other menu items, hidden startup checks, recovery/continuity features and approval boundaries remain unchanged. If authoritative toggle state is unavailable, report NOT VERIFIED/UNAVAILABLE. This is a documentation/operating-contract update; runtime implementation and interaction testing remain unverified.
+
+
+## 8.4 Resolution — Progress Tracker and FULL AUTO terminology
+
+The Progress Tracker's legacy combined “AUTO + SPEED” status label is superseded. It must display **AUTO SPEED** and **FULL AUTO** independently, using actual authoritative states or NOT VERIFIED/UNAVAILABLE. SPEED is a non-toggle route-selection action, not an automation state.
+
+The Full AUTO Controller Specification's older separate AUTO/SPEED menu terminology is likewise superseded by the later two-control rule: AUTO SPEED and FULL AUTO are the only independent automation ON/OFF controls. FULL AUTO remains the distinct goal-orchestration controller; SPEED remains a non-toggle action alongside CONTINUE. Approval, authority, safety and stop conditions are unchanged.
+
+The current startup sequence and primary button appearance/order are consolidated in Unified Operating System Specification v1.1 Section 21 and the Dedicated Work Mode Specification. Persistent state, executable handlers and repeatable interaction tests remain unverified.
