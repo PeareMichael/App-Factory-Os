@@ -71,7 +71,7 @@ The menu should prioritise the next actionable step and may group secondary acti
 
 ### 3.3 Button contract
 
-Every button must have a clear label and perform the action it advertises. Button and typed-command paths must resolve through the same command definitions and policy checks. Show unavailable actions as unavailable with a reason, or omit them when they are not useful. Consequential actions require a separate exact-scope confirmation/approval. No button, menu, mode, AUTO, SPEED or CONTINUE selection grants permission.
+Every button must have a clear label and perform the action it advertises. Button and typed-command paths must resolve through the same command definitions and policy checks. Show unavailable actions as unavailable with a reason, or omit them when they are not useful. Consequential actions require a separate exact-scope confirmation/approval. No button, menu, mode, AUTO, SPEED, CONTINUE or FULL AUTO selection grants permission.
 
 ### 3.4 Input field
 
@@ -205,3 +205,29 @@ AUTO and SPEED are independent session settings, not menu-navigation actions.
 ## 12. Change history
 
 - 2026-12-18 — accepted update — AUTO and SPEED defined as independent ON/OFF session toggles; existing Work Menu layout and wording explicitly preserved.
+
+
+## 3.6 FULL AUTO toggle — accepted addition
+
+FULL AUTO is a distinct operating control in the Dedicated Work Menu, separate from CONTINUE, AUTO and SPEED. It has an explicit ON/OFF state and must display the state confirmed by the authoritative controller/session store.
+
+- **FULL AUTO ON** delegates end-to-end goal orchestration: planning, ordinary decisions, selection of the next task, authorised execution coordination, monitoring, safe recovery, verification and completion reporting.
+- **FULL AUTO OFF** stops new autonomous task scheduling and safely pauses at an operation boundary, preserving completed work and a verified checkpoint where supported.
+- FULL AUTO does not change the state of AUTO, SPEED or CONTINUE. Those controls remain independent.
+- FULL AUTO must be presented as one additive control. Preserve the existing menu hierarchy, labels and order of existing controls; do not redesign or rearrange the menu as part of this addition.
+- Show OFF, ON, AWAITING APPROVAL, BLOCKED, COMPLETED or UNAVAILABLE as appropriate. Never display ON unless the authoritative state confirms it.
+- If no persistent runtime state store exists, label the control as unavailable or session-scoped; do not imply cross-chat persistence or background execution.
+- The toggle is a controller request, not an approval. Every proposed operation still passes through the Command Gateway, Policy Engine and Approval Manager.
+- Full controller behaviour, state transitions, approval boundaries, recovery and acceptance tests are defined by [Factory OS Full AUTO Controller Specification v1.0](../UNIFIED_SYSTEM/Factory_OS_Full_Auto_Controller_Specification_v1.0.md).
+
+## 3.7 FULL AUTO commands
+
+- `/full-auto on` — request activation for the active goal/session.
+- `/full-auto off` — request safe deactivation.
+- `/full-auto status` — show authoritative state, goal, current task, phase and blocker.
+
+Button and text command paths must invoke the same canonical operations. A command request is not confirmation that the requested state change succeeded.
+
+## 12. Change history — Full AUTO addition
+
+- 2026-12-18 — user-authorised Full AUTO addition — distinct ON/OFF control added to the Dedicated Work Menu contract; independent from AUTO, SPEED and CONTINUE; controller and approval boundaries defined in the Full AUTO Controller Specification. Runtime implementation remains pending the software foundation.
