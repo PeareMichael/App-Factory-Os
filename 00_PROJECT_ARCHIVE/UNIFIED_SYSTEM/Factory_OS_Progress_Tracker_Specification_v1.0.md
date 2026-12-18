@@ -474,3 +474,21 @@ EEPC-06 review work is complete. The discrepancies are assigned for controlled, 
 **Overall status:** PARTIAL. This is evidence of conversational /next routing only, not a pass of the full NEXT STEP control acceptance test. No native runtime capability is claimed.
 
 **Next task:** EEPC-08 — exercise RECOMMENDATIONS to the extent supported by the conversational interface, keeping native UI limitations explicit.
+
+
+## 22. EEPC-08 — RECOMMENDATIONS conversational route test
+
+**Task:** EEPC-08 — Exercise RECOMMENDATIONS incrementally.  
+**Result:** PARTIALLY TESTED — a grounded conversational recommendation was produced; native button/UI behaviour remains untested.
+
+**Test performed (18 December 2026):** Reviewed the active EEPC-001 roadmap sequence, current task state and recorded discrepancies. Recommended continuing the planned sequence through EEPC-08, EEPC-09 and EEPC-10, while retaining the two specification discrepancies for the already-planned EEPC-11 correction/retest task. The recommendation was explicitly presented as a suggestion, not approval to change scope or implement a correction.
+
+**Checks and limits:**
+- Recommendation grounded in current roadmap/task state and known discrepancies: PASS.
+- Recommendation distinguished from approved work and did not alter task order, scope or statuses: PASS.
+- Native button position directly below NEXT STEP, green outline/style, visual rendering and click handler: NOT TESTABLE in current interface/repository; no executable Work Mode menu runtime is present.
+- Dynamic refresh after persistent state changes and canonical dispatcher integration: NOT VERIFIED.
+
+**Overall status:** PARTIAL. Conversational recommendation behaviour was exercised; full RECOMMENDATIONS control acceptance is not met until native UI/runtime checks are possible. No native implementation is claimed.
+
+**Next task:** EEPC-09 — exercise REALIGN ROADMAP within the available conversational interface, preserving approval and change-control boundaries.
