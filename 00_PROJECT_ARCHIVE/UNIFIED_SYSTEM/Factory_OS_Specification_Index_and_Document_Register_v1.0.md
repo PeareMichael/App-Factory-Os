@@ -66,10 +66,10 @@ The full specification-package audit is **not complete**. The following remain r
 
 ## 6. Next authorised documentation actions
 
-- Continue read-only verification and cross-document comparison of the repository documents.
-- Prepare a structured audit report with findings and recommendations.
-- Ask the user for the authoritative locations of the two missing documents only when repository and Library discovery has been exhausted.
-- Keep all software implementation and execution work outside this documentation authorisation.
+- PA-02 read-only crosswalk and approved correction package: COMPLETED at the document level; the two authorised documents have been updated and fetched back. Remaining source conflicts and runtime gaps are explicitly recorded, not silently resolved by editing protected sources.
+- Next dependency-led planning task: PA-01 — define the authority/provenance and creation sequence for the planned System Master, missing original Master Specification v1.0 and Technical Architecture Addendum. Planning only: do not create, promote, merge, rename or edit any protected master/architecture document.
+- PA-03 Progress Tracker foundation follows PA-01 and PA-02; its specification exists, but persistent runtime implementation/testing are not evidenced. Any source-code implementation requires separate explicit approval.
+- Keep PA-08 Goal 3 supporting work off the first-website critical path unless an essential dependency is demonstrated and separately approved.
 
 ---
 
@@ -258,9 +258,9 @@ The USER INPUT field's presentation and position are approved. Its purpose, subm
 
 ## 18. `yo` command alias and interface work priority
 
-The canonical Factory OS deep-recovery command is `yo`; `/yo` is an accepted alias invoking the identical procedure. Neither form activates AUTO SPEED or FULL AUTO. `yoyo` remains MYAI-only. The former separate `/yo` workflow with automatic activation remains retired.
+The canonical Factory OS deep-recovery command is `yo`; `/yo` is retired and must not be presented as an active alias. `yoyo` remains MYAI-only. Recovery does not activate AUTO SPEED or FULL AUTO. Preserve earlier `/yo` alias wording as superseded history.
 
-The current priority is to verify both command spellings, then complete the approved Work Mode interface and its canonical command routing. The approved interface design is documented, but the inspected repository contains no executable interface runtime, persistent button handlers or dispatcher. Implementation and repeatable interaction tests remain outstanding; this register entry does not claim otherwise.
+The approved Work Mode presentation requirements are recorded in §17 and the Dedicated Work Mode Specification. The current foundation sequence is PA-01 authority/provenance planning, followed by PA-03 Progress Tracker foundation after PA-01 and PA-02 are reconciled. The repository contains no verified executable interface runtime, persistent button handlers, command dispatcher or automation-state store. Implementation and repeatable interaction tests remain outstanding; this register entry does not claim otherwise.
 
 
 ## 19. PA-02 controlled correction record — 18 December 2026
