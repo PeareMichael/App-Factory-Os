@@ -448,3 +448,23 @@ This three-button primary action area does not replace or remove the Work Menu's
 ## 12. Change history — three primary Work Mode buttons
 
 - 2026-12-18 — user-confirmed update — established the stacked NEXT STEP (green), RECOMMENDATIONS (blue), and REALIGN ROADMAP (standard) controls; defined the organise → improve → execute cycle and preserved existing Work Menu features and approval boundaries.
+
+
+## 3.16 Rounded full-size primary action buttons — user-confirmed clarification
+
+**Status:** USER-CONFIRMED — 18 December 2026  
+**Scope:** The three primary Dedicated Work Mode action buttons only.
+
+The three primary action buttons defined in Section 3.15 must use the established full-size rounded button treatment (rounded/pill-shaped outer profile), not square-cornered or compact/minimal controls. Preserve the existing black button centre and white/silver lettering. Their outline colours and order remain:
+
+1. **NEXT STEP** — green outline.
+2. **RECOMMENDATIONS** — blue outline, directly beneath NEXT STEP.
+3. **REALIGN ROADMAP** — standard subtle-orange outline.
+
+This is a narrow, explicit exception to the general square-control appearance baseline. It changes only the geometry/size treatment of these three Work Mode primary buttons; it does not redesign other Factory OS controls, the Main Menu, SESSION, or secondary Work Menu controls. The three actions retain their existing meanings, routing requirements and approval boundaries.
+
+**Implementation status:** Approved visual requirement recorded; ChatGPT rendering is conversational and does not establish a persistent native runtime or verified software implementation.
+
+## 12. Change history — rounded primary action buttons
+
+- 2026-12-18 — user-confirmed clarification — primary Work Mode action buttons specified as full-size rounded/pill-shaped controls; NEXT STEP green, RECOMMENDATIONS blue, REALIGN ROADMAP standard orange; other controls unchanged.
