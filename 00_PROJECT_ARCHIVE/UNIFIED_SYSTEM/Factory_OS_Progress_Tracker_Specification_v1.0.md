@@ -718,3 +718,34 @@ This is a presentation refinement only. It does not change task state, acceptanc
 
 **Authority:** The Roadmap controls delivery order and milestone scope. This Progress Tracker specification defines the canonical status/evidence model and Work Mode presentation; it does not create a competing task database. Any live task-state changes must be supported by the corresponding authoritative task/evidence records.
 
+## 33. AUTO SPEED / FULL AUTO runtime work — user-authorised reactivation and minimum plan
+
+**User decision:** ACCEPTED — 18 December 2026. The user explicitly authorised reactivating the previously deferred Factory OS toggle runtime work and requested a minimum implementation plan. This reactivates planning and read-only host/dependency discovery, not source implementation.
+
+**Scope:** Exactly two independent controls:
+- **AUTO SPEED** — efficiency/route-selection preference only; ON selects the shortest practical safe route, OFF uses the default route policy. It does not start work or enable FULL AUTO.
+- **FULL AUTO** — separate goal-orchestration preference, subject to the Full AUTO Controller Specification and all policy/approval boundaries.
+
+No separate AUTO or SPEED toggle is to be added. Existing Work Menu layout, `/work` startup, hidden checks and three primary action controls remain unchanged.
+
+**Planning record:** `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Toggle_Runtime_Minimum_Implementation_Plan_v1.0.md`.
+
+**Minimum delivery stages:** (0) read-only runtime host and dependency confirmation; (1) durable versioned settings store and canonical read/set operations; (2) Work Menu integration using confirmed state only; (3) AUTO SPEED route-policy consumer; (4) FULL AUTO integration with existing orchestrator/policy/approval services; (5) repeatable persistence, independence, UI, integration and approval-boundary verification.
+
+**Current evidence/blocker:** The inspected repository branch contains Markdown documentation only; no executable source, runtime host, UI, command dispatcher, persistent store or test harness was found. The implementation host and integration interfaces are therefore NOT IDENTIFIED. Stage 0 is the next authorised planning task.
+
+**Authority and status rules:**
+- Planning/reactivation: USER AUTHORISED.
+- Minimum plan: RECORDED.
+- Runtime host/dependencies: NOT IDENTIFIED.
+- Source-code changes, builds, code execution, installation, deployment and dependency/toolchain changes: NOT AUTHORISED.
+- Exact implementation scope: AWAITING SEPARATE USER APPROVAL after the read-only host/dependency map.
+- Actual AUTO SPEED state: NOT VERIFIED.
+- Actual FULL AUTO state: NOT VERIFIED.
+- Persistent state, native handlers and controller operation: NOT IMPLEMENTED / NOT VERIFIED.
+
+The two booleans must remain independent in one authoritative persistent store. Controller lifecycle (e.g. awaiting approval, blocked, error or unavailable) must be distinct from the user's FULL AUTO ON/OFF preference. The UI must display confirmed state only. Opening `/work`, refreshing or recovering must never silently enable either setting. FULL AUTO ON is not approval; all gated actions remain subject to exact-scope approval.
+
+**Programme alignment:** The minimum running Factory OS foundation remains the active milestone and PA-02 remains the immediate foundation task. This reactivated toggle workstream is separately authorised for planning and does not displace PA-02 or activate First Website Capability. Native URE implementation, general background execution, cross-device synchronisation, Android App Builder, MYAI and unrelated work remain deferred/out of scope.
+
+**Completion rule:** Do not mark the toggle runtime implemented, tested, verified or accepted until the exact implementation scope has been approved, the real runtime changes exist, all agreed tests pass with inspected evidence, and user acceptance is recorded.
