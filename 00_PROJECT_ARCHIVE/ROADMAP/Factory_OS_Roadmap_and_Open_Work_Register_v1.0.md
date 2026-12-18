@@ -7,7 +7,7 @@ Branch: integrated-operating-system-redesign
 
 ## 1. Primary objective
 
-Build the shortest complete path to a working Android App Builder that Factory OS can use to develop, build, test and produce its own genuine Android application. Once that Factory OS App Builder is working and verified, use it as the downstream toolchain to develop, build and test the separate MYAI Android application. Do not build a full Development OS before this first working product exists.
+Complete and verify Factory OS itself as a functioning, coherent operating environment inside ChatGPT. The current deliverable is the Factory OS operating environment—not the Android App Builder. Establish its integrated architecture, controls, command system, Work Mode, session and operating policies, goal/task/progress management, Universal Recovery Engine (URE), authoritative records/System Master, permission and approval controls, and verification/acceptance framework. The Android App Builder is a later downstream capability to be considered only after the Factory OS foundation is complete and accepted. MYAI remains a separate future project with independent source, records, approvals and workflows.
 
 ## 2. Guiding principles
 
@@ -766,3 +766,67 @@ Continue **PA-01**: plan the creation of the Master Specification v1.0 and Techn
 - This organisation does not authorise source-code changes, builds, execution, installations, downloads, toolchain changes, external data collection, protected-document modification or repository merges.
 - Update task statuses only when the corresponding work and evidence exist. Record implementation, testing, verification and acceptance as distinct states.
 
+
+
+## 30. User-confirmed objective correction and Factory OS rebuild sequence
+
+**Decision ID:** FACTORY-DEC-OBJECTIVE-003  
+**Date:** 2026-12-18  
+**Category:** PROJECT DECISION  
+**Status:** ACCEPTED — explicitly confirmed by the user in the active rebuild session.  
+**Implementation status:** RECORDED — roadmap update saved; Factory OS runtime implementation and acceptance remain outstanding.
+
+### 30.1 Corrected current objective
+
+The current programme goal is to **complete and verify Factory OS itself as a functioning operating environment inside ChatGPT**. The Android App Builder is not the current deliverable and must not displace or prematurely redirect the rebuild. The App Builder is a later downstream capability, to be considered after the Factory OS foundation is complete and accepted. MYAI remains a separate future project.
+
+This decision supersedes the earlier App Builder-first delivery priority recorded in the historical decision log (including the 2026-12-18 entry concerning fastest delivery of the Android App Builder). That earlier decision is retained for traceability but is no longer the current priority.
+
+### 30.2 Required Factory OS rebuild scope
+
+The rebuild must reconcile and complete the following integrated capabilities:
+
+- Core architecture, identity, shared operating state and component relationships.
+- Approved Main Menu, Work Menu, Session Controls and navigation.
+- Canonical command registry, routing, button-to-command consistency and action results.
+- Dedicated Work Mode, CONTINUE, SPEED, AUTO and FULL AUTO, with distinct meanings and independent settings.
+- Programme goals, milestones, tasks, dependencies, recommendations and evidence-backed Progress Tracker.
+- Universal Recovery Engine (URE), including its five layers: identity/rules, project state, decisions, integrity verification and automatic continuation.
+- One Recovery Manifest referencing authoritative masters, active goal/task, command definitions, checkpoint and outstanding issues; automatic checkpoints after meaningful changes; GREEN/AMBER/RED recovery states.
+- Records, decision history, System Master and Component Master relationships, and Goal 3 data-collection workflows.
+- Shared permission/approval boundaries and truthful capability/status reporting.
+- Verification, recovery testing, acceptance criteria and evidence.
+
+These are integrated system responsibilities. They do not require separate services or unnecessary infrastructure where a simpler shared implementation is sufficient.
+
+### 30.3 Corrected rebuild sequence
+
+The current rebuild sequence is:
+
+1. **Authority and requirements reconciliation** — establish document authority, preserve accepted decisions, resolve conflicts, and complete the requirement-to-document crosswalk.
+2. **Core architecture** — define the integrated Factory OS operating model, shared state, component boundaries and dependencies.
+3. **Universal Recovery Engine** — specify the Recovery Manifest, five recovery layers, checkpoints, recovery states, integrity checks and safe continuation behaviour.
+4. **Control and command system** — reconcile Main Menu, Work Menu, Session, command registry, button behaviour, canonical routing and shared permission gateway.
+5. **Operating capabilities** — integrate Work Mode, AUTO/FULL AUTO, SPEED, CONTINUE, goal/task management, recommendations and Progress Tracker.
+6. **Records and System Master** — establish authoritative records, decision history, System Master/Component Master mapping and approved data workflows.
+7. **Verification and acceptance** — perform proportionate available checks, verify recovery and control behaviour, identify runtime limitations, and assess Factory OS against explicit evidence-based acceptance criteria.
+
+Dependencies may be handled in parallel where safe, but the URE is foundational shared infrastructure and must not be omitted or postponed behind superficial menu work.
+
+### 30.4 Relationship to the existing roadmap
+
+- This section supersedes conflicting statements in Sections 1, 3 and 29 that make the Android App Builder the current primary objective or define the current critical path around App Builder delivery.
+- Sections 1–29 remain preserved as historical and source material. Their relevant specifications, accepted controls, approval boundaries and useful work items remain in force unless specifically superseded here.
+- Existing App Builder, Android build-route and Termux review work is downstream or supporting work. It must not become the active primary deliverable before Factory OS itself is complete and accepted.
+- The approved Button Layout & Control Panel Component Master remains the visual/design baseline. This objective correction does not redesign or revoke it.
+- The existing Master Specification v1.0 and Technical Architecture Addendum status correction remains in force: neither is formally created or approved. No document is promoted to that authority by this decision.
+- The existing Technical Architecture filename/title discrepancy remains unresolved and must be preserved until controlled metadata review.
+- The command-system map remains a recommendation until accepted through the appropriate process; this objective correction does not silently approve it.
+- The Goal 3 System Master/data workflow work remains accepted/planned and must be incorporated in the sequence above.
+- No source-code edits, builds, execution, installations, downloads, toolchain changes, external data collection, merges or other separately gated actions are authorised by this roadmap correction. Existing exact-scope approval requirements remain unchanged.
+
+### 30.5 Immediate work direction
+
+Continue with the detailed authority/requirements crosswalk, then the integrated architecture and URE design. Maintain a single evidence-backed task register and identify the exact next eligible task. Do not claim Factory OS is implemented, persistent or verified merely because its design has been documented.
+
+- 2026-12-18 — FACTORY-DEC-OBJECTIVE-003 — ACCEPTED — PROJECT DECISION — Corrected current goal to completion and verification of Factory OS itself inside ChatGPT; App Builder is downstream; rebuild sequence and URE-first foundational scope recorded. Supersedes the earlier App Builder-first priority without deleting its history.
