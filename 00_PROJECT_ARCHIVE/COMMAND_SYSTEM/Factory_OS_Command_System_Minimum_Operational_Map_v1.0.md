@@ -178,3 +178,21 @@ Add `/work` as the user-facing activation command for the session-scoped Dedicat
 The mode's recommended startup sequence is CONTINUE → SPEED → STATUS → PROGRESS TRACKER → AUTO, followed by its continuous authorised work loop. The mode and its controls must use the canonical command/action pipeline once implemented; no duplicate handlers should be created.
 
 `/work`, AUTO, SPEED, CONTINUE and menu selection do not grant approval or expand permissions. The full command-system architecture proposal and remaining canonical command reconciliation remain subject to their existing decision status. Runtime registration and tests are not yet implemented or verified.
+
+
+## 12. Accepted operating policy — FULL AUTO
+
+FULL AUTO is a distinct controller mode, not a duplicate task handler or an alias for AUTO/CONTINUE. It coordinates the goal-to-completion work cycle: planning, ordinary decisions, next-task selection, authorised execution coordination, monitoring, safe recovery, verification and completion reporting.
+
+Canonical command requests:
+- `/full-auto on` — request activation for the active goal/session.
+- `/full-auto off` — request safe deactivation.
+- `/full-auto status` — report the authoritative controller state and current work position.
+
+The Dedicated Work Menu must expose a separate FULL AUTO ON/OFF control. Button and text paths resolve to the same canonical operation through the Command Gateway. The authoritative state must come from the Session/State Manager; a menu refresh must never imply that a toggle succeeded before confirmation.
+
+FULL AUTO remains subordinate to the Policy/Permission Engine and Approval Manager. It can independently plan, prioritise, choose routine methods and execute tasks already within approved scope. It must stop before any action requiring explicit approval, missing information, scope expansion, destructive/irreversible operation, security/permission change, cost, build/execution, installation, release or other gated action. ON is not approval and cannot grant new permissions.
+
+FULL AUTO, AUTO, SPEED and CONTINUE are independent controls. Changing one must not silently change another. Detailed controller architecture, state model, recovery, audit and acceptance criteria are authoritative in `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Full_Auto_Controller_Specification_v1.0.md`.
+
+The current repository is documentation-only; command registration, persistent state, menu runtime and autonomous execution are not yet implemented or tested.
