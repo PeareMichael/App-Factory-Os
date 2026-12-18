@@ -209,3 +209,17 @@ Keep the response/input box at the bottom where supported. The green activity in
 
 Add **Dedicated Work Mode (`/work`)** to the working-mode catalogue. It is distinct from behaviour profiles, workstreams, commands and workflows. It changes interaction and authorised work progression, not the user's permissions or the active project. The mode is session-scoped and must preserve the current checkpoint on pause or exit.
 
+
+
+### Permanent recommended next-action control
+
+The control panel must always show one prominent **green recommended-action button** in the Dedicated Work Menu. It is a permanent, additive control and remains separate from **CONTINUE** and **SPEED**.
+
+- Its label names the specific recommended next action for the current verified task and state.
+- The recommendation is refreshed when the best next action changes; stale recommendations must not remain visible.
+- Selecting it invokes the named action through the canonical command/handler and policy checks. It is not a decorative badge or a generic navigation shortcut.
+- If the next step requires user input or approval, the button opens the exact required decision/approval request rather than carrying out the gated operation.
+- It must not present unavailable, unverified or unauthorised actions as executable. All existing scope, safety, verification and approval boundaries remain unchanged.
+- The green recommendation button is additive: it must not remove, rename, reorder or hide CONTINUE, SPEED or other existing controls.
+
+This is an accepted design requirement, not evidence that a persistent ChatGPT button or Factory OS runtime handler has already been implemented. Runtime behaviour requires implementation and acceptance testing.
