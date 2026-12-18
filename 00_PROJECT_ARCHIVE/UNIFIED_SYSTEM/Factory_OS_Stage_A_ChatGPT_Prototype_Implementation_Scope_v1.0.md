@@ -265,3 +265,22 @@ This is a user-directed correction to the previously approved Stage A interactio
 **Implementation state:** The corrected behaviour is active as a conversational rule in this chat. The three main action controls must submit their selected action with the FULL AUTO routing instruction; they must not start work when the toggle is merely changed. The setting remains session-scoped and must be shown as SIMULATION ONLY.
 
 **Current session:** FULL AUTO = SESSION-ON — SIMULATION ONLY; AUTO SPEED = NOT VERIFIED. No primary action has yet been invoked under this clarification.
+
+
+
+## 14. User-directed clarification — pre-selector state and action start boundary — 18 December 2026
+
+The user clarified that the ON/OFF control is a **pre-selector for the next primary action**, not an activation/start button. The interface and conversational status must keep mode selection and work execution visibly separate.
+
+**Required interaction:**
+1. Pressing FULL AUTO ON/OFF only sets the selected mode. It must not launch, queue, simulate, or begin any task.
+2. After FULL AUTO ON is selected, show the mode as **PRESELECTED / READY — WAITING FOR PRIMARY ACTION** (or equivalent wording). Do not label it ACTIVE, RUNNING, EXECUTING, or WORKING before a primary action is selected.
+3. Only when the user subsequently presses NEXT STEP, RECOMMENDATIONS, or REALIGN ROADMAP does that specific selected action start. It then uses the preselected FULL AUTO mode, subject to all existing input, approval, safety, scope, authority and host limits.
+4. The selected action is the activation event. The toggle is never the activation event. Do not automatically select a default primary action.
+5. If FULL AUTO is OFF, the next primary action runs in normal/manual mode.
+6. AUTO SPEED ON/OFF is likewise only a route-policy pre-selector. Its state must not be described as work being active or started, and it must not activate FULL AUTO.
+7. Keep mode selection, action selection, and execution lifecycle as separate status fields. Before a primary action is pressed, execution lifecycle remains **IDLE / NO ACTION STARTED**, even when FULL AUTO is ON and preselected.
+
+This clarification tightens the presentation and event boundary; it does not change the approved foreground-only orchestration, session-only setting limitation, or any approval/safety/external-action exclusions. No background execution or additional permission is introduced.
+
+**Acceptance checks added (not yet executed):** (a) FULL AUTO ON changes only the pre-selector state and leaves lifecycle IDLE; (b) no primary action is auto-selected; (c) pressing one primary action starts only that action in the preselected mode; (d) FULL AUTO OFF makes the next primary action manual; (e) AUTO SPEED toggle changes route preference only and never starts work.
