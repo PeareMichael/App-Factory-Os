@@ -1,0 +1,193 @@
+# Factory OS — Control Panel Integration Specification v1.0
+
+**Project:** Factory OS (standalone; separate from MYAI)  
+**Status:** Approved working specification — authorised by the user on 18 December 2026  
+**Purpose:** Define how the Factory OS ChatGPT control panel coordinates behaviours, commands, workstreams and workflows.
+
+## 1. Core rule
+
+The control panel is one coordinated control surface with four distinct control families:
+- **Behaviours** determine how ChatGPT approaches and communicates the work.
+- **Commands** invoke a named operation or request.
+- **Workstreams** identify which project area or development line is active.
+- **Workflows** define an ordered process with stages, gates and completion criteria.
+
+They are related but not interchangeable. Selecting a behaviour must not accidentally launch a workflow; selecting a workstream must not imply approval; running a command must not silently change the active project.
+
+## 2. Control panel layout
+
+Recommended top-level sections:
+1. **Session overview** — active project, session, behaviour profile, working mode, workstream, workflow and current task.
+2. **Behaviours** — profile and behaviour preferences.
+3. **Commands** — command register grouped by purpose.
+4. **Workstreams** — project work areas and status.
+5. **Workflows** — available repeatable processes.
+6. **Decisions & approvals** — pending decisions, approval requests and recorded outcomes.
+7. **Checkpoints & history** — resume points, handovers and recent control changes.
+
+Use clear labels and compact controls. Avoid overcrowding the main panel; secondary controls can open a detail view.
+
+## 3. Session state
+
+The panel should track, where supported:
+- Active project identity.
+- Session identifier and status.
+- Active behaviour profile.
+- Session-level behaviour preferences (brief/detailed, explanation depth, recommendation emphasis).
+- Active working mode.
+- Active workstream.
+- Active workflow and current stage.
+- Current task and next action.
+- Pending decision or approval gate.
+- Latest verified checkpoint.
+
+Show unknown or unavailable values as unknown/not available, never infer them. Do not present a simulated state as live execution.
+
+## 4. Selection and switching rules
+
+- A behaviour profile can be selected independently of the working mode.
+- A working mode can be selected independently of the behaviour profile.
+- A workstream switch changes the work area, not project permissions.
+- A workflow launch creates or resumes a defined process; it does not automatically authorise restricted steps.
+- A command runs only the requested command and its documented effects.
+- Switching any session setting should preserve the current checkpoint and make the change visible.
+- Ask before discarding or abandoning unsaved work, active approvals or important session state.
+- When a workflow requires another workstream, show the proposed switch and why it is needed.
+- If a requested combination is incompatible, explain the conflict and recommend a valid combination.
+
+## 5. Button design and interaction
+
+Each button should have:
+- A clear action-oriented label.
+- A control-family category (Behaviour, Command, Workstream or Workflow).
+- A short description of its effect.
+- A visible indication of the current selection for stateful controls.
+- A confirmation step for consequential or irreversible actions.
+- A clear disabled/unavailable state when prerequisites are missing.
+
+Do not use a button that appears to approve an action when it only opens information. Approval buttons must name the action and scope being approved. Do not bundle unrelated permissions into one approval.
+
+## 6. Suggested button groups
+
+### Behaviours
+- Proactive / Practical / Critical (default)
+- Cautious
+- Higher autonomy within existing permissions
+- Normal profile
+- Developer profile
+- Architect profile
+- Researcher profile
+- Auditor profile
+- Teacher profile
+- Brief / Detailed
+
+A higher-autonomy preference never expands the formal approval model.
+
+### Commands
+Expose the existing command register by category, including:
+- Navigation and continuity: `/menu`, `/status`, `/next`, `/continue`, `/resume`, `/handover`, `/checkpoint`.
+- Planning and tracking: `/plan`, `/tasks`, `/roadmap`, `/requirements`.
+- Specification and architecture: `/specification`, `/architecture`, `/review`, `/checkpoint-review`.
+- Readiness and quality: `/readiness`, `/test`, `/release`.
+- Governance: `/approve`, `/hold`.
+- Behaviour: `/behaviour`, `/recommend`, `/challenge`, `/explain`, `/autonomy`, `/brief`, `/detailed`.
+
+The command register is authoritative for command definitions. The panel should not invent command behaviour.
+
+### Workstreams
+Workstreams are named project areas, not behaviour profiles or workflows. Initial examples may include:
+- Product and requirements.
+- Architecture and technical design.
+- Android App Builder / Goal 0.
+- Build environment and toolchain research.
+- Quality, testing and acceptance.
+- Documentation and project records.
+- Future Development OS expansion.
+
+Only mark a workstream active when selected or established by a verified session context. Do not imply that these examples are all approved development priorities; consult the roadmap.
+
+### Workflows
+Initial workflow catalogue should include:
+- Resume from checkpoint.
+- New task intake and scope confirmation.
+- Requirements capture and review.
+- Architecture/design review.
+- Source Code Session.
+- Build-readiness review.
+- Controlled implementation cycle (approval-gated).
+- Test and verification cycle.
+- Release-readiness review.
+- Specification-package audit.
+- Checkpoint and handover.
+
+Each workflow must define purpose, prerequisites, ordered stages, approval gates, evidence/output, exit criteria and recovery/blocked behaviour. Workflows should be reusable and versioned.
+
+## 7. Workflow engine contract
+
+A workflow definition should include:
+- Workflow ID and version.
+- Name and purpose.
+- Applicable project/workstream.
+- Required inputs and prerequisites.
+- Ordered stages and stage completion criteria.
+- Approval gates and exact approval scope.
+- Tools/actions allowed at each stage.
+- Evidence to collect.
+- Outputs and record locations.
+- Failure, pause, cancellation and resume rules.
+- Completion and acceptance criteria.
+
+A workflow may stop at an approval gate and remain resumable. It must never treat a workflow's existence or selection as permission to perform gated actions.
+
+## 8. Approval and safety integration
+
+The control panel must:
+- Display why approval is required and exactly what action is covered.
+- Separate documentation permissions from source-code permissions.
+- Never interpret a behaviour selection, mode selection, workstream selection or workflow launch as approval.
+- Preserve the protected Master Specification v1.0.
+- Require explicit authorisation for source-code edits, builds, execution, installations, toolchain changes, destructive actions and other restricted operations.
+- Record approvals with scope, date/session and resulting action where available.
+- Stop if scope changes materially after approval; request fresh approval.
+
+## 9. Session lifecycle
+
+Support, where the platform permits:
+- Start session.
+- Switch profile, mode or workstream.
+- Launch, pause, resume or cancel workflow.
+- Create checkpoint.
+- Prepare handover.
+- End session.
+
+ChatGPT must not claim to detect chat closure or perform background work unless a real platform capability confirms it. The control panel is a ChatGPT interaction convention until separately implemented in Factory OS software.
+
+## 10. Status and visibility
+
+Show concise status for:
+- Active selection in each control family.
+- Current task and workflow stage.
+- Awaiting user input or approval.
+- Blockers and missing prerequisites.
+- Last verified checkpoint.
+- Most recent completed action.
+
+Use truthful status labels and evidence rules from the Behaviour Specification. Do not show fake progress bars or claim execution is live when it is not.
+
+## 11. Acceptance criteria
+
+The integrated control panel design is acceptable when:
+1. Behaviours, commands, workstreams and workflows are clearly distinguished.
+2. Each family can be selected or invoked independently.
+3. The active session selections are visible.
+4. Switching settings preserves continuity and does not silently discard work.
+5. Workflow stages and approval gates are explicit.
+6. No selection grants permissions.
+7. Commands have defined effects and do not silently change unrelated state.
+8. The panel reports unavailable platform capabilities honestly.
+9. The design remains compact and usable on a mobile screen.
+10. The design can later map cleanly to a software UI without pretending the current ChatGPT panel is already a persistent application feature.
+
+## 12. Relationship to existing specifications
+
+This document supplements the existing Control System Specification v1.0 and Quick Reference v1.0. It does not overwrite them. Where the documents overlap, preserve existing approved command definitions and approval boundaries; record and resolve genuine conflicts through a reviewed version update.
