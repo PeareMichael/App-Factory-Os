@@ -223,3 +223,19 @@ The control panel must always show one prominent **green recommended-action butt
 - The green recommendation button is additive: it must not remove, rename, reorder or hide CONTINUE, SPEED or other existing controls.
 
 This is an accepted design requirement, not evidence that a persistent ChatGPT button or Factory OS runtime handler has already been implemented. Runtime behaviour requires implementation and acceptance testing.
+
+
+### Timed Work Session setup
+
+The Dedicated Work Menu must provide a **WORK SESSION** configuration area before the user starts work. The order is fixed:
+
+1. A numeric duration input in minutes.
+2. A selectable session profile list directly underneath: **Quick**, **Deep Work**, **Full Work**, **Review** and **Planning**.
+3. A work-intensity selector: **Normal**, **Focused** or **Intensive**.
+4. A clear **START WORK** action.
+
+The selected duration, profile and intensity must be visible before the session starts. Invalid or unsupported durations must be rejected. The detailed profile definitions, timed-session behaviour, pause/resume/extend/stop controls, safe expiry, checkpoint and acceptance criteria are defined in Section 3.10 of the Dedicated Work Mode Specification.
+
+The Work Session Controller manages FOCUS as a timed session mode. AUTO and SPEED remain independent settings. The **Full Work** profile must not be confused with **FULL AUTO** and must not activate it. Profiles and intensity settings change work strategy only; they do not grant permissions, expand scope or bypass approval gates.
+
+The START WORK button and typed focus commands must use the same canonical handlers. The interface must not claim a countdown, session start, automatic expiry or background continuation unless the runtime can verify those capabilities. Until implementation and acceptance testing, this remains a recorded design requirement.
