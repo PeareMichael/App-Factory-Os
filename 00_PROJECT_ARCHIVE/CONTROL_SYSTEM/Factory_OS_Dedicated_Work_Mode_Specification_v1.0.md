@@ -1,0 +1,190 @@
+# Factory OS — Dedicated Work Mode Specification v1.0
+
+**Project:** Factory OS (independent of MYAI)  
+**Decision ID:** FACTORY-DEC-WORK-001  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE / DESIGN CHANGE  
+**Status:** ACCEPTED — user-confirmed system requirement  
+**Implementation status:** RECORDED / PLANNED — specification only; runtime behaviour is not implemented or verified.  
+**Activation command:** `/work`  
+**Authority:** Supplements the Factory OS Behaviour Specification, Control System Specification and Control Panel Integration Specification. Does not modify the protected Master Specification v1.0.
+
+## 1. Purpose
+
+Dedicated Work Mode is a permanent Factory OS operating mode for sustained, low-interruption work. It is not merely a temporary chat formatting preference or a static menu. It coordinates the current task, work progression, relevant controls, truthful activity visibility, user-input requests, approval gates and session continuity.
+
+The initial implementation target is the Factory OS ChatGPT control surface. A later native Factory OS interface should preserve the same behaviour through a persistent menu, status area and input field.
+
+## 2. Activation and recommended startup sequence
+
+The user activates the mode with `/work`.
+
+On activation, the system should:
+1. Resolve the active Factory OS project, session, goal, workstream, workflow, task and latest verified checkpoint.
+2. Restore the exact unfinished work and pending decisions without confusing Factory OS with MYAI.
+3. Present the Dedicated Work Menu with actions relevant to the recovered context.
+4. Start the recommended operating sequence, unless a required decision, approval or blocker prevents it:
+   - **CONTINUE** — resume the current authorised task.
+   - **SPEED** — choose the shortest practical safe route without weakening safeguards.
+   - **STATUS** — establish and display the evidence-backed current state.
+   - **PROGRESS TRACKER** — use the shared tracker as the authoritative task, milestone, dependency, blocker and evidence view.
+   - **AUTO** — continue through routine, reversible work already within approved scope.
+5. Enter the continuous work loop in Section 4.
+
+This is the recommended startup order and operating policy, not a claim that each label is already an executable command or that pressing a button itself performs work. The command registry and runtime must define and test the actual handlers.
+
+## 3. Dedicated Work Menu — contextual and useful
+
+The Work Menu must be a compact, button-first control surface. It must show the most useful actions for the active project, task, workflow stage and current state. It must not be a fixed wall of generic buttons.
+
+### 3.1 Persistent core controls
+
+Expose these core controls where relevant:
+- **CONTINUE** — resume the current eligible task or work loop.
+- **SPEED** — use the fastest practical safe route.
+- **STATUS** — show verified current task, milestone, blockers and next action.
+- **PROGRESS TRACKER** — open the shared evidence-backed tracker.
+- **WORK MENU** — return to the contextual work menu.
+- **CHECKPOINT** — save a verified checkpoint when the operation is available and permitted.
+- **HOLD / PAUSE** — pause work safely and preserve the current position.
+- **RESUME** — restore the latest verified checkpoint.
+
+Whenever CONTINUE is displayed, display SPEED as a separate control alongside it. Do not represent a navigation button as approval.
+
+### 3.2 Contextual work actions
+
+Add only actions useful to the current context. Examples include:
+- inspect repository / branch / files;
+- review specification or architecture;
+- record an accepted decision;
+- resolve a documented conflict;
+- review requirements or dependencies;
+- inspect build readiness;
+- review source changes or a diff;
+- run an authorised test;
+- inspect evidence or test results;
+- prepare handover;
+- review pending approvals;
+- open the current task or relevant document.
+
+The menu should prioritise the next actionable step and may group secondary actions under a concise **More** or relevant category view. It must not expose irrelevant controls merely to fill space.
+
+### 3.3 Button contract
+
+Every button must have a clear label and perform the action it advertises. Button and typed-command paths must resolve through the same command definitions and policy checks. Show unavailable actions as unavailable with a reason, or omit them when they are not useful. Consequential actions require a separate exact-scope confirmation/approval. No button, menu, mode, AUTO, SPEED or CONTINUE selection grants permission.
+
+### 3.4 Input field
+
+Keep a user response/input box at the bottom of the interface at all times where the platform supports that layout. It remains available for typed commands, answers and new instructions. Do not require the user to type when a suitable button is available.
+
+## 4. Continuous work loop
+
+Dedicated Work Mode is continuous by default. After activation and initial context resolution, it should repeat the following cycle automatically:
+
+1. Read the authoritative Progress Tracker and current verified checkpoint.
+2. Identify the next eligible task in the active approved goal/workstream and its dependencies.
+3. Select the shortest practical safe route (SPEED).
+4. Check scope, preconditions, permissions and approval requirements.
+5. Carry out the task using AUTO only for routine, reversible actions already within the approved scope.
+6. Verify the actual result using relevant evidence.
+7. Update the shared task/progress/evidence records and create a checkpoint at meaningful milestones or before a risky transition.
+8. Refresh the work indicator and contextual Work Menu.
+9. Select the next eligible task and repeat.
+
+The loop must not create a competing task database. The Progress Tracker and existing authoritative project records remain the source of truth.
+
+### 4.1 Stop / wait conditions
+
+Pause the loop and request user input only when:
+- essential information or a genuine decision is missing;
+- explicit approval is required;
+- a material blocker prevents safe progress;
+- the available next actions would expand scope or conflict with an approved requirement;
+- no eligible authorised task remains;
+- the user selects HOLD / PAUSE / STOP.
+
+When the user resolves a blocker or supplies the required approval, resume from the checkpoint and continue the loop. Silence is never approval. If no eligible work remains, report that state and offer relevant next actions rather than inventing work.
+
+### 4.2 Approval boundaries
+
+AUTO, CONTINUE, SPEED, `/work`, menu selection and workflow selection do not grant new permissions. Source-code edits, builds, execution, installations, downloads, toolchain changes, destructive actions, paid services, releases and other gated operations remain subject to explicit approval for the exact scope. Work Mode may prepare, inspect and plan within its existing authority, then stop at the relevant gate.
+
+## 5. Green activity indicator and status area
+
+The interface should provide a persistent, clearly visible status area at the bottom of the work surface, visually using green text/indicator while genuine work is actively being performed.
+
+Preferred active wording:
+- **FACTORY OS WORKING**
+- A short truthful description of the current action, such as “Reviewing command specifications” or “Updating the roadmap”.
+
+The indicator must change to an accurate state when work is:
+- **WAITING FOR YOUR INPUT**
+- **AWAITING APPROVAL**
+- **BLOCKED**
+- **PAUSED**
+- **COMPLETED**
+- **IDLE**
+
+Do not leave a green working indicator active when no work is being performed. Do not fabricate progress, background activity, elapsed time or live execution. If the platform cannot provide a persistent bottom status component, use the closest supported truthful status presentation and record the UI limitation; do not pretend the native persistent UI exists in ChatGPT.
+
+## 6. Pre-idle / impending-timeout prompt
+
+When the platform exposes a reliable impending-idle or impending-timeout signal, Work Mode should ask the user at the last practical opportunity before that transition—not at an arbitrary timer or routine interval.
+
+Recommended prompt:
+**“Before this session goes idle, do you need anything else?”**
+
+Provide relevant clickable actions, normally:
+- **CONTINUE** — continue the current work if the session remains active.
+- **I NEED SOMETHING** — let the user add an instruction.
+- **PAUSE & CHECKPOINT** — preserve progress and pause safely.
+
+The prompt should be shown only when a genuine platform signal or reliable indication makes an idle/timeout transition imminent. If ChatGPT does not expose such a signal, the system cannot know the exact timeout in advance and must not claim that it can. It may only prompt at the last reliable opportunity available. It cannot guarantee that a prompt will appear before an unexpected timeout.
+
+No execution is implied after the session times out, the application is closed or the platform stops the interaction. Work Mode must not claim background continuation without a real, verified background execution capability. A checkpoint should preserve the exact next action for recovery.
+
+## 7. Communication behaviour
+
+- Button-first, low-interruption interface.
+- Avoid unnecessary typed assistant narration, routine progress paragraphs and repeated summaries.
+- Show the contextual Work Menu and concise truthful status instead.
+- Ask a question only when user input is necessary to proceed safely or correctly.
+- Whenever a question or decision is presented, show relevant clickable answer buttons wherever supported; accept typed answers as well.
+- When blocked, identify the exact missing input, decision or approval and show only relevant choices.
+- Provide a concise completion/result message when a meaningful task or work session finishes.
+- Do not suppress important risks, approval requests, failures or limitations merely to keep the interface quiet.
+
+## 8. Session and continuity rules
+
+- Work Mode is a session-scoped operating mode activated by `/work`; it does not silently change the active project.
+- It applies persistent Factory OS system rules while active and preserves project separation from MYAI.
+- Maintain one foreground active work session unless the user explicitly requests otherwise.
+- At meaningful milestones and before a known impending idle transition, save and verify a checkpoint where the available tools and permissions allow.
+- Checkpoints must include current task, completed work, outstanding work, decisions, approvals, blockers, evidence references and exact next action.
+- If the session ends unexpectedly, the next `/work` activation should recover from the latest verified checkpoint, not claim that work continued while idle.
+
+## 9. Acceptance criteria for future implementation
+
+The feature is not implemented or accepted as operational until tests demonstrate:
+1. `/work` activates the correct Factory OS session mode and does not activate MYAI.
+2. Startup restores the latest verified context and presents the recommended control sequence.
+3. The Work Menu adapts to current tasks, workflow stage, permissions and blockers.
+4. Core and contextual buttons resolve to the same registered operations as typed commands.
+5. The response box remains available in the intended interface.
+6. The continuous loop selects only eligible tasks from authoritative records and repeats after verified completion.
+7. The loop stops correctly for missing input, approval, blockers, pause/stop and lack of eligible work.
+8. AUTO, SPEED, CONTINUE and menu buttons cannot bypass approval gates.
+9. The green indicator accurately reflects active, waiting, blocked, paused, completed and idle states.
+10. The pre-idle prompt responds to a genuine platform-provided warning/signal and does not claim unsupported timeout prediction.
+11. Checkpoint and recovery tests restore the exact unfinished task and next action.
+12. Tests verify no false claims of background work, persistence, live activity or successful completion.
+
+## 10. Authority and limitations
+
+This specification records the user's accepted system requirements and the recommended detailed design. It does not prove that the ChatGPT interface currently supports a persistent bottom menu, input box, green live status, impending-timeout signal or continuous background execution. Those capabilities must be implemented and tested in the eventual Factory OS runtime, and ChatGPT-specific behaviour must remain truthful about platform limitations.
+
+This documentation update does not authorise source-code implementation, builds, execution, installations, downloads, toolchain changes, merges or other separately gated actions. The protected Master Specification v1.0 remains unchanged.
+
+## 11. Change history
+
+- 2026-12-18 — v1.0 created — records accepted Dedicated Work Mode requirements: `/work` activation, recommended startup sequence, continuous authorised work loop, contextual Work Menu, bottom input field, green activity indicator, minimal questions, approval gates, checkpoint/recovery and last-practical-moment pre-idle prompt.
