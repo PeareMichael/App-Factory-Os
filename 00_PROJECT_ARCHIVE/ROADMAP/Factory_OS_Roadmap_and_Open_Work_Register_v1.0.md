@@ -248,3 +248,29 @@ Recording a decision documents it; it does not grant permission to implement it.
 
 The earlier v1.0 recording rule and its entries remain in Section 10 as historical baseline. The v1.1 rule strengthens and formalises that process; it does not erase prior decisions.
 
+
+## 12. Accepted master architecture rule — modular extensibility
+
+**Decision ID:** FACTORY-DEC-EXT-001  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE  
+**Status:** ACCEPTED  
+**Implementation status:** RECORDED / PLANNED — architecture requirement saved; no source-code implementation is implied.  
+**Authority:** Master Technical Architecture v1.1, Section 22.
+
+Factory OS must be modular and extensible by design. Future capabilities must be addable as independent modules through defined, documented and versioned interfaces/extension points, without requiring avoidable changes to the core.
+
+The first release remains deliberately lean:
+- Implement only the core services and feature modules required to deliver the first genuine, buildable, installable and testable Android App Builder.
+- Do not create speculative empty source-code folders, placeholder classes, dormant services or pretend-functional modules merely to reserve future possibilities.
+- Establish only the minimum module boundaries/contracts needed now; add a registry, discovery/lifecycle system, feature flags or other extension infrastructure when a real current requirement justifies it.
+- Keep modules cohesive and independently testable; define ownership, inputs/outputs, dependencies, permissions and failure boundaries.
+- Version module contracts and maintain compatibility deliberately when modules evolve.
+- Apply least privilege, validation, auditability and approval boundaries to modules and their integrations.
+- Add future modules when a validated requirement arises, with focused impact review and relevant tests.
+
+**Delivery constraint:** extensibility must reduce future coupling, not become speculative framework work or delay the minimum working App Builder. This rule authorises documentation of the architecture only; implementation, source changes, builds and execution remain subject to their existing approval gates.
+
+
+- 2026-12-18 — ACCEPTED — **FACTORY-DEC-EXT-001 — Modular Extensibility (SYSTEM RULE):** Factory OS must use a lean, modular architecture with defined extension points and stable module contracts so future capabilities can be added independently. Build only the modules required for the first working Android App Builder; do not create speculative empty code modules or let extensibility delay delivery. Detailed master rule: `00_PROJECT_ARCHIVE/MASTER/Factory_OS_Master_Technical_Architecture_v1.1.md`, Section 22.
+
