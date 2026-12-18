@@ -1050,7 +1050,7 @@ This is the ordered delivery path for this milestone. The roadmap records the go
 | 2 | EEPC-02 | Reconcile the Unified Operating System specification: distinguish multiple logical workstreams inside one coordinated foreground session from separate parallel foreground sessions; preserve the one-foreground-session default and explicit-intent rule for separate sessions; clarify safe parallel-by-default coordination. | EEPC-01 | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
 | 3 | EEPC-03 | Reconcile the Command System Minimum Operational Map: define CONTINUE and RESUME coordination, dependency-aware sequencing, independent-stream continuation around blockers, checkpoint/recovery behaviour and stop conditions; do not add /parallel or duplicate commands. | EEPC-02 | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
 | 4 | EEPC-04 | Reconcile Work Mode and Control Panel specifications with the approved silent /work context application, startup order, independent AUTO SPEED/FULL AUTO states, SPEED route-selection rule, three-button order, names, styling and meanings. Preserve existing controls and approval gates. | Existing Work Mode decisions and §3.20 | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
-| 5 | EEPC-05 | Update the Requirements-to-Document Crosswalk and roadmap references: map every accepted rule to its authoritative document, identify superseded/conflicting wording, distinguish approved/planned/implemented/tested/verified states, and record unresolved ownership or runtime gaps. | EEPC-01 to EEPC-04 | QUEUED |
+| 5 | EEPC-05 | Update the Requirements-to-Document Crosswalk and roadmap references: map every accepted rule to its authoritative document, identify superseded/conflicting wording, distinguish approved/planned/implemented/tested/verified states, and record unresolved ownership or runtime gaps. | EEPC-01 to EEPC-04 | COMPLETED — CROSSWALK UPDATED AND READ-BACK VERIFIED |
 | 6 | EEPC-06 | Perform a read-only cross-document consistency review across the affected Progress Tracker, Unified Operating System, Command System, Dedicated Work Mode, Control Panel Integration and Requirements-to-Document Crosswalk documents. Check terminology, session/workstream distinction, status model, dependencies, approvals, button behaviour, startup, persistence and runtime limitations. Resolve or record discrepancies. | EEPC-05 | QUEUED |
 | 7 | EEPC-07 | Exercise NEXT STEP incrementally using the existing Work Mode action route. Verify it advances only the next authorised task, respects dependencies and approval gates, reports blockers accurately and preserves the existing button identity and position. | EEPC-04; available conversational control | QUEUED |
 | 8 | EEPC-08 | Exercise RECOMMENDATIONS incrementally. Verify recommendations are grounded in current project state, distinguish suggestions from approved work, appear directly below NEXT STEP and preserve the approved green recommended-action style. | EEPC-04; available conversational control | QUEUED |
@@ -1154,3 +1154,19 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 **Verification:** All three files were fetched after writing. Relevant section, button-order and styling checks passed. Work Mode and Control Panel Integration startup checks passed. No persistent native UI, runtime handler or software interaction test is claimed.
 
 **Next task:** EEPC-05 — update the Requirements-to-Document Crosswalk and roadmap references.
+
+
+### 35.10 EEPC-05 execution record
+
+**Task:** EEPC-05 — Update the Requirements-to-Document Crosswalk and roadmap references.  
+**Status:** COMPLETED — crosswalk and progress records saved/read-back verified.
+
+**Authoritative crosswalk:** `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Requirements_to_Document_Crosswalk_v1.0.md`, Section 10.  
+**Crosswalk commit:** `adefb621060404195a166e9dfcb48f2c1f68fae5`.  
+**Progress Tracker record:** Section 19 of `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md`.
+
+**Outcome:** Mapped accepted EEPC-01 to EEPC-04 requirements to their authoritative document homes; recorded current session/workstream, CONTINUE/RESUME, /work startup, button-order and styling, automation-state and authority requirements; and logged superseded/conflicting legacy wording as XW-013–XW-018. Unresolved System Master, command-runtime, persistent tracker/URE, native Work Mode and architecture-lineage gaps remain explicitly open.
+
+**Verification:** Crosswalk read-back passed seven checks. Progress Tracker Section 19 was fetched after update and its completion record verified. This is documentation reconciliation only; no native runtime or interaction tests are claimed.
+
+**Next task:** EEPC-06 — read-only cross-document consistency review across the affected specifications and crosswalk.
