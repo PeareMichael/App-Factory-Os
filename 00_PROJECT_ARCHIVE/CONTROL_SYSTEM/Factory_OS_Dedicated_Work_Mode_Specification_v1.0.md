@@ -419,3 +419,32 @@ The Work Menu must expose exactly two independent ON/OFF automation controls:
 ## 12. Change history — superseding automation-control decision
 
 - 2026-12-18 — user-confirmed update — Work Menu automation controls standardised to two separate ON/OFF controls, AUTO SPEED and FULL AUTO. Earlier separate AUTO/SPEED toggle presentation is superseded. All other menu features and hidden checks remain unchanged; neither control is silently enabled by /work. Runtime implementation and verification remain pending.
+
+
+## 3.15 Three primary Work Mode action buttons — user-confirmed
+
+**Status:** USER-CONFIRMED DESIGN — 18 December 2026  
+**Authority:** Adds the three primary action controls to the existing Work Menu. It does not replace the Work Menu, hidden startup checks, existing secondary controls or any approved operating rules.
+
+The primary Work Mode action area must display exactly these three controls, stacked vertically in this order:
+
+1. **NEXT STEP** — green outline, black centre. Executes the current authorised next task/action. It remains the primary execution control and retains its established label, position and behaviour.
+2. **RECOMMENDATIONS** — blue outline, black centre, directly underneath NEXT STEP. Opens recommendations for improving the current plan/task route, grounded in the current goal, roadmap, tasks, dependencies, blockers and approval boundaries. It does not silently apply a recommendation.
+3. **REALIGN ROADMAP** — standard Factory OS control styling (subtle orange outline, black centre). Reviews and realigns the roadmap hierarchy in this order: **MILESTONES → GOALS → TASKS**. It identifies overlap, duplication, unnecessary work, misplaced priorities and broken dependencies, then presents the exact safe corrections or approval requests.
+
+The three controls form one operating cycle:
+- **REALIGN ROADMAP = ORGANISE**
+- **RECOMMENDATIONS = IMPROVE**
+- **NEXT STEP = EXECUTE**
+
+The visual order remains NEXT STEP, RECOMMENDATIONS, REALIGN ROADMAP. The conceptual cycle does not change the button order.
+
+All three controls must use the same canonical command/handler and policy checks as their typed-command equivalents. They must report unavailable data, blocked actions and required approvals truthfully. REALIGN ROADMAP may inspect and prepare a realignment without approval; changes to authoritative roadmap records must follow existing approval and change-control requirements. No control grants permission or bypasses a gate.
+
+This three-button primary action area does not replace or remove the Work Menu's other existing controls or hidden checks. AUTO SPEED and FULL AUTO remain the only two independent automation ON/OFF controls under the user-confirmed Section 3.14 decision. Neither is silently enabled by /work.
+
+**Runtime status:** The design is recorded here. The repository currently contains no executable menu runtime or command handlers; the controls are not yet implemented or interaction-tested as software.
+
+## 12. Change history — three primary Work Mode buttons
+
+- 2026-12-18 — user-confirmed update — established the stacked NEXT STEP (green), RECOMMENDATIONS (blue), and REALIGN ROADMAP (standard) controls; defined the organise → improve → execute cycle and preserved existing Work Menu features and approval boundaries.
