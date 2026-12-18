@@ -341,3 +341,29 @@ The saved Unified Operating System specification was fetched again from the targ
 ### 16.3 Scope boundary
 
 This completes the EEPC-02 documentation task only. It does not implement simultaneous execution, background agents, additional foreground sessions or a persistent runtime. Those behaviours remain subject to actual platform capability, later task scope and approval requirements.
+
+
+
+## 17. Command coordination and recovery — EEPC-03
+
+**Milestone:** FACTORY-MILESTONE-EEPC-001  
+**Task:** EEPC-03 — Reconcile CONTINUE and RESUME coordination in the Command System Minimum Operational Map  
+**Status:** COMPLETED — specification saved and repository read-back verified (2026-12-18).  
+**Authoritative document:** `00_PROJECT_ARCHIVE/COMMAND_SYSTEM/Factory_OS_Command_System_Minimum_Operational_Map_v1.0.md`  
+**Repository commit:** `d7485da8af5c3d00fba8a0cf657e4f8fedd0aa4f`
+
+### 17.1 Recorded coordination requirements
+
+The Command System map now documents:
+- Reconciliation of active session, goal/milestone, canonical tracker state, verified checkpoint, linked workstreams, approvals and blockers before CONTINUE selects work.
+- Dependency-aware eligibility and sequencing; independent authorised work may proceed in parallel within actual foreground-session and platform capabilities.
+- Sequential handling of dependent/order-sensitive tasks and serialised, read-back-verified writes to shared files or mutable records.
+- Independent-stream continuation around a blocker only where no dependency, scope or approval gate is bypassed.
+- Explicit pause/stop conditions and evidence-backed status, checkpoint and next-action updates.
+- RESUME verification of checkpoint references and authoritative state, conflict preservation, prerequisite/approval rechecks, duplicate-action protection, and truthful recovery reporting.
+
+### 17.2 Verification and boundaries
+
+The saved Command System map was fetched again from the target branch. All nine read-back checks passed, covering CONTINUE reconciliation, dependency sequencing, the platform-capability boundary, shared-write serialisation, blocker/stop handling, RESUME reconciliation, duplicate-action protection, approval boundaries and preservation of documentation-only/proposed status.
+
+This completes the EEPC-03 documentation task only. It does not implement a command runtime, background agents, multiple foreground sessions, persistent automatic checkpoints or autonomous execution. The wider command architecture remains subject to its recorded approval status.
