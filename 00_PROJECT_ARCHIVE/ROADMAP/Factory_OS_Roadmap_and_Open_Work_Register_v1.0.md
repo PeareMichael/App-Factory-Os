@@ -1116,7 +1116,7 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 - Specification read-back: fetched after the write; Section 15 and its EEPC-01 acceptance criteria were confirmed present.
 - This execution record and task-table status update are being recorded separately in this roadmap. They do not imply native runtime implementation or testing.
 
-**Next task:** EEPC-02 — reconcile the Unified Operating System specification, preserving the distinction between logical workstreams within one foreground session and separate parallel foreground sessions.
+**Historical next-task pointer (at the time of this EEPC-01 record; not the current active task):** EEPC-02 — reconcile the Unified Operating System specification, preserving the distinction between logical workstreams within one foreground session and separate parallel foreground sessions.
 
 
 
@@ -1136,7 +1136,7 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 - **Verification:** Nine read-back checks passed for CONTINUE coordination, dependency-aware sequencing, safe independent-stream continuation, shared-write serialisation, blocker/stop conditions, RESUME checkpoint reconciliation, duplicate-action protection, approval boundaries and documentation-only status.
 - **Scope:** Documentation only; command runtime, persistent automatic recovery and autonomous/background execution remain unimplemented/unverified.
 
-**Next task:** EEPC-04 — align Work Mode and Control Panel requirements while preserving the approved button order, styling, startup sequence and independent AUTO SPEED/FULL AUTO states.
+**Historical next-task pointer (at the time of this EEPC-03 record; not the current active task):** EEPC-04 — align Work Mode and Control Panel requirements while preserving the approved button order, styling, startup sequence and independent AUTO SPEED/FULL AUTO states.
 
 
 ### 35.9 EEPC-04 execution record
@@ -1153,7 +1153,7 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 
 **Verification:** All three files were fetched after writing. Relevant section, button-order and styling checks passed. Work Mode and Control Panel Integration startup checks passed. No persistent native UI, runtime handler or software interaction test is claimed.
 
-**Next task:** EEPC-05 — update the Requirements-to-Document Crosswalk and roadmap references.
+**Historical next-task pointer (at the time of this EEPC-04 record; not the current active task):** EEPC-05 — update the Requirements-to-Document Crosswalk and roadmap references.
 
 
 ### 35.10 EEPC-05 execution record
@@ -1169,7 +1169,7 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 
 **Verification:** Crosswalk read-back passed seven checks. Progress Tracker Section 19 was fetched after update and its completion record verified. This is documentation reconciliation only; no native runtime or interaction tests are claimed.
 
-**Next task:** EEPC-06 — read-only cross-document consistency review across the affected specifications and crosswalk.
+**Historical next-task pointer (at the time of this EEPC-05 record; not the current active task):** EEPC-06 — read-only cross-document consistency review across the affected specifications and crosswalk.
 
 
 ### 35.11 EEPC-06 execution record
