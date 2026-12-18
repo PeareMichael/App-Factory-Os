@@ -1021,3 +1021,21 @@ Provide a visible clickable **RECOMMEND** button in the Factory OS work controls
 - In ChatGPT, render it as an actual supported clickable button where available; do not imply persistent native UI or runtime implementation.
 
 **Acceptance:** Selecting RECOMMEND submits `/recommend` in the active Factory OS context and returns a practical recommendation without executing a gated action.
+
+
+## 16.7 Dynamic recommended-action button — confirmed user requirement
+
+**Status:** CONFIRMED BY USER — 18 December 2026  
+**Scope:** ChatGPT operating behaviour and future Factory OS Button System.
+
+When Factory OS makes a recommendation, provide a green, clickable action button whose visible label is the name of the recommended action—not the generic word **RECOMMEND**. For example, if the recommendation is to continue the specification audit, the button label is **Continue specification audit**.
+
+- The button's label must clearly describe the recommended action in concise, user-understandable language.
+- Clicking it must invoke the recommended action itself in the active Factory OS context, not merely rerun `/recommend` or display another recommendation.
+- The action must still pass through the canonical command/workflow routing and all existing scope, authority and approval checks. A recommendation is not approval.
+- Keep the green success-style appearance consistent with the other primary Factory OS action controls.
+- The generic **RECOMMEND** control may remain available separately to request a recommendation; it is not a substitute for the named recommended-action button.
+- If the recommended action is approval-gated, the button must request the required approval or present the exact approval choice; it must not execute the gated action.
+- In ChatGPT, use an actual supported clickable button. Do not claim a persistent native control or autonomous runtime exists unless implemented and verified.
+
+**Acceptance:** The user can identify the proposed next action from the green button label, and one tap initiates that action (or its required approval request) rather than invoking `/recommend` again. The button never bypasses permissions.
