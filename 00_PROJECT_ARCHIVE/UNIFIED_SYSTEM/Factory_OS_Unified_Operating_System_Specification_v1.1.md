@@ -950,6 +950,22 @@ The command definition is durable specification only. Runtime implementation and
 
 **Acceptance checks:** A `yo` recovery restores both the previous Factory OS discussion and its associated work state; identifies the interruption point and next action; preserves decisions, approvals and blockers; distinguishes conversation context from verified records; keeps MYAI separate; and does not bypass approval gates.
 
+**ChatGPT-native execution procedure — interim operational implementation:**
+
+When the user enters `yo` as a standalone Factory OS command:
+
+1. **Resolve identity:** treat `yo` as Factory OS only. Do not trigger it for `yoyo`, which remains MYAI-only. Do not treat the retired `/yo` as a separate command.
+2. **Recover available context:** use the current conversation, available saved Factory OS context and prior-chat retrieval where available. If the user refers to a specific earlier discussion that is not sufficiently present, retrieve relevant personal context before asking the user to repeat it. Do not claim access to a full prior transcript unless it is actually available.
+3. **Verify durable project state:** inspect the current Factory OS repository branch and the relevant authoritative documents/commits. Re-fetch records before relying on their latest status. A memory summary is a recovery aid, not proof of a repository write.
+4. **Reconcile:** separate confirmed decisions, proposals, retired/superseded items, implemented changes, test evidence and unknowns. Identify the active goal, exact interruption point, outstanding task, dependencies, blockers and next safe action.
+5. **Classify:** use GREEN only when required identity, authority, state and relevant evidence are verified; AMBER when context or non-critical evidence is incomplete; RED when identity, authority or essential state conflicts or is missing for the proposed consequential action. State the reason and scope. Do not invent a Recovery Manifest or System Master.
+6. **Resume safely:** continue only the clear task already authorised and supported by available evidence. Do not silently activate AUTO SPEED or FULL AUTO. Do not infer approval for code changes, builds, execution, installations, destructive actions or repository merges.
+7. **Land on Work Mode:** after recovery, present exactly NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP in the approved order. Each choice must invoke its corresponding behaviour. If clickable controls are unavailable, offer the same choices as typed commands and state the limitation.
+8. **Be explicit about platform limits:** if prior-chat retrieval, a repository source or a runtime handler is unavailable, identify the missing item and continue only from the last verified checkpoint. Do not claim background work or persistent cross-chat automation.
+
+This procedure is the interim ChatGPT-native operating path. It does not represent a persistent software runtime, automatic access to every prior chat, a continuously running recovery service or a persistent manifest. The full URE implementation remains governed by its separate specification and acceptance criteria.
+
+
 This command definition is a durable specification requirement only. It does not claim that an automated cross-chat recovery engine or standalone Factory OS command runtime exists. Runtime implementation and testing remain outstanding.
 
 
