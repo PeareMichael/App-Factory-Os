@@ -343,3 +343,11 @@ A stage is complete only when its deliverables exist and its acceptance evidence
 The controller's responsibilities, authority limits, approval gates, state-verification requirements and safe stop conditions are unchanged. The Work Mode startup sequence is CONTINUE (with SPEED alongside it) → SPEED → STATUS → PROGRESS TRACKER; then display AUTO SPEED and FULL AUTO with truthful states. Do not perform a separate AUTO startup activation or silently enable either toggle.
 
 This clarification supersedes conflicting older menu terminology only; it does not claim executable controller or persistent toggle implementation.
+
+
+## 13. Dedicated Work Mode SPEED rule — current clarification
+
+In Dedicated Work Mode, SPEED is an always-applied operating rule to select the fastest practical route while maintaining quality, safety, accuracy, verification and approval requirements. It is not a separate Work Mode button, startup action or ON/OFF toggle. CONTINUE progresses eligible work under this rule until essential input, approval or a genuine blocker is required.
+
+The /work startup sequence is CONTINUE → STATUS → PROGRESS TRACKER, followed by display of AUTO SPEED and FULL AUTO as independent ON/OFF controls with truthful authoritative states. Neither is silently enabled. This does not change FULL AUTO's orchestration responsibilities or approval boundaries. Other Factory OS menus retain their existing SPEED controls unless separately changed.
+
