@@ -61,12 +61,14 @@ Design the minimum set of data collection workflows required by Factory OS, incl
 
 ## 4. Dependencies and sequencing
 
+**Controlling objective:** FACTORY-DEC-OBJECTIVE-003 — complete and verify Factory OS inside ChatGPT before considering the downstream Android App Builder.
+
 - Use the accepted Roadmap and existing specifications as the decision inventory.
 - Complete authoritative document identification and mapping before editing masters.
 - Define collection workflows against the confirmed Factory OS architecture and records model; avoid speculative infrastructure.
 - Coordinate with the Progress Tracker, Decision and Approval Manager, Records and Continuity Manager, and relevant workstream/workflow specifications.
 - Preserve the protected Master Specification v1.0 unchanged.
-- The goal supports the minimum Factory OS foundation and must not delay the shortest complete route to the first working Android App Builder.
+- This goal is part of the accepted Factory OS foundation and must be sequenced against the current Factory OS rebuild roadmap (FACTORY-DEC-OBJECTIVE-003). Complete the System Master mapping and proportionate records/data-workflow requirements at the appropriate records stage; do not redirect or subordinate this work to the downstream Android App Builder.
 
 ## 5. Approval boundaries
 
