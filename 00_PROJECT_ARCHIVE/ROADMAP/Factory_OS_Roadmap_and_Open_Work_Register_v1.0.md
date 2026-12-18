@@ -1425,3 +1425,25 @@ Apply the established Factory OS appearance and approved Work Mode button geomet
 **Recommended sequence:** first define and reconcile the Recovery Manifest and confidence-classification requirements; next make the ChatGPT-supported `yo` procedure consistently follow the authoritative recovery contract; then run the focused recovery tests and record limitations. Native URE/runtime implementation remains DEFERRED / INACTIVE under §35.20 unless the user explicitly changes that decision. This recommendation does not reactivate deferred implementation, change the active milestone, or authorise consequential work.
 
 **Implementation state:** ROADMAP ENTRY RECORDED; recommendations remain PROPOSED / NOT APPROVED; no implementation or testing is claimed by this entry. Detailed requirements should be reconciled with the URE and command specifications before implementation.
+
+
+### 35.26 First Website Capability milestone — 18 December 2026
+
+**Decision:** ACCEPTED — the next major milestone after the current Factory OS foundation is running is to align the immediate development plan with the minimum capability needed for Factory OS to produce its first working website.
+
+**Milestone objective:** Make Factory OS capable of producing, testing and verifying its first working website. The first website is the practical end-to-end proof of the operating environment's initial software-development capability.
+
+**Required sequence:**
+1. Complete and verify the current Factory OS foundation so the operating environment is running.
+2. Review and realign the immediate plan around the minimum requirements for producing the first website.
+3. Define and implement only the essential development capabilities, tools and workflow needed for that first website.
+4. Produce the first working website, then test and verify it and record the evidence.
+
+**Scope boundary:** This is not a commitment to build a complete Development OS, a comprehensive Website Builder, or a broad software-development platform. Do only the work necessary to achieve the first website. Features, infrastructure and platform support not essential to that outcome remain later roadmap work.
+
+**Module architecture:** Development Mode is a separate Factory OS operating mode/module from Work Mode. Website Builder is a distinct development capability/module alongside the planned Android App Builder. They may use shared Factory OS infrastructure but retain separate responsibilities and workflows. The immediate milestone implements only the minimum slice of these capabilities required for the first website. Development Mode's responsibility for developing Factory OS itself as well as external projects remains to be confirmed; do not assume that scope.
+
+**Sequencing effect:** This accepted milestone establishes the first-website capability as the next major product-development milestone after the running Factory OS foundation and immediate-plan realignment. It supersedes the older assumption that the Android App Builder must be the first product built after the foundation, while preserving the Android App Builder as deferred future work. Existing historical roadmap entries remain unchanged for traceability.
+
+**Implementation state:** DECISION ACCEPTED AND RECORDED. Milestone work has not started by virtue of this entry. No website, development tooling, source-code changes, builds or runtime capabilities are claimed as implemented or verified. Any separately gated implementation or execution still requires the applicable approval.
+
