@@ -395,3 +395,31 @@ The current Dedicated Work Mode startup sequence is CONTINUE → STATUS → PROG
 All three authoritative documents were fetched after their updates. Read-back checks confirmed the new superseding sections, green RECOMMENDATIONS styling and button order. The Work Mode and Control Panel Integration documents also passed startup-sequence checks; the Component Master was verified against its relevant button-order and styling requirements.
 
 This completes the EEPC-04 documentation-alignment task only. It does not establish a persistent native menu, executable button handlers, stored automation states or repeatable software interaction tests.
+
+
+## 19. Requirements crosswalk reconciliation — EEPC-05
+
+**Milestone:** FACTORY-MILESTONE-EEPC-001  
+**Task:** EEPC-05 — Update the Requirements-to-Document Crosswalk and roadmap references.  
+**Status:** COMPLETED — crosswalk update saved and repository read-back verified (2026-12-18).  
+**Authoritative document:** `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Requirements_to_Document_Crosswalk_v1.0.md`  
+**Repository commit:** `adefb621060404195a166e9dfcb48f2c1f68fae5`
+
+### 19.1 Work completed
+
+The crosswalk now maps accepted EEPC-01 to EEPC-04 requirements to their authoritative homes: Progress Tracker, Unified Operating System, Command System, Dedicated Work Mode, Control Panel Integration and Button Layout Component Master. It records:
+- Coordinated logical workstreams within one foreground session, dependency-aware sequencing and shared-write serialisation.
+- CONTINUE/RESUME coordination, checkpoint verification, blocker handling and duplicate-action safeguards.
+- Silent /work context application and the current Dedicated Work Mode startup sequence.
+- The exact three-button order and current styling, including green RECOMMENDATIONS treatment.
+- Independent AUTO SPEED and FULL AUTO states, authority boundaries and implementation/verification limitations.
+
+### 19.2 Supersession and unresolved gaps
+
+The crosswalk identifies XW-013 to XW-018 for outdated blue RECOMMENDATIONS wording, obsolete Work Mode startup/SPEED wording, older Unified OS and Control Panel text, legacy combined AUTO/SPEED labels, and ambiguity around parallel work. Earlier content is preserved as history; the later approved component-specific decisions control within their stated scope.
+
+System Master consolidation, canonical command registry/dispatcher, persistent tracker/URE runtime, native Work Mode handlers/settings, cross-chat retrieval and architecture lineage remain outstanding. No runtime implementation or interaction testing is claimed by this documentation task.
+
+### 19.3 Verification
+
+The updated crosswalk was fetched again from the target branch. Seven read-back checks passed for the new section, authoritative document mapping, approved green RECOMMENDATIONS style, current startup sequence, conflict register XW-013–XW-018, runtime limitations and preservation of Master/architecture gaps.
