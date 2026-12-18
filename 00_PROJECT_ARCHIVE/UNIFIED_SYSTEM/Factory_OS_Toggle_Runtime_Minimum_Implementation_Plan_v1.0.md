@@ -133,5 +133,8 @@ The detailed host capability and integration map is recorded in:
 - **Actual AUTO SPEED state:** NOT VERIFIED.
 - **Actual FULL AUTO state:** NOT VERIFIED.
 
-The next authorised step is to review and approve the Stage A prototype's exact interaction/state contract, then implement only that separately approved scope. In parallel, Stage B remains at read-only host discovery; do not select a framework, database, storage provider or execution environment without evidence. No implementation action is implied by approval of the two-stage direction.
+The proposed Stage A interaction and state contract has now been prepared for user review at:
+`00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Stage_A_ChatGPT_Prototype_Interaction_and_State_Contract_v1.0.md`.
+
+Its status is PROPOSED FOR USER REVIEW — NOT APPROVED FOR IMPLEMENTATION. The next authorised step is user review of that contract, resolution of any requested amendments, and a separate exact Stage A implementation-scope proposal and explicit approval. No implementation action is implied. In parallel, Stage B remains at read-only host discovery; do not select a framework, database, storage provider or execution environment without evidence. No implementation action is implied by approval of the two-stage direction.
 
