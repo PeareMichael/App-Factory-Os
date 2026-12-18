@@ -5,7 +5,7 @@
 **Date:** 18 December 2026  
 **Repository:** PeareMichael/App-Factory-Os  
 **Branch:** integrated-operating-system-redesign  
-**Purpose:** Map major Factory OS requirements to their authoritative or intended document homes, show lifecycle/verification status, and expose conflicts without creating duplicate masters.
+**Purpose:** Map major Factory OS requirements to their authoritative or intended document homes, show lifecycle/verification status, and expose conflicts without creating duplicate masters. This revision reflects the current Factory OS-first objective, the reconstructed Master Specification working baseline, the existing URE specification, Work Mode/FULL AUTO requirements, and the unresolved architecture lineage.
 
 ## 1. Mapping rules
 
@@ -26,12 +26,12 @@
 | System architecture and service boundaries | Master Technical Architecture working baseline | Unified OS Specification v1.1; Technical Architecture Addendum reference | Detailed logical architecture exists across v1.0, v1.1 and the v2.0 Integrated Operating Architecture addendum. The v1.1 filename/internal title metadata conflict remains; lineage and authority are unresolved. |
 | System Master / Component Master hierarchy | System Master | Specification Index Section 8; Goal 3 | FACTORY-DEC-MASTER-005 accepted; inventory and consolidation outstanding. |
 | Universal Recovery Engine | URE Component Specification v1.0 | Architecture Sections 5, 16–18; Roadmap; Goal 3 | Dedicated v1.0 specification exists in `UNIFIED_SYSTEM`. Governance review/approval, implementation, persistence and runtime tests remain outstanding. |
-| Recovery Manifest, checkpoints and integrity | URE Component Specification v1.0 | Architecture state/continuity/backup sections; Progress Tracker Specification | Five layers, manifest, checkpoint triggers and recovery states specified; no persistent URE runtime verified. |
+| Recovery Manifest, checkpoints and integrity | Universal Recovery Engine Specification v1.0 | System State, Decision/Approval, Records, Progress/Evidence, Command Gateway and master/document interfaces | Five layers, one manifest index, meaningful-change checkpoints and GREEN/AMBER/RED states are specified. Manifest is an index to authoritative records, not a duplicate state database; no persistent runtime is verified. |
 | Command registry and routing | Future Command System Component Specification | Command System Minimum Operational Map v1.0; Architecture Section 6; Control Panel Integration | Existing command map is a recommendation awaiting acceptance. No executable registry/dispatcher verified. |
 | Permissions and approvals | System Master global policy; dedicated component spec if justified | Architecture Section 7; Control Panel Integration; Roadmap | Architecture/boundaries detailed; runtime enforcement not verified. Approval must be explicit and exact-scope. |
 | Main Menu, Work Menu and visual controls | Button Layout & Control Panel Component Master v1.0 | Control Panel Integration v1.0; Unified OS Specification v1.1; Quick Start | Approved design baseline; persistent runtime and interaction tests not verified. |
-| Work Mode | Dedicated Work Mode Specification v1.0 | Control Panel Integration; Architecture session/continuity sections | Requirements specified; runtime activation, loop, persistence and tests not verified. |
-| FULL AUTO | Full AUTO Controller Specification v1.0 | Work Mode Specification; Architecture; Control Panel Component Master | Component contract documented; no running controller or persistent toggle verified. FULL AUTO does not grant permissions. |
+| Work Mode | Dedicated Work Mode Specification v1.0 | FULL AUTO Controller; Behaviour Specification; Control Panel Integration; Button Layout & Control Panel Component Master | Accepted requirement/design; runtime activation, startup recovery, continuous loop, persistence and tests are not verified. Work Mode is a permanent Factory OS feature activated per session. |
+| FULL AUTO | FULL AUTO Controller Specification v1.0 | Dedicated Work Mode Specification; Behaviour Specification; Control Panel Component Master | User-authorised design and orchestration contract; no executable controller or persistent toggle verified. FULL AUTO, AUTO, SPEED and CONTINUE are independent controls/modes; none grants permissions. |
 | Session configuration and operating policies | Button Layout & Control Panel Component Master; System Master for global rules | Work Mode Specification; Roadmap | Approved design; settings persistence needs runtime evidence. |
 | Goal, task and workstream management | System Master governance; Progress Tracker/relevant component specs for records/views | Goal 3; Roadmap; Architecture domain services | Requirements spread across accepted sources; integrated authoritative record model not yet verified. |
 | Progress tracking and evidence | Progress Tracker Specification v1.0 | Architecture; Roadmap; Unified OS Specification | Approved design/contract; persistent tracker and evidence ingestion not verified. |
@@ -43,77 +43,84 @@
 | ChatGPT persistence and background-work limits | System Master; URE and Work Mode specs | Architecture Sections 17–18; Roadmap | Do not claim persistent cross-chat state, background execution or native persistent UI unless implemented and verified. |
 | Android App Builder | Future downstream Component Master/specification | Legacy Goal 0 rules; older roadmap/architecture passages | Downstream only after Factory OS operating environment is complete and accepted. Older App Builder-first priorities are superseded by current Roadmap. |
 | AI Build Brain | Goal 2 component/goal documentation | Roadmap Phase D; Goal 2 | Deferred; not part of current operating-environment completion sequence. |
-| MYAI project separation | System Master global rule | Roadmap; Architecture Sections 2 and 11; Goal 3 | Explicit requirement. MYAI recovery/data remain separate from Factory OS. |
+| MYAI project separation | System Master global rule (consolidation outstanding) | Reconstructed Master Specification; Roadmap; architecture sources | Explicit requirement. MYAI identity, recovery, data and records remain separate from Factory OS. |
 
 ## 3. Current document authority map
 
 ### 3.1 System-wide / governing records
-- **Current Roadmap and Open Work Register v1.0:** controlling immediate objective is `FACTORY-DEC-OBJECTIVE-005`: finish and verify the Factory OS rebuild inside ChatGPT, obtain user acceptance, then resume the preserved Android App Builder route.
-- **Reconstructed Master Specification v1.0 current baseline:** `00_PROJECT_ARCHIVE/MASTER/Factory_OS_Master_Specification_v1.0_RECONSTRUCTED.md`. Created from accessible current records because the protected original was not located. It is a reconstructed working baseline, not the original, not a recovered copy and not yet formally accepted as the protected top-level authority.
-- **Protected original Master Specification v1.0:** reported in continuity records as protected, but not located in the inspected repository tree or accessible Library search. Preserve unchanged if recovered; reconcile against the reconstructed baseline explicitly.
-- **Specification Index and Document Register v1.0:** inventory and document-status record; its historical contradictions must be reconciled against this crosswalk.
-- **System Master:** intended single top-level system authority; consolidation remains outstanding.
-- **Technical architecture lineage:** Master Technical Architecture v1.0 and v1.1 files coexist; v1.1 filename/internal title metadata conflict remains. `Factory_OS_Integrated_Operating_Architecture_v2.0.md` exists as a new supplementary Technical Architecture Addendum and expressly does not replace protected masters. Its relationship to the older referenced/planned addendum remains unresolved.
+- **Current Roadmap and Open Work Register v1.0:** controls current objective, delivery sequence, priorities, open work and approval boundaries. FACTORY-DEC-OBJECTIVE-005 requires Factory OS rebuild completion and user acceptance before the preserved Android App Builder route resumes.
+- **Protected original Master Specification v1.0:** referenced as protected and must remain unchanged, but has not been positively located in the inspected repository or accessible prior-file search.
+- **Reconstructed Master Specification v1.0 (Reconstructed Current Baseline):** a newly created working baseline assembled from accessible current records. It is not the missing original, is not a recovered copy, and does not silently acquire the original's protected authority. User acknowledgement permits its use as a working reconciliation baseline, not formal acceptance as the protected original.
+- **System Master:** intended top-level consolidated authority; canonical consolidation and record ownership remain outstanding.
+- **Specification Index and Document Register v1.0:** inventory and status aid; not a substitute for the System Master.
+- **Requirements-to-Document Crosswalk:** mapping and conflict register; it does not itself grant authority to the documents it lists.
 
-### 3.2 Component specifications
-- **Button Layout & Control Panel Component Master v1.0:** approved visual baseline and control layout.
-- **Dedicated Work Mode Specification v1.0:** accepted Work Mode requirements; permanent Factory OS feature activated per session. Runtime behaviour remains unverified.
-- **Full AUTO Controller Specification v1.0:** user-authorised controller design; executable runtime and persistent toggle not verified.
-- **Progress Tracker Specification v1.0:** evidence-backed progress/task-view contract; persistent tracker not verified.
-- **Universal Recovery Engine Specification v1.0:** five-layer shared recovery contract exists; governance review/approval and implementation remain outstanding. It restores/validates authoritative state and does not become a second state database or grant permissions.
-- **Command System Minimum Operational Map v1.0:** recommendation/investigation baseline only; not accepted as canonical command specification. No executable dispatcher verified.
+### 3.2 Technical architecture lineage — unresolved
+- **Master Technical Architecture v1.0:** existing architecture document; preserve its content and identity pending comparison.
+- **Master Technical Architecture v1.1:** separate existing file; filename is v1.1 while internal title/role identifies v1.0. Do not silently rename or assume it supersedes v1.0.
+- **Integrated Operating Architecture v2.0:** existing supplementary architecture artifact in the Technical Architecture Addendum area. Its header identifies it as a new technical architecture addendum and says it does not replace protected specifications. Its relationship to the older referenced/planned addendum remains unresolved.
+- **Unified Operating System Specifications v1.0/v1.1 and amendments:** preserved specification lineage; legacy priority passages require controlled reconciliation.
+- No single canonical, reconciled technical architecture authority is established by the presence of these files.
 
-### 3.3 Goal and supporting records
-- **Goal 3 — System Master and Data Collection Workflows:** accepted goal, planned/not started; its older App Builder-first dependency wording is superseded by Objective 005.
+### 3.3 Component specifications and design authorities
+- **Button Layout & Control Panel Component Master v1.0:** approved visual/layout baseline: black background and button centres, square controls, subtle orange standard outlines, white/silver lettering; recommended action uses green outline.
+- **Dedicated Work Mode Specification v1.0:** accepted user requirement and component behaviour contract; implementation is not verified.
+- **FULL AUTO Controller Specification v1.0:** user-authorised design/component contract; executable controller and persistent state are not verified.
+- **Universal Recovery Engine Specification v1.0:** shared recovery contract; governance review/approval and implementation remain outstanding.
+- **Progress Tracker Specification v1.0:** progress/evidence view contract; persistent tracker is not verified.
+- **Control Panel Integration Specification v1.0:** approved integration baseline, subordinate to the approved visual Component Master for appearance.
+- **Command System Minimum Operational Map v1.0:** recommendation/investigation document, not an accepted canonical command register; no executable dispatcher is verified.
+
+### 3.4 Goal and supporting records
+- **Goal 3 — System Master and Data Collection Workflows:** accepted goal, planned/not started. Its older App Builder-first dependency wording is stale against Objective 005.
 - **Goal 2 — AI Build Brain:** deferred.
-- **Unified Operating System Specification v1.0 and v1.1:** preserved baseline and consolidated specification; legacy priority passages require reconciliation with Objective 005.
-- **Amendments 01 and 02:** preserved change-history documents integrated into v1.1.
+- **Android App Builder route:** preserved and paused until Factory OS rebuild acceptance; it is not cancelled and is not the current delivery priority.
 
 ## 4. Conflicts, gaps and unresolved decisions
 
 | ID | Finding | Required treatment |
 |---|---|---|
-| XW-001 | The protected original Master Specification v1.0 is referenced as protected but was not found in the inspected repository or accessible Library sources. A reconstructed current-baseline document has since been created. | Keep the original and reconstruction distinct. Use the reconstructed document only as a working baseline pending formal acceptance; if the original is recovered, preserve it unchanged and reconcile explicitly. |
-| XW-002 | Technical Architecture v1.1 filename conflicts with its internal title/role identifying v1.0. | Preserve filenames/content; record the metadata conflict and resolve lineage through a controlled decision, not silent renaming or promotion. |
-| XW-003 | Current Objective 005 prioritises completing and obtaining acceptance of the Factory OS rebuild inside ChatGPT before resuming Android App Builder work. Older documents retain App Builder-first language. | Objective 005 and the current Roadmap control delivery sequence. Preserve the App Builder route as postponed, not cancelled; reconcile stale legacy passages through controlled changes. |
-| XW-004 | System Master consolidation and the full Component Master inventory remain outstanding, although the approved Button Layout & Control Panel Component Master exists. | Complete the inventory and authority mapping before claiming the master architecture is consolidated. |
-| XW-005 | A dedicated URE v1.0 specification exists in `UNIFIED_SYSTEM`; earlier crosswalk wording incorrectly said none was found. | Record the specification as existing. Governance review/approval, authoritative interface confirmation, implementation, persistence and runtime tests remain outstanding. |
-| XW-006 | The command map is a recommendation awaiting acceptance; no canonical command registry specification or executable dispatcher has been verified. | Reconcile command definitions, aliases, policy/workflow classification and routing before implementation; do not present the map as an approved registry. |
-| XW-007 | Mandatory pre-send validation is specified, but ChatGPT cannot guarantee arbitrary response interception at platform level. | Preserve the platform limitation. Treat enforcement as a future runtime/platform-dependent capability; do not claim it is active. |
-| XW-008 | Menus, Work Mode, FULL AUTO, session controls and Progress Tracker have specifications/designs but no verified executable runtime in the inspected repository. | Keep design, implementation and verification statuses separate. Require evidence before marking runtime capabilities operational. |
-| XW-009 | Goal 3 contains older wording that its work must not delay App Builder, conflicting with Objective 005. | Objective 005 governs current sequencing. Correct Goal 3 dependency wording later through a separately controlled documentation action. |
-| XW-010 | The older referenced/planned Technical Architecture Addendum and the repository's Integrated Operating Architecture v2.0 are not yet proven to be the same document or authority. | Identify v2.0 accurately as an existing supplementary addendum. Do not equate it with the older referenced addendum or promote it over protected masters; resolve lineage and approval explicitly. |
-| XW-011 | System State, Task, Decision/Approval, Records, Progress/Evidence and command responsibilities are distributed across documents; no verified consolidated shared-state implementation exists. | Establish single ownership contracts and canonical record locations. URE's Recovery Manifest is an index to authoritative records, not a competing state store; URE does not approve actions. |
-| XW-012 | Command, policy, workflow, operating mode and session-profile concepts are not consistently separated across the document set. | Keep command routing distinct from permission authority; keep CONTINUE, AUTO, SPEED and FULL AUTO independent; Work Mode is a permanent feature activated per session; Full Work is a session profile, not FULL AUTO. The Work Session launcher is navigation only; START WORK requests a timed session. |
+| XW-001 | The protected original Master Specification v1.0 has not been located, while a reconstructed current-baseline document has now been created. | Keep the original and reconstruction distinct. Use the reconstruction only as a working baseline; do not claim it is recovered, original, or formally accepted as the protected master. If the original is found, preserve it unchanged and reconcile explicitly. |
+| XW-002 | Master Technical Architecture v1.0 and v1.1 coexist; the v1.1 filename conflicts with its internal title/role identifying v1.0. | Preserve both files. Compare content, provenance, status and intended lineage before any promotion, rename or supersession decision. |
+| XW-003 | The controlling delivery objective is FACTORY-DEC-OBJECTIVE-005, not the older App Builder-first sequence. | Finish and verify the Factory OS rebuild inside ChatGPT, obtain explicit user acceptance, and only then resume the preserved Android App Builder route. Objective 005 controls sequencing; older text remains historical until reconciled. |
+| XW-004 | A consolidated canonical System Master is not yet positively identified; the approved Button Layout & Control Panel Component Master does exist. | Keep System Master consolidation outstanding. Record existing approved Component Masters individually; do not infer that the entire component inventory or system hierarchy is complete. |
+| XW-005 | A dedicated Universal Recovery Engine Specification v1.0 exists; earlier crosswalk wording incorrectly said no URE specification was found. | Correct status: specification exists, governance review/approval is pending, and implementation/persistence/integration/testing are not verified. URE is foundational before dependent runtime modules. |
+| XW-006 | ChatGPT cannot guarantee arbitrary pre-send interception or prevent every response from being sent through a native platform-level gate. | Preserve the requirement as a design goal with an explicit platform limitation. Do not claim universal enforcement without a verified runtime/platform capability. |
+| XW-007 | Menus, buttons, Work Mode, FULL AUTO, timed sessions and other controls are described in specifications/designs, but repository evidence does not establish a complete executable runtime. | Label each capability by design/specification, implementation, test and verification status separately. Do not treat a rendered chat control or conversational mode as proof of persistent runtime. |
+| XW-008 | Goal 3 contains obsolete App Builder-first dependency wording and must align with Objective 005. | Treat Goal 3 as a supporting workstream in the Factory OS rebuild; correct its stale dependency text only through a separately authorised document change. |
+| XW-009 | The existing Integrated Operating Architecture v2.0 is a supplementary architecture artifact, while older records refer to a planned/older Technical Architecture Addendum. | Do not assume they are the same artifact. Resolve provenance, intended role and authority explicitly; preserve the v2.0 document as supplementary pending reconciliation. |
+| XW-010 | Dedicated Work Mode and FULL AUTO documents define accepted/user-authorised requirements, but activation, startup recovery, continuous execution, timer state and controller persistence are not verified. | Interpret Work Mode as a permanent Factory OS feature activated for an individual session. Keep FULL AUTO, AUTO, SPEED and CONTINUE independent. Full Work is a session profile, not FULL AUTO. Opening the Work Session launcher does not start a timer; only START WORK requests timed-session activation. |
+| XW-011 | Shared operational state ownership and the URE Recovery Manifest dependencies are not yet fully consolidated. | Define one System State Manager as the current operational context owner; Task Manager owns tasks/dependencies; Decision/Approval Manager owns decision and approval records; Progress Manager produces views/evidence without a competing task database; URE retrieves, validates and restores authoritative state but is not another database or permission authority. The Recovery Manifest is an index to authoritative masters, active goal/task, checkpoint, command definitions and outstanding issues. |
+| XW-012 | Command definitions, aliases, policy/workflow classification and command dispatch are spread across specifications; no executable dispatcher is verified. | Reconcile command intent and ownership under a canonical command specification. Define a common execution contract and route commands through the approval gateway; distinguish commands from policies, modes, profiles and workflows. Do not claim a working dispatcher until implemented and tested. |
 
 ## 5. Lifecycle and verification summary
 
-| Deliverable | Documentation status | Runtime / acceptance status |
+| Deliverable | Documentation / authority status | Runtime / acceptance status |
 |---|---|---|
-| Factory OS objective and rebuild sequence | Objective 005 recorded in current Roadmap | Rebuild not yet accepted by user |
-| Protected original Master Specification | Referenced as protected; not located in inspected sources | Existence/location and authority not verified from repository evidence |
-| Reconstructed Master Specification baseline | Created and fetched back successfully as a distinct reconstructed document | Working baseline only; not formally accepted as protected original or canonical master |
-| System Master | Intended structure; consolidation outstanding | Not verified as a consolidated canonical master |
-| Technical architecture | v1.0/v1.1 files and supplementary Integrated Operating Architecture v2.0 exist | Lineage, metadata and authority reconciliation outstanding |
-| URE | Dedicated v1.0 specification exists; governance review/approval outstanding | Not implemented; persistent recovery not verified |
-| Command system | Architecture and proposed operational map exist | No executable registry/dispatcher verified |
-| Control Panel | Approved Component Master | Runtime not verified |
-| Work Mode | Accepted specification exists; session activation semantics clarified | Runtime, timer and startup recovery not verified |
-| FULL AUTO | User-authorised controller specification exists | Running controller and persistent toggle not verified |
-| Progress Tracker | Specification exists | Persistent tracker not verified |
-| Data collection workflows | Accepted Goal 3 scope | Planned/not started |
-| Verification and acceptance framework | Requirements in architecture/roadmap | Full system acceptance not achieved |
-| Android App Builder | Preserved downstream route after Factory OS acceptance | Postponed; not current deliverable |
+| Objective 005 and rebuild sequence | Current controlling user decision recorded in Roadmap | Factory OS rebuild and user acceptance still outstanding |
+| Protected original Master Specification | Referenced as protected; not located | Not verified as available in inspected repository |
+| Reconstructed Master Specification | Created and verified as a working current-baseline reconstruction | Not the original; not formally accepted as protected master |
+| System Master | Intended authority; consolidation outstanding | Not verified as consolidated canonical master |
+| Technical architecture lineage | v1.0, v1.1 and supplementary v2.0 artifacts exist; authority relationship unresolved | No single reconciled architecture baseline verified |
+| URE | Dedicated v1.0 specification exists; governance review/approval pending | Not implemented; persistent manifest, checkpoints and recovery not verified |
+| Command system | Minimum Operational Map is recommendation; canonical command specification remains outstanding | No executable registry/dispatcher verified |
+| Control Panel | Approved Component Master and integration specification exist | Persistent runtime and interaction tests not verified |
+| Work Mode | Accepted requirement/specification exists | Session activation, startup recovery and continuous runtime not verified |
+| FULL AUTO | User-authorised controller design/specification exists | Executable controller and persistent toggle not verified |
+| Progress Tracker | Specification exists | Persistent tracker and evidence ingestion not verified |
+| Data collection workflows / Goal 3 | Accepted goal, planned/not started | Implementation not started |
+| Verification and acceptance framework | Requirements in architecture/roadmap/specifications | Full Factory OS rebuild acceptance not achieved |
+| Android App Builder | Preserved downstream route, paused by Objective 005 | Not current deliverable; resumes after Factory OS acceptance |
 
 ## 6. Recommended next documentation sequence
 
-1. Resolve the authority and lineage of the reconstructed Master Specification, protected original, System Master and existing architecture documents without modifying protected originals.
-2. Complete the requirements crosswalk and architecture-lineage reconciliation; identify one authoritative home per requirement.
-3. Define shared-state ownership and canonical record locations across System State, Task, Decision/Approval, Records, Progress/Evidence and command interfaces.
-4. Review and approve the URE specification and confirm its interfaces/dependencies before any runtime implementation.
-5. Reconcile Work Mode, FULL AUTO, command routing, policy boundaries and session controls against the agreed shared-state and recovery contracts.
-6. Continue the remaining Factory OS rebuild sequence, integrating and verifying the control system, records, progress and continuity capabilities.
-7. Complete the rebuild exit review and obtain explicit user acceptance before resuming the preserved Android App Builder route.
+1. Complete the read-only authority and requirements reconciliation, retaining the distinction between the missing protected original and reconstructed working baseline.
+2. Resolve the technical architecture lineage across v1.0, v1.1 and supplementary v2.0 without silently renaming, merging or promoting documents.
+3. Establish System Master ownership and canonical locations for authoritative state, decisions, approvals, records, progress/evidence, command definitions and master references.
+4. Finalise URE governance and its dependencies on those authoritative owners; keep the Recovery Manifest as an index, not a parallel store.
+5. Reconcile Work Mode, FULL AUTO, command routing, profiles, timers and approval-gateway contracts against the shared-state model.
+6. Reconcile Goal 3 and other affected legacy documents with Objective 005 through separately scoped and authorised changes.
+7. Only after the documentation and authority foundation is reconciled, seek separate approval for implementation. Do not infer implementation permission from this crosswalk update.
 
 ## 7. Verification note
 
@@ -122,4 +129,5 @@ This crosswalk is based on named files and repository sources inspected for this
 ## Change history
 
 - 2026-12-18 — v1.0: Initial requirements-to-document crosswalk created alongside the dedicated URE specification and register update.
+- 2026-12-18 — Reconciled revision: corrected XW-001 to XW-012, Objective 005 sequencing, reconstructed Master Specification provenance, URE status, architecture lineage, Work Mode/FULL AUTO requirements, shared-state ownership and command-system gaps. This is a controlled content revision to the existing crosswalk file only.
 - 2026-12-18 — Controlled reconciliation update: corrected XW-001 to XW-012, recorded Objective 005, distinguished the protected original Master Specification from the reconstructed working baseline, clarified architecture/addendum lineage, and updated URE, Work Mode, FULL AUTO, shared-state and implementation-status findings.
