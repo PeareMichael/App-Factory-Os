@@ -196,3 +196,12 @@ FULL AUTO remains subordinate to the Policy/Permission Engine and Approval Manag
 FULL AUTO, AUTO, SPEED and CONTINUE are independent controls. Changing one must not silently change another. Detailed controller architecture, state model, recovery, audit and acceptance criteria are authoritative in `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Full_Auto_Controller_Specification_v1.0.md`.
 
 The current repository is documentation-only; command registration, persistent state, menu runtime and autonomous execution are not yet implemented or tested.
+
+
+## 13. `/work` silent operating-environment context
+
+**Status:** USER-APPROVED ADDITIVE REQUIREMENT. The existing `/work` command name and activation operation are retained.
+
+The `/work` activation operation silently applies the established Factory OS operating environment as internal context: architecture, shared infrastructure, commands, terminology, approved decisions, operating rules and authority/approval boundaries relevant to the active task. It must not display a separate `/factory-os` activation message or create a second system/command.
+
+This is additive to the existing `/work` startup behaviour and hidden integrity checks. It does not change the active project, grant permissions, approve actions or enable AUTO SPEED or FULL AUTO. Missing/inaccessible context must be reported truthfully. This requirement does not establish an executable dispatcher or persistent cross-chat runtime.
