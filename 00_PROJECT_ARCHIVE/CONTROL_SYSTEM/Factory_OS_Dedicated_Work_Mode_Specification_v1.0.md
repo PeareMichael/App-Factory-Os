@@ -620,3 +620,19 @@ Keep NEXT STEP exactly as already approved. Do not move, rename, resize or other
 The current /work startup remains **CONTINUE → STATUS → PROGRESS TRACKER**, followed by display of the actual independent AUTO SPEED and FULL AUTO states. SPEED remains an always-applied fastest-practical-safe-route rule within Dedicated Work Mode, not a separate button or startup action. Neither AUTO SPEED nor FULL AUTO is silently enabled. The silent internal Factory OS context application through /work remains additive and does not create another activation command/system or grant permission.
 
 The three action buttons retain their distinct meanings, canonical routing and approval boundaries. This is a documentation/design clarification only; it does not establish persistent native UI, executable handlers or completed software interaction tests.
+
+## 3.22 Milestone checklist as a standing Work Mode method — user-approved 18 December 2026
+
+**Status:** USER-APPROVED OPERATING RULE. This is an additive Work Mode procedure and uses the existing authoritative Progress Tracker; it does not create a second checklist database or change milestone/task authority.
+
+For every active milestone, Work Mode must use the milestone's authoritative task checklist as its normal way of working and as the concise progress display:
+
+1. Show the milestone's task IDs and short task descriptions in a compact checklist, with the current task clearly identified.
+2. Use consistent status markers: **✓ green** = completed and evidence-verified; **● amber** = partially completed/tested; **○ grey** = not started; **! red** = blocked. A task is not complete merely because work was attempted or described.
+3. Update the checklist and authoritative Progress Tracker after each meaningful task/status/evidence change, not only when the milestone ends. Reconcile the displayed checklist from the tracker rather than maintaining a competing copy.
+4. Show an accurate overall count/progress summary. Count only completed-and-verified tasks as complete; keep partial, blocked and not-started work distinct.
+5. Keep the presentation brief and readable: checklist first, current task/next action, and only material blockers or approval requests. Avoid long reports, tables or repeated summaries unless the user asks for them.
+6. At milestone close, perform a final checklist/evidence review against every exit criterion. Report remaining partial tests, blockers and limitations explicitly. Recommend acceptance only when the documented criteria and evidence support it; record user acceptance separately and never infer it.
+7. Preserve the distinction between documentation/specification completion and native runtime implementation/testing. A green task marker requires the evidence standard defined by the task and tracker; it must not imply untested runtime capability.
+
+The checklist is a Work Mode presentation and operating method, not a new source of truth. The Progress Tracker remains authoritative for milestone/task status, dependencies, blockers, acceptance criteria and evidence. Native persistent checklist rendering/automatic synchronisation remains subject to implementation and testing; conversational display does not prove native UI functionality.
