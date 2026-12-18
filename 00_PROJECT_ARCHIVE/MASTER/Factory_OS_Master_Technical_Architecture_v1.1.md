@@ -462,6 +462,17 @@ Show only relevant actions. Disabled actions explain the missing precondition or
 
 When a decision is needed, offer concise clickable choices where the platform supports them, plus **Other / type my own answer** where appropriate. Ordinary text replies remain valid. Do not use large forms for a simple question.
 
+### 10.4.1 Mandatory Rule 1 pre-send enforcement
+
+**Rule ID:** FACTORY-DEC-UI-002  
+**Rule:** ALWAYS SHOW BUTTONS.
+
+The response pipeline must include a mandatory pre-send interaction validator. Before release, it checks whether the response asks a question, requests a decision, presents a recommendation requiring a choice, requests approval or asks how to proceed. If so, it verifies that relevant clickable answer buttons are included wherever the active platform supports them. A text-only choice question fails validation when practical buttons are supported.
+
+The validator must check recommendation visibility/selectability, Other/free-text availability where useful, continued acceptance of typed replies, exact approval action/scope, valid button-to-action binding, truthful result feedback and preservation of all policy and approval gates. A failed check blocks release pending correction. If the platform genuinely cannot render the required controls, the system uses the concise documented fallback and records/discloses the limitation rather than pretending buttons were shown.
+
+Run this check on the final interaction payload/rendered response where possible, including follow-up and confirmation questions. It applies in every mode, workflow and component, including AUTO, SPEED and CONTINUE. Responses that do not request a user choice must not be burdened with irrelevant buttons. This is an interaction invariant, not permission to execute an action.
+
 ### 10.5 Platform truthfulness
 
 The ChatGPT conversation can render controls and submit instructions, but cannot guarantee permanent custom slash commands, persistent native menus, cross-chat client state or background execution. Durable records must be stored and reloaded from supported persistent sources.
@@ -610,6 +621,14 @@ A dry run previews planned state changes and side effects without applying them.
 15. Backup can be restored and the restored state validated.
 16. yo and yoyo retain their separate reserved meanings.
 17. ChatGPT platform limitations are disclosed; no false persistent/background capability is claimed.
+18. Every response containing a question, decision request, recommendation requiring a choice or request for direction is checked before release and includes relevant clickable answer buttons wherever supported.
+19. A missing required button causes pre-send validation to fail and the response to be corrected before release.
+20. Other/free-text is available where useful and ordinary typed replies remain accepted alongside buttons.
+21. Follow-up and confirmation questions receive the same validation as initial questions.
+22. Genuine platform button limitations trigger the documented fallback and truthful disclosure; no false button capability is claimed.
+23. AUTO, SPEED and CONTINUE do not disable or bypass Rule 1 validation.
+24. Approval controls state the exact action and scope, remain subject to the approval engine and never imply completion before verified action results.
+25. Responses with no user choice request are not forced to display irrelevant buttons.
 
 ### 15.4 System check
 
@@ -681,7 +700,8 @@ The architecture is designed in full, but implementation follows dependencies an
 - Bind the Continue-menu Progress Tracker button and /progress to the same operation.
 - Define AUTO, SPEED and CONTINUE policies and user-input stopping behaviour.
 - Implement clickable decision choices with Other/free text where supported.
-- Add repeatable tracker tests and evidence.
+- Add mandatory Rule 1 pre-send validation to the response pipeline; block/correct non-compliant choice-seeking responses before release.
+- Add repeatable tests for button presence, follow-up questions, typed replies, fallback, approvals, action binding and AUTO/SPEED/CONTINUE operation; retain evidence.
 
 **Exit gate:** All tracker acceptance criteria pass; state persists and reloads from the designated durable record; no false background activity is reported.
 
@@ -717,9 +737,9 @@ The architecture is designed in full, but implementation follows dependencies an
 - Generate buttons/menus from command registry and state.
 - Implement context-sensitive visibility, disabled explanations and accessible controls.
 - Bind approval and decision UI to exact scopes.
-- Add UI contract tests.
+- Add UI contract tests, including mandatory Rule 1 pre-send validation and regression coverage across modes/components.
 
-**Exit gate:** Every visible action maps to a valid registered operation and tests pass.
+**Exit gate:** Every visible action maps to a valid registered operation; every choice-seeking response passes Rule 1 validation; tests pass.
 
 ### Phase 6 — Behaviour, session and knowledge management
 
