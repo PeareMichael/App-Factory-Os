@@ -947,3 +947,38 @@ The command definition is durable specification only. Runtime implementation and
 **Acceptance checks:** A `yo` recovery restores both the previous Factory OS discussion and its associated work state; identifies the interruption point and next action; preserves decisions, approvals and blockers; distinguishes conversation context from verified records; keeps MYAI separate; and does not bypass approval gates.
 
 This command definition is a durable specification requirement only. It does not claim that an automated cross-chat recovery engine or standalone Factory OS command runtime exists. Runtime implementation and testing remain outstanding.
+
+
+## 19. Confirmed `/yo` startup command — deep recovery with SPEED and AUTO
+
+**Command:** `/yo`  
+**Category:** Navigation, continuity and operating-mode startup  
+**Status:** CONFIRMED BY USER — 18 December 2026  
+**Implementation status:** SPECIFIED / PLANNED; automated cross-chat recovery and runtime mode activation are not yet implemented or verified.
+
+**Purpose:** Provide a short Factory OS startup command that combines deep recovery with activation of the SPEED and AUTO operating behaviours.
+
+**Required behaviour, in order:**
+1. Perform the full deep recovery defined for `yo` in Section 18: recover both the immediately preceding Factory OS conversation and its associated work state, including discussion, reasoning, decisions, corrections, project position, interruption point, approvals, blockers, dependencies, evidence and next action.
+2. Reconcile recovered context with authoritative Factory OS records and the latest verified checkpoint; distinguish conversational context from saved or verified state.
+3. Activate **SPEED** for the resumed work: select the shortest practical safe route without weakening quality, security, verification or approval requirements.
+4. Activate **AUTO** for the resumed work: proceed with routine, reversible actions within the already approved scope, stopping when user input, a required approval or a material blocker is encountered.
+5. Resume the exact unfinished action when it is clear, feasible and already authorised. Do not restart completed work or expand the approved scope.
+6. At the end of the recovery response, provide the actionable post-recovery navigation controls required by the applicable interaction rules, with CONTINUE and SPEED shown as separate choices wherever CONTINUE is offered.
+
+**Command distinction — mandatory:**
+- `yo` = deep Factory OS conversation-and-work recovery only. It does **not** automatically activate SPEED or AUTO.
+- `/yo` = the same deep recovery, followed by activation of SPEED and AUTO.
+- `yoyo` = MYAI recovery only; it must never be treated as a Factory OS command.
+
+**Authority and safeguards:** Activating SPEED or AUTO does not grant permission for source-code edits, builds, command/code execution, downloads, installations, toolchain changes, destructive or irreversible actions, repository merges, paid services or any other gated action. Existing approval boundaries and project separation remain in force. If an action requires approval, stop and request the exact approval; AUTO and SPEED must not bypass it.
+
+**Acceptance checks:**
+- `yo` performs deep recovery without automatically enabling SPEED or AUTO.
+- `/yo` performs the same deep recovery and then activates both SPEED and AUTO.
+- The resumed work follows the existing definitions and boundaries of both behaviours.
+- The command restores the conversation and work, not merely a short status summary.
+- `yoyo` remains isolated to MYAI.
+- No command activation is mistaken for approval to perform a gated action.
+
+This is a saved command specification, not proof of a working automated command runtime. Runtime implementation and testing remain outstanding.
