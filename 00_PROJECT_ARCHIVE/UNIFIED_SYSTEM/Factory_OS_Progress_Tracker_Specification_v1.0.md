@@ -623,3 +623,30 @@ The EEPC-06 review originally identified three issues and correctly withheld the
 **Not included in this acceptance:** Native/standalone runtime implementation; persistent native menus, buttons or command handlers; authoritative persistent automation-state storage; background execution; automatic persistent checkpoints; URE runtime integration; live cross-chat recovery. These remain NOT IMPLEMENTED / NOT VERIFIED future work.
 
 **Acceptance status:** USER ACCEPTED. This is acceptance of the bounded ChatGPT-supported milestone only, not a claim that future native capabilities exist or have passed tests.
+
+
+## 29. Deferred-work visibility and inactive-state rule — 18 December 2026
+
+**Decision:** ACCEPTED — deferred work remains visible in planning records but must not be represented as active work.
+
+**Tracker requirements:**
+- Retain deferred or paused items in the appropriate authoritative planning record for traceability.
+- Label each item clearly as DEFERRED / INACTIVE or PAUSED, as applicable.
+- Exclude inactive items from the active goal, active milestone, immediate next action, ready-task queue and current critical path unless and until the user explicitly reactivates them.
+- Do not infer reactivation from CONTINUE, NEXT, SPEED, AUTO, a recommendation or a dependency becoming available.
+- Do not delete deferred items or treat deferral as cancellation.
+- Preserve the reason or reactivation condition where one is known. Recheck required dependencies and approval gates before any later reactivation.
+- Keep the Progress Tracker as the sole authority for live task status; this specification defines how inactive status must be represented and surfaced, not a second task database.
+
+**Items explicitly covered by the accepted decision:**
+| Item | Required status / treatment |
+|---|---|
+| URE native implementation | DEFERRED / INACTIVE; visible as future work only |
+| Persistent native handlers | DEFERRED / INACTIVE; visible as future work only |
+| Background execution | DEFERRED / INACTIVE; visible as future work only |
+| Persistent automation-state storage | DEFERRED / INACTIVE; visible as future work only |
+| Android App Builder | PAUSED; not an active next action until the Factory OS rebuild exit gate is met and the user accepts the rebuild |
+
+This rule does not cancel any item, approve implementation, or alter the current active goal/milestone/task hierarchy. The deferral of native URE implementation does not by itself prohibit separately authorised URE design/specification work.
+
+**Implementation state:** RULE RECORDED IN TRACKER SPECIFICATION. This is a documentation rule, not implementation of native tracking automation, persistent state or runtime behaviour.
