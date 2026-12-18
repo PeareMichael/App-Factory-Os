@@ -188,3 +188,20 @@ This documentation update does not authorise source-code implementation, builds,
 ## 11. Change history
 
 - 2026-12-18 — v1.0 created — records accepted Dedicated Work Mode requirements: `/work` activation, recommended startup sequence, continuous authorised work loop, contextual Work Menu, bottom input field, green activity indicator, minimal questions, approval gates, checkpoint/recovery and last-practical-moment pre-idle prompt.
+
+
+## 3.5 AUTO and SPEED toggle behaviour — accepted change
+
+AUTO and SPEED are independent session settings, not menu-navigation actions.
+
+- **AUTO** has an explicit ON/OFF toggle. When ON, it permits continuation through routine, reversible work that is already within the approved scope. When OFF, automatic progression stops; the user may still issue individual commands.
+- **SPEED** has an explicit ON/OFF toggle. When ON, choose the shortest practical safe route. When OFF, do not apply the accelerated/shortest-route preference by default.
+- Each setting retains its own state independently. Changing one must not change the other.
+- The current Work Menu presentation is preserved exactly as displayed and accepted by the user. AUTO and SPEED toggle controls/state must not add, remove, reorder, rename, or rearrange any menu item, nor change the menu's layout or wording.
+- The displayed state must accurately show whether each setting is ON or OFF. Do not imply that either setting is active when it is not.
+- Neither toggle grants permission, expands scope, or bypasses approval, safety, verification, or stop conditions.
+- These are accepted interaction requirements; persistent storage and runtime toggle behaviour remain unimplemented until the Factory OS runtime supports and passes tests.
+
+## 12. Change history
+
+- 2026-12-18 — accepted update — AUTO and SPEED defined as independent ON/OFF session toggles; existing Work Menu layout and wording explicitly preserved.
