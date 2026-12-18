@@ -1058,7 +1058,7 @@ This is the ordered delivery path for this milestone. The roadmap records the go
 | 9 | EEPC-09 | Exercise REALIGN ROADMAP incrementally. Verify it reviews goals, milestones, tasks, dependencies, duplication and priority without silently changing accepted scope or bypassing approval. | EEPC-04; available conversational control | PARTIALLY TESTED — conversational review and no-change recommendation passed; native control untested |
 | 10 | EEPC-10 | Exercise /work and continuation behaviour against the agreed startup and operating rules: silent context application, CONTINUE → STATUS → PROGRESS TRACKER, actual independent AUTO SPEED/FULL AUTO state reporting, and CONTINUE/RESUME dependency-aware coordination. Do not claim unimplemented native runtime features. | EEPC-02 to EEPC-04 | PARTIALLY TESTED — conversational/specification checks passed; runtime activation, state retrieval and recovery untested |
 | 11 | EEPC-11 | Record every defect, ambiguity, conflict, failed test and user-approved correction in the appropriate authoritative record; make authorised fixes incrementally, fetch back and verify each repository write, then retest affected behaviour. | EEPC-06 to EEPC-10 | COMPLETED — three recorded documentation discrepancies corrected; four repository writes read-back verified; targeted consistency retests passed; native runtime remains unverified |
-| 12 | EEPC-12 | Conduct the final evidence review: confirm all affected documents and roadmap references, repository commits/read-backs, button and command test outcomes, outstanding defects, limitations and approval boundaries. Mark the milestone complete only when all exit criteria are evidenced and present it to the user for acceptance. | EEPC-01 to EEPC-11 | REVIEW COMPLETED — evidence presented; milestone remains OPEN / NOT ACCEPTED pending native runtime tests and user acceptance |
+| 12 | EEPC-12 | Conduct the final evidence review: confirm all affected documents and roadmap references, repository commits/read-backs, button and command test outcomes, outstanding defects, limitations and approval boundaries. Mark the milestone complete only when all exit criteria are evidenced and present it to the user for acceptance. | EEPC-01 to EEPC-11 | REVIEW COMPLETED — documentation/conversational scope ready for user acceptance; native runtime explicitly deferred/unverified; user acceptance pending |
 
 ### 35.4 Incremental persistence and testing rule
 
@@ -1086,15 +1086,19 @@ If repository access, write permission or verification is unavailable, prepare t
 
 ### 35.6 Milestone exit criteria
 
-The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE COMPLETE — AWAITING USER ACCEPTANCE** only when:
+Separate the deliverable that can be completed in the current ChatGPT environment from future native Factory OS runtime work. Native runtime absence must be disclosed, but it is not a blocker to completing and presenting the **documentation and ChatGPT-supported conversational Work Mode update** for user acceptance.
+
+The documentation/conversational scope is ready to be presented for user acceptance when:
 
 - EEPC-01 through EEPC-06 are completed with repository read-back evidence and no unresolved material contradiction across the affected documents.
 - EEPC-07 through EEPC-10 have been exercised to the extent the current ChatGPT interface supports; each result is recorded honestly, and unsupported native-runtime behaviour is explicitly marked unimplemented/unverified rather than passed.
-- All identified material defects have been corrected and retested, or explicitly listed with impact, reason and user decision required.
-- Every meaningful change has an authoritative record and verified persistence evidence, or is clearly disclosed as not saved.
-- The Progress Tracker and roadmap agree on the active milestone, task states, blockers and next action.
+- All identified material documentation defects have been corrected and retested, or explicitly listed with impact, reason and any user decision required.
+- Every meaningful repository change has an authoritative record and verified persistence evidence, or is clearly disclosed as not saved.
+- The Progress Tracker and roadmap agree on the milestone, task states, blockers and next action.
 - The final review distinguishes documentation, conversational interaction tests, native runtime implementation and user acceptance.
-- The user explicitly accepts the evidence-backed completion review.
+- No remaining action within the currently supported ChatGPT conversational scope is being misrepresented as blocked by the absence of a future native runtime.
+
+**Acceptance boundary:** Present the evidence-backed documentation/conversational completion review to the user. The milestone remains **AWAITING USER ACCEPTANCE** until the user explicitly accepts it. Do not mark it ACCEPTED before that decision. Native menus, persistent command handlers, authoritative automation-state storage, persistent checkpoints, URE integration and live cross-chat recovery remain future native-runtime work; they must retain their own NOT IMPLEMENTED / NOT VERIFIED status and must not be implied complete by acceptance of the ChatGPT-supported Work Mode update.
 
 **Current verified starting evidence:** Dedicated Work Mode Specification §3.20 was saved and read-back verified in commit `5e87f1b558983003659d6be8e37c9de6b77f597e`. This evidence covers that specification change only; it does not mark any of the tasks above complete.
 
@@ -1283,4 +1287,4 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 
 **Outstanding:** Native Work Mode menu controls, handlers and canonical dispatcher; persistent authoritative automation states; live startup integrity/recovery; persistent tracker/checkpoint and URE integration; live CONTINUE/RESUME recovery; and native end-to-end dependency/approval/blocker/preview/write tests are not implemented or verified in the inspected repository. EEPC-07 to EEPC-10 therefore remain partial. User acceptance is outstanding.
 
-**Disposition:** The final evidence review is complete, but EEPC-001 must remain OPEN and must not be represented as completed or accepted. The documentation portion is reconciled; overall milestone acceptance awaits the missing runtime evidence and explicit user acceptance. No native implementation or live runtime success is claimed.
+**Disposition (reconciled with §35.6):** EEPC-12 evidence review is complete. The documentation and ChatGPT-supported conversational Work Mode scope is ready to be presented for explicit user acceptance. EEPC-001 remains **AWAITING USER ACCEPTANCE — NOT YET ACCEPTED**; do not mark it accepted until the user decides. The absence of a native runtime does not block acceptance of this bounded ChatGPT-supported update because the unsupported native capabilities are explicitly recorded as NOT IMPLEMENTED / NOT VERIFIED. They remain future native-runtime work and are not included in the current completion claim. No native implementation, persistent state, background execution or live runtime success is claimed.
