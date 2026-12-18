@@ -274,3 +274,42 @@ The first release remains deliberately lean:
 
 - 2026-12-18 — ACCEPTED — **FACTORY-DEC-EXT-001 — Modular Extensibility (SYSTEM RULE):** Factory OS must use a lean, modular architecture with defined extension points and stable module contracts so future capabilities can be added independently. Build only the modules required for the first working Android App Builder; do not create speculative empty code modules or let extensibility delay delivery. Detailed master rule: `00_PROJECT_ARCHIVE/MASTER/Factory_OS_Master_Technical_Architecture_v1.1.md`, Section 22.
 
+
+
+## 13. Accepted master-system structure — four permanent system masters
+
+**Decision ID:** FACTORY-DEC-MASTER-004  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE  
+**Status:** ACCEPTED  
+**Implementation status:** RECORDED / PLANNED — structure approved and recorded; master consolidation and verification remain outstanding.
+
+The user confirmed that a Factory OS "Master" means the authoritative document for an entire named system, containing its related subsystems, features, requirements and applicable development rules. It does not mean a separate master for every button, command or small feature.
+
+Factory OS will begin with four permanent system masters:
+
+1. **Core Operating System Master** — the complete operating/control system: behaviour, workstreams, workflows, commands, modes, sessions, Control Panel and button layout, Decision Assistant, Progress Tracker, governance, permissions, approvals, records, decisions, continuity, and the overall development/operating rules.
+2. **Technical Architecture Master** — system architecture, core services, boundaries, interfaces, modularity/extensibility, integrations, dependencies, technical standards, security, privacy, reliability and recovery architecture.
+3. **Android App Builder Master** — App Builder product requirements, scope, product-specific development rules, project handling, build environment/toolchain, build pipeline, APK production/retrieval, diagnostics, testing and acceptance.
+4. **AI Build Brain Master** — AI Build Brain objectives, requirements, architecture, operating/development rules, orchestration, diagnostics, controlled automation, verification and recovery. Implementation remains deferred until the minimum Factory OS foundation and working App Builder/build pipeline exist.
+
+### Master authority and development-rule placement
+
+- Each of the four masters is the single authoritative home for its system's requirements and rules.
+- All general Factory OS operating and development governance belongs in the Core Operating System Master.
+- Technical development/architecture rules belong in the Technical Architecture Master where their detailed technical meaning is defined.
+- Product-specific development rules belong in the relevant product master (Android App Builder or AI Build Brain).
+- A rule has one authoritative home. Other masters may reference it and state how it applies, but must not reproduce competing copies.
+- Each master is a permanent canonical document updated in place when accepted changes are made. Do not create a new numbered master copy for every change. Preserve prior states through Git history and an internal dated change record.
+- Existing specifications and drafts are source material to be reviewed and consolidated into the four masters; they do not automatically become additional master documents.
+- The protected Master Specification v1.0 remains unchanged. This new master structure does not replace or modify it.
+- Creating or updating documentation does not authorise source-code implementation, builds, execution, installation, toolchain changes or repository merges.
+
+### Consolidation sequence
+
+1. Inventory all existing Factory OS documents and map each to one of the four masters.
+2. Identify conflicts, duplicate rules, missing content, unapproved drafts and protected material.
+3. Consolidate approved/current requirements into the four canonical masters without losing historical traceability.
+4. Verify each master and update the central document register with its canonical path, authority, status and source-document disposition.
+5. Keep supporting guides, evidence and historical amendments only where they serve a distinct purpose; clearly mark them as non-master references.
+
