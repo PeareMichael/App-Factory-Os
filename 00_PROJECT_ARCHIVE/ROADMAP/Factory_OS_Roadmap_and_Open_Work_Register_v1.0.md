@@ -660,3 +660,21 @@ This decision clarifies and extends FACTORY-DEC-CMD-YO-001; it does not supersed
 **Priority guidance:** Investigate this in relation to the minimum Factory OS foundation and first working Android App Builder. Do not let speculative command infrastructure delay the shortest complete path to a genuine working APK.
 
 **Authority boundary:** This is an investigation item only. It does not approve implementation, source-code changes, builds, execution, toolchain changes, repository merges or expansion of the current approved scope. Any implementation proposal must be presented for user approval before work begins.
+
+
+### 27.1 Investigation result — minimum operational command-system map
+
+**Investigation status:** COMPLETED — recommendation documented; user acceptance of the design remains pending.  
+**Implementation status:** NOT STARTED — no runtime or source-code implementation is claimed.  
+**Investigation document:** `00_PROJECT_ARCHIVE/COMMAND_SYSTEM/Factory_OS_Command_System_Minimum_Operational_Map_v1.0.md`
+
+The existing Master Technical Architecture v1.1 already defines a Unified Command and Action Architecture. The recommendation is to reconcile and operationalise that design, not create a second command framework. The minimum system is one canonical command registry and dispatcher shared by typed commands and control-panel buttons, using authoritative Factory OS context/state and a common validation, permission and approval gate.
+
+The investigation identified an unreconciled register: the Control System Specification contains an initial proposed command list; the Master Technical Architecture contains a broader target catalogue; the Control Panel Integration Specification exposes a subset; and accepted commands such as `yo`, `/yo` and `/reorder/` are recorded elsewhere. These must be cross-walked before implementation. CONTINUE, SPEED and AUTO should be modelled as operating policies/controls, not duplicate task handlers. Workflow selection must not be confused with command execution or approval.
+
+**Recommended minimum:** command registry; input resolver; authoritative context resolver; validator/policy gate; one dispatcher with registered handlers; shared state/event record using Progress Tracker records; and truthful result/help output. Start with navigation, discovery, status, tasks, progress, checkpoint/resume, hold, review and approval operations. Add progression/recovery/planning commands in controlled stages; defer broad engineering and assurance commands until required by the App Builder.
+
+**Sequencing:** retain the architecture's Progress Tracker-first implementation priority unless a reviewed dependency analysis shows a smaller command slice is needed to make it usable. Keep the command layer thin and subordinate to the first working Android App Builder delivery priority.
+
+**Authority:** investigation and documentation only. This result is a recommendation, not an accepted final design or implementation approval. Source-code changes, builds, execution, toolchain changes and other gated actions remain subject to separate explicit approval.
+
