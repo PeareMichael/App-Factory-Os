@@ -923,3 +923,53 @@ The task path is the delivery sequencing map, not a competing task database. The
 This task-path creation records planning only. It does not authorise source-code changes, builds, execution, downloads, installations, toolchain or permission changes, external data collection, destructive actions or repository merges.
 
 - 2026-12-18 — FACTORY-DEC-TASKPATH-001 — ACCEPTED — PROJECT PLAN — Created the ordered delivery task path for FACTORY-GOAL-PRIMARY-001; A-01 is the immediate read-only task.
+
+
+## 33. User-confirmed sequencing change — complete the Factory OS rebuild before the Android App Builder
+
+**Decision ID:** FACTORY-DEC-OBJECTIVE-005  
+**Date:** 2026-12-18  
+**Category:** PROJECT DECISION  
+**Status:** ACCEPTED — explicitly confirmed by the user.  
+**Implementation status:** RECORDED — sequencing decision and task-path status update saved; Factory OS rebuild remains unfinished.  
+**Supersedes:** FACTORY-DEC-OBJECTIVE-004 only as the immediate priority and sequencing order. The Android App Builder goal and its saved task path remain accepted and preserved as the next delivery route.
+
+### 33.1 Current priority
+
+Complete the Factory OS rebuild inside ChatGPT and bring the rebuilt operating environment to an evidence-backed, reviewed and user-accepted state before resuming delivery of the first Android App Builder.
+
+The user has confirmed: use the saved App Builder route, but finish the Factory OS rebuild first. The App Builder route is **POSTPONED / PRESERVED**, not cancelled or discarded.
+
+### 33.2 Rebuild route
+
+Reactivate the Factory OS completion sequence recorded in Section 30, using its existing specifications and accepted requirements rather than restarting design unnecessarily:
+
+1. Complete the read-only authority and requirements crosswalk; establish the roles, status and relationships of authoritative and planned documents.
+2. Reconcile the integrated system architecture and shared state.
+3. Complete and review the Universal Recovery Engine (URE) design as foundational shared infrastructure.
+4. Reconcile command routing, Control Panel, menus and approval gateway.
+5. Reconcile Work Mode policies and operating controls.
+6. Complete the accepted Goal 3 authority, decision, records and proportionate data-workflow requirements.
+7. Reconcile Progress Tracker, task state and continuity.
+8. Complete integration, recovery and relevant behaviour verification.
+9. Conduct a Factory OS rebuild exit review and present evidence for user acceptance.
+
+Use the existing rebuild specifications and current repository evidence to determine the precise outstanding work. Do not treat documentation alone as proof of runtime implementation or verification. Keep the rebuild proportionate; do not add speculative infrastructure.
+
+### 33.3 Return to the preserved App Builder route
+
+After Factory OS rebuild completion and user acceptance, resume the saved task path:
+`00_PROJECT_ARCHIVE/GOALS/Factory_OS_Primary_Goal_Task_Path_v1.0.md`
+
+Retain its Phase A / Phase B structure, dependencies, acceptance criteria and approval gates. Reconcile completed rebuild work against Phase A so work is reused and not duplicated. Continue from the first genuinely incomplete task, then proceed to the first working Android App Builder.
+
+### 33.4 Authority, history and safeguards
+
+- Section 30 is reactivated as the current rebuild sequence; its original history and requirements remain preserved.
+- Section 31 and FACTORY-DEC-OBJECTIVE-004 remain preserved as the accepted App Builder goal and delivery route, but no longer define the immediate priority.
+- Section 32 and the saved App Builder task path remain in force as the downstream delivery plan; their active execution is paused until the rebuild exit gate is met.
+- Existing approved visual masters, URE requirements, project separation rules and approval boundaries remain in force.
+- This decision authorises recording and planning only. It does not authorise source-code edits, builds, execution, downloads, installations, toolchain or permission changes, destructive actions, external data collection or repository merges.
+- CONTINUE and SPEED remain available as operating choices; neither bypasses approval gates.
+
+- 2026-12-18 — FACTORY-DEC-OBJECTIVE-005 — ACCEPTED — PROJECT DECISION — Finish and obtain acceptance of the Factory OS rebuild before resuming the preserved Android App Builder route; supersedes OBJECTIVE-004 only as the immediate priority/order.
