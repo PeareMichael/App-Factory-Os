@@ -463,3 +463,28 @@ This rule strengthens FACTORY-DEC-UI-001. It does not authorise source-code impl
 - 2026-12-18 — FACTORY-DEC-UI-001 — ACCEPTED — SYSTEM RULE — Clickable choices by default: when Factory OS asks the user to decide or choose how to proceed, show clear actionable buttons wherever practical; identify recommended choices, offer Other/type-your-own-answer where useful, preserve typed replies, and keep approval boundaries explicit. Detailed rule in Section 17. Implementation remains to be verified.
 
 - 2026-12-18 — FACTORY-DEC-UI-002 — ACCEPTED — SYSTEM RULE — Mandatory Rule 1 enforcement: pre-send validation must ensure clickable answer buttons accompany questions, decisions, recommendations requiring a choice and requests for direction wherever supported; add repeatable enforcement and regression tests. Specification recorded; runtime implementation remains pending.
+
+
+## 19. Accepted system-wide operating status and future-goal notifications
+
+**Decision ID:** FACTORY-DEC-STATUS-001  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE  
+**Status:** ACCEPTED  
+**Implementation status:** SPECIFIED / PLANNED — saved in the Technical Architecture and Progress Tracker specifications; runtime notification system is deferred for future development and is not implemented or verified.
+
+Factory OS must provide an integrated operating-status display and notification system using the authoritative system state, active project/goal/task records, workflow events and Progress Tracker.
+
+- Show confirmed active operating modes. When AUTO and SPEED are both active, display AUTO + SPEED ACTIVE with a green indicator. Green must mean actually active, not merely retained as a preference.
+- Show the current project, current goal/milestone, task/activity actually being worked on, current work state and last verified update.
+- Show the next task and the next/future goal in the approved sequence, clearly distinguished from the current task/goal.
+- Notify on meaningful work start/resumption, material progress, changes to the next task/future goal, required user input or approval, blockers/failures, task/milestone completion, and work pausing/ending.
+- Consolidate routine progress to avoid notification noise. Use readable labels as well as visual status colours; distinguish active, waiting, blocked/error, completed and idle/paused states.
+- Never claim background work, push notifications, persistent cross-session status or live updates unless the platform/runtime actually supports and verifies them. ChatGPT may provide conversational status updates but must not pretend to send native notifications or continue work after a response ends.
+- Status and notifications are informational and do not grant execution permission or bypass approval boundaries.
+
+**Future work:** Develop and test the notification system later as part of the Factory OS runtime. Until then, this remains an accepted, saved design requirement only. Runtime implementation and testing are explicitly deferred; this decision does not authorise source-code changes, builds, execution, installation or repository merges.
+
+Detailed requirements: 00_PROJECT_ARCHIVE/MASTER/Factory_OS_Master_Technical_Architecture_v1.1.md, Section 14.4; 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md, Section 8.
+
+- 2026-12-18 — FACTORY-DEC-STATUS-001 — ACCEPTED — SYSTEM RULE — Integrated operating-status display and future-goal notifications; AUTO + SPEED shown green only when confirmed active; current task/goal and next task/future goal visible; meaningful lifecycle notifications; runtime implementation deferred.
