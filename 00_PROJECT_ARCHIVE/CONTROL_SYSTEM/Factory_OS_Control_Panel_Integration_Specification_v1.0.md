@@ -255,3 +255,14 @@ Add a **SESSION GOAL** selector to the WORK SESSION configuration view, position
 The user selects one primary target for the session. The target controls which goal the session works towards; it does not replace or reorder the programme's active goal, alter roadmap priorities, switch workstreams, grant permissions or bypass approvals. Eligible dependencies may be worked only within the selected goal's approved scope. Show the chosen target before **START WORK** and preserve the current checkpoint if the selection changes.
 
 If authoritative goal records are unavailable, do not fabricate a list: disclose that limitation and permit a user-entered session-only goal. If a selected target is blocked or outside authorised scope, surface the issue and request the necessary decision rather than silently choosing another goal.
+
+
+---
+
+## 11. Component Master authority — approved base UI
+
+The canonical detailed design for the Factory OS base appearance, Main Menu and SESSION configuration is now **Factory OS — Button Layout & Control Panel Component Master v1.0** at `Factory_OS_Button_Layout_and_Control_Panel_Component_Master_v1.0.md` in this directory.
+
+This Component Master is the current approved UI design authority and supplements this earlier integration specification. Where this v1.0 source proposes a session-only SESSION GOAL selector, the later approved Component Master governs: SESSION displays the current programme-priority goal and CHANGE GOAL updates that programme priority. The goal change refreshes Recommended Next Task options and the single green recommendation from authoritative records.
+
+The earlier specification remains preserved as source/history. The Component Master governs current layout and interaction details. No runtime implementation is implied.
