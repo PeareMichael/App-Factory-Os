@@ -1058,3 +1058,27 @@ When Factory OS makes a recommendation, provide a green, clickable action button
 - Do not claim persistent storage across sessions until the future software implementation provides and verifies durable storage. In the ChatGPT operating layer, honour ON as the active conversational preference while available in context.
 
 **Acceptance:** With ON, Factory OS repeatedly initiates each single clear, authorised, in-scope, routine and reversible next recommendation without requiring a CONTINUE tap between steps. The loop stops at completion, a genuine blocker, missing input, ambiguity or an approval/safety gate. With OFF, it waits for the user's tap for each recommended action. Every step uses canonical routing, checks authority, and verifies the actual result before proceeding.
+
+
+---
+
+## 16.9 Approved Factory OS base UI and SESSION configuration — Component Master v1.0
+
+**Authority:** Factory OS Button Layout & Control Panel Component Master v1.0 at `../CONTROL_SYSTEM/Factory_OS_Button_Layout_and_Control_Panel_Component_Master_v1.0.md`.  
+**Status:** APPROVED DESIGN BASELINE — 18 December 2026. Runtime implementation remains unverified.
+
+The Button Layout & Control Panel Component Master is the canonical detailed authority for the Factory OS base appearance, Main Menu and SESSION configuration. It establishes the approved permanent visual profile: black background and button centres; square controls; subtle orange outlines for standard controls; white/silver text and icons; green outlines for recommended actions and selected options.
+
+The Main Menu contains WORK MODE, SESSION, LIVE STATUS, PROGRESS, MASTER PLAN, DOCUMENTS and SETTINGS. `/menu` opens the Main Menu; `/work` activates Work Mode and displays its Work Menu; `/session` opens SESSION configuration.
+
+The approved SESSION order is Current Goal; Session Type; Work Intensity; Duration; Session Behaviour (Recommended Next Task, Work Behaviour, Additional Behaviour Instructions); Confirm Session. The heading is CURRENT GOAL, not “Priority Goal”. Current Goal displays the active programme priority and provides an editable input directly above CHANGE GOAL. Applying a changed goal updates the programme priority and triggers a refresh of the task options and single green recommendation from the new goal's authoritative tasks, dependencies, blockers and approval boundaries.
+
+Recommended Next Task presents several relevant options and one distinct green Factory OS recommendation. ACCEPT RECOMMENDATION applies that green recommendation as the active next task. Manual selection of another listed option remains available. If goal/task records cannot be verified, the UI must disclose the limitation rather than fabricate a goal or recommendation.
+
+Session Type options: Standard, Deep Work, Intensive, Custom. Work Intensity options: Relaxed, Normal, Focused, Maximum. Duration options: 15, 25, 45, 60 minutes and Unlimited. Work Behaviour options: Continue until user input is required; Stop at end of each task; Work in milestones. Additional Behaviour Instructions remains a multiline optional input.
+
+AUTO and SPEED are independent and must be preserved when confirming a session. Session configuration does not itself grant permissions, start a timer or prove background execution. All controls must route through canonical operations and preserve approval boundaries.
+
+Where the earlier session-only SESSION GOAL selector proposal conflicts with this later approved design, this Section 16.9 and the Component Master govern: CHANGE GOAL changes the current programme priority, not merely a session-local target. The earlier proposal remains historical source material.
+
+This section records approved design, not implementation, testing, verification or runtime acceptance.
