@@ -449,3 +449,32 @@ Keep the active Work Mode milestone checklist compact and scannable. Use short t
 Use the actual semantic status from the authoritative Progress Tracker. Do not convert unknown or unverified state into a tick or cross. If status cannot be verified, label it **? NOT VERIFIED** rather than guessing. Keep deferred/paused work outside the active checklist.
 
 This is a presentation refinement only. It does not change task state, acceptance criteria, tracker authority, milestone scope, approval boundaries or the three primary action controls and their order/style. The active milestone header remains above the compact checklist, and NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP remain directly below it.
+
+## 3.9 Work Mode automation mode selectors and primary-action styling — user-approved update
+
+**Status:** USER-APPROVED — 18 December 2026. This section supersedes earlier conflicting RECOMMENDATIONS colour wording in Sections 3.5–3.8 and adds the two mode selectors to the Work Mode primary interface. It does not change the three primary actions' labels, order, meanings or approval boundaries.
+
+### Mode selectors
+
+Place two full-size, clearly labelled toggle controls side by side immediately above the three primary Work Mode action buttons:
+
+- **AUTO SPEED** (short display label may be **AUTO** where space requires) — independent ON/OFF toggle.
+- **FULL AUTO** — independent ON/OFF toggle.
+
+Each selector changes only its own stored mode state: tapping an OFF selector turns it ON; tapping an ON selector turns it OFF. The selectors do not start, continue, recommend, or otherwise execute work by themselves. They only set the operating mode that will be applied when the user subsequently selects one of the three primary action buttons.
+
+The two toggles are independent; both may be ON at the same time, or either/both may be OFF. Show each actual state clearly. Do not infer, silently enable, or claim a state change that has not been performed and verified. If the state cannot be verified, show **NOT VERIFIED**.
+
+When a primary action is selected, apply the currently enabled mode setting(s) within the existing authority, safety, approval and verification boundaries. Neither mode grants additional permission or bypasses an approval gate. Existing definitions of AUTO SPEED and FULL AUTO remain authoritative; this section defines their placement and interaction with the three Work Mode actions, not new automation capabilities.
+
+### Primary action buttons
+
+Keep the three existing primary actions directly beneath the mode-selector row, in their established order and full-size rounded/pill-shaped form:
+
+1. **NEXT STEP** — green outline, black centre, white/silver lettering; unchanged.
+2. **RECOMMENDATIONS** — **blue outline**, black centre, white/silver lettering. This replaces the previously approved green recommendation outline for these three primary Work Mode buttons only.
+3. **REALIGN ROADMAP** — subtle-orange outline, black centre, white/silver lettering; unchanged.
+
+The active milestone header and compact authoritative checklist remain above the mode-selector row. The complete hierarchy is: milestone header → compact checklist/progress area → side-by-side AUTO SPEED and FULL AUTO toggles → NEXT STEP → RECOMMENDATIONS → REALIGN ROADMAP.
+
+This is an approved interface and behaviour specification. It does not claim that persistent native controls, durable toggle-state storage, executable handlers, or automation runtime have been implemented or tested. Until those capabilities are independently implemented and verified, represent the controls and their state truthfully and do not simulate persistence.
