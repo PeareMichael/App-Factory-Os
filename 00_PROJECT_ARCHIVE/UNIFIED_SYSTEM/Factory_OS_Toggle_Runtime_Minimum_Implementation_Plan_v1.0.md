@@ -1,0 +1,125 @@
+# FACTORY OS — AUTO SPEED / FULL AUTO Toggle Runtime Minimum Implementation Plan v1.0
+
+**Project:** Factory OS only; independent from MYAI  
+**Date:** 18 December 2026  
+**Status:** USER-AUTHORISED PLANNING — IMPLEMENTATION SCOPE AWAITING SEPARATE APPROVAL  
+**Repository:** `PeareMichael/App-Factory-Os`  
+**Branch:** `integrated-operating-system-redesign`
+
+## 1. Authority and scope
+
+The user authorised reactivation of deferred Factory OS toggle runtime work and requested this minimum implementation plan. This authorises repository inspection, architecture planning and documentation only. It does **not** authorise source-code changes, builds, code execution, installation, deployment, dependency/toolchain changes, implementation commits, or activation of either mode.
+
+The only controls in scope are the two user-confirmed independent Work Mode ON/OFF controls:
+1. **AUTO SPEED** — an efficiency preference. ON selects the shortest practical safe route; OFF uses the default route-selection policy. It does not start or autonomously continue work.
+2. **FULL AUTO** — the separate end-to-end work-orchestration mode, subject to its controller specification and all existing authority/approval gates.
+
+Do not add separate AUTO or SPEED toggles. Do not change the approved Work Menu layout, `/work` startup sequence, three primary action buttons, hidden startup checks, command names, or other menu features.
+
+## 2. Repository/runtime discovery
+
+The inspected target branch contains 30 repository files, all Markdown documentation; no executable source files, application host, UI runtime, command dispatcher, persistent state store or test harness were found. The Full AUTO Controller Specification §11 records the same documentation-only limitation.
+
+**Consequence:** the target runtime host and its existing integration interfaces are not yet identifiable. The first implementation decision must establish which supported Factory OS application/runtime will host the controls. Do not invent a framework, database, storage provider, or execution environment. The runtime choice and its access/security model must be included in the exact implementation-scope approval.
+
+## 3. Minimum target architecture
+
+Keep the implementation to four cooperating parts, reusing existing services if they are actually present in the selected runtime:
+1. **Mode State Store** — the single durable source of truth for both independent settings.
+2. **Mode State Manager / Command Gateway operations** — validates and persists explicit ON/OFF requests, returns confirmed state, and exposes a single read path to the UI and controller.
+3. **Work Menu controls** — render the two settings from confirmed store state and send explicit set-state requests through the Gateway. No optimistic success display.
+4. **FULL AUTO Controller** — consumes the authoritative FULL AUTO state and dispatches only eligible work through the existing orchestrator, policy engine and approval manager. If those dependencies do not exist in the selected host, stop and report the missing dependency rather than creating a parallel permission system.
+
+AUTO SPEED is a policy value consumed by the route/task planner; it is not a second autonomous controller.
+
+## 4. Minimum persistent data model
+
+Persist one record per Factory OS profile/project scope, using the selected runtime's secure supported storage. The exact scope key must be confirmed during host discovery; do not use a display name as a unique key.
+
+Required fields:
+- stable Factory OS profile/project key;
+- `auto_speed_enabled` boolean;
+- `full_auto_enabled` boolean;
+- monotonically increasing revision/version for concurrency control;
+- updated-at timestamp;
+- last-change actor/source (user or approved system operation).
+
+Keep the FULL AUTO controller lifecycle separate from the toggle boolean. At minimum, report controller lifecycle states distinctly: OFF, ON/READY, PAUSING, AWAITING_APPROVAL, BLOCKED, ERROR and UNAVAILABLE. A controller being blocked or awaiting approval must not rewrite the user's FULL AUTO preference to OFF.
+
+Storage requirements: atomic writes; read-after-write confirmation; durable recovery after supported application restart; concurrency/stale-write protection; clear unavailable/error result; and no secret/credential values in the settings record. Cross-device synchronisation and unattended background execution are out of this minimum scope unless the selected host requires and separately approves them.
+
+## 5. Canonical operations and interaction
+
+Provide one canonical read operation and one canonical explicit set operation for each mode, routed through the Command Gateway. Suggested logical contract (names are illustrative until matched to the chosen host):
+- `getAutomationSettings(profileKey)`
+- `setAutomationSetting(profileKey, setting, requestedBoolean, expectedRevision)`
+
+Use explicit requested values, not blind toggle/invert operations, so repeated taps, retries and stale UI state cannot accidentally reverse a setting twice. The operation must validate the setting name, caller authority and expected revision; persist atomically; then return the complete confirmed settings record and new revision.
+
+The UI must load both values from the authoritative store on Work Mode entry and refresh; show ON/OFF only after confirmed read; show NOT VERIFIED / UNAVAILABLE when the store cannot be read; submit the requested value through the Gateway; display the returned confirmed value or retain the previous confirmed value and show an error; never enable either mode during startup or merely by opening the menu; and preserve the approved button design and exact two-control arrangement.
+
+## 6. Behaviour and approval boundaries
+
+### AUTO SPEED
+- ON changes route selection to the shortest practical safe route while preserving quality, accuracy, safety, verification and approvals.
+- OFF restores the default route-selection policy.
+- It does not activate FULL AUTO, initiate work, change scope or grant permission.
+- Its state is independent of FULL AUTO.
+
+### FULL AUTO
+- ON permits the controller to manage planning, ordinary in-scope decisions, eligible task sequencing, authorised execution coordination, monitoring, safe recovery and verification.
+- OFF stops scheduling new autonomous work and reaches a safe operation boundary; it must not discard completed work or interrupt an unsafe in-flight operation.
+- It requires an active goal and valid controller dependencies. Without them, report BLOCKED/UNAVAILABLE and the reason; do not simulate a working controller.
+- Every proposed operation must pass through the canonical Command Gateway, Policy/Permission Engine and Approval Manager.
+- Stop before source edits, builds, arbitrary code execution, shell/terminal actions, downloads, installations, dependency/toolchain changes, repository writes/commits/pushes/merges, destructive actions, access/security changes, paid actions, publication/deployment, protected-document changes or material scope expansion unless that exact action is separately approved.
+- FULL AUTO ON is never an approval. Silence, CONTINUE, AUTO SPEED ON, FULL AUTO ON or a general goal statement never grants approval.
+- A pending approval, essential input, unsafe condition, material scope choice or unresolved blocker suspends the controller. Resume only when the required gate is explicitly satisfied and FULL AUTO remains ON.
+
+## 7. Minimum implementation sequence
+
+**Stage 0 — Host and dependency confirmation (planning gate).** Identify the actual application/runtime host and supported persistence mechanism; inventory the real Work Menu renderer, command gateway, policy/permission service, approval manager, task orchestrator, progress tracker and audit/logging interfaces; confirm persistence scope; produce a file-level implementation map and list missing dependencies. No code until exact scope approval.
+
+**Stage 1 — Durable mode-state foundation.** Add the minimal versioned settings schema and store adapter. Implement validated read and explicit set operations with atomic persistence, revision checks and audit metadata. Test defaults, read/write, restart persistence, unavailable storage and stale concurrent updates.
+
+**Stage 2 — Work Menu integration.** Wire exactly the two existing controls to the canonical operations. Read authoritative state on startup/refresh; no optimistic state changes or silent enabling. Test independent combinations (OFF/OFF, ON/OFF, OFF/ON, ON/ON), repeated requests, error/unavailable display and no layout/command regressions.
+
+**Stage 3 — AUTO SPEED consumer.** Connect the stored preference to route selection only. Test ON/OFF route behaviour and verify it cannot activate FULL AUTO or execute work by itself.
+
+**Stage 4 — Minimum FULL AUTO controller integration.** Connect the stored FULL AUTO preference to the existing task orchestrator and policy/approval services. Implement safe start/stop boundaries, controller lifecycle reporting, blocker/approval pauses, bounded recovery and audit/checkpoint integration only to the extent those services exist. Do not create a duplicate policy engine, approval store, task queue or progress database.
+
+**Stage 5 — Verification and acceptance.** Run the approved unit, persistence, UI, integration, security/approval and end-to-end tests. Inspect actual results and fetch back changed files/commit evidence. Report implemented, tested, verified and accepted as separate states. Do not mark complete until agreed criteria pass and the user accepts the outcome.
+
+## 8. Minimum acceptance tests
+
+1. Both settings read from one authoritative store and survive the supported application restart.
+2. All four combinations of the two independent booleans are representable and preserved.
+3. Setting one control never changes the other.
+4. Repeated identical set requests are idempotent; stale revisions are rejected safely.
+5. UI displays only confirmed state; unavailable storage never appears as OFF or ON by guess.
+6. Opening `/work`, refreshing, recovering or restarting never silently enables either mode.
+7. AUTO SPEED ON/OFF affects route selection only and never starts work.
+8. FULL AUTO ON with no active goal or missing controller dependency reports BLOCKED/UNAVAILABLE.
+9. FULL AUTO schedules only policy-approved eligible work.
+10. A gated action is stopped before execution and requests exact scoped approval.
+11. Approval for one action cannot authorise another action.
+12. FULL AUTO OFF stops new scheduling and safely reaches an operation boundary without losing completed work.
+13. Controller lifecycle states (awaiting approval, blocked, error, unavailable) are distinguishable from the user's stored ON/OFF preference.
+14. Audit records identify each setting change and material controller action without recording secrets.
+15. No separate AUTO or SPEED toggles, menu redesign, startup-sequence change or unrelated feature change is introduced.
+16. No unsupported background execution, cross-device sync or persistence capability is claimed.
+
+## 9. Explicit exclusions
+
+This plan does not authorise or include: native URE implementation; a general background job service; cross-chat automation inside ChatGPT without a real supported runtime; a new universal task orchestrator; a replacement policy/approval engine; a new development platform; Android App Builder; first-website capability work; MYAI; or unrelated Factory OS modules.
+
+## 10. Current decision and next gate
+
+- **Planning/reactivation:** USER AUTHORISED.
+- **Minimum architecture and test plan:** PREPARED IN THIS DOCUMENT.
+- **Runtime host and integration dependencies:** NOT IDENTIFIED — first blocker.
+- **Source-code changes/builds/execution/install/deployment:** NOT AUTHORISED.
+- **Exact implementation scope:** AWAITING USER APPROVAL after Stage 0 host/dependency discovery and file-level change map.
+- **Actual AUTO SPEED state:** NOT VERIFIED.
+- **Actual FULL AUTO state:** NOT VERIFIED.
+
+The next authorised step is read-only host/dependency discovery and an exact file-level implementation proposal. No implementation action is implied by approval of this plan.
