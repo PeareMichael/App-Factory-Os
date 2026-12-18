@@ -330,3 +330,13 @@ AUTO SPEED and FULL AUTO remain the two independent automation ON/OFF controls. 
 ## 5.4 Work Mode startup sequence — approved clarification
 
 The Dedicated Work Menu startup order is CONTINUE (with SPEED alongside it) → SPEED (non-toggle route-selection action) → STATUS → PROGRESS TRACKER. After these steps, display AUTO SPEED and FULL AUTO as the only independent automation ON/OFF controls, showing their actual authoritative states. Do not perform a separate AUTO activation step or silently enable either toggle. SPEED is not an ON/OFF control; AUTO SPEED is. If state is unavailable, show NOT VERIFIED/UNAVAILABLE. This does not remove or reorder other Work Menu items or hidden checks. The executable runtime and handlers remain unimplemented/unverified.
+
+
+## 13. Dedicated Work Mode SPEED presentation — user-approved clarification, 18 December 2026
+
+Within Dedicated Work Mode, SPEED is an always-applied operating rule, not a separate visible button or startup action. Select the fastest practical route that maintains quality, safety, accuracy, verification and approval requirements. CONTINUE progresses eligible work under that rule until essential input, approval or a genuine blocker is required.
+
+The Work Mode startup order is **CONTINUE → STATUS → PROGRESS TRACKER**; then display AUTO SPEED and FULL AUTO as independent ON/OFF controls with truthful authoritative states. Neither is silently enabled. The existing three primary action buttons and other supporting controls are unchanged.
+
+This is a mode-specific exception only. The global CONTINUE/SPEED paired-button rule and other menu layouts remain unchanged outside Dedicated Work Mode. Runtime implementation and repeatable interaction tests remain unverified.
+
