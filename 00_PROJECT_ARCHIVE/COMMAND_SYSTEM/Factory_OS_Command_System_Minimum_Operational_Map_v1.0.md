@@ -219,3 +219,13 @@ The current startup arrangement supersedes the older sequence that included a fi
 Then display the independent AUTO SPEED and FULL AUTO ON/OFF controls with their actual authoritative states. Reading/displaying states does not change them. /work never silently enables either. Do not perform a separate AUTO activation step. If state is unavailable, report NOT VERIFIED/UNAVAILABLE.
 
 **Terminology:** SPEED is a non-toggle route-selection action; AUTO SPEED is the independent ON/OFF efficiency preference. They are distinct. No separate SPEED toggle or AUTO toggle is exposed.
+
+
+## 15. User-approved SPEED rule in Dedicated Work Mode — 18 December 2026
+
+In Dedicated Work Mode, SPEED is an always-applied operating rule rather than a separate visible button or startup action: select the fastest practical route that maintains quality, safety, accuracy, verification and approval requirements. CONTINUE progresses eligible work under that rule until essential input, approval or a genuine blocker is required.
+
+The /work startup sequence is **CONTINUE → STATUS → PROGRESS TRACKER**, followed by display of the independent **AUTO SPEED** and **FULL AUTO** states. Neither toggle is silently enabled. AUTO SPEED and FULL AUTO remain independent ON/OFF controls; SPEED itself is not a toggle.
+
+This is a narrow Work Mode exception to the global CONTINUE/SPEED paired-button rule. Other Factory OS menus and global layouts retain their separately approved SPEED control unless explicitly changed. The change does not alter command authority, permission gates or runtime implementation status.
+
