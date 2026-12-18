@@ -612,4 +612,4 @@ The EEPC-06 review originally identified three issues and correctly withheld the
 
 **Current milestone preservation:** This operating-rule decision does not alter EEPC-001 task results or disposition. EEPC-12 evidence review remains complete; EEPC-001 remains OPEN / NOT COMPLETE / NOT ACCEPTED pending native runtime implementation/testing and explicit user acceptance.
 
-**Verification:** Work Mode §3.22 was committed and fetched back successfully before this tracker entry was added. This tracker update must likewise be fetched back and checked before it is reported as persisted.
+**Verification:** Work Mode §3.22 was committed and fetched back successfully before this tracker entry was added. This Progress Tracker entry was committed and then fetched back; the exact section heading and content were confirmed present.
