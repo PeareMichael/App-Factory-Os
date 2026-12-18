@@ -140,3 +140,8 @@ At the end of a Factory OS work cycle, when authorised work remains, show a visi
 When a question, decision or approval is genuinely needed, provide relevant clickable answer buttons wherever supported, as well as accepting typed answers. Buttons must invoke the same canonical operations and permission checks as typed commands. Do not offer CONTINUE as executable when work is blocked, awaiting approval or complete; show the actual state and the relevant response controls instead.
 
 A button never grants permission or bypasses an approval gate. In ChatGPT, use supported clickable controls without implying that a permanent native menu or background process exists.
+
+
+## 3.4 RECOMMEND control
+
+Show a clickable **RECOMMEND** button with the Factory OS work controls when a recommendation would help. It invokes `/recommend` and returns the strongest practical recommendation for the current task or decision, with a concise reason and relevant trade-offs or approval boundary. It is advisory only and never grants permission or performs a gated action. Keep CONTINUE primary and SPEED separate; RECOMMEND is an additional contextual control.
