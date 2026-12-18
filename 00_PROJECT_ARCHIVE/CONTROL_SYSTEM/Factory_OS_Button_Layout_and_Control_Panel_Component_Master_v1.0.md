@@ -332,3 +332,22 @@ The existing Decisions & Approvals menu appearance is retained exactly: black ba
 8. The goal path refreshes after confirmed decision updates without losing recorded history.
 9. The existing approved layout and appearance remain unchanged.
 10. Unknown goal or task data is reported as unavailable rather than fabricated.
+
+
+## 9. Dedicated Work Mode primary action controls — approved addition
+
+The primary action area in the Dedicated Work Menu contains three vertically stacked controls, in this exact visual order:
+
+1. **NEXT STEP** — green outline with black centre; retains its established label, position and execution behaviour.
+2. **RECOMMENDATIONS** — blue outline with black centre; directly below NEXT STEP; opens grounded recommendations for improving the current plan or task route.
+3. **REALIGN ROADMAP** — standard control styling: subtle orange outline, black centre, white/silver lettering; reviews the roadmap structure **MILESTONES → GOALS → TASKS**, identifies overlap, duplication, unnecessary work, misplaced priorities and dependency issues, and presents safe corrections or required approvals.
+
+The operating cycle is **REALIGN ROADMAP (ORGANISE) → RECOMMENDATIONS (IMPROVE) → NEXT STEP (EXECUTE)**. The visual order remains as listed above.
+
+The RECOMMENDATIONS button's blue outline is a specific Work Menu action-button treatment. It is distinct from the separate green Factory OS Recommendation item used inside SESSION's Recommended Next Task view; do not conflate the two controls.
+
+Every button invokes its canonical action through shared command routing and policy checks. REALIGN ROADMAP is read/analysis-first; authoritative roadmap edits remain subject to existing change-control and approval requirements. No button itself grants permission or proves that an action succeeded.
+
+This is an additive Work Mode control-area definition. It does not alter the permanent appearance profile, Main Menu, SESSION layout, existing secondary Work Menu controls, hidden startup checks, or approval boundaries. AUTO SPEED and FULL AUTO remain separate automation ON/OFF controls as specified in the Dedicated Work Mode Specification.
+
+**Implementation status:** Approved design recorded; native runtime, persistence, handler wiring and repeatable interaction tests remain unimplemented/unverified.
