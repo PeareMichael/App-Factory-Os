@@ -8,7 +8,7 @@
 
 ## 1. Authority and preservation rules
 
-- The protected **Master Specification v1.0** must remain unchanged. It has not yet been located in the inspected repository tree or in the Library search results for its title. Its absence from those locations does not prove it does not exist elsewhere.
+- **Master Specification v1.0 status requires reconciliation:** this register historically describes it as protected/unchanged, but the current Roadmap states that the planned Master Specification v1.0 has not been formally created or approved. Do not assume the file exists or treat the historical register wording as proof of an existing protected baseline. Locate the authoritative original and resolve the contradiction before editing or declaring it present.
 - The Technical Architecture Addendum has been located at `00_PROJECT_ARCHIVE/TECHNICAL_ARCHITECTURE_ADDENDUM/Factory_OS_Integrated_Operating_Architecture_v2.0.md` on the inspected redesign branch. Its precise authority and relationship to the current Technical Architecture Master still require reconciliation.
 - The Unified Operating System Specification v1.0 is preserved as the original integration baseline.
 - Unified Operating System Specification v1.1 is the current consolidated operating-system revision. It integrates Amendments 01 and 02.
@@ -199,3 +199,30 @@ This is the approved base UI design for Factory OS. It is subordinate to the Sys
 The older Control Panel Integration Specification v1.0 and Control System Specification v1.0 remain preserved source documents. Where their earlier session-only goal selector conflicts with the later approved Current Goal behaviour, the new Component Master governs the current UI design.
 
 **Implementation status:** Documentation/design approved and registered. Native runtime implementation, repeatable tests, verification and acceptance remain outstanding. No source-code changes are included in this documentation update.
+
+
+## 14. Universal Recovery Engine specification
+
+| ID | Document | Repository path | Role | Current verification |
+|---|---|---|---|---|
+| FOS-DOC-014 | Factory OS Universal Recovery Engine Specification v1.0 | 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Universal_Recovery_Engine_Specification_v1.0.md | Foundational shared recovery component: five layers, Recovery Manifest, checkpoints, GREEN/AMBER/RED states, shared command routing, failure handling and acceptance tests | Created on integrated-operating-system-redesign; fetch verification pending; implementation not started/verified |
+
+URE is a shared service, not a menu feature or a competing task/decision store. It remains subordinate to the System Master, permission/approval authority and Command & Action Gateway. This specification does not grant implementation permission.
+
+## 15. Requirements-to-document crosswalk
+
+| ID | Document | Repository path | Role | Current verification |
+|---|---|---|---|---|
+| FOS-DOC-015 | Factory OS Requirements-to-Document Crosswalk v1.0 | 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Requirements_to_Document_Crosswalk_v1.0.md | Maps major requirements to authoritative/intended document homes; records lifecycle status, conflicts, gaps and next reconciliation work | Created on integrated-operating-system-redesign; fetch verification pending |
+
+The crosswalk is based on inspected repository sources and is not proof that no external or Library-held authoritative source exists. It distinguishes specified/design-approved work from implemented, tested, verified and accepted work.
+
+## 16. Current authority and sequencing clarifications
+
+1. The current Roadmap objective and rebuild sequence govern present Factory OS priority. Older App Builder-first statements in legacy specifications and Goal 3 are historical/conflicting text and must not override the current Roadmap.
+2. The System Master is an accepted intended authority, but its canonical document has not yet been mapped and consolidated.
+3. The Master Specification v1.0 and Technical Architecture Addendum status/identity remain unresolved. Do not equate the existing Master Technical Architecture file or Integrated Operating Architecture v2.0 with either planned document without an explicit authority decision.
+4. The Master Technical Architecture v1.1 filename/internal title discrepancy remains open for controlled metadata review.
+5. The URE specification and requirements crosswalk are documentation deliverables only. Their existence does not mean the URE, command dispatcher, persistent store, Work Mode, FULL AUTO or Progress Tracker runtime exists.
+6. The next foundational documentation sequence is: confirm authority/source locations; review and approve URE; reconcile Goal 3 and legacy App Builder-first dependencies; complete command classification; finish Component Master inventory; then seek separate implementation approval.
+
