@@ -1381,3 +1381,29 @@ Apply the established Factory OS appearance and approved Work Mode button geomet
 **Authoritative detail:** Dedicated Work Mode Specification §3.25 and Button Layout & Control Panel Component Master §3.8.
 
 **Implementation state:** Interface hierarchy ACCEPTED AND RECORDED. Persistent native interface rendering and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED.
+
+
+### 35.24 Work Mode automation selectors and primary-action styling — 18 December 2026
+
+**Decision:** ACCEPTED — the user approved the controlled interface arrangement with two independent automation-mode selectors directly above the three primary Work Mode actions, and confirmed the latest primary-action styling.
+
+**Main interface arrangement:**
+1. Preserve the verified active milestone header and compact authoritative milestone checklist as the main working surface.
+2. Place two side-by-side independent mode selectors immediately above the primary actions:
+   - **AUTO** — short display label for AUTO SPEED.
+   - **FULL AUTO** — the independent FULL AUTO mode.
+3. Place the three primary actions directly below the selectors, in this order:
+   - **NEXT STEP** — green outline; unchanged.
+   - **RECOMMENDATIONS** — blue outline; this supersedes the earlier green recommended-action styling.
+   - **REALIGN ROADMAP** — subtle-orange outline.
+
+**Selector behaviour and boundaries:**
+- Each selector is independently ON/OFF. One or both may be ON, or both may be OFF.
+- A tap changes that selector's mode setting; it does not execute work. The selected mode applies when the user subsequently presses one of the three primary action buttons.
+- The selectors do not grant permissions, bypass approval gates, or change the meaning or authority of the primary actions.
+- Do not silently enable either mode. Display the actual authoritative state; if it cannot be verified, show **NOT VERIFIED** rather than infer a state.
+- Preserve the established black button centres, white/silver lettering and full-size rounded/pill geometry.
+
+**Supersession and status:** This entry supersedes the earlier green RECOMMENDATIONS styling recorded in §35.21 and any conflicting older styling references. It adds the selector placement and behaviour without changing the existing NEXT STEP action. The approved design is documentation only: persistent toggle-state storage, native handlers, and executable automation runtime remain **NOT IMPLEMENTED / NOT VERIFIED**. This decision does not authorise source-code changes, builds, execution, installation, toolchain changes or merges.
+
+**Authoritative detail:** Button Layout & Control Panel Component Master v1.0 §3.9; Requirements-to-Document Crosswalk §10.2 and §10.3.
