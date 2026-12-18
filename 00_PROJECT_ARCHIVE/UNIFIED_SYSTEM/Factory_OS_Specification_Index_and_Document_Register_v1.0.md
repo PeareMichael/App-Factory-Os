@@ -8,8 +8,8 @@
 
 ## 1. Authority and preservation rules
 
-- **Master Specification v1.0 status requires reconciliation:** this register historically describes it as protected/unchanged, but the current Roadmap states that the planned Master Specification v1.0 has not been formally created or approved. Do not assume the file exists or treat the historical register wording as proof of an existing protected baseline. Locate the authoritative original and resolve the contradiction before editing or declaring it present.
-- The Technical Architecture Addendum has been located at `00_PROJECT_ARCHIVE/TECHNICAL_ARCHITECTURE_ADDENDUM/Factory_OS_Integrated_Operating_Architecture_v2.0.md` on the inspected redesign branch. Its precise authority and relationship to the current Technical Architecture Master still require reconciliation.
+- **Original Master Specification v1.0:** remains unlocated in the inspected repository and accessible prior-file search. Historical register descriptions of its creation/protected status conflict with later records. Do not infer its contents, recreate it, replace it or treat the reconstructed working document as its original or substitute. Preserve it unchanged if located and resolve provenance separately.
+- A separate supplementary architecture artifact, `00_PROJECT_ARCHIVE/TECHNICAL_ARCHITECTURE_ADDENDUM/Factory_OS_Integrated_Operating_Architecture_v2.0.md`, is present on the inspected redesign branch. Its identity relative to the older referenced/planned Technical Architecture Addendum, provenance and authority remain unresolved; do not assume they are the same artifact.
 - The Unified Operating System Specification v1.0 is preserved as the original integration baseline.
 - Unified Operating System Specification v1.1 is the current consolidated operating-system revision. It integrates Amendments 01 and 02.
 - Standalone amendments remain preserved as change-history records. They are not independent operating systems.
@@ -219,12 +219,15 @@ The crosswalk is based on inspected repository sources and is not proof that no 
 
 ## 16. Current authority and sequencing clarifications
 
-1. The current Roadmap objective and rebuild sequence govern present Factory OS priority. Older App Builder-first statements in legacy specifications and Goal 3 are historical/conflicting text and must not override the current Roadmap.
-2. The System Master is an accepted intended authority, but its canonical document has not yet been mapped and consolidated.
-3. The Master Specification v1.0 and Technical Architecture Addendum status/identity remain unresolved. Do not equate the existing Master Technical Architecture file or Integrated Operating Architecture v2.0 with either planned document without an explicit authority decision.
-4. The Master Technical Architecture v1.1 filename/internal title discrepancy remains open for controlled metadata review.
-5. The URE specification and requirements crosswalk are documentation deliverables only. Their existence does not mean the URE, command dispatcher, persistent store, Work Mode, FULL AUTO or Progress Tracker runtime exists.
-6. The next foundational documentation sequence is: confirm authority/source locations; review and approve URE; reconcile Goal 3 and legacy App Builder-first dependencies; complete command classification; finish Component Master inventory; then seek separate implementation approval.
+1. The current Roadmap controls Factory OS delivery order, milestone scope and immediate priorities. Roadmap §§35.26–35.27 establish the current sequence: complete and verify the minimum running Factory OS foundation, then deliver the First Website Capability.
+2. Earlier Android App Builder-first objectives and Objective 005 sequencing remain preserved as historical decisions. They are superseded where they identify Android App Builder as the current next product or active critical path. Android App Builder remains paused/deferred.
+3. The System Master is the intended system-wide authority, but its canonical document has not been consolidated. This register and the Requirements-to-Document Crosswalk do not become substitutes for it.
+4. The original Master Specification v1.0 remains unlocated. Historical descriptions of whether it was planned, created or protected are inconsistent and require provenance review. The reconstructed Master Specification remains a separate working document, not the original or its replacement.
+5. Master Technical Architecture v1.0, the separate filename-v1.1 document and supplementary Integrated Operating Architecture v2.0 remain separate. Their provenance, metadata and authority relationship are unresolved.
+6. The v1.1 filename/internal-title discrepancy and its Objective 004 wording remain unresolved source conflicts. Do not rename, edit, merge or promote any architecture document through this register update.
+7. The Progress Tracker specification defines the canonical progress/evidence model. The crosswalk is a mapping/conflict register, not a task database or System Master.
+8. The URE specification and requirements crosswalk are documentation deliverables only. Their existence does not mean the URE, command dispatcher, persistent store, Work Mode, FULL AUTO or Progress Tracker runtime exists.
+9. PA-02 corrections are limited to this existing Document Register and the existing Requirements-to-Document Crosswalk. No master or architecture source document is included in this editing scope.
 
 
 
@@ -234,11 +237,20 @@ The crosswalk is based on inspected repository sources and is not proof that no 
 |---|---|---|---|---|
 | FOS-DOC-016 | Factory OS Dedicated Work Mode Specification v1.0 | 00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Dedicated_Work_Mode_Specification_v1.0.md | Work Mode activation/startup integrity checks, contextual Work Menu, continuous authorised work loop, primary action controls, AUTO SPEED/FULL AUTO settings, session controls, approval boundaries and acceptance criteria | Fetched and updated on integrated-operating-system-redesign; approved specification recorded; executable runtime and repeatable interaction tests remain outstanding |
 
-The approved primary Work Mode action area is NEXT STEP (green), RECOMMENDATIONS (blue), and REALIGN ROADMAP (standard styling), stacked in that order. Their operating cycle is organise → improve → execute. The detailed definitions are in FOS-DOC-016 and the Button Layout & Control Panel Component Master.
+The approved Work Mode presentation comprises:
 
-AUTO SPEED and FULL AUTO remain separate automation ON/OFF controls. The crosswalk records the outstanding conflict with Unified Operating System Specification v1.1 Section 16.8, which still contains the older AUTO-SELECT RECOMMENDED ACTION setting. That conflict is not silently resolved by this register update.
+- A compact active-milestone checklist/report derived from the authoritative Progress Tracker; this register does not create a second task database.
+- AUTO SPEED and FULL AUTO as independent ON/OFF controls displayed side by side immediately above the primary action group. Neither is silently enabled.
+- NEXT STEP, unchanged, in its approved green style.
+- RECOMMENDATIONS directly beneath NEXT STEP, using the approved green recommended-action outline/style. Older blue descriptions are superseded historical wording.
+- REALIGN ROADMAP third, retaining its standard subtle-orange outline.
+- A multi-line USER INPUT field immediately below the three primary action buttons.
 
-**Implementation status:** The approved design and its document references are saved. The inspected repository remains documentation-only; executable menu handlers, persistent settings, runtime wiring and repeatable tests have not been implemented or verified.
+The three primary buttons retain their approved rounded geometry, black centres and white/silver lettering. SPEED is the always-applied fastest-practical-safe-route policy in Dedicated Work Mode, not a separate button, startup action or automation toggle. Startup is CONTINUE → STATUS → PROGRESS TRACKER, followed by truthful display of the independent AUTO SPEED and FULL AUTO states without enabling either.
+
+The USER INPUT field's presentation and position are approved. Its purpose, submission mechanism, routing, retention, action binding and interaction with AUTO SPEED or FULL AUTO remain undefined pending a later user decision. No behaviour or automatic action is implied.
+
+**Implementation status:** These are approved specification/presentation requirements. Persistent native controls, executable handlers, persistent automation states, functional input submission, automatic tracker synchronisation and repeatable interaction tests remain NOT IMPLEMENTED / NOT VERIFIED unless separately evidenced.
 
 
 **Implementation status note — yo recovery landing:** The three-choice recovery landing requirement is now aligned with the Unified Operating System Specification. It is a saved design requirement; executable button handlers and automated cross-chat retrieval are not yet verified.
@@ -249,3 +261,12 @@ AUTO SPEED and FULL AUTO remain separate automation ON/OFF controls. The crosswa
 The canonical Factory OS deep-recovery command is `yo`; `/yo` is an accepted alias invoking the identical procedure. Neither form activates AUTO SPEED or FULL AUTO. `yoyo` remains MYAI-only. The former separate `/yo` workflow with automatic activation remains retired.
 
 The current priority is to verify both command spellings, then complete the approved Work Mode interface and its canonical command routing. The approved interface design is documented, but the inspected repository contains no executable interface runtime, persistent button handlers or dispatcher. Implementation and repeatable interaction tests remain outstanding; this register entry does not claim otherwise.
+
+
+## 19. PA-02 controlled correction record — 18 December 2026
+
+**Approval:** User approved the exact PA-02 correction package for this existing Document Register and the existing Requirements-to-Document Crosswalk only. No master or architecture source documents are authorised for editing, merging, renaming or promotion.
+
+**Applied clarifications:** Current delivery sequence is Factory OS foundation → First Website Capability under Roadmap §§35.26–35.27. Android App Builder remains paused/deferred. The original Master Specification remains unlocated and distinct from the reconstructed working document. Architecture v1.0, filename-v1.1 and supplementary v2.0 remain separate with unresolved provenance/authority. Work Mode uses NEXT STEP, green RECOMMENDATIONS and orange REALIGN ROADMAP; AUTO SPEED and FULL AUTO remain independent. The USER INPUT field is presentation-approved below the three primary actions, with behaviour undefined.
+
+**Verification boundary:** A successful fetch-back verifies saved document content only; it does not verify native UI, runtime controls, persistent state, input submission or automation execution.
