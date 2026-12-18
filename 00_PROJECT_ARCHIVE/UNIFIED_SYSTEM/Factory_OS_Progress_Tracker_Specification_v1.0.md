@@ -456,3 +456,21 @@ Earlier execution entries in Roadmap §35.7–§35.9 retain historical “Next t
 The review confirms the main approved operating decisions but does **not** pass the no-material-contradiction exit criterion yet because D-EEPC06-01 and D-EEPC06-02 remain ambiguous in their source clauses. D-EEPC06-03 is a historical-record clarity issue. The source specifications were inspected read-only and were not changed during this review.
 
 EEPC-06 review work is complete. The discrepancies are assigned for controlled, minimal, user-approved correction and read-back verification under EEPC-11 after the planned interaction exercises. No runtime implementation or native interaction test is claimed by this review.
+
+
+## 21. EEPC-07 — NEXT STEP conversational route test
+
+**Task:** EEPC-07 — Exercise NEXT STEP incrementally using the available conversational action route.  
+**Result:** PARTIALLY TESTED — conversational /next task-selection route exercised; native Work Mode button remains unavailable and untested.
+
+**Test performed (18 December 2026):** A user-issued /next request was processed against the current EEPC-001 task path. The active eligible task was identified as EEPC-07, following the recorded completion of EEPC-01 through EEPC-06. The response did not claim that a native NEXT STEP button had been pressed or that a persistent handler had executed.
+
+**Checks and limits:**
+- Task selection followed the ordered roadmap and prerequisite sequence: PASS for the conversational route.
+- The route correctly distinguished documentation/task progression from native button execution: PASS.
+- Native button identity, position, click handler, shared dispatcher, persistent state and software interaction behaviour: NOT TESTABLE in the current interface/repository; no executable menu runtime or handlers are present.
+- End-to-end NEXT STEP acceptance (including dependency, approval and blocker scenarios): NOT VERIFIED; requires an implemented handler/runtime and further scenario tests.
+
+**Overall status:** PARTIAL. This is evidence of conversational /next routing only, not a pass of the full NEXT STEP control acceptance test. No native runtime capability is claimed.
+
+**Next task:** EEPC-08 — exercise RECOMMENDATIONS to the extent supported by the conversational interface, keeping native UI limitations explicit.
