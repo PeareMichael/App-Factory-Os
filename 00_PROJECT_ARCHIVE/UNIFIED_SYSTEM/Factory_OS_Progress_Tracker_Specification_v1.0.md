@@ -196,3 +196,116 @@ Within Dedicated Work Mode, SPEED is an always-applied route-selection rule, not
 
 The Work Mode startup sequence is CONTINUE → STATUS → PROGRESS TRACKER, followed by display of AUTO SPEED and FULL AUTO as independent ON/OFF states. Neither is silently enabled. SPEED is not an automation state. Other Factory OS menu presentations retain their existing SPEED controls unless separately changed.
 
+
+
+## 15. Coordinated logical workstreams — EEPC-01
+
+**Milestone:** FACTORY-MILESTONE-EEPC-001  
+**Task:** EEPC-01 — Align the Progress Tracker specification with coordinated logical workstreams  
+**Status:** SPECIFICATION UPDATED — repository read-back verification pending  
+**Authority:** This section extends the existing tracker hierarchy and shared-state rules. It does not create a second tracker, task database, operating system, or execution authority.
+
+### 15.1 One canonical registry and shared state
+
+The Progress Tracker remains the single canonical progress registry for the active Factory OS project. Multiple logical workstreams are represented as records within the existing Project → Goal → Milestone → Workstream/Workflow → Task → Evidence hierarchy.
+
+A workstream is a coordinated unit of work within the current foreground session. It is not a separate foreground session, background agent, autonomous process, or independent source of truth. Workstream records reference their parent goal/milestone and existing task/evidence records; they must not duplicate those records.
+
+All tracker views and commands continue to read and update the same authoritative state. A summary, dashboard, command response or workstream view is a presentation of that state, not a parallel registry.
+
+### 15.2 Workstream record fields
+
+Each logical workstream record must identify, where applicable:
+
+- Stable workstream ID, title, purpose and bounded scope.
+- Parent project, goal and milestone IDs.
+- Responsible owner, subsystem or execution context; identify the active foreground session as the coordinating context.
+- Linked task IDs and the exact deliverable/acceptance criteria for the stream.
+- Status, priority and current readiness.
+- Prerequisite and downstream dependencies, including dependency type and linked task/workstream IDs.
+- Critical-path designation and the reason it is or is not on the current critical path.
+- Blocker state, blocker description, affected work and the condition needed to clear it.
+- Latest verified checkpoint and recovery point.
+- Evidence references, including repository paths/commits, test outcomes and verification records where applicable.
+- Exact next action, responsible context and any required user input or approval.
+- Last meaningful update and change history.
+
+Do not invent an owner, readiness state, checkpoint, evidence reference or completion status. Use an explicit unknown/not recorded state where information is unavailable.
+
+### 15.3 Task state and readiness
+
+The existing task status model in Section 5 remains authoritative. Workstream readiness is an additional coordination assessment, not a replacement task status.
+
+Use these readiness meanings:
+
+- **READY:** all known prerequisites are satisfied and the task may proceed within its existing authority.
+- **WAITING — DEPENDENCY:** one or more prerequisite tasks or workstreams remain incomplete.
+- **WAITING — APPROVAL:** an explicit approval is required before proceeding.
+- **WAITING — INPUT:** essential user information or a decision is required.
+- **BLOCKED:** a defect, resource conflict or external condition prevents progress.
+- **PAUSED:** deliberately suspended without being cancelled.
+- **COMPLETE:** all linked work is accepted or otherwise meets its explicitly defined completion criterion.
+
+Readiness must be recalculated when a dependency, approval, input, blocker, scope or task state changes. A READY assessment never grants permission for restricted work.
+
+### 15.4 Priority, dependencies and safe coordination
+
+The tracker must show priority and the current critical path using the approved goal/milestone sequence and recorded dependencies. It must not silently reorder accepted priorities or treat an assistant recommendation as an approved change.
+
+Independent workstreams may be coordinated in parallel by default only when they are genuinely independent, within approved scope, safe to progress, and do not contend for a shared mutable resource. Work with dependencies or tightly coupled outputs must remain sequential or be coordinated through an explicit hand-off.
+
+Separate workstreams may continue when another is blocked only if doing so does not depend on the blocked work and does not bypass the blocker, approval gate or shared-resource safeguard.
+
+Writes to the same file or shared mutable record must be serialised. Before a write, identify the current version/commit and preserve the latest content. Detect stale-state conflicts before saving; do not overwrite another stream's newer change. If a conflict occurs, pause the affected write, retain both pieces of work for reconciliation, and continue only independent eligible work.
+
+### 15.5 Checkpoints, evidence and incremental updates
+
+After a meaningful change to scope, task state, dependency, blocker, approval, evidence or shared record, update the canonical tracker and record a checkpoint sufficient to resume from the latest verified state.
+
+Each update must preserve:
+- What changed and which stream/task it affects.
+- The prior and new state, with the reason for the transition.
+- The evidence supporting the change.
+- Any dependency/readiness/critical-path impact.
+- The exact next action and any approval/input needed.
+
+Do not mark a task or stream implemented, tested, verified or accepted without the evidence required by Sections 5 and 6. A checkpoint records recoverable state; it is not proof that work is complete.
+
+### 15.6 Conflict, duplication and consistency controls
+
+Before creating or updating a workstream, check whether the goal, milestone, task or workstream already exists. Reuse stable IDs and existing records; do not create duplicate tasks to represent the same deliverable.
+
+If two streams propose conflicting scope, status, priority, ownership or edits to a shared record:
+1. Preserve the existing authoritative record and its history.
+2. Mark the affected change as awaiting reconciliation; do not silently choose a winner.
+3. Identify the conflicting records, versions and evidence.
+4. Continue only work that is demonstrably independent of the conflict.
+5. Obtain user input where an approved decision or scope change is needed.
+
+The roadmap remains the milestone/decision authority; detailed specifications define requirements; the Progress Tracker is the canonical live task/progress state. These roles must not be conflated.
+
+### 15.7 Exact next action and tracker presentation
+
+For each active workstream, show its current task, readiness, immediate blocker/dependency, checkpoint/evidence and one exact next action. At project level, identify the next action on the approved critical path and distinguish it from other eligible parallel actions.
+
+The tracker must make clear:
+- Which workstreams are active, waiting, blocked, paused or complete.
+- Which tasks are independently ready to proceed.
+- Which tasks are sequentially dependent.
+- Which shared resource or file is currently being changed, where relevant.
+- Which user approval or input is required.
+- Which checkpoint and evidence support the displayed state.
+
+Do not imply simultaneous execution, background activity or persistent live state where the current ChatGPT interaction has not actually performed or verified it.
+
+### 15.8 Acceptance criteria for EEPC-01
+
+EEPC-01 is complete when this specification defines:
+- One canonical workstream/task/evidence registry within the existing tracker hierarchy.
+- Workstream scope, owner/context, task state, dependencies, readiness and priority/critical path.
+- Blockers, checkpoints, evidence, acceptance criteria and exact next actions.
+- Safe parallel-versus-sequential coordination and shared-resource/write serialisation.
+- Duplicate/conflict handling and incremental state updates.
+- Clear boundaries between tracker state, roadmap authority, recommendations, user approval and actual execution.
+
+This is a documentation update. It does not by itself implement a persistent tracker runtime, background coordination, parallel agents or native application behaviour.
