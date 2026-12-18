@@ -1004,3 +1004,20 @@ Interaction requirements:
 **Acceptance:** At a normal work-cycle boundary with authorised work remaining, the user can resume with one tap. SPEED remains separately selectable. Any required user decision is answerable through relevant buttons. Button actions, command routing and approval checks remain consistent.
 
 This requirement governs the conversational operating layer immediately and the future native Button System when implemented. It does not authorise source-code changes or runtime implementation.
+
+
+## 16.6 RECOMMEND button — accepted user instruction
+
+**Status:** CONFIRMED BY USER — 18 December 2026  
+**Scope:** ChatGPT operating behaviour and future Factory OS interface contract.
+
+Provide a visible clickable **RECOMMEND** button in the Factory OS work controls when a recommendation would help the user decide how to proceed.
+
+- The button invokes the canonical `/recommend` command.
+- It asks Factory OS to give its strongest practical recommendation for the current task or decision, with a concise reason and relevant trade-offs or approval boundary.
+- The recommendation is advisory; it does not itself approve an action, change scope or grant permission.
+- Place RECOMMEND with the other contextual work controls. Keep CONTINUE as the primary progression control and SPEED as a separate control; RECOMMEND must not replace or merge with either.
+- The control should be available when useful, without forcing an unnecessary recommendation into every interaction.
+- In ChatGPT, render it as an actual supported clickable button where available; do not imply persistent native UI or runtime implementation.
+
+**Acceptance:** Selecting RECOMMEND submits `/recommend` in the active Factory OS context and returns a practical recommendation without executing a gated action.
