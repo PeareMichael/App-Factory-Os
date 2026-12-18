@@ -131,3 +131,12 @@ The protected Master Specification v1.0 and Technical Architecture Addendum stil
 FULL AUTO does not grant permission. It must stop at approval gates, missing information, material scope changes and unsafe or restricted operations. Its detailed controller and acceptance contract is in [Factory OS Full AUTO Controller Specification v1.0](Factory_OS_Full_Auto_Controller_Specification_v1.0.md).
 
 The repository currently contains the specification only; the persistent toggle and autonomous runtime are not yet implemented.
+
+
+## 3.3 CONTINUE-first controls and clickable answers
+
+At the end of a Factory OS work cycle, when authorised work remains, show a visible clickable **CONTINUE** control that resumes the current work. Do not merely mention the command in text. Show **SPEED** separately whenever CONTINUE is shown. Add contextual controls such as **Progress Tracker** and **STATUS** where useful.
+
+When a question, decision or approval is genuinely needed, provide relevant clickable answer buttons wherever supported, as well as accepting typed answers. Buttons must invoke the same canonical operations and permission checks as typed commands. Do not offer CONTINUE as executable when work is blocked, awaiting approval or complete; show the actual state and the relevant response controls instead.
+
+A button never grants permission or bypasses an approval gate. In ChatGPT, use supported clickable controls without implying that a permanent native menu or background process exists.
