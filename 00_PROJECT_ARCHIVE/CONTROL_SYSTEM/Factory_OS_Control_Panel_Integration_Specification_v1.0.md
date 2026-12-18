@@ -340,3 +340,21 @@ The Work Mode startup order is **CONTINUE → STATUS → PROGRESS TRACKER**; the
 
 This is a mode-specific exception only. The global CONTINUE/SPEED paired-button rule and other menu layouts remain unchanged outside Dedicated Work Mode. Runtime implementation and repeatable interaction tests remain unverified.
 
+
+
+## 14. Superseding Work Mode control styling and startup alignment — EEPC-04
+
+**Status:** USER-APPROVED clarification, recorded for EEPC-04. This section supersedes conflicting earlier wording in Sections 12 and 5.4; Section 13 remains authoritative for the current Work Mode startup rule.
+
+The three vertically stacked primary action controls remain in this exact order:
+1. **NEXT STEP** — unchanged; green outline, black centre, established button geometry and position.
+2. **RECOMMENDATIONS** — directly below NEXT STEP; use the established **green recommended-action outline/style**, not the earlier blue outline treatment.
+3. **REALIGN ROADMAP** — third; standard subtle-orange outline, black centre and white/silver lettering.
+
+Preserve the existing button labels, positions, sizes/geometry, meanings and canonical routing. The styling clarification changes only RECOMMENDATIONS from the earlier blue mock-up/specification to the approved green recommendation treatment. It does not change NEXT STEP or REALIGN ROADMAP.
+
+The Dedicated Work Mode startup sequence is **CONTINUE → STATUS → PROGRESS TRACKER**. SPEED is an always-applied fastest-practical-safe-route rule in this mode, not a separate startup action or button. After startup, display the actual authoritative states of AUTO SPEED and FULL AUTO as independent controls; do not silently enable either. Section 13 governs this mode-specific rule. The older startup sequence in Section 5.4 is retained as historical wording only and must not be treated as current.
+
+The silent internal Factory OS context application through /work remains in force. It does not create a separate /factory-os activation, change project context, grant permission or enable automation settings.
+
+**Implementation status:** Documentation/design alignment only. Persistent UI, executable handlers, stored toggle states and repeatable native interaction tests remain unimplemented/unverified.
