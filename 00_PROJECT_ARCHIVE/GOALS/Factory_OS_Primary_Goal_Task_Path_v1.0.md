@@ -3,13 +3,15 @@
 **Goal ID:** FACTORY-GOAL-PRIMARY-001  
 **Decision ID:** FACTORY-DEC-OBJECTIVE-004  
 **Project:** Factory OS only  
-**Status:** ACCEPTED DELIVERY PATH / TASKS PLANNED  
+**Status:** ACCEPTED DELIVERY PATH / PRESERVED — EXECUTION PAUSED PENDING FACTORY OS REBUILD  
 **Implementation status:** Planning record created; task execution and product implementation remain evidence-gated  
 **Repository branch:** integrated-operating-system-redesign
 
 ## 1. Destination
 
-Deliver the first genuine, working, installable and verified Factory OS Android App Builder. Complete only the minimum reliable Factory OS foundation needed to deliver it. Broader Factory OS expansion and AI Build Brain work are subsequent, not prerequisites. MYAI remains separate.
+**Sequencing update — FACTORY-DEC-OBJECTIVE-005:** This App Builder route remains accepted and saved, but its execution is paused. First complete and obtain user acceptance of the Factory OS rebuild using Roadmap Section 30 and the sequencing decision in Section 33. After that rebuild exit gate, reconcile completed work against this task path and resume from the first genuinely incomplete task. Do not duplicate completed work.
+
+The downstream destination remains the first genuine, working, installable and verified Factory OS Android App Builder. Broader Factory OS expansion and AI Build Brain work remain subject to the accepted roadmap sequence. MYAI remains separate.
 
 ## 2. Delivery principles
 
@@ -71,13 +73,13 @@ Do not start Phase B implementation merely because documents exist. Confirm with
 
 After B-07, assess broader Factory OS expansion, additional platforms/tooling and AI Build Brain capabilities against actual use and requirements. Develop MYAI only as a separate project with independent source, records, permissions and approvals.
 
-## 6. Current active task
+## 6. Current task-path status
 
-**Active task:** A-01 — Read-only repository and authority inventory.  
-**Task status:** READY / NOT STARTED IN THIS TASK PATH.  
-**Allowed activity:** Read-only inspection, comparison and reporting of existing repository documents.  
-**Not authorised:** Editing protected masters, source-code changes, builds, execution, downloads, installation, external data collection or merges.  
-**Next output:** A concise inventory of authoritative candidates, document roles/statuses, protected/planned baselines, conflicts and unresolved questions, followed by the A-02 crosswalk.
+**App Builder route:** ACCEPTED / SAVED / PRESERVED.  
+**Execution status:** PAUSED — waiting for Factory OS rebuild completion and user acceptance under FACTORY-DEC-OBJECTIVE-005.  
+**Next priority:** Resume the Factory OS rebuild sequence in Roadmap Section 30, beginning with the outstanding authority/requirements crosswalk and proceeding through architecture, URE, controls, Work Mode, Goal 3, continuity and integration review.
+
+A-01 and A-02 remain part of the saved App Builder route. Reuse any evidence produced during the rebuild and reconcile task status before resuming; do not repeat completed work. All existing approval boundaries remain unchanged.
 
 ## 7. Change control and progress recording
 
