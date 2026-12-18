@@ -121,6 +121,7 @@ The four primary families are coordinated by:
 - **Project and Module Manager:** project identity, modules, dependencies and lifecycle.
 - **Build Manager:** build configuration, backend/toolchain adapters, jobs, logs and APK outputs.
 - **Quality Manager:** tests, defects, evidence and acceptance.
+- **Progress Tracker Manager:** shared, evidence-backed progress across goals, milestones, workstreams, workflows and tasks; dependencies, blockers, approvals and next actions.
 - **Records and Continuity Manager:** specifications, decisions, checkpoints, history and handovers.
 - **Security and Recovery Manager:** access boundaries, data protection, backup and recovery.
 
@@ -139,6 +140,7 @@ The system should maintain one coherent view of:
 - Pending decisions and approvals.
 - Latest verified checkpoint.
 - Current evidence and completion status.
+- Progress Tracker records, status basis, dependency graph, approval state and last verified update.
 
 Do not maintain competing versions of the same state in disconnected registers. Where separate documents are needed, the central Control Index should point to their authoritative locations.
 
@@ -309,6 +311,7 @@ Commands are named entry points into the control system. Each command must have 
 |---|---|
 | `/plan` | Create or update a plan. |
 | `/tasks` | Show active, planned, blocked and completed tasks. |
+| `/progress` | Open the evidence-backed Progress Tracker for the active Factory OS project. |
 | `/roadmap` | Show milestones, dependencies and current position. |
 | `/requirements` | Capture, organise and review requirements and acceptance criteria. |
 
@@ -467,6 +470,12 @@ Workflows define how a task is carried out. Each workflow is versioned and inclu
 **Gate:** Never claim saved until persistence is verified.  
 **Complete when:** A verified checkpoint/handover exists.
 
+### WF-13 — Progress tracking
+**Purpose:** Maintain one evidence-backed view of project progress and the next safe action.  
+**Stages:** Load the authoritative goal/milestone/task records; reconcile current task states with available evidence; inspect dependencies, blockers and pending approvals; calculate progress only from a defined basis; show completed, active and outstanding work; recommend the shortest safe next action; save and verify material record updates when authorised.  
+**Gate:** Never promote work to Implemented, Tested, Verified or Accepted without the corresponding evidence and authority. The tracker button and `/progress` command are read/navigation operations and grant no execution permission.  
+**Complete when:** The tracker view reflects the latest verified records, identifies uncertainty and blockers, and states the next action.
+
 ### 8.1 Workflow state
 
 A workflow may be:
@@ -538,7 +547,7 @@ Use explicit milestone checkpoints and handovers. Do not claim automatic chat-cl
 
 ## 10. Unified button and control panel
 
-The control panel is one coordinated interface with the following areas:
+The control panel is one coordinated interface with the following areas. The Continue/continuation menu must include a dedicated **Progress Tracker** button alongside Continue; it opens the active project's tracker without changing the active task or session. The same view is available through `/progress`.
 
 1. **Overview:** project, milestone, session, objective, current status and next action.
 2. **Behaviours:** behaviour principles, profile and communication preferences.
@@ -562,6 +571,7 @@ Every button must:
 - Never imply success before the action runs and is verified.
 - Have a text-command equivalent where practical.
 - Preserve unrelated session state.
+- The **Progress Tracker** button opens the shared tracker view; it does not change task state or grant permission.
 
 Approval buttons must identify the exact action and scope. Do not bundle unrelated permissions.
 
@@ -764,7 +774,8 @@ The ChatGPT operating layer is ready for practical use when:
 7. Session state and continuity are represented consistently.
 8. The control panel groups all controls without treating them as interchangeable.
 9. Status claims are evidence-based.
-10. The system can be used conversationally in ChatGPT without pretending a permanent native panel or background service exists.
+10. The Progress Tracker is integrated with goals, milestones, tasks, dependencies, approvals, evidence and continuity; its button and `/progress` command open the same shared view.
+11. The system can be used conversationally in ChatGPT without pretending a permanent native panel or background service exists.
 11. The saved specification is fetched back and checked after repository write.
 12. Missing protected source documents and unresolved package issues are clearly recorded.
 
