@@ -11,7 +11,7 @@
 
 ## 1. Executive design decision
 
-**Current programme objective:** FACTORY-DEC-OBJECTIVE-003 — complete and verify Factory OS itself inside ChatGPT; the Android App Builder is downstream.
+**Current programme objective:** FACTORY-DEC-OBJECTIVE-004 — deliver the first working Factory OS Android App Builder after completing the minimum reliable Factory OS foundation. Broader Factory OS expansion is subsequent work.
 
 Factory OS is designed as one integrated, modular operating environment rather than a collection of loosely connected command lists, menus, trackers and workflows.
 
