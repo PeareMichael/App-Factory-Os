@@ -1288,3 +1288,13 @@ The documentation/conversational scope is ready to be presented for user accepta
 **Outstanding:** Native Work Mode menu controls, handlers and canonical dispatcher; persistent authoritative automation states; live startup integrity/recovery; persistent tracker/checkpoint and URE integration; live CONTINUE/RESUME recovery; and native end-to-end dependency/approval/blocker/preview/write tests are not implemented or verified in the inspected repository. EEPC-07 to EEPC-10 therefore remain partial. User acceptance is outstanding.
 
 **Disposition (reconciled with §35.6):** EEPC-12 evidence review is complete. The documentation and ChatGPT-supported conversational Work Mode scope is ready to be presented for explicit user acceptance. EEPC-001 remains **AWAITING USER ACCEPTANCE — NOT YET ACCEPTED**; do not mark it accepted until the user decides. The absence of a native runtime does not block acceptance of this bounded ChatGPT-supported update because the unsupported native capabilities are explicitly recorded as NOT IMPLEMENTED / NOT VERIFIED. They remain future native-runtime work and are not included in the current completion claim. No native implementation, persistent state, background execution or live runtime success is claimed.
+
+### 35.18 EEPC-001 user acceptance record — 18 December 2026
+
+**User decision:** ACCEPTED — the user explicitly accepted the evidence-backed, bounded ChatGPT-supported documentation and conversational Work Mode update for FACTORY-MILESTONE-EEPC-001 / FACTORY-GOAL-EEPC-001.
+
+**Accepted scope:** The documented Factory OS Work Mode architecture, operating rules, command/workflow specifications, control design and ChatGPT-supported conversational operating layer, as evidenced by the completed EEPC-01–EEPC-12 documentation and review records.
+
+**Explicit exclusions:** This acceptance does not claim or accept as implemented the standalone/native Factory OS runtime, persistent interactive menu/button handlers, authoritative persistent automation-state storage, background execution, automatic persistent checkpoints, URE runtime integration or live cross-chat recovery. These remain future work and retain NOT IMPLEMENTED / NOT VERIFIED status until separately implemented and tested.
+
+**Record status:** USER ACCEPTANCE RECORDED. Repository persistence and read-back verification are required before this record is treated as durably saved.
