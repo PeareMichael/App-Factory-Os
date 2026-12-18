@@ -285,3 +285,8 @@ The reusable Decision Checklist must:
 The initial checklist is **URE Interface Decision Review**, containing GOV-01, GOV-02, GOV-03 and URE-01 through URE-06. All nine begin unchecked and display recommended choices as proposals only. The checklist does not approve those choices automatically, amend specifications, or authorise repository writes, code changes, builds, releases or other restricted operations.
 
 Until a persistent decision-recording capability is implemented and verified, checklist selections are session-local and must not be represented as durable cross-session records.
+
+
+### Balanced decision notes
+
+The initial URE Interface Decision Checklist must display concise, neutral **GOOD POINTS** and **BAD POINTS** for every decision. The authoritative nine-item notes are maintained in the Button Layout & Control Panel Component Master v1.0 under **Balanced decision notes — advantages and drawbacks**. The control-panel view must show both sides before a user submits selections; notes are explanatory and do not themselves constitute approval.
