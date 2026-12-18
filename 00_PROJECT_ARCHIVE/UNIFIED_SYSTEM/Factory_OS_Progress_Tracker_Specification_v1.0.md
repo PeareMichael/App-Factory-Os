@@ -695,3 +695,26 @@ Keep the active Work Mode milestone checklist compact and scannable. Use short t
 Use the actual semantic status from the authoritative Progress Tracker. Do not convert unknown or unverified state into a tick or cross. If status cannot be verified, label it **? NOT VERIFIED** rather than guessing. Keep deferred/paused work outside the active checklist.
 
 This is a presentation refinement only. It does not change task state, acceptance criteria, tracker authority, milestone scope, approval boundaries or the three primary action controls and their order/style. The active milestone header remains above the compact checklist, and NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP remain directly below it.
+
+
+## 32. User-approved roadmap alignment — First Website Capability — 18 December 2026
+
+**Status:** ACCEPTED — tracker alignment recorded following user approval of Roadmap realignment §35.27.
+
+**Current programme direction:** Complete the minimum running Factory OS foundation, then deliver the First Website Capability as the next major milestone. This is a bounded first-website outcome, not approval to build a complete Development OS or comprehensive Website Builder.
+
+**Tracker presentation and status rules:**
+- Keep the current foundation work as the active milestone/workstream until its evidence-backed exit criteria are met.
+- The current immediate foundation task remains the read-only document crosswalk (PA-02), including preservation of the distinction between the planned System Master, missing original Master Specification v1.0, reconstructed Master Specification and existing technical architecture documents.
+- Do not mark the foundation complete from documentation alone; verify its exit criteria from actual evidence.
+- Show First Website Capability as the next major milestone, not as work already started or completed.
+- When the foundation exit gate is met, activate the first-website milestone and track only the minimum essential tasks: define the first website and acceptance criteria; confirm the minimum development environment and project structure; establish the necessary Development Mode and Website Builder slice; produce the working website; test and verify it; record evidence and user acceptance.
+- Keep Android App Builder PAUSED / DEFERRED, and keep AI Build Brain, broad Development OS expansion and nonessential platform/tooling work outside the active critical path.
+- Retain Goal 3 as accepted/planned supporting work, but do not place it on the first-website critical path unless an essential dependency is demonstrated.
+- Preserve separate Work Mode, Development Mode, Website Builder and Android App Builder responsibilities. Do not assume the unresolved broader scope of Development Mode.
+- Keep MYAI separate and outside this milestone.
+
+**Current status:** Roadmap realignment is approved and being recorded. The foundation remains in progress; First Website Capability is the next milestone and has not started. No website, toolchain, runtime, build or deployment is claimed as implemented or verified.
+
+**Authority:** The Roadmap controls delivery order and milestone scope. This Progress Tracker specification defines the canonical status/evidence model and Work Mode presentation; it does not create a competing task database. Any live task-state changes must be supported by the corresponding authoritative task/evidence records.
+
