@@ -266,3 +266,22 @@ The canonical detailed design for the Factory OS base appearance, Main Menu and 
 This Component Master is the current approved UI design authority and supplements this earlier integration specification. Where this v1.0 source proposes a session-only SESSION GOAL selector, the later approved Component Master governs: SESSION displays the current programme-priority goal and CHANGE GOAL updates that programme priority. The goal change refreshes Recommended Next Task options and the single green recommendation from authoritative records.
 
 The earlier specification remains preserved as source/history. The Component Master governs current layout and interaction details. No runtime implementation is implied.
+
+
+## 14. Decisions & approvals — Decision Checklist integration
+
+The **DECISIONS & APPROVALS** area is a secondary control-panel view for pending decision checklists, approval requests and recorded outcomes. Its canonical visual layout and interaction requirements are defined in the Button Layout & Control Panel Component Master v1.0.
+
+The reusable Decision Checklist must:
+- present independently selectable decisions with stable identifiers and concise choice descriptions;
+- show a selected/decided count and progress indicator;
+- allow notes for corrections, exceptions or alternatives;
+- submit the selected choices to the authoritative decision register;
+- leave unselected items undecided;
+- allow clearing unsent selections;
+- report submission success or failure truthfully;
+- distinguish a selected design decision from implementation permission or formal approval for gated actions.
+
+The initial checklist is **URE Interface Decision Review**, containing GOV-01, GOV-02, GOV-03 and URE-01 through URE-06. All nine begin unchecked and display recommended choices as proposals only. The checklist does not approve those choices automatically, amend specifications, or authorise repository writes, code changes, builds, releases or other restricted operations.
+
+Until a persistent decision-recording capability is implemented and verified, checklist selections are session-local and must not be represented as durable cross-session records.
