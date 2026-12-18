@@ -483,3 +483,24 @@ When `/work` is invoked, it must silently apply/activate the Factory OS operatin
 - Continue to report unavailable context or sources honestly; do not claim that inaccessible records or runtime state were recovered.
 
 **Implementation status:** Approved conversational operating rule recorded; automated cross-chat context retrieval and persistent runtime activation are not established by this documentation change.
+
+
+## 3.18 Superseding startup arrangement — user-approved
+
+**Status:** USER-APPROVED — 18 December 2026. This section supersedes only the older startup-sequence wording that ends with a separate AUTO activation step. It does not remove existing menu items or hidden checks.
+
+The /work startup order is:
+1. **CONTINUE** — identify/resume the current authorised task; keep SPEED visible alongside it as a separate action.
+2. **SPEED** — a non-toggle action for choosing the fastest practical safe route. It is not an ON/OFF setting and must not be presented as a separate SPEED toggle.
+3. **STATUS** — establish and report the evidence-backed current state.
+4. **PROGRESS TRACKER** — open/use the shared evidence-backed task, milestone, dependency, blocker and evidence view.
+
+After these startup actions, display the two independent automation controls with their actual authoritative states:
+- **AUTO SPEED** — ON/OFF efficiency preference.
+- **FULL AUTO** — ON/OFF orchestration mode.
+
+Displaying or reading either state is not an instruction to change it. /work must not enable either control. If a state cannot be verified, show NOT VERIFIED or UNAVAILABLE. Do not perform a separate AUTO activation step during startup. The continuous authorised work loop follows the recovered settings and all existing approval, safety and stop conditions.
+
+**Control distinction:** SPEED is a one-shot/non-toggle route-selection action; AUTO SPEED is the independent ON/OFF efficiency preference control. They are not duplicate buttons or aliases. No separate AUTO or SPEED toggle is shown.
+
+**Implementation status:** Approved operating sequence recorded; command/menu runtime and repeatable interaction tests remain unimplemented/unverified.
