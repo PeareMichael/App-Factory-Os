@@ -521,3 +521,86 @@ Displaying or reading either state is not an instruction to change it. /work mus
 
 **Implementation status:** Specification decision recorded; executable menu/dispatcher, persistent setting storage and repeatable interaction tests remain unimplemented/unverified.
 
+## 3.20 Work Mode Efficiency Engine, parallel coordination and incremental update/testing rule — user-approved 18 December 2026
+
+**Status:** USER-APPROVED STANDING UPDATE RULE. This is an additive extension of the existing Dedicated Work Mode. It does not create a new command, mode, duplicate operating system, task database or permission authority.
+
+### A. Standing update and persistence rule
+
+Until the Work Mode Efficiency Engine and Parallel Coordination specification update is completed and verified, apply the following standing rule to every step of this update:
+
+1. Work through the existing Dedicated Work Mode and its established controls.
+2. Capture each user-approved requirement, decision, specification change, conflict resolution, implementation note, test, defect and verification result in the appropriate authoritative Factory OS project record as the work progresses. Do not defer all recording until the end.
+3. Preserve document identity, version/history, provenance and the distinction between proposed, approved, implemented, tested and verified.
+4. After each authorised repository change, re-fetch the changed file and verify the exact saved content and commit before reporting it as saved.
+5. Keep a concise running update record and cross-document references so the work can be resumed without reconstructing decisions from chat.
+6. Do not change unrelated components or protected documents. Existing approval, safety, scope and source-code/build permission boundaries remain in force.
+7. This standing rule remains active until the user-approved update is complete, cross-document consistency has been checked, and the user has accepted the completed update.
+
+### B. Efficiency Engine responsibilities
+
+The existing Work Mode components coordinate the following responsibilities; they are not new independent databases or permission systems:
+
+- **Work Mode:** overall work-cycle coordination and user-facing controls.
+- **Progress Tracker:** goal/task hierarchy, priority, dependency graph, readiness, blockers, acceptance criteria and evidence-backed progress.
+- **Session/Continuity management:** per-workstream checkpoints, exact next actions, recovery and handover.
+- **Decision and Approval management:** decision status, rationale, approval scope and permission gates.
+- **Quality management:** incremental, risk-based verification, defect tracking and acceptance evidence.
+- **Records management:** durable change history, source references, version lineage and verification results.
+- **Shared system-state ownership:** one consistent current operational context; component views must not create competing copies of authoritative state.
+
+The Efficiency Engine applies dependency-first planning, task batching, duplicate-work detection, scope control, risk-based verification, confidence and contradiction checks, tool/route selection, safe fallback after failure, workload balancing, resource awareness, completion criteria, blocker-aware continuation and an evidence-based improvement loop. It stops or requests input when required by existing authority and approval rules.
+
+### C. Automatic parallel-by-default coordination
+
+Within one coordinated foreground Work Mode session, independently actionable tasks should be progressed in parallel by default when doing so is practical, safe and permitted.
+
+- Respect task dependencies and execute dependent tasks in the required order.
+- Keep one foreground session and one authoritative project state; multiple logical workstreams do not mean separate parallel foreground sessions or autonomous background agents.
+- Assign distinct scopes and track each logical workstream's status, dependencies, owner/action, evidence and exact next step.
+- Do not duplicate work or make conflicting concurrent changes to the same shared file/resource.
+- Coordinate shared-file edits sequentially, using the latest verified version before each write.
+- If one workstream is blocked, continue other independent eligible work where useful and authorised.
+- Integrate completed work, resolve cross-workstream conflicts and verify the combined result.
+- Choose sequential execution when tasks are tightly coupled, share a mutable resource, are too small to benefit from parallelism, or when coordination overhead/risk outweighs the benefit.
+- CONTINUE and RESUME apply this coordination automatically; no separate /parallel command or user toggle is introduced.
+- Parallel coordination does not grant permission, bypass approvals, authorise source-code changes/builds, or imply continuous/background execution beyond actual available capabilities.
+
+### D. Incremental Work Mode button use and bug-finding
+
+The user will use the existing Work Mode controls throughout this update to exercise the design and identify interaction or workflow defects as they appear.
+
+Preserve the approved primary action controls and their order:
+1. **NEXT STEP** — perform the next authorised update/test action.
+2. **RECOMMENDATIONS** — surface grounded improvements or relevant test suggestions.
+3. **REALIGN ROADMAP** — review milestones, goals and tasks for dependencies, duplication, priority and scope.
+
+Use these controls as an iterative review/test surface at each meaningful update increment, not merely as a final demonstration. Where the current ChatGPT interface supports an actionable button, wire it to the corresponding next conversational action. Where a native persistent menu, command handler or runtime button is not available, state that limitation and do not represent a simulated/conversational control as verified software functionality.
+
+For each increment:
+1. State the specific change or behaviour being exercised.
+2. Let the user operate the relevant available Work Mode control or provide a typed equivalent.
+3. Check the actual outcome against the button/command contract and acceptance criteria.
+4. Record defects, unexpected behaviour and missing capabilities in the appropriate issue/test record.
+5. Correct the specification or authorised documentation, re-test the affected behaviour and verify the saved change before moving on where practical.
+6. Keep unresolved defects visible and do not mark a feature passed merely because its design is documented.
+
+The three primary buttons retain their approved appearance, labels, order and meanings. This rule does not authorise a redesign or claim that repository-backed executable handlers, persistent UI state or native software interaction tests already exist.
+
+### E. Completion criteria for this update
+
+The update is complete only when:
+- the Efficiency Engine responsibilities are mapped to existing authoritative components without creating duplicate systems/stores;
+- the parallel-by-default rule and the single-foreground-session distinction are reconciled across the governing specifications;
+- CONTINUE and RESUME behaviour, Progress Tracker state, checkpoints, recovery and verification are aligned;
+- the approved Work Mode buttons have been used as far as the current interface genuinely supports, and discovered defects are recorded with outcomes;
+- affected documents have been cross-checked for contradictory or stale wording;
+- every authorised repository change has been re-fetched and verified;
+- documentation status is distinguished from runtime implementation and software test status; and
+- the user has reviewed and accepted the completed update.
+
+**Capability limitation:** ChatGPT conversation buttons can route the user's next instruction when supported, but they do not by themselves establish a persistent Factory OS application UI, executable command dispatcher, independent background agents, cross-chat storage or runtime parallel execution. Report and test only capabilities actually available.
+
+## 12. Change history — Efficiency Engine and incremental update rule
+
+- 2026-12-18 — user-approved standing update — added the Work Mode Efficiency Engine responsibilities, automatic parallel-by-default coordination within one foreground session, incremental durable-record and read-back verification requirements, and user-led testing through the existing Work Mode primary controls. Existing commands, button contract, approval boundaries, protected-document rules and runtime truthfulness are preserved.
