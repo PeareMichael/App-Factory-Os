@@ -31,7 +31,7 @@
 | FOS-DOC-009 | Amendment 01 — Mandatory Stop, Idle and Next-Action Prompt | `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Amendment_01_Mandatory_Stop_and_Next_Action_Prompt.md` | Change history; integrated into v1.1 | Fetched and content verified |
 | FOS-DOC-010 | Amendment 02 — Visible Work and Activity Indicator | `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Amendment_02_Visible_Work_and_Activity_Indicator.md` | Change history; integrated into v1.1 | Fetched and content verified |
 | FOS-DOC-011 | Unified Operating System Specification v1.1 | `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Unified_Operating_System_Specification_v1.1.md` | Current consolidated operating-system specification | Fetched in full; 866 lines; both amendments and integration sections present |
-| FOS-DOC-012 | Factory OS Progress Tracker Specification v1.0 | `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md` | Authoritative design for integrated evidence-backed progress tracking | Created and fetch verification pending |
+| FOS-DOC-012 | Factory OS Progress Tracker Specification v1.0 | `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md` | Authoritative design for integrated evidence-backed progress tracking | Created and fetch verification pending |\n| FOS-DOC-013 | Factory OS Full AUTO Controller Specification v1.0 | `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Full_Auto_Controller_Specification_v1.0.md` | Authoritative Full AUTO controller, menu, state, authority and acceptance contract | Created on integrated-operating-system-redesign; runtime not present in inspected repository |
 
 ## 2.1 Progress Tracker integration
 
@@ -174,3 +174,12 @@ Required repeatable tests cover direct and follow-up questions, recommendations,
 After every Factory OS `yo` or `/yo` deep recovery, the recovery response must finish with actionable button(s) at the bottom so the user can proceed directly into the next Factory OS action. CONTINUE is the recommended primary action for resuming unfinished work within existing approval boundaries. Concise secondary choices such as MAIN MENU or PROGRESS TRACKER may be provided when useful. Buttons must perform their stated action; typed replies remain supported. If continuation is blocked or ambiguous, present the relevant next step or focused clarification with buttons. The exact presentation belongs in the Button Layout / Control Panel Component Master when consolidated.
 
 This is an accepted system requirement recorded in the roadmap and register; it does not claim runtime implementation or testing and does not authorise source-code changes or execution.
+
+
+## 2.2 Full AUTO Controller
+
+The user authorised implementation of the Full AUTO capability and its Dedicated Work Menu ON/OFF control. The detailed component contract is recorded in **FOS-DOC-013 — Factory OS Full AUTO Controller Specification v1.0** at `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Full_Auto_Controller_Specification_v1.0.md`.
+
+Full AUTO is defined as end-to-end goal orchestration: planning, ordinary decisions, authorised execution coordination, monitoring, safe recovery, verification, continuity and completion reporting. It remains subordinate to the Command Gateway, Policy/Permission Engine and Approval Manager. FULL AUTO, AUTO, SPEED and CONTINUE are independent controls.
+
+**Repository implementation finding (18 December 2026):** the inspected redesign branch contains specification/documentation files only. No executable application source, command dispatcher, persistent state store or menu runtime was present in the recursive tree. Therefore this document establishes the approved component contract and implementation stages; it does not represent a running controller or persistent ON/OFF switch. Runtime acceptance criteria remain open until the software foundation is available and tested.
