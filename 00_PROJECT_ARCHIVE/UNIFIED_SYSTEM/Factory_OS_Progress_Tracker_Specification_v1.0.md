@@ -367,3 +367,31 @@ The Command System map now documents:
 The saved Command System map was fetched again from the target branch. All nine read-back checks passed, covering CONTINUE reconciliation, dependency sequencing, the platform-capability boundary, shared-write serialisation, blocker/stop handling, RESUME reconciliation, duplicate-action protection, approval boundaries and preservation of documentation-only/proposed status.
 
 This completes the EEPC-03 documentation task only. It does not implement a command runtime, background agents, multiple foreground sessions, persistent automatic checkpoints or autonomous execution. The wider command architecture remains subject to its recorded approval status.
+
+
+## 18. Work Mode and Control Panel alignment — EEPC-04
+
+**Milestone:** FACTORY-MILESTONE-EEPC-001  
+**Task:** EEPC-04 — Align Work Mode and Control Panel specifications with approved startup, control order and styling  
+**Status:** COMPLETED — specification updates saved and repository read-back verified (2026-12-18).
+
+### 18.1 Authoritative documents aligned
+
+- `00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Dedicated_Work_Mode_Specification_v1.0.md`, Section 3.21.
+- `00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Control_Panel_Integration_Specification_v1.0.md`, Section 14.
+- `00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Button_Layout_and_Control_Panel_Component_Master_v1.0.md`, Section 3.5.
+
+### 18.2 Verified alignment
+
+The three primary Work Mode controls retain their exact order and established geometry:
+1. NEXT STEP — unchanged, green outline.
+2. RECOMMENDATIONS — directly beneath NEXT STEP, using the approved green recommended-action outline/style rather than the earlier blue treatment.
+3. REALIGN ROADMAP — third, standard subtle-orange outline.
+
+The current Dedicated Work Mode startup sequence is CONTINUE → STATUS → PROGRESS TRACKER. SPEED remains an always-applied fastest-practical-safe-route rule within this mode, not a separate button/startup action. AUTO SPEED and FULL AUTO remain independent settings; their states are displayed truthfully and neither is silently enabled. The existing silent /work context application remains additive and does not create a second activation command or grant permission.
+
+### 18.3 Verification and boundaries
+
+All three authoritative documents were fetched after their updates. Read-back checks confirmed the new superseding sections, green RECOMMENDATIONS styling and button order. The Work Mode and Control Panel Integration documents also passed startup-sequence checks; the Component Master was verified against its relevant button-order and styling requirements.
+
+This completes the EEPC-04 documentation-alignment task only. It does not establish a persistent native menu, executable button handlers, stored automation states or repeatable software interaction tests.
