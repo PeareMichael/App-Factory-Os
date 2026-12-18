@@ -534,3 +534,31 @@ This clarification does not change action meanings, button order, canonical rout
 
 **Implementation status:** Design clarification recorded. The repository contains no executable Work Mode menu runtime or persistent button handlers; native rendering and handler execution remain NOT IMPLEMENTED / NOT VERIFIED. ChatGPT Work Mode responses must provide the three conversational action controls wherever the interface supports them, without claiming native persistence.
 
+
+
+## 3.12 Superseding placement of Work Mode supporting controls — user-approved 18 December 2026
+
+**Status:** USER-APPROVED — 18 December 2026. This section records the approved reconciliation of the secondary Work Menu and automation-toggle layout. It supersedes any earlier placement wording that puts supporting controls between the milestone checklist and the primary action group, or places the automation toggles immediately above the primary actions.
+
+The approved Work Mode interface hierarchy is:
+
+1. **Active milestone header** — verified current milestone.
+2. **Compact milestone checklist / progress area** — authoritative task state from the Progress Tracker.
+3. **Primary action group**, immediately beneath the checklist, in the unchanged order and styling:
+   - **NEXT STEP** — green outline.
+   - **RECOMMENDATIONS** — green recommended-action outline/style.
+   - **REALIGN ROADMAP** — standard subtle-orange outline.
+4. **USER INPUT** — multi-line field immediately below the three primary actions. Its presentation is approved; its behaviour remains undefined/reserved for a later user decision under §3.11 and the Dedicated Work Mode specification.
+5. **Supporting controls area** — all secondary navigation, continuity, session, automation and contextual controls appear below USER INPUT or in a separate supporting view. They must not interrupt, displace or obscure the milestone/checklist/primary-action/USER INPUT hierarchy.
+
+The supporting area retains the existing Work Menu features and meanings; this layout decision does not add new commands or automation controls:
+
+- **Progress and navigation:** CONTINUE, STATUS, PROGRESS TRACKER and WORK MENU.
+- **Session and continuity:** WORK SESSION, CHECKPOINT, HOLD / PAUSE and RESUME when applicable.
+- **Automation:** exactly two independent ON/OFF controls, AUTO SPEED and FULL AUTO. Display only their actual verified states; otherwise show NOT VERIFIED/UNAVAILABLE. Neither is silently enabled, and neither grants permission or bypasses approval gates.
+- **Recommended next action:** retain the separate, dynamically named green recommended-action control required by the Control Panel Integration Specification. It is distinct from the RECOMMENDATIONS primary button and from SESSION's FACTORY OS RECOMMENDATION item. Show it in the supporting area when a verified eligible next action exists; route it through the normal command/policy checks.
+- **Contextual actions:** show only actions relevant to the current project, task, stage, permissions and blockers. Less-used actions may be grouped under MORE or a relevant category. Examples include repository/specification inspection, dependency review, evidence review, approval review, authorised testing and handover preparation.
+
+This decision preserves all existing Work Menu items, hidden startup checks, commands, meanings, canonical routing, toggle independence, session behaviour, and authority/approval boundaries. It changes their visual grouping/placement only. The Work Session launcher remains navigation to the separate configuration view and does not start a session or change automation states.
+
+**Runtime status:** Approved design reconciliation recorded. Persistent native rendering, durable toggle storage and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED until independently implemented and tested.
