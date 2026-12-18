@@ -363,3 +363,24 @@ Add a matching typed command, **`/work-session`**, to open the configuration vie
 ## 12. Change history — Work Session launcher
 
 - 2026-12-18 — user-authorised addition — added a WORK SESSION button to the main Work Menu to open the timed-session configuration view without starting a session.
+
+
+## 3.12 Work Session goal selector — accepted addition
+
+The WORK SESSION configuration view must include a **SESSION GOAL** selector so the user can choose what the timed session should work towards. Place it after the session profile choices and before the work-intensity selector.
+
+The selector must:
+- Present available goals from the authoritative Factory OS goal/roadmap records, with concise goal names and enough context to distinguish them.
+- Include the current active goal when one exists, while allowing the user to choose another eligible recorded goal.
+- Allow a specific eligible task under a goal to be selected when the user wants a narrower session target.
+- Offer **Custom session goal** for a goal stated by the user for this session only. It must be clearly marked session-only and must not be silently added to or replace the programme roadmap.
+- Require one primary session goal. If the selected goal has eligible dependencies, the session may work through those dependencies only where they are within the goal's approved scope and existing permissions.
+- Show the selected goal clearly before **START WORK**. If no authoritative goal records can be read, say so and allow a user-entered session-only goal rather than inventing a goal list.
+
+Selecting a session goal sets the target for that session only. It does not change the programme's active goal, roadmap order, task priorities, workstream, approvals or permissions. Changing the session goal must preserve the current checkpoint and must not discard existing work. If the selected goal is blocked, unavailable or outside the current authorised scope, explain why and request the necessary user decision instead of silently switching targets.
+
+**Acceptance criteria:** the selector lists only grounded available goals/tasks; the user can choose a recorded goal, a specific eligible task or a custom session-only goal; the selected target is visible before start; and selection does not mutate the programme goal, roadmap, permissions or approval state.
+
+## 12. Change history — Work Session goal selector
+
+- 2026-12-18 — user-authorised addition — added a SESSION GOAL selector to the timed Work Session configuration, with authoritative goal choices, optional task-level targeting and a session-only custom goal. Selection does not alter the programme's active goal or permissions.
