@@ -163,3 +163,14 @@ The mandatory pre-send enforcement and test requirements are defined by FACTORY-
 Rule 1 is mandatory: ALWAYS SHOW BUTTONS. Before a response is released, a pre-send validator must detect questions, decision requests, recommendations requiring a choice, approval requests and requests for direction, then verify that relevant actionable clickable answer buttons are present wherever the interface supports them. Include a selectable recommendation and Other/free-text route where useful; retain typed replies. Validate exact approval scope, action binding, truthful result feedback and policy/permission boundaries. If controls are genuinely unavailable, use the documented concise fallback and disclose the limitation. A failed validation must cause correction before release, not silent waiver.
 
 Required repeatable tests cover direct and follow-up questions, recommendations, Other/free-text, typed replies, missing-button rejection/correction, platform fallback, scoped approvals, action/result truthfulness, irrelevant-button avoidance, and operation across AUTO/SPEED/CONTINUE and supported modes. Test evidence is required before implementation/testing/verification status can be claimed. This is a saved specification requirement, not a claim that runtime enforcement already exists, and it does not authorise source-code implementation or execution.
+
+
+## 12. Accepted post-recovery navigation requirement
+
+**Decision:** FACTORY-DEC-UI-003  
+**Status:** ACCEPTED — 2026-12-18  
+**Authoritative decision detail:** Roadmap, Section 25.
+
+After every Factory OS `yo` or `/yo` deep recovery, the recovery response must finish with actionable button(s) at the bottom so the user can proceed directly into the next Factory OS action. CONTINUE is the recommended primary action for resuming unfinished work within existing approval boundaries. Concise secondary choices such as MAIN MENU or PROGRESS TRACKER may be provided when useful. Buttons must perform their stated action; typed replies remain supported. If continuation is blocked or ambiguous, present the relevant next step or focused clarification with buttons. The exact presentation belongs in the Button Layout / Control Panel Component Master when consolidated.
+
+This is an accepted system requirement recorded in the roadmap and register; it does not claim runtime implementation or testing and does not authorise source-code changes or execution.
