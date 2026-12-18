@@ -973,3 +973,35 @@ Retain its Phase A / Phase B structure, dependencies, acceptance criteria and ap
 - CONTINUE and SPEED remain available as operating choices; neither bypasses approval gates.
 
 - 2026-12-18 — FACTORY-DEC-OBJECTIVE-005 — ACCEPTED — PROJECT DECISION — Finish and obtain acceptance of the Factory OS rebuild before resuming the preserved Android App Builder route; supersedes OBJECTIVE-004 only as the immediate priority/order.
+
+
+## 34. User-approved Dedicated Work Mode SPEED rule and startup simplification
+
+**Decision ID:** FACTORY-DEC-WORK-SPEED-002  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE / DESIGN CHANGE  
+**Status:** ACCEPTED — user approved the Work Mode preview.  
+**Implementation status:** RECORDED / PLANNED — authoritative documentation updated; executable menu/runtime behaviour and repeatable interaction tests remain unimplemented/unverified.
+
+### 34.1 Accepted rule
+
+SPEED is an always-applied Dedicated Work Mode operating rule: choose the fastest practical route that maintains quality, safety, accuracy, verification and approval requirements. CONTINUE progresses eligible work under that rule until essential user input, explicit approval or a genuine blocker is required.
+
+### 34.2 Work Mode presentation and startup
+
+- Remove SPEED as a separate Dedicated Work Mode button and startup action.
+- The /work startup sequence is **CONTINUE → STATUS → PROGRESS TRACKER**.
+- Then display **AUTO SPEED** and **FULL AUTO** as independent ON/OFF controls with their actual authoritative states. Do not silently enable either.
+- SPEED itself is not a toggle. AUTO SPEED and FULL AUTO remain separate toggles and retain their existing meanings and authority boundaries.
+- Preserve the three primary Work Mode actions, existing hidden startup checks, recovery/continuity features, secondary controls and approval boundaries.
+
+### 34.3 Scope and supersession
+
+This is a narrow exception for Dedicated Work Mode only. It supersedes older Work Mode specifications that require SPEED to appear as a separate button alongside CONTINUE or as a separate startup action. It does not remove SPEED from other Factory OS menus or alter the global CONTINUE/SPEED paired-button rule outside Dedicated Work Mode. Earlier decisions and wording remain preserved as historical traceability, interpreted under this later mode-specific decision.
+
+### 34.4 Recording and verification
+
+The decision is cross-referenced in the Dedicated Work Mode Specification, Command System Minimum Operational Map, Requirements-to-Document Crosswalk, Control Panel Integration Specification, Unified Operating System Specification, Unified Control Panel Quick Start, Progress Tracker Specification and Full AUTO Controller Specification. Repository changes must be fetched back and checked. Documentation recording does not establish executable behaviour; runtime implementation, persistent state and repeatable interaction tests remain outstanding.
+
+- 2026-12-18 — FACTORY-DEC-WORK-SPEED-002 — ACCEPTED — SYSTEM RULE / DESIGN CHANGE — SPEED made an always-applied fastest-practical-safe-route rule in Dedicated Work Mode; separate SPEED button/startup action removed from that mode; startup simplified to CONTINUE → STATUS → PROGRESS TRACKER; global SPEED controls outside Work Mode preserved.
+
