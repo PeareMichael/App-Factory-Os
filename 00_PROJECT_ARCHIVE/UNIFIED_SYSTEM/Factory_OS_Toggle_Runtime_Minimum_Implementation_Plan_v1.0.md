@@ -162,3 +162,21 @@ No implementation, activation or testing is authorised until the user separately
 
 Detailed implementation boundaries and test-by-test evidence are recorded in:
 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Stage_A_ChatGPT_Prototype_Implementation_Scope_v1.0.md
+
+
+## 11. User-directed Stage A behaviour clarification — 18 December 2026
+
+The user requested the following Stage A interaction correction, without changing the two-stage runtime direction or expanding the previously excluded capabilities:
+
+- Both AUTO SPEED and FULL AUTO have independent ON/OFF controls.
+- AUTO SPEED affects route selection only.
+- FULL AUTO ON only arms the mode; it does not itself initiate work. FULL AUTO OFF disarms it.
+- With FULL AUTO OFF, the three primary actions behave normally.
+- With FULL AUTO ON, selection of NEXT STEP, RECOMMENDATIONS or REALIGN ROADMAP invokes only the selected action and applies foreground conversational orchestration to its eligible in-scope work.
+- The action proceeds without routine step-by-step confirmation until essential user input, explicit approval, a blocker, safety issue or scope/authority boundary is reached. Both user-input and approval requirements are stop conditions; never bypass either.
+- After the required input or approval, continuation remains bounded by the user's instruction and existing authority checks.
+- This does not provide background/unattended execution, durable or cross-chat state, a native controller, or permission to perform excluded external/repository/source-code/build/deployment actions.
+
+This clarification supersedes the prior Stage A manual-demo-only description for primary-action routing. Stage B remains separate and not started. FULL AUTO remains session-only and explicitly labelled SIMULATION ONLY.
+
+**Current conversation setting confirmation:** FULL AUTO SESSION-ON — SIMULATION ONLY; AUTO SPEED NOT VERIFIED. No primary action has yet been selected under this clarified behaviour.
