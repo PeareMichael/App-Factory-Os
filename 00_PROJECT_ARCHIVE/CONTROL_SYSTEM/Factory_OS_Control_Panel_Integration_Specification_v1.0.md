@@ -290,3 +290,21 @@ Until a persistent decision-recording capability is implemented and verified, ch
 ### Balanced decision notes
 
 The initial URE Interface Decision Checklist must display concise, neutral **GOOD POINTS** and **BAD POINTS** for every decision. The authoritative nine-item notes are maintained in the Button Layout & Control Panel Component Master v1.0 under **Balanced decision notes — advantages and drawbacks**. The control-panel view must show both sides before a user submits selections; notes are explanatory and do not themselves constitute approval.
+
+
+## 15. Decisions & Approvals — permanent Control Panel component
+
+**DECISIONS & APPROVALS is a permanent component of the Factory OS Control Panel and Main Menu.** It is part of the integrated control surface, not a temporary conversational checklist. The Button Layout & Control Panel Component Master remains the visual authority; this addition does not change the approved layout or appearance.
+
+The default decision view is driven by the verified active programme-priority goal. It presents the goal and an ordered path of steps/milestones required to reach it, with only relevant decisions shown in that goal path. Other decision sets remain separately accessible and must not be mixed into the active-goal list.
+
+Every decision presents three alternative routes in a fixed order:
+1. **RECOMMENDED** — best overall balance based on current evidence and constraints.
+2. **SPEED** — quickest practical route, with deferred work and trade-offs disclosed.
+3. **FULL SAFE** — most cautious route, with additional checks and safeguards.
+
+Each route has its own concise **GOOD POINTS** and **BAD POINTS**. No route is preselected. Each decision shows its identifier, purpose, affected milestone, dependencies, blockers and any separate approval gate. The goal path distinguishes verified completion, current work, upcoming work, blocked work and pending user decisions.
+
+Selecting a route records a design choice only after the authoritative decision-recording operation confirms success. It does not grant implementation or other restricted permissions. Completion of a step requires its work and evidence to meet defined exit criteria. After a confirmed decision update, refresh the path while preserving prior decisions and evidence. If active goal data or durable storage is unavailable, disclose the limitation and do not fabricate state or claim persistence.
+
+The existing visual design, layout, control positions and colour semantics remain unchanged. The three routes and their trade-off notes are content within the existing decision items. Runtime implementation and acceptance remain unverified.
