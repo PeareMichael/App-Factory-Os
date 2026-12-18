@@ -11,6 +11,8 @@
 
 ## 1. Executive design decision
 
+**Current programme objective:** FACTORY-DEC-OBJECTIVE-003 — complete and verify Factory OS itself inside ChatGPT; the Android App Builder is downstream.
+
 Factory OS is designed as one integrated, modular operating environment rather than a collection of loosely connected command lists, menus, trackers and workflows.
 
 The architecture has one authoritative system state, one command/action execution pipeline, one permission and approval authority, one event and evidence model, and replaceable domain services. The user interface, typed commands, workflow steps and future automation all call the same registered operations.
@@ -26,11 +28,11 @@ The design is complete at the architectural level. Implementation is incremental
 
 ### 1.1 Product direction
 
-Factory OS begins as an Android App Builder and later expands into a broader Development OS. Termux is a temporary development foundation only; it must not become a runtime dependency of the finished product.
+The current deliverable is Factory OS itself as a functioning operating environment inside ChatGPT. The Android App Builder is a later downstream capability, to be considered only after the Factory OS foundation is complete and accepted. A broader standalone Development OS remains a longer-term direction. Termux is a temporary development foundation only; it must not become a runtime dependency of a finished standalone product.
 
 The governing product principle remains:
 
-> Build the shortest complete path to a working APK. Do not build anything else until it is needed.
+> Complete and verify the Factory OS operating environment first. Defer the Android App Builder until the Factory OS foundation is complete and accepted.
 
 The wider architecture is designed now so later modules fit cleanly, but only the current milestone is implemented at a time.
 
@@ -717,93 +719,75 @@ Domain models, command definitions, workflow definitions, policies and acceptanc
 
 The architecture is designed in full, but implementation follows dependencies and the existing priority order.
 
-### Phase 0 — Baseline and specification reconciliation
+### Phase 0 — Authority and requirements reconciliation
 
 - Locate the protected Master Specification v1.0 and Technical Architecture Addendum, or record that they remain unavailable.
-- Complete the document crosswalk and conflict/omission audit.
-- Confirm the authoritative specification set.
+- Complete and maintain the requirement-to-document crosswalk and conflict/omission audit.
+- Confirm the authoritative specification set and preserve document authority/status distinctions.
 - Keep protected documents unchanged.
+- Reconcile this architecture and its historical phase references with accepted decision FACTORY-DEC-OBJECTIVE-003.
 
-**Exit gate:** Document authority and conflicts are understood; no protected source was altered.
+**Exit gate:** Document authority and conflicts are understood; the accepted Factory OS objective controls current sequencing; no protected source was altered.
 
-### Phase 1 — Progress Tracker (first implementation priority)
+### Phase 1 — Core architecture and shared operating state
 
-- Finalise the tracker data contract.
-- Define shared project/goal/milestone/workstream/workflow/task/evidence records.
-- Implement tracker reads and evidence-backed updates.
-- Integrate Status, Tasks, Roadmap, Next, Continue and Resume as views/actions over the same records.
-- Bind the Continue-menu Progress Tracker button and /progress to the same operation.
-- Define AUTO, SPEED and CONTINUE policies and user-input stopping behaviour.
-- Implement clickable decision choices with Other/free text where supported.
-- Add mandatory Rule 1 pre-send validation to the response pipeline; block/correct non-compliant choice-seeking responses before release.
-- Add repeatable tests for button presence, follow-up questions, typed replies, fallback, approvals, action binding and AUTO/SPEED/CONTINUE operation; retain evidence.
+- Confirm the integrated Factory OS operating model, logical component boundaries and dependencies.
+- Define the minimum shared identity, project, goal, task, decision, approval, evidence and session state contracts.
+- Keep logical responsibilities integrated where a simpler shared implementation is sufficient; avoid speculative infrastructure.
 
-**Exit gate:** All tracker acceptance criteria pass; state persists and reloads from the designated durable record; no false background activity is reported.
+**Exit gate:** Core architecture and shared state contracts are coherent, traceable and consistent with the accepted Factory OS scope.
 
-### Phase 2 — Core state, command registry and dispatcher
+### Phase 2 — Universal Recovery Engine (foundational shared infrastructure)
 
-- Implement canonical command schema and alias rules.
-- Implement context resolution, validation and command lifecycle.
-- Implement shared state and event journal.
-- Add idempotency and conflict detection.
-- Add command discovery/help.
+- Define and implement the Recovery Manifest as an index to authoritative masters, active goal/task, command definitions, latest checkpoint and outstanding issues.
+- Establish the five recovery layers: identity/rules, project state, decisions, integrity verification and automatic continuation.
+- Define meaningful-change checkpoint triggers and verified checkpoint records.
+- Implement GREEN/AMBER/RED recovery-state handling and safe stop/continue rules.
+- Route all core commands through the same recovery procedure.
+- Add recovery tests for missing/stale state, conflicts, unavailable records, pending approvals, interrupted tasks, duplicate operations, wrong-project references and successful restoration.
 
-**Exit gate:** Typed and button operations use the same handlers; command tests pass.
+**Exit gate:** Recovery behaviour is specified and verified against the URE acceptance tests; platform limitations and persistence boundaries are truthful and documented.
 
-### Phase 3 — Permission and approval engine
+### Phase 3 — Control and command system
 
-- Implement policy evaluation and scoped approval records.
-- Integrate risk classification and permission checks.
-- Enforce AUTO/SPEED/CONTINUE restrictions.
-- Add audit evidence.
+- Implement canonical command schema, aliases, context resolution, validation and command lifecycle.
+- Implement shared command dispatch and event recording with idempotency and conflict detection.
+- Reconcile Main Menu, Work Menu, Session Controls, button-to-command bindings and shared permission gateway.
+- Generate controls from registered operations and current state; ensure every visible action maps to a valid operation.
 
-**Exit gate:** All approval and negative tests pass; no bypass path remains.
+**Exit gate:** Typed commands and buttons use the same handlers; command/control tests pass; permission checks cannot be bypassed.
 
-### Phase 4 — Workstreams, workflows and task execution
+### Phase 4 — Operating capabilities
 
-- Implement workstream/workflow/task models.
-- Implement workflow stage transitions, pause/resume/cancel and failure recovery.
-- Integrate dependency graph and task manager.
+- Implement workstream/workflow/task models and workflow stage transitions, pause/resume/cancel and failure recovery.
+- Integrate Work Mode, profiles, session lifecycle, AUTO/FULL AUTO, SPEED and CONTINUE policies.
+- Integrate goal/task management, dependency tracking, recommendations and the evidence-backed Progress Tracker.
+- Add mandatory Rule 1 pre-send validation to the extent supported by the ChatGPT operating layer; explicitly document that arbitrary platform-level response interception is not available unless separately implemented and verified.
+- Add repeatable tests for buttons, typed replies, approvals, action binding, mode boundaries and user-input stopping behaviour.
 
-**Exit gate:** End-to-end workflows can be resumed without losing verified state.
+**Exit gate:** Operating capabilities share the same verified state and permission model; tests pass without false claims of background activity or platform enforcement.
 
-### Phase 5 — Control panel and interaction surfaces
+### Phase 5 — Records and System Master
 
-- Generate buttons/menus from command registry and state.
-- Implement context-sensitive visibility, disabled explanations and accessible controls.
-- Bind approval and decision UI to exact scopes.
-- Add UI contract tests, including mandatory Rule 1 pre-send validation and regression coverage across modes/components.
+- Identify and consolidate the authoritative System Master and Component Master map without duplicating authoritative requirements.
+- Reconcile accepted decisions, specifications, registers and evidence references.
+- Complete Goal 3's proportionate data-collection workflows: approved sources, permissions/privacy, validation/provenance, normalisation, storage/access/retention, refresh, exceptions and audit.
+- Preserve project separation and protected-document boundaries.
 
-**Exit gate:** Every visible action maps to a valid registered operation; every choice-seeking response passes Rule 1 validation; tests pass.
+**Exit gate:** System Master and component references are traceable; Goal 3 acceptance criteria are met; records and collection workflows are permission-aware and auditable.
 
-### Phase 6 — Behaviour, session and knowledge management
+### Phase 6 — Verification and acceptance
 
-- Integrate profiles, modes, autonomy and response settings.
-- Implement Source Code Session lifecycle.
-- Integrate decisions, requirements and specification traceability.
+- Run proportionate available checks across recovery, commands, controls, operating capabilities, records and permission boundaries.
+- Verify recovery and continuation behaviour, including GREEN/AMBER/RED cases.
+- Record evidence, defects, limitations, unresolved decisions and acceptance status.
+- Do not claim persistent runtime behaviour, background work or implementation where only a specification exists.
 
-**Exit gate:** Session switching and recovery preserve all relevant state and approvals without expanding permissions.
+**Exit gate:** Factory OS is assessed against explicit evidence-based acceptance criteria; remaining platform limitations and deferred capabilities are clearly recorded.
 
-### Phase 7 — Capability, resource and integration management
+### Downstream phase — Goal 0 Android App Builder
 
-- Implement capability registry and integration adapters.
-- Implement resource/dependency catalogue.
-- Add health and compatibility checks.
-
-**Exit gate:** Capability status is accurate, permissioned and testable.
-
-### Phase 8 — Assurance, backup, restore and hardening
-
-- Implement system check, simulation and impact analysis.
-- Implement backups and restore validation.
-- Run security, privacy, accessibility, regression and recovery tests.
-
-**Exit gate:** Required assurance suite passes and limitations are documented.
-
-### Phase 9 — Goal 0 Android App Builder
-
-After the Progress Tracker and required operating foundation are complete, continue with the smallest complete Android App Builder that produces a genuine, retrievable, installable and functionally tested APK. Preserve source code and reproducibility. Reserve documented extension points where useful, but do not create speculative empty source-code modules, placeholder classes or dormant services. Implement only the minimum modular boundaries required for the first working App Builder.
-
+Only after Factory OS itself is complete and accepted may the downstream App Builder workstream be considered for activation. Retain the existing Goal 0 acceptance criteria: a genuine, retrievable, installable and functionally tested APK, with reproducible source and evidence. Do not let this downstream work displace the current Factory OS objective or bypass separate implementation approvals.
 ---
 
 ## 19. Acceptance definition for the integrated system
@@ -862,10 +846,10 @@ Factory OS must be modular and extensible by design. Future capabilities must be
 
 ### 22.2 Lean first-release constraint
 
-- Build only the core services and feature modules required for the first genuine, buildable, installable and testable Factory OS Android App Builder.
+- For the current programme, build or operate only the minimum capabilities required to complete and verify Factory OS inside ChatGPT. The Android App Builder's core services and feature modules belong to the downstream Goal 0 stage after Factory OS acceptance.
 - Do not create speculative empty source-code folders, placeholder classes, dormant services or pretend-functional modules merely to reserve future possibilities.
 - Define only the minimum module boundaries and contracts needed by current requirements. Do not build a generic plugin framework, module marketplace, dynamic loader or elaborate extension runtime unless a demonstrated requirement makes it necessary.
-- Extensibility must not delay the first working App Builder or weaken its quality, security, verification or approval gates.
+- Extensibility must not delay completion and acceptance of the current Factory OS operating environment. When the downstream App Builder stage is authorised, extensibility must not weaken its quality, security, verification or approval gates.
 
 ### 22.3 Module design requirements
 
@@ -896,7 +880,7 @@ When a capability is implemented as a module:
 
 ### 22.6 Delivery priority
 
-The shortest safe path to the first working App Builder takes precedence over speculative extensibility work. Build the smallest complete product on sound modular boundaries, then extend it in response to validated requirements. This rule is not permission to implement source code, create modules, run builds or execute tools; existing explicit approval gates continue to apply.
+The shortest safe path to completing and verifying Factory OS inside ChatGPT takes precedence over downstream App Builder delivery and speculative extensibility work. Build or operate only the minimum coherent Factory OS foundation required by the accepted rebuild sequence, then consider the smallest complete App Builder after Factory OS acceptance. This priority rule is not permission to implement source code, create modules, run builds or execute tools; existing explicit approval gates continue to apply.
 
 
 
