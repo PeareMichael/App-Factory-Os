@@ -257,3 +257,22 @@ The check must be performed automatically on every `/work` activation, including
 ## 12. Change history — hidden startup integrity check
 
 - 2026-12-18 — user-authorised addition — every `/work` activation must run a hidden system-memory recovery, interface/command validation, operating-state recovery, continuity restoration and consistency check before activating the Work Mode menu. The routine is a specification requirement; runtime implementation and cross-chat persistence remain unverified.
+
+## 3.9 Permanent recommended next-action button — accepted addition
+
+The Dedicated Work Menu must always display one prominent **green recommended-action button** as a permanent control, including when the recommended action changes. This is separate from the persistent **CONTINUE** control; neither replaces or hides the other.
+
+- The button label must name the specific next action recommended by Factory OS (for example, **CONTINUE DOCUMENT CROSSWALK**), not merely say “Recommended”.
+- Select the recommendation from the current goal, task, verified project state, dependencies, blockers and applicable approval boundaries.
+- Refresh the recommendation whenever the task state or best next action changes. Do not leave a stale recommendation displayed.
+- Activating the button must invoke the named recommended action through the same registered command/handler and policy checks used by its typed-command equivalent. It must not merely open an unrelated menu or claim that work has started before the action is invoked.
+- If the next step requires user input or approval, the button must clearly lead to that exact decision/approval request; it must not perform the gated action.
+- Do not recommend unavailable, unverified or unauthorised operations as executable. If no safe actionable recommendation exists, show the appropriate blocked/waiting state and a truthful next-step label.
+- Preserve the existing menu hierarchy and all existing controls, including CONTINUE and the separate SPEED control. The green button is additive and must not reorder or remove existing controls.
+- The recommendation is guidance, not permission. All existing scope, approval, safety and verification rules remain in force.
+
+**Runtime note:** This is an accepted interface requirement. Persistent display, dynamic recommendation selection and button-handler execution are not claimed to exist until implemented and tested in the Factory OS runtime.
+
+## 12. Change history — recommended next-action control
+
+- 2026-12-18 — user-authorised addition — permanent green recommended next-action button added to the Work Menu contract; it dynamically names and invokes the best eligible next action while remaining separate from CONTINUE and subject to all existing approval gates.
