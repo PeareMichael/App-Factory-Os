@@ -147,3 +147,23 @@ Changes of this kind that the user accepts as part of the Factory OS system must
 - This rule does not authorise source-code changes, builds, execution, merges or other actions that require separate approval.
 
 Current accepted control layout reference: Factory OS Master Start Layout v1.0 — CONTINUE, SPEED, STATUS and Progress Tracker. Treat this as the provisional master layout until a later user-approved revision.
+
+## 10. Permanent roadmap recording rule — new system rules, changes and decisions
+
+Every new Factory OS system rule, accepted system change and important project decision must be recorded in the permanent Factory OS roadmap, as well as in the relevant detailed specification when appropriate. These decisions must not remain only in chat history.
+
+- Add a concise, dated entry to the roadmap decision/change record whenever the user establishes or approves a new system rule, changes an existing rule/control/layout/workflow, or makes an important decision affecting objectives, scope, architecture, priorities, sequencing, approvals, project boundaries or acceptance.
+- Record the decision accurately, including its status (proposed, accepted, superseded or rejected), its effect, and any implementation or follow-up work required.
+- Update the relevant feature specification or register as well when detailed requirements need to be preserved; the roadmap remains the central permanent index and decision record.
+- Preserve earlier decisions for traceability. Do not silently overwrite history; mark superseded decisions and link the replacement.
+- Do not record casual conversation or minor temporary preferences as important project decisions.
+- After each recording, retrieve the saved roadmap and verify the entry. Report the exact path, branch and commit.
+- If the save or verification fails, disclose that clearly. Never claim a decision is permanently recorded until the repository confirms it.
+- This recording rule does not itself authorise implementation, source-code edits, builds, execution, installation, merging or other separately gated actions.
+
+### Decision and change log
+
+- 2026-12-18 — ACCEPTED — Relevance-led testing: test controls, components and integrations while working only when a check is relevant and useful; avoid unnecessary testing interruptions.
+- 2026-12-18 — ACCEPTED — Factory OS Master Start Layout v1.0: CONTINUE, SPEED, STATUS and Progress Tracker, provisionally adopted as the reference layout.
+- 2026-12-18 — ACCEPTED — Save-and-persist: accepted Factory OS system changes must be saved to durable project records and verified by retrieving them.
+- 2026-12-18 — ACCEPTED — Delivery priority: prioritise the fastest practical route to a buildable, working Factory OS Android App Builder without weakening essential quality, security, testing or approval requirements.
