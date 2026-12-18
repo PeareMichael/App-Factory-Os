@@ -589,3 +589,22 @@ The two independent mode controls, AUTO SPEED and FULL AUTO, must be presented a
 This is a placement and control-presentation change only. It does not change the primary action order, button styling, toggle semantics, command routing rules, session-only limitation, or execution permissions.
 
 **Implementation status:** Layout specification saved. This does not establish that persistent native controls or repository runtime handlers have been implemented or tested.
+
+## 3.14 /work command output — Work Menu only — user-approved 18 December 2026
+
+**Status:** USER-APPROVED COMMAND-PRESENTATION CHANGE — 18 December 2026.
+
+When the user enters /work, the visible response must consist only of the Work Menu interface, matching the approved Work Menu presentation. Do not prepend or append automatic startup narration, status reports, progress trackers, task summaries, mode-state explanations, recovery notes, or commentary.
+
+The Work Menu consists of:
+- NEXT STEP
+- RECOMMENDATIONS
+- REALIGN ROADMAP
+- USER INPUT field
+- Compact AUTO SPEED and FULL AUTO single-button toggles beneath the primary action group and USER INPUT field, as specified in §3.13.
+
+The command may apply the Factory OS operating context silently, but activation itself must not create additional visible output. Do not automatically run or display CONTINUE, STATUS, or PROGRESS TRACKER as part of the /work response. These remain separately available when explicitly requested.
+
+This changes only the visible output of /work. It does not remove or disable the separately callable status, progress, continuation, or recovery commands; it does not change mode states, activate either toggle, start work, or grant additional permissions.
+
+**Runtime status:** Command-presentation specification recorded. The ChatGPT response must follow this rule; this record alone does not establish implementation of a persistent native application runtime.
