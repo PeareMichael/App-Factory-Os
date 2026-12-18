@@ -326,3 +326,29 @@ When the user says “the System”, interpret it as Factory OS in its entirety.
 6. Verify the master documents and update the central document register with canonical paths, authority, status and source-document disposition.
 
 **Follow-up:** Complete the component inventory and proposed master map before creating or renaming canonical master files. The System Master must include all general development rules; do not create a separate general Development Rules Master unless the user later requests it.
+
+## 15. Accepted System architecture principle — one integrated Factory OS program
+
+**Decision ID:** FACTORY-DEC-INT-001  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE  
+**Status:** ACCEPTED  
+**Implementation status:** RECORDED / PLANNED — this is an approved long-term architectural direction, not a claim that an integrated program already exists.
+
+The user's long-term intention is for Factory OS to become **one integrated system program**. Its components and subsystems are parts of the same coherent software system, not a collection of unrelated standalone tools merely grouped under one interface.
+
+### Requirements and design implications
+
+- Design permanent components as cooperating parts of one overall Factory OS architecture, with clear responsibilities and documented interfaces.
+- Establish shared system-wide foundations where appropriate, including identity/configuration, project and task state, records, permissions/approvals, command handling, navigation, diagnostics and event/status reporting. Do not create duplicate independent stores or competing sources of truth for the same system data.
+- Coordinate cross-component workflows and state through defined system contracts rather than ad-hoc point-to-point behaviour.
+- Maintain a consistent user experience, terminology, navigation model and interaction conventions across the System.
+- Keep components cohesive and independently testable, but ensure their interfaces and dependencies support integration into the single overall program.
+- Avoid treating a Component Master as a commitment to build a separate application or separately deployed product. A component is a logical and architectural part of Factory OS unless a separate deployment is explicitly justified and approved.
+- Define component boundaries and integration contracts in the System Master and relevant Component Masters. Review dependencies, data ownership, permissions, error handling, version compatibility and failure isolation.
+- Prefer the simplest architecture that achieves reliable integration. Do not build speculative frameworks, microservices, plugins or distributed infrastructure without a validated need.
+- Develop incrementally: components may be implemented and verified separately, but integration must be planned and tested as part of the overall System.
+- The System Master remains the top-level authority for the integrated program; Component Masters provide detailed specifications for its permanent parts.
+
+**Scope clarification:** This principle establishes the intended end state and architecture direction. It does not require every component to be implemented immediately, does not override the staged delivery roadmap, and does not authorise source-code changes, builds, execution, installation or repository merges. The first working Android App Builder remains the immediate delivery priority.
+
