@@ -1052,7 +1052,7 @@ This is the ordered delivery path for this milestone. The roadmap records the go
 | 4 | EEPC-04 | Reconcile Work Mode and Control Panel specifications with the approved silent /work context application, startup order, independent AUTO SPEED/FULL AUTO states, SPEED route-selection rule, three-button order, names, styling and meanings. Preserve existing controls and approval gates. | Existing Work Mode decisions and §3.20 | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
 | 5 | EEPC-05 | Update the Requirements-to-Document Crosswalk and roadmap references: map every accepted rule to its authoritative document, identify superseded/conflicting wording, distinguish approved/planned/implemented/tested/verified states, and record unresolved ownership or runtime gaps. | EEPC-01 to EEPC-04 | COMPLETED — CROSSWALK UPDATED AND READ-BACK VERIFIED |
 | 6 | EEPC-06 | Perform a read-only cross-document consistency review across the affected Progress Tracker, Unified Operating System, Command System, Dedicated Work Mode, Control Panel Integration and Requirements-to-Document Crosswalk documents. Check terminology, session/workstream distinction, status model, dependencies, approvals, button behaviour, startup, persistence and runtime limitations. Resolve or record discrepancies. | EEPC-05 | REVIEW COMPLETED — DISCREPANCIES LOGGED; EXIT CRITERION PENDING EEPC-11 |
-| 7 | EEPC-07 | Exercise NEXT STEP incrementally using the existing Work Mode action route. Verify it advances only the next authorised task, respects dependencies and approval gates, reports blockers accurately and preserves the existing button identity and position. | EEPC-04; available conversational control | QUEUED |
+| 7 | EEPC-07 | Exercise NEXT STEP incrementally using the existing Work Mode action route. Verify it advances only the next authorised task, respects dependencies and approval gates, reports blockers accurately and preserves the existing button identity and position. | EEPC-04; available conversational control | PARTIALLY TESTED — conversational /next routing verified; native button/runtime unavailable and untested |
 | 8 | EEPC-08 | Exercise RECOMMENDATIONS incrementally. Verify recommendations are grounded in current project state, distinguish suggestions from approved work, appear directly below NEXT STEP and preserve the approved green recommended-action style. | EEPC-04; available conversational control | QUEUED |
 | 9 | EEPC-09 | Exercise REALIGN ROADMAP incrementally. Verify it reviews goals, milestones, tasks, dependencies, duplication and priority without silently changing accepted scope or bypassing approval. | EEPC-04; available conversational control | QUEUED |
 | 10 | EEPC-10 | Exercise /work and continuation behaviour against the agreed startup and operating rules: silent context application, CONTINUE → STATUS → PROGRESS TRACKER, actual independent AUTO SPEED/FULL AUTO state reporting, and CONTINUE/RESUME dependency-aware coordination. Do not claim unimplemented native runtime features. | EEPC-02 to EEPC-04 | QUEUED |
@@ -1188,3 +1188,18 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 **Exit-criterion impact:** The EEPC-001 no-material-contradiction criterion is not yet satisfied because D-EEPC06-01 and D-EEPC06-02 remain ambiguous. These are assigned for minimal correction and read-back verification under EEPC-11, after the planned conversational control exercises. D-EEPC06-03 is a historical-record clarity correction.
 
 **Next task:** EEPC-07 — exercise NEXT STEP incrementally using the existing Work Mode action route. This is a conversational control test only; it cannot establish persistent native UI or runtime behaviour.
+
+
+### 35.12 EEPC-07 execution record — NEXT STEP
+
+**Task:** EEPC-07 — Exercise NEXT STEP incrementally using the available Work Mode action route.  
+**Status:** PARTIALLY TESTED — conversational /next routing exercised; native button/runtime behaviour remains unimplemented and untested.  
+**Progress Tracker evidence:** Section 21 of `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md`.
+
+**Test result:** The user-issued /next request selected EEPC-07 as the next eligible task after EEPC-01 through EEPC-06, consistent with the ordered roadmap and recorded prerequisites. The interaction did not invoke or simulate a native NEXT STEP button click.
+
+**Verification boundary:** Conversational task selection passed. Native button identity/position, executable click handler, canonical dispatcher, persistent state and end-to-end dependency/approval/blocker scenarios remain NOT TESTED / NOT VERIFIED because the repository contains no executable Work Mode menu runtime or command handlers. This partial test does not satisfy the full EEPC-07 acceptance criteria.
+
+**Repository evidence:** Progress Tracker Section 21 and this roadmap execution record were saved and fetched back. This record documents a conversational route test only; no software implementation or native UI test is claimed.
+
+**Next task:** EEPC-08 — exercise RECOMMENDATIONS within the available conversational interface and record unsupported native behaviour as untested.
