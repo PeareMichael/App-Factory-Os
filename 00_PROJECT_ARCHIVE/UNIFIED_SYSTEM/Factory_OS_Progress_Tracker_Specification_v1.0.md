@@ -536,3 +536,33 @@ EEPC-06 review work is complete. The discrepancies are assigned for controlled, 
 **Overall status:** PARTIAL. The available conversational route and current specifications are aligned on the approved `/work` and continuation rules. Full EEPC-10 acceptance requires executable runtime and authoritative state/checkpoint sources that are not present in the inspected repository.
 
 **Next task:** EEPC-11 — reconcile and correct the recorded specification discrepancies, preserve authority boundaries, verify each repository write and retest affected behaviour.
+
+
+## 25. EEPC-11 — discrepancy corrections and retesting
+
+**Task:** EEPC-11 — Record defects, apply the authorised minimal documentation corrections, verify repository writes and retest affected requirements.  
+**Status:** COMPLETED — documentation corrections saved/read-back verified; targeted consistency retests passed. Native runtime limitations remain open for EEPC-12 reporting.
+
+**Corrections applied (18 December 2026):**
+1. **D-EEPC06-01 — Dedicated Work Mode §3.8:** replaced ambiguous recovery of separate AUTO, SPEED and FULL AUTO settings with recovery of the two independent automation states, AUTO SPEED and FULL AUTO. Clarified that SPEED is the always-applied Work Mode route-selection policy, not a separate toggle, and that separate AUTO/SPEED ON/OFF states must not be inferred. Preserved all other hidden startup checks.
+2. **D-EEPC06-02 — Command System §12:** clarified that AUTO SPEED and FULL AUTO are the two independent automation toggles; SPEED is a non-toggle route-selection action where applicable and the always-applied policy within Dedicated Work Mode; CONTINUE is a progression command. Approval and permission boundaries remain unchanged.
+3. **D-EEPC06-03 — Roadmap historical pointers:** labelled the four earlier EEPC execution-record next-task statements (EEPC-01, EEPC-03, EEPC-04 and EEPC-05 records) explicitly as historical pointers, not current active task instructions.
+4. **Crosswalk XW-017:** updated the entry to identify the exact former Work Mode §3.8 ambiguity and point to the corrected interpretation.
+
+**Affected authoritative records:**
+- `00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Dedicated_Work_Mode_Specification_v1.0.md` — §3.8; commit `8e284572834507ed69ac25d6d042f06a925a6922`.
+- `00_PROJECT_ARCHIVE/COMMAND_SYSTEM/Factory_OS_Command_System_Minimum_Operational_Map_v1.0.md` — §12; commit `ea403f7340caf6276e98bb7ac01b6b6265344888`.
+- `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Requirements_to_Document_Crosswalk_v1.0.md` — XW-017; commit `dbb5e99af6b1a888cf6e6d8abb044c41517bdf80`.
+- `00_PROJECT_ARCHIVE/ROADMAP/Factory_OS_Roadmap_and_Open_Work_Register_v1.0.md` — historical pointer labels; commit `261f961c206b751d9a0fece98d44041eabda631b`.
+
+**Retest results:**
+- Work Mode §3.8 correctly identifies AUTO SPEED/FULL AUTO as the two independent automation states: PASS.
+- SPEED is explicitly a policy/non-toggle in Dedicated Work Mode: PASS.
+- Command System distinguishes automation toggles, SPEED route selection and CONTINUE progression: PASS.
+- Crosswalk XW-017 traces the exact former discrepancy and corrected interpretation: PASS.
+- All four earlier roadmap next-task pointers are labelled historical; no stale unlabelled EEPC-02/04/05/06 pointer remains in the execution-record section: PASS.
+- Each of the four repository writes was followed by a fresh fetch and exact-content read-back verification: PASS.
+
+**Limitations:** These are documentation corrections and textual consistency retests. Native Work Mode controls, command dispatcher, persistent automation state, startup recovery and live CONTINUE/RESUME handlers remain unimplemented or unverified. This task does not claim native runtime acceptance.
+
+**Next task:** EEPC-12 — final evidence review, limitation/defect reconciliation and milestone acceptance report.
