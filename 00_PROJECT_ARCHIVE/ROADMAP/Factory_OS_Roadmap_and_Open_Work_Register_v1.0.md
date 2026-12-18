@@ -33,6 +33,7 @@ Open work:
 - Provide clear clickable answer choices when the assistant asks the user to make a decision, including an Other/type-my-own-answer route where useful; ordinary text answers must also work.
 - Implement and verify the Source Code Workflow: inspect repository/branch/working tree; establish baseline; define scope; plan; obtain approval; make focused changes; review diff; run only authorised tests/builds; record evidence; checkpoint and hand over.
 - Define the minimum viable runtime, repository workflow and Android build route needed for the App Builder.
+- Review the proposed Termux build route and its interface: assess feasibility, build workflow, user interaction/interface requirements, limitations and whether Termux is suitable as a temporary build foundation. Record recommendations and dependencies before any execution.
 - Locate the protected Master Specification v1.0 and confirm the identity/location of the referenced Technical Architecture Addendum before declaring the specification package audit complete.
 - Cross-check specifications, commands, workflows and roadmap entries for omissions, conflicts, dependencies, duplicated requirements, risks and unresolved decisions. Keep recommendations separate from approved requirements.
 - Complete FACTORY-GOAL-003: update and reconcile the authoritative System Master/component specifications, then define and document the required data collection workflows.
@@ -706,3 +707,30 @@ Detailed requirements and acceptance criteria: `00_PROJECT_ARCHIVE/CONTROL_SYSTE
 
 This is a documented system requirement only. It does not claim that the ChatGPT UI/runtime already implements these behaviours and does not authorise source-code changes, builds, execution, installation, toolchain changes or merges.
 
+
+
+## 28. Review Termux build route and interface
+
+**Work item ID:** FACTORY-REV-TERMUX-UI-001  
+**Date added:** 2026-12-18  
+**Category:** PROJECT WORK ITEM / TECHNICAL REVIEW  
+**Status:** PLANNED — review requested; no build or interface implementation is authorised by this entry.  
+**Roadmap phase:** Phase A — Minimum Factory OS foundation  
+**Related open decision:** Section 7, item 4 — determine and document the minimum feasible Android build environment and its constraints.
+
+**Purpose:** Review the proposed Termux-based Android build route together with the interface through which the user would operate and monitor it.
+
+**Review scope:**
+- Assess whether Termux is a feasible temporary build environment for the first Factory OS Android App Builder.
+- Review the proposed build workflow, required tools/dependencies, storage and permission constraints, compatibility, reliability and practical limitations.
+- Review the Termux-facing interface: menu/entry points, commands, prompts, progress/status feedback, errors, outputs and the hand-off between Factory OS controls and Termux tasks.
+- Identify which responsibilities belong in Factory OS and which, if any, must be performed locally in Termux.
+- Confirm that Termux is only a temporary build foundation and is not a runtime dependency of the finished Factory OS product.
+- Compare the simplest viable alternative if Termux is unsuitable or creates unnecessary complexity.
+- Produce a concise recommendation, dependency list, risks and next steps before proposing implementation.
+
+**Expected outcome:** An evidence-based recommendation for the minimum practical Termux build workflow and interface, or a justified alternative.
+
+**Authority boundary:** Review and planning only. This item does not authorise Termux commands, package/tool installation, downloads, builds, execution, device changes, source-code edits or interface implementation. Obtain separate explicit approval for any such action.
+
+- 2026-12-18 — FACTORY-REV-TERMUX-UI-001 — PLANNED — Review the Termux Android build route and its operating interface before implementation or execution.
