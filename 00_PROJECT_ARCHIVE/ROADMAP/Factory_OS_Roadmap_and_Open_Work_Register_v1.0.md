@@ -1366,3 +1366,18 @@ The buttons keep their accepted order, styling, meanings, canonical routing and 
 **Authoritative detail:** Dedicated Work Mode Specification §3.24; Button Layout & Control Panel Component Master §3.7; Progress Tracker Specification §30.
 
 **Implementation state:** ACCEPTED AND RECORDED. This defines the ChatGPT-supported Work Mode operating/presentation contract; native persistent checklist rendering, synchronisation and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED.
+
+### 35.23 Work Mode main interface hierarchy — 18 December 2026
+
+**Decision:** ACCEPTED — the user clarified that the milestone checklist and three primary action buttons define the Work Mode interface itself as well as its operating method.
+
+The main interface hierarchy is:
+1. A clearly identified, verified active milestone header.
+2. The authoritative milestone checklist/progress area as the central working surface.
+3. The three primary controls directly below the checklist, in order: **NEXT STEP**, **RECOMMENDATIONS**, **REALIGN ROADMAP**.
+
+Apply the established Factory OS appearance and approved Work Mode button geometry/colours. Supporting status, automation indicators and explanatory information remain secondary and must not displace or obscure the main hierarchy. Use verified Progress Tracker state only; disclose unavailable state rather than inventing it.
+
+**Authoritative detail:** Dedicated Work Mode Specification §3.25 and Button Layout & Control Panel Component Master §3.8.
+
+**Implementation state:** Interface hierarchy ACCEPTED AND RECORDED. Persistent native interface rendering and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED.
