@@ -1407,3 +1407,21 @@ Apply the established Factory OS appearance and approved Work Mode button geomet
 **Supersession and status:** This entry supersedes the earlier green RECOMMENDATIONS styling recorded in §35.21 and any conflicting older styling references. It adds the selector placement and behaviour without changing the existing NEXT STEP action. The approved design is documentation only: persistent toggle-state storage, native handlers, and executable automation runtime remain **NOT IMPLEMENTED / NOT VERIFIED**. This decision does not authorise source-code changes, builds, execution, installation, toolchain changes or merges.
 
 **Authoritative detail:** Button Layout & Control Panel Component Master v1.0 §3.9; Requirements-to-Document Crosswalk §10.2 and §10.3.
+
+
+### 35.25 Deep-recovery reliability recommendations and command-boundary correction — 18 December 2026
+
+**Accepted command boundary:** The user confirms that `yo` means Factory OS deep recovery only; `yoyo` remains MYAI deep recovery only; `/yo` is retired. Neither recovery command enables SPEED, AUTO or FULL AUTO. Recovery landing choices remain NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP in their authoritative order and styling. This is the latest user instruction and supersedes the conflicting `/yo` alias-restoration statement in §35.19. Preserve §35.19 as historical decision history; do not silently delete it.
+
+**Additional recommendations — PROPOSED / AWAITING USER APPROVAL:**
+
+1. **Single Recovery Manifest:** establish one authoritative manifest indexing (not duplicating) the current System Master, command definitions, active goal/task, latest checkpoint, approved decisions, approvals, evidence and outstanding issues.
+2. **Recovery confidence classification:** report GREEN, AMBER or RED only from retrieved and verified evidence. Explicitly identify missing, stale or conflicting context; never claim complete recovery when sources are unavailable.
+3. **Exact resume point:** recovery should distinguish the last completed action, the interrupted/incomplete action, and the next authorised action, preventing duplicated work or skipped steps.
+4. **Focused recovery test suite:** test recovery in a new chat, unavailable records, conflicting decisions, interrupted work, repeat recovery and Factory OS/MYAI separation before relying on the procedure.
+5. **Idempotent recovery:** repeating `yo` against unchanged authoritative inputs should not duplicate tasks, overwrite decisions, create conflicting checkpoints or advance work twice.
+6. **Recovery does not grant permission:** recovered plans and decisions do not independently authorise source edits, builds, execution, downloads, installations, destructive actions or merges. Existing approval gates remain controlling.
+
+**Recommended sequence:** first define and reconcile the Recovery Manifest and confidence-classification requirements; next make the ChatGPT-supported `yo` procedure consistently follow the authoritative recovery contract; then run the focused recovery tests and record limitations. Native URE/runtime implementation remains DEFERRED / INACTIVE under §35.20 unless the user explicitly changes that decision. This recommendation does not reactivate deferred implementation, change the active milestone, or authorise consequential work.
+
+**Implementation state:** ROADMAP ENTRY RECORDED; recommendations remain PROPOSED / NOT APPROVED; no implementation or testing is claimed by this entry. Detailed requirements should be reconciled with the URE and command specifications before implementation.
