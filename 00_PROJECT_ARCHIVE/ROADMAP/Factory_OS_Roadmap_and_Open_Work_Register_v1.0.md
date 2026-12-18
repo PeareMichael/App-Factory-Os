@@ -1298,3 +1298,16 @@ The documentation/conversational scope is ready to be presented for user accepta
 **Explicit exclusions:** This acceptance does not claim or accept as implemented the standalone/native Factory OS runtime, persistent interactive menu/button handlers, authoritative persistent automation-state storage, background execution, automatic persistent checkpoints, URE runtime integration or live cross-chat recovery. These remain future work and retain NOT IMPLEMENTED / NOT VERIFIED status until separately implemented and tested.
 
 **Record status:** USER ACCEPTANCE RECORDED. Repository persistence and read-back verification are required before this record is treated as durably saved.
+
+
+### 35.19 `yo` command alias restoration and Work Mode interface priority — 18 December 2026
+
+**User decision:** ACCEPTED — restore `/yo` as an alias for the canonical standalone `yo` Factory OS deep-recovery command.
+
+**Required behaviour:** Both `yo` and `/yo` invoke the identical recovery procedure. Neither form enables AUTO SPEED or FULL AUTO, changes automation settings, or bypasses approval boundaries. `yoyo` remains reserved for MYAI. The former separate slash-command startup workflow and its automatic activation behaviour remain retired.
+
+**Priority sequence confirmed:** (1) correct and save the `yo` command/alias definition and verify both forms; (2) complete the approved Work Mode interface and connect its controls to canonical command routing and verified project state; (3) run relevant interaction and recovery checks and record limitations.
+
+**Interface boundary:** The approved Work Mode design remains authoritative, including NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP in their approved order and styling. The inspected repository is documentation-only and contains no executable menu runtime, persistent handlers or command dispatcher. This decision records the priority and requirements; it does not claim native interface implementation or authorise source-code changes, builds, execution, installations or merges.
+
+**Verification:** Repository specification and roadmap updates must be fetched back and checked. Command behaviour remains to be tested in ChatGPT; persistent runtime and native interface behaviour remain NOT IMPLEMENTED / NOT VERIFIED.
