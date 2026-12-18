@@ -31,6 +31,11 @@
 | FOS-DOC-009 | Amendment 01 — Mandatory Stop, Idle and Next-Action Prompt | `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Amendment_01_Mandatory_Stop_and_Next_Action_Prompt.md` | Change history; integrated into v1.1 | Fetched and content verified |
 | FOS-DOC-010 | Amendment 02 — Visible Work and Activity Indicator | `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Amendment_02_Visible_Work_and_Activity_Indicator.md` | Change history; integrated into v1.1 | Fetched and content verified |
 | FOS-DOC-011 | Unified Operating System Specification v1.1 | `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Unified_Operating_System_Specification_v1.1.md` | Current consolidated operating-system specification | Fetched in full; 866 lines; both amendments and integration sections present |
+| FOS-DOC-012 | Factory OS Progress Tracker Specification v1.0 | `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md` | Authoritative design for integrated evidence-backed progress tracking | Created and fetch verification pending |
+
+## 2.1 Progress Tracker integration
+
+The user approved the Progress Tracker as a system capability, including a dedicated button in the Continue/continuation menu and the `/progress` command. Its detailed design is recorded in FOS-DOC-012 and integrated into the unified operating specification and control-panel references. The button is a navigation action, not an execution approval. Runtime implementation remains a separate future task requiring its own approval.
 
 ## 3. Protected and required documents not located
 
