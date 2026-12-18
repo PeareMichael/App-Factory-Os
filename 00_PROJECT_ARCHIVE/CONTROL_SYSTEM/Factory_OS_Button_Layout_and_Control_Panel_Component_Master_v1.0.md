@@ -351,3 +351,19 @@ Every button invokes its canonical action through shared command routing and pol
 This is an additive Work Mode control-area definition. It does not alter the permanent appearance profile, Main Menu, SESSION layout, existing secondary Work Menu controls, hidden startup checks, or approval boundaries. AUTO SPEED and FULL AUTO remain separate automation ON/OFF controls as specified in the Dedicated Work Mode Specification.
 
 **Implementation status:** Approved design recorded; native runtime, persistence, handler wiring and repeatable interaction tests remain unimplemented/unverified.
+
+
+## 3.4 Work Mode primary-button geometry — user-confirmed exception
+
+**Status:** USER-CONFIRMED — 18 December 2026.  
+**Authority:** Specific exception to Section 2, limited to the three primary action buttons in the Dedicated Work Menu.
+
+The **NEXT STEP**, **RECOMMENDATIONS** and **REALIGN ROADMAP** buttons use the established full-size rounded/pill-shaped button treatment, not the square-cornered geometry specified for the general control baseline. Retain black centres and white/silver lettering. Preserve the exact order and outline colours already defined in Section 3.3:
+
+1. **NEXT STEP** — green outline.
+2. **RECOMMENDATIONS** — blue outline.
+3. **REALIGN ROADMAP** — subtle orange outline.
+
+This exception applies only to these three primary Work Mode buttons. All other Factory OS controls continue to follow the permanent appearance profile unless separately changed by an approved decision. Button meanings, canonical routing, safety rules and approval boundaries are unchanged.
+
+**Implementation status:** Approved design clarification recorded; native runtime and interaction tests remain unimplemented/unverified.
