@@ -150,3 +150,14 @@ Show a clickable **RECOMMEND** button with the Factory OS work controls when a r
 ## 3.5 Named recommended-action button
 
 After giving a recommendation, show a green clickable button labelled with the **recommended action itself** (for example, **Continue specification audit**), not a generic **RECOMMEND** label. One tap must start that recommended action in the current Factory OS context, subject to the normal command routing and approval checks. If approval is required, the button must present/request that approval instead of executing. Keep the generic RECOMMEND control separate as the way to ask for advice again. Use the same green primary-action style as the other Factory OS controls.
+
+
+## 3.6 AUTO-SELECT RECOMMENDED ACTION setting
+
+Add an ON/OFF setting to the Dedicated Work Menu named **AUTO-SELECT RECOMMENDED ACTION**. Default: **ON**.
+
+- **ON:** Automatically activate a single clear recommended action when it is already authorised, in scope, routine and reversible. Do not wait for a button tap in that case.
+- **OFF:** Show the named green recommended-action button and wait for the user to tap it.
+- If approval is required, the action is outside scope, destructive/irreversible, or materially ambiguous, do not auto-activate. Show the required approval or ask the user to choose.
+- This setting never grants permission or bypasses Factory OS approval and safety rules. Show the current setting state in the Work Menu.
+- Treat persistence across sessions as unverified until a durable software setting is implemented and tested.
