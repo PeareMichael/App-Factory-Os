@@ -283,3 +283,27 @@ This revision applies the user-approved PA-02 corrections to this crosswalk only
 The current delivery sequence is Factory OS foundation → First Website Capability under Roadmap §§35.26–35.27. Work Mode uses NEXT STEP (green), RECOMMENDATIONS (approved green recommended-action outline/style), and REALIGN ROADMAP (subtle orange), in that order. AUTO SPEED and FULL AUTO are independent controls; SPEED is an always-applied Work Mode policy, not a toggle. The approved multi-line USER INPUT field appears immediately below the three primary actions; its behaviour remains undefined pending a later user decision.
 
 - 2026-12-18 — PA-02 corrections approved and applied to this crosswalk; companion register updated separately. Fetch-back verification required before recording repository verification as complete.
+
+## 12. Current Factory OS recovery command correction — 18 December 2026
+
+**Status:** USER-CONFIRMED COMMAND DECISION — current command intent recorded here for cross-document traceability. This entry does not claim the underlying command specification or executable dispatcher has been updated.
+
+The current Factory OS deep-recovery command is **`/rec`**. It replaces the former `yo` / `/yo` recovery command wording. `/rec` must recover the relevant prior Factory OS conversation context, decisions, reasoning, project state, unfinished work and outstanding tasks; identify the interruption point; and resume from that point without restarting or duplicating completed work where the evidence allows.
+
+**Project separation:** `yoyo` remains exclusively the MYAI recovery command. Do not route `/rec` to MYAI or treat `yoyo` as a Factory OS alias.
+
+**Supersession and source boundaries:**
+- Earlier `yo` and `/yo` Factory OS recovery definitions in this crosswalk's supporting records, the Command System Minimum Operational Map, Unified Operating System Specification and Specification Index are stale and superseded for current command naming.
+- The relevant source documents have not been edited under this crosswalk-only correction. Their stale command definitions must remain visible as unresolved source-reconciliation work until separately authorised.
+- No executable command registry, dispatcher, automatic prior-chat retrieval or persistent recovery runtime is established by this record.
+
+**Current lifecycle:** User decision confirmed; crosswalk mapping recorded; source-document reconciliation and command-behaviour verification remain outstanding. Do not mark implementation or runtime testing complete.
+
+### 12.1 PA-02 task-state interpretation
+
+The Roadmap is the controlling authority for delivery order and active work-package status; the Progress Tracker specification defines how task evidence/status is represented. The Roadmap §§29.1 and 29.3 and Progress Tracker §32 continue to identify PA-02 as the active foundation review focus. The Specification Index statement that PA-02 was “completed at the document level” refers to the earlier bounded correction/read-back package for the Crosswalk and Document Register; it does not establish completion of the wider PA-02 read-only crosswalk work package. PA-02 therefore remains **IN PROGRESS** until its broader mapping and issue-register exit evidence is complete.
+
+### 12.2 Change history
+
+- 18 December 2026 — added the user-confirmed `/rec` recovery-command decision and clarified the difference between the completed bounded document-correction package and the still-active wider PA-02 work package. Source command specifications were not edited.
+
