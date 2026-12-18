@@ -1033,6 +1033,10 @@ When Factory OS makes a recommendation, provide a green, clickable action button
 
 ## 16.8 Work Menu setting — Continuous auto-select recommended action
 
+**Supersession note — 18 December 2026:** This setting's ON/OFF control is superseded by the later user-confirmed Dedicated Work Mode Specification v1.0 Section 3.14, which defines AUTO SPEED and FULL AUTO as the only independent automation ON/OFF controls and prohibits adding another automation toggle. Preserve this section as historical design context only; do not expose or activate AUTO-SELECT RECOMMENDED ACTION as a third toggle. Its former automatic recommendation-loop behaviour is not enabled by this section. Any future reintroduction requires a new explicit user decision and must be reconciled with the two-control rule.
+
+
+
 **Accepted user requirement:** Add an ON/OFF setting to the Dedicated Work Menu named **AUTO-SELECT RECOMMENDED ACTION**.
 
 - **Default state: ON.**
