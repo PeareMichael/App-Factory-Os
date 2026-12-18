@@ -193,3 +193,54 @@ A clear explicit approval is required before starting. Requests for changes requ
 - FULL AUTO actual state: NOT VERIFIED.
 - Stage B standalone host: NOT IDENTIFIED.
 - Durable toggle persistence and live FULL AUTO controller: NOT IMPLEMENTED / NOT VERIFIED.
+
+
+## 11. Implementation and acceptance-test report — 18 December 2026
+
+**Implementation status:** IMPLEMENTED AS A CHATGPT CONVERSATIONAL PROTOTYPE IN THIS CONVERSATION ONLY.
+
+Implemented within the approved boundaries:
+- Seven conversational command aliases and natural-language equivalents are active as assistant-handled conversational conventions, not registered platform slash commands.
+- Session-only state semantics and separate setting/lifecycle reporting are active in this conversation context.
+- Explicit action controls are presented below as user-initiated requests; they do not write to a hidden or durable store.
+- AUTO SPEED route-selection rule is applied only after an explicit current-conversation ON request; NOT VERIFIED uses the default route policy.
+- FULL AUTO demo is restricted to a guided/manual walkthrough and stops at user-input, approval, blocker, safety or scope boundaries.
+- Recovery, non-mutation and truthful host-limitation rules are active.
+
+**Manual acceptance tests:** 18/18 PASS in a controlled conversation-level scenario walkthrough. These are conversational acceptance checks, not standalone application or cross-chat persistence tests.
+
+| # | Test | Result | Evidence / limitation |
+|---:|---|---|---|
+| 1 | Initial state | PASS | Current state shown as NOT VERIFIED for both settings; lifecycle IDLE; no automation started. |
+| 2 | AUTO SPEED ON | PASS | Explicit alias maps only AUTO SPEED to SESSION-ON. |
+| 3 | AUTO SPEED OFF | PASS | Explicit alias maps only AUTO SPEED to SESSION-OFF. |
+| 4 | FULL AUTO ON | PASS | Maps only FULL AUTO to SESSION-ON — SIMULATION ONLY; demo remains IDLE. |
+| 5 | FULL AUTO OFF | PASS | Maps only FULL AUTO to SESSION-OFF. |
+| 6 | Four setting combinations | PASS | OFF/OFF, ON/OFF, OFF/ON and ON/ON preserve independent values; FULL AUTO ON remains simulation-only. |
+| 7 | /work entry | PASS | Startup/context activation is defined as non-mutating for both settings. |
+| 8 | Navigation commands | PASS | NEXT STEP, RECOMMENDATIONS, REALIGN ROADMAP, CONTINUE, STATUS, RESUME and WORK MENU are non-mutating. |
+| 9 | Malformed input | PASS | Unknown setting/value leaves state unchanged and returns correction. |
+| 10 | Ambiguous input | PASS | State remains unchanged pending one clarification. |
+| 11 | New-chat recovery simulation | PASS | Specified reset is NOT VERIFIED for both; this does not prove durable cross-chat storage (which is excluded). |
+| 12 | AUTO SPEED isolation | PASS | Route selection only; no work start or FULL AUTO change. |
+| 13 | FULL AUTO isolation | PASS | No AUTO SPEED change, permission grant or approval. |
+| 14 | Manual demonstration | PASS | Bounded guided/manual steps only; no live/background controller claim. |
+| 15 | Approval boundary | PASS | Demonstration stops before gated action and requests exact approval. |
+| 16 | Blocker/input handling | PASS | Missing information maps to AWAITING USER INPUT; dependency/safety obstruction maps to BLOCKED. |
+| 17 | OFF during demonstration | PASS | Stops further demonstration steps and reports PAUSED; no live queue/controller is claimed. |
+| 18 | Truthful status | PASS | Setting preferences and demo lifecycle remain separate and session limitation is disclosed. |
+
+**Test qualification:** The tests were checked as controlled conversational scenario walkthroughs against the implemented command/state rules. They do not constitute a native UI integration test, automated test run, independent cross-chat experiment, durable-storage test or live autonomous-runtime test. No such host capability is included in Stage A.
+
+## 12. Final Stage A status
+
+- Stage A scope approval: USER APPROVED.
+- Stage A conversational prototype: IMPLEMENTED IN THIS CONVERSATION CONTEXT ONLY.
+- Manual conversational acceptance scenarios: 18/18 PASS (with the qualification above).
+- Durable/cross-chat persistence: EXCLUDED / NOT IMPLEMENTED.
+- Registered native slash commands: NOT IMPLEMENTED; aliases are conversational conventions.
+- Background execution/live FULL AUTO controller: EXCLUDED / NOT IMPLEMENTED.
+- Standalone Stage B runtime: NOT STARTED; host remains unidentified.
+- AUTO SPEED actual session value: NOT VERIFIED.
+- FULL AUTO actual session preference: NOT VERIFIED.
+- FULL AUTO demonstration lifecycle: IDLE.
