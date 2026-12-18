@@ -276,40 +276,53 @@ The first release remains deliberately lean:
 
 
 
-## 13. Accepted master-system structure — four permanent system masters
+## 13. Historical decision — initial four-master proposal (superseded)
 
 **Decision ID:** FACTORY-DEC-MASTER-004  
 **Date:** 2026-12-18  
 **Category:** SYSTEM RULE  
+**Status:** SUPERSEDED by FACTORY-DEC-MASTER-005  
+**Reason:** The four-top-level-master arrangement recorded here did not reflect the user's intended structure. The user clarified that all of Factory OS together is **the System**, governed by one System Master, with individual permanent parts represented by Component Masters. The original proposal is retained here for traceability only; it is not an active requirement.
+
+The superseded proposal listed Core Operating System, Technical Architecture, Android App Builder and AI Build Brain as four peer system masters. Do not use that hierarchy as the current structure.
+
+## 14. Accepted Factory OS master structure — one System Master with Component Masters
+
+**Decision ID:** FACTORY-DEC-MASTER-005  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE  
 **Status:** ACCEPTED  
-**Implementation status:** RECORDED / PLANNED — structure approved and recorded; master consolidation and verification remain outstanding.
+**Implementation status:** RECORDED / PLANNED — the structure is approved and recorded; document inventory, consolidation and verification remain outstanding.
 
-The user confirmed that a Factory OS "Master" means the authoritative document for an entire named system, containing its related subsystems, features, requirements and applicable development rules. It does not mean a separate master for every button, command or small feature.
+### Terminology
 
-Factory OS will begin with four permanent system masters:
+- **The System** means Factory OS as a whole: the complete operating environment, all permanent parts, their relationships, rules, workflows, records and supporting capabilities.
+- **System Master** means the single authoritative master document governing Factory OS as a whole. It is a document, not a synonym for the whole System.
+- **Component Master** means the authoritative master document for one substantial, named and permanent component of Factory OS.
 
-1. **Core Operating System Master** — the complete operating/control system: behaviour, workstreams, workflows, commands, modes, sessions, Control Panel and button layout, Decision Assistant, Progress Tracker, governance, permissions, approvals, records, decisions, continuity, and the overall development/operating rules.
-2. **Technical Architecture Master** — system architecture, core services, boundaries, interfaces, modularity/extensibility, integrations, dependencies, technical standards, security, privacy, reliability and recovery architecture.
-3. **Android App Builder Master** — App Builder product requirements, scope, product-specific development rules, project handling, build environment/toolchain, build pipeline, APK production/retrieval, diagnostics, testing and acceptance.
-4. **AI Build Brain Master** — AI Build Brain objectives, requirements, architecture, operating/development rules, orchestration, diagnostics, controlled automation, verification and recovery. Implementation remains deferred until the minimum Factory OS foundation and working App Builder/build pipeline exist.
+When the user says “the System”, interpret it as Factory OS in its entirety. Use “System Master” when referring specifically to the top-level master document.
 
-### Master authority and development-rule placement
+### Authority and structure
 
-- Each of the four masters is the single authoritative home for its system's requirements and rules.
-- All general Factory OS operating and development governance belongs in the Core Operating System Master.
-- Technical development/architecture rules belong in the Technical Architecture Master where their detailed technical meaning is defined.
-- Product-specific development rules belong in the relevant product master (Android App Builder or AI Build Brain).
-- A rule has one authoritative home. Other masters may reference it and state how it applies, but must not reproduce competing copies.
-- Each master is a permanent canonical document updated in place when accepted changes are made. Do not create a new numbered master copy for every change. Preserve prior states through Git history and an internal dated change record.
-- Existing specifications and drafts are source material to be reviewed and consolidated into the four masters; they do not automatically become additional master documents.
-- The protected Master Specification v1.0 remains unchanged. This new master structure does not replace or modify it.
-- Creating or updating documentation does not authorise source-code implementation, builds, execution, installation, toolchain changes or repository merges.
+1. Factory OS has one overarching **System Master**. It defines the System's purpose, scope, overall structure, component relationships, global behaviour, operating and development rules, governance, quality standards, approval boundaries, change control, records, continuity, integration principles and acceptance expectations.
+2. Each substantial, named and permanent part of Factory OS may have its own **Component Master**. A Component Master defines that component's requirements, behaviour, interfaces, dependencies, component-level acceptance criteria and change history.
+3. The System Master is the top-level authority. Component Masters sit beneath it and must remain consistent with it. Where a component detail is defined in a Component Master, the System Master may reference that detail rather than duplicate it.
+4. All general Factory OS development rules and system-wide rules belong in the System Master and apply across every component. A Component Master may explain how a global rule applies locally, but must not create a competing version of it.
+5. Create masters for substantial permanent system parts, not for every button, minor feature or transient task. The Button Layout is explicitly identified as a permanent component that warrants its own Component Master because it has a continuing presence in the System.
+6. Candidate component subjects to inventory and map include Button Layout / Control Panel, Behaviour, Workstreams, Workflows, Command System, Modes and Session Management, Progress Tracker, Decision Assistant, Technical Architecture, Android App Builder and AI Build Brain. This is an inventory guide, not a claim that every item has already been approved as a separate master; determine the final component boundaries from the existing named parts and avoid unnecessary fragmentation.
+7. Preserve one authoritative home for each requirement. Cross-reference shared rules and interfaces instead of duplicating them across masters.
+8. Each master is a permanent canonical document updated in place when changes are accepted. Preserve previous states through Git history and a dated internal change record; do not create duplicate numbered master copies for routine revisions.
+9. Existing specifications, amendments, guides and drafts are source material or supporting/history documents until reconciled. Do not delete them or silently change their authority.
+10. The protected Master Specification v1.0 remains unchanged. This structure does not replace or modify it.
+11. Recording and consolidating documentation does not authorise source-code implementation, builds, execution, installation, toolchain changes or repository merges.
 
 ### Consolidation sequence
 
-1. Inventory all existing Factory OS documents and map each to one of the four masters.
-2. Identify conflicts, duplicate rules, missing content, unapproved drafts and protected material.
-3. Consolidate approved/current requirements into the four canonical masters without losing historical traceability.
-4. Verify each master and update the central document register with its canonical path, authority, status and source-document disposition.
-5. Keep supporting guides, evidence and historical amendments only where they serve a distinct purpose; clearly mark them as non-master references.
+1. Inventory every named, substantial and permanent part of Factory OS and map it to the System Master or an appropriate Component Master.
+2. Review whether closely related parts should share a Component Master or remain distinct; avoid creating masters for minor features.
+3. Map existing specifications, development rules, amendments, guides and registers to the proposed master structure.
+4. Identify conflicts, duplication, missing requirements, unapproved drafts, dependencies and protected material.
+5. Consolidate accepted requirements into the System Master and Component Masters, preserving historical traceability and the single-authority rule.
+6. Verify the master documents and update the central document register with canonical paths, authority, status and source-document disposition.
 
+**Follow-up:** Complete the component inventory and proposed master map before creating or renaming canonical master files. The System Master must include all general development rules; do not create a separate general Development Rules Master unless the user later requests it.
