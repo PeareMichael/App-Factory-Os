@@ -150,3 +150,12 @@ AUTO SPEED and FULL AUTO remain separate independent ON/OFF controls. /work must
 ## 9. Change history
 
 - 2026-12-18 — user-confirmed Work Mode action area recorded; button order, colours, roadmap hierarchy, operating cycle, separation from SESSION's green recommendation item, automation independence and runtime limitations documented.
+
+
+## 8.1 Latest Work Mode clarification — rounded buttons and silent activation
+
+The Dedicated Work Mode Specification and Button Layout & Control Panel Component Master now record the user-confirmed full-size rounded/pill-shaped geometry for the three primary Work Mode buttons only: NEXT STEP (green), RECOMMENDATIONS (blue), REALIGN ROADMAP (subtle orange). This is a narrow exception to the general square-control baseline; other Factory OS controls remain unchanged.
+
+The `/work` command also silently applies the established Factory OS operating environment as internal context, without a separate `/factory-os` activation message or second system. This does not change the active project, grant permission or enable AUTO SPEED/FULL AUTO.
+
+**Open cross-document reconciliation:** The older startup sequence in the Work Mode, Command System and Behaviour specifications still names CONTINUE → SPEED → STATUS → PROGRESS TRACKER → AUTO. The latest accepted control decision defines AUTO SPEED and FULL AUTO as the only independent automation ON/OFF controls, prohibits separate AUTO and SPEED toggle buttons, and prohibits silently enabling either. The precise retained role of a separate SPEED action/control and the updated startup presentation need a single consistent wording. Do not infer a new sequence or change existing menu items until that ambiguity is resolved. The legacy AUTO-SELECT RECOMMENDED ACTION toggle in Unified OS v1.1 Section 16.8 is a separate known conflict already recorded above.
