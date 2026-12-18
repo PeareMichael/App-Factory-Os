@@ -202,7 +202,7 @@ The Work Mode startup sequence is CONTINUE → STATUS → PROGRESS TRACKER, foll
 
 **Milestone:** FACTORY-MILESTONE-EEPC-001  
 **Task:** EEPC-01 — Align the Progress Tracker specification with coordinated logical workstreams  
-**Status:** SPECIFICATION UPDATED — repository read-back verification pending  
+**Status:** COMPLETED — specification saved and repository read-back verified (2026-12-18; commit `f2193d0`)  
 **Authority:** This section extends the existing tracker hierarchy and shared-state rules. It does not create a second tracker, task database, operating system, or execution authority.
 
 ### 15.1 One canonical registry and shared state
@@ -309,3 +309,35 @@ EEPC-01 is complete when this specification defines:
 - Clear boundaries between tracker state, roadmap authority, recommendations, user approval and actual execution.
 
 This is a documentation update. It does not by itself implement a persistent tracker runtime, background coordination, parallel agents or native application behaviour.
+
+
+## 16. Unified Operating System reconciliation — EEPC-02
+
+**Milestone:** FACTORY-MILESTONE-EEPC-001  
+**Task:** EEPC-02 — Reconcile the Unified Operating System specification  
+**Status:** COMPLETED — specification saved and repository read-back verified (2026-12-18; commit `1c58156973de7796aace450f97dc363acc32c5a9`)  
+**Authoritative document:** `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Unified_Operating_System_Specification_v1.1.md`
+
+### 16.1 Reconciliation outcome
+
+The Unified Operating System specification now distinguishes:
+- Multiple logical workstreams coordinated within one foreground session.
+- Separate parallel foreground sessions, which require explicit user intent and retain distinct session identities, scopes and checkpoints.
+
+The default remains one coordinated foreground session. Eligible independent logical workstreams may be coordinated in parallel by default when safe, practical, authorised and genuinely independent. Dependent or tightly coupled work remains sequential. Shared-file and shared mutable-record writes are serialised. A blocked workstream does not stop independent eligible work unless a dependency or approval gate requires it.
+
+The session record now includes linked logical workstreams and their coordination state. The session lifecycle registers those streams and checkpoints both shared and stream-level state.
+
+### 16.2 Verification
+
+The saved Unified Operating System specification was fetched again from the target branch. All six read-back checks passed:
+1. Coordinated logical workstreams section exists.
+2. One-foreground-session default is explicit.
+3. Safe parallel-by-default coordination is explicit.
+4. Separate foreground sessions require explicit user intent.
+5. Session records include linked logical workstreams.
+6. Shared-resource write serialisation is explicit.
+
+### 16.3 Scope boundary
+
+This completes the EEPC-02 documentation task only. It does not implement simultaneous execution, background agents, additional foreground sessions or a persistent runtime. Those behaviours remain subject to actual platform capability, later task scope and approval requirements.
