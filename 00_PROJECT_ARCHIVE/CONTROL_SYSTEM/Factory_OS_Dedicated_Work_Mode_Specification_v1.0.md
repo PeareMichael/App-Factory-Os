@@ -346,3 +346,20 @@ Future implementation must verify that:
 ## 12. Change history — timed Work Session setup
 
 - 2026-12-18 — user-authorised addition — duration input, five selectable session profiles, three work-intensity levels and START WORK control added to the Dedicated Work Menu specification. Timed session lifecycle, controls, command forms, safe expiry and runtime acceptance criteria recorded.
+
+
+## 3.11 Work Session menu-launch button — accepted addition
+
+The main Dedicated Work Menu must include a clearly labelled **WORK SESSION** button. Selecting it opens the separate **WORK SESSION configuration view** defined in Section 3.10; it does not start a session.
+
+The configuration view must show, in order, the duration input, the five session profiles, the three intensity choices and the **START WORK** button. The user must be able to return to the main Work Menu without starting a session or losing the current task/checkpoint.
+
+The WORK SESSION launcher is a navigation control only. It must not change AUTO, SPEED or FULL AUTO, start a timer, or imply that a session is active. Only the explicit START WORK action requests session start, and the runtime must report the authoritative result.
+
+Add a matching typed command, **`/work-session`**, to open the configuration view. The button and command must invoke the same navigation handler. Do not confuse this launcher with **`/focus <minutes>`**, which is the proposed direct timed-session command.
+
+**Acceptance criteria:** the main Work Menu displays the WORK SESSION button; selecting it opens the configuration view without starting work; returning preserves the current work context; and the button/command do not alter mode states or permissions.
+
+## 12. Change history — Work Session launcher
+
+- 2026-12-18 — user-authorised addition — added a WORK SESSION button to the main Work Menu to open the timed-session configuration view without starting a session.
