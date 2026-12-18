@@ -108,17 +108,17 @@ Rationale: relevant checks during development can catch faults early and reduce 
 
 ## 6. Current baseline and repository safeguards
 
-- Protected product baseline: Master Specification v1.0 — do not modify.
+- Master Specification v1.0: NOT YET FORMALLY CREATED OR APPROVED. It is a planned authoritative document, not an existing protected baseline. Do not represent it as an existing file or approved specification.
 - Working technical baseline: `00_PROJECT_ARCHIVE/MASTER/Factory_OS_Master_Technical_Architecture_v1.1.md` on `integrated-operating-system-redesign`; the file's internal document title/role identifies it as Architecture v1.0. Preserve this filename/title discrepancy explicitly until a controlled metadata review resolves it. Review and acceptance are required before any merge to main.
 - Goal 2 AI Build Brain is separately documented and deferred as described in Phase D.
-- The previously referenced Technical Architecture Addendum must be positively identified; do not assume a similarly named architecture document is the same artifact.
+- Technical Architecture Addendum: NOT YET FORMALLY CREATED OR APPROVED. The existing Master Technical Architecture file is a separate working architecture document unless and until the user explicitly approves its designation as the addendum.
 - Recheck the current branch, file tree and file contents before future repository writes. Preserve existing IDs and records where applicable.
 - Do not merge the redesign branch into main until the full review and acceptance checks pass.
 
 ## 7. Open decisions and blockers register
 
-1. Locate and verify the protected Master Specification v1.0 in the repository/archive.
-2. Confirm whether the integrated architecture v2.0 document is the previously referenced Technical Architecture Addendum or whether a separate addendum exists.
+1. Define the purpose, scope, authority, required contents and creation sequence for the Master Specification v1.0 and Technical Architecture Addendum. Both are not yet formally created or approved.
+2. Establish how the planned documents will relate to existing Factory OS specifications and the current working Master Technical Architecture; do not assume any existing file is either planned document.
 3. Complete the Phase A control/workflow crosswalk and identify what is specified versus actually implemented.
 4. Determine and document the minimum feasible Android build environment and its constraints before any execution.
 5. Define the minimum App Builder feature scope and agreed Android verification target before implementation.
@@ -160,6 +160,7 @@ Every new Factory OS system rule, accepted system change and important project d
 - 2026-12-18 — ACCEPTED — Factory OS Master Start Layout v1.0: CONTINUE, SPEED, STATUS and Progress Tracker, provisionally adopted as the reference layout.
 - 2026-12-18 — ACCEPTED — Save-and-persist: accepted Factory OS system changes must be saved to durable project records and verified by retrieving them.
 - 2026-12-18 — ACCEPTED — Delivery priority: prioritise the fastest practical route to a buildable, working Factory OS Android App Builder without weakening essential quality, security, testing or approval requirements.
+- 2026-12-18 — ACCEPTED — Document status correction (FACTORY-DEC-DOC-STATUS-001): the Master Specification v1.0 and Technical Architecture Addendum are not yet formally created or approved. Withdraw prior assumptions that they exist as protected/approved baselines. Replace PA-01 document-recovery work with a planning-only task to define purpose, scope, authority, contents, relationships, sequence and approval gates. No document drafting or creation is authorised by this decision.
 
 ## 11. Permanent Decision & Change Control Rule v1.1
 
@@ -305,7 +306,7 @@ When the user says “the System”, interpret it as Factory OS in its entirety.
 7. Preserve one authoritative home for each requirement. Cross-reference shared rules and interfaces instead of duplicating them across masters.
 8. Each master is a permanent canonical document updated in place when changes are accepted. Preserve previous states through Git history and a dated internal change record; do not create duplicate numbered master copies for routine revisions.
 9. Existing specifications, amendments, guides and drafts are source material or supporting/history documents until reconciled. Do not delete them or silently change their authority.
-10. The protected Master Specification v1.0 remains unchanged. This structure does not replace or modify it.
+10. The Master Specification v1.0 has not yet been formally created or approved. This structure is preparatory and does not create or approve that document.
 11. Recording and consolidating documentation does not authorise source-code implementation, builds, execution, installation, toolchain changes or repository merges.
 
 ### Consolidation sequence
@@ -535,7 +536,7 @@ Complete two coordinated workstreams:
 
 **Next action:** identify the authoritative System Master and component-master structure, then create a requirement-to-document mapping before editing masters.
 
-This goal records planning scope only. It does not authorise source-code changes, builds, execution, external data collection, permission changes or repository merges. The protected Master Specification v1.0 remains unchanged.
+This goal records planning scope only. It does not authorise source-code changes, builds, execution, external data collection, permission changes or repository merges. The Master Specification v1.0 is not yet formally created or approved; no protected master baseline currently exists under that title.
 
 - 2026-12-18 — FACTORY-GOAL-003 — ACCEPTED / PLANNED — Update the authoritative System Master and relevant component specifications; define Factory OS data collection workflows. Detailed scope in the linked Goal 3 document.
 
@@ -733,7 +734,7 @@ This is a documented system requirement only. It does not claim that the ChatGPT
 
 | Order | Work package | Current status | Dependencies | Outcome / exit condition |
 |---|---|---|---|---|
-| PA-01 | Confirm protected sources and authoritative baselines | IN PROGRESS — repository review has started; protected Master Specification v1.0 and the referenced Technical Architecture Addendum remain unlocated/unconfirmed in the inspected repository material. | None | Positively identify the protected Master Specification and referenced addendum, confirm their authority and location, and retain the Master Technical Architecture filename/internal-title discrepancy as an explicit metadata issue until resolved. |
+| PA-01 | Plan creation of the Master Specification and Technical Architecture Addendum | PLANNED — creation-planning task only. Neither document is yet formally created or approved; prior claims that they were existing protected baselines are withdrawn. | None | Define each document's purpose, authority, scope, required contents, relationship to existing specifications and working architecture, creation sequence, review/approval gates and acceptance criteria. Do not draft, create, approve or designate either document as protected in this task. |
 | PA-02 | Build the specification and decision crosswalk | PLANNED | PA-01 | Map accepted roadmap decisions, specifications, component documents and implementation claims to one authoritative home; list conflicts, gaps, duplicates and unresolved authority questions. Do not consolidate or modify protected material. |
 | PA-03 | Establish the evidence-backed Progress Tracker foundation | SPECIFIED — user-approved Progress Tracker specification exists; runtime implementation and testing are not evidenced. | PA-01; PA-02 | Define/confirm the minimum shared goal, milestone, task, dependency, approval, checkpoint and evidence records; then implement and test the tracker only under a separately approved source-code scope. Preserve the tracker-first sequencing recorded in the command-system investigation. |
 | PA-04 | Reconcile controls, commands and operating policies | PARTIALLY INVESTIGATED — command-system map is documented as a recommendation; acceptance of its proposed design and runtime implementation remain outstanding. | PA-02; PA-03 | Crosswalk the Control System, Technical Architecture, Control Panel, accepted command decisions and Progress Tracker. Treat CONTINUE, SPEED and AUTO as operating policies/controls, not duplicate task handlers. Resolve command aliases, shared state, dispatcher, policy gate and button mappings before implementation. |
@@ -755,7 +756,7 @@ PA-09 is the evidence-based Phase A gate. Phase B must not begin on the assumpti
 
 ### 29.3 Immediate next action
 
-Continue **PA-01**: verify the protected Master Specification v1.0 and the identity/location of the referenced Technical Architecture Addendum, and reconcile the architecture filename/internal-title discrepancy without renaming or modifying protected documents.
+Continue **PA-01**: plan the creation of the Master Specification v1.0 and Technical Architecture Addendum. Establish their purpose, scope, authority, contents, relationship to existing records, dependencies and approval gates. Do not create or draft either document until separately instructed.
 
 ### 29.4 Preservation and authority
 
