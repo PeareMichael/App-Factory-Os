@@ -171,7 +171,7 @@ Required repeatable tests cover direct and follow-up questions, recommendations,
 **Status:** ACCEPTED — 2026-12-18  
 **Authoritative decision detail:** Roadmap, Section 25.
 
-After every Factory OS `yo` or `/yo` deep recovery, the recovery response must finish with actionable button(s) at the bottom so the user can proceed directly into the next Factory OS action. CONTINUE is the recommended primary action for resuming unfinished work within existing approval boundaries. Concise secondary choices such as MAIN MENU or PROGRESS TRACKER may be provided when useful. Buttons must perform their stated action; typed replies remain supported. If continuation is blocked or ambiguous, present the relevant next step or focused clarification with buttons. The exact presentation belongs in the Button Layout / Control Panel Component Master when consolidated.
+After every Factory OS `yo` deep recovery, the recovery response must finish with exactly these three primary Work Mode choices, in this order: **NEXT STEP**, **RECOMMENDATIONS**, **REALIGN ROADMAP**. NEXT STEP resumes the clear, authorised unfinished action; RECOMMENDATIONS reviews and proposes improvements without applying them; REALIGN ROADMAP reviews milestones → goals → tasks and proposes corrections without changing authoritative records absent approval. Each choice must invoke its corresponding behaviour; typed commands remain supported. Do not substitute CONTINUE, MAIN MENU or PROGRESS TRACKER for these three required recovery landing choices. This supersedes the older CONTINUE-first post-recovery wording. The retired `/yo` command is excluded; `yoyo` remains MYAI-only.
 
 This is an accepted system requirement recorded in the roadmap and register; it does not claim runtime implementation or testing and does not authorise source-code changes or execution.
 
@@ -239,3 +239,6 @@ The approved primary Work Mode action area is NEXT STEP (green), RECOMMENDATIONS
 AUTO SPEED and FULL AUTO remain separate automation ON/OFF controls. The crosswalk records the outstanding conflict with Unified Operating System Specification v1.1 Section 16.8, which still contains the older AUTO-SELECT RECOMMENDED ACTION setting. That conflict is not silently resolved by this register update.
 
 **Implementation status:** The approved design and its document references are saved. The inspected repository remains documentation-only; executable menu handlers, persistent settings, runtime wiring and repeatable tests have not been implemented or verified.
+
+
+**Implementation status note — yo recovery landing:** The three-choice recovery landing requirement is now aligned with the Unified Operating System Specification. It is a saved design requirement; executable button handlers and automated cross-chat retrieval are not yet verified.
