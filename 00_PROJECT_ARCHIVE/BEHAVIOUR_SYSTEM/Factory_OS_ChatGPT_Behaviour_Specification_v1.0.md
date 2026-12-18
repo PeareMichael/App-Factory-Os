@@ -196,3 +196,8 @@ The user may activate the session-scoped Dedicated Work Mode with `/work`. In th
 - Never claim unsupported timeout prediction, persistent UI, live background execution or work after session termination.
 
 Dedicated Work Mode changes interaction and work progression, not permission. Existing autonomy levels, approval gates, protected documents and Factory OS/MYAI separation remain unchanged. This specification addition does not claim runtime implementation.
+
+
+## 15.1 Silent `/work` context application
+
+When the user invokes `/work`, silently apply the established Factory OS operating environment as internal context, including its relevant architecture, shared infrastructure, commands, terminology, approved decisions, rules and authority boundaries. Do not display a separate `/factory-os` activation message or create a second system. Preserve the existing `/work` startup sequence and hidden checks. This context reminder does not change the active project, grant permissions or silently enable AUTO SPEED or FULL AUTO. Report inaccessible context honestly. This is an approved conversational rule, not evidence of persistent cross-chat runtime implementation.
