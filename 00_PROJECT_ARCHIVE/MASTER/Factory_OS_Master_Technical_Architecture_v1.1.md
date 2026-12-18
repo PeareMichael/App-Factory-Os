@@ -582,6 +582,41 @@ Prioritise approval required, user input required, material blocker, build/test 
 
 Routine progress should be consolidated rather than interrupting repeatedly.
 
+### 14.4 Persistent operating status and goal notifications
+
+**Rule ID:** FACTORY-DEC-STATUS-001  
+**Status:** ACCEPTED — permanent system requirement; runtime implementation remains PLANNED / NOT VERIFIED.
+
+Factory OS must provide a clear, persistent operating-status display and a coordinated notification capability. The display and notifications use the authoritative System State, Project/Goal/Task records, Workflow/Execution events and Progress Tracker; they must not maintain competing copies of that information.
+
+The status display must show, when known:
+- Active operating modes and settings, including AUTO and SPEED. When both are active, display them together as **AUTO + SPEED ACTIVE** with a green indicator. Green means confirmed active, not merely retained as a preference or planned setting.
+- Current project, current goal/milestone and the task or activity actually being worked on.
+- Current work state: active, waiting, blocked, paused, completed or idle.
+- The next planned task and the next/future goal in the approved sequence, clearly distinguished from the current task.
+- Last verified update/checkpoint and any pending user input or approval.
+
+The notification system must issue concise, meaningful updates for:
+- Work starting or resuming, including the current goal/task and active modes.
+- Material progress or a meaningful task/milestone transition.
+- A change in the next task or future goal where it affects the user's expectations.
+- A blocker, required user input, approval request, failure, risk or interruption.
+- Task/milestone completion, with verification status stated accurately.
+- Work pausing or ending, including what remains and the next intended action.
+
+Notification priority and visual state must be clear and consistent. At minimum, distinguish active/working, waiting for user, blocked/error, completed and idle/paused. Use green for confirmed active modes/status; use distinct non-green states for waiting, blocked/error, completion and idle/paused. Do not use colour alone: include readable text and accessible labels.
+
+Avoid noisy notifications: consolidate routine low-risk progress and notify on meaningful changes or when user attention is required. Allow notification preferences and delivery channels to be configured in the future native application, without suppressing critical approval, safety, security or data-integrity alerts.
+
+Truthfulness and platform limits:
+- Never display a working indicator unless work is actually active in the current execution context.
+- Never imply background work, push notifications, cross-session live updates or persistent client state unless the platform/runtime genuinely supports and verifies them.
+- In the ChatGPT operating layer, provide status and progress updates in the responses where supported; do not claim to send operating-system notifications or continue working after the response ends.
+- In the future native Factory OS application, implement persistent status and supported notifications using the shared event/state system.
+- Status/notification display is informational and grants no execution permission or approval.
+
+Acceptance tests must cover mode retention versus active state, correct green status only when active, current task/goal and next-goal accuracy, start/resume/progress/blocker/approval/failure/completion/pause notifications, deduplication and noise control, stale or unavailable state, truthful ChatGPT platform fallback, accessible text labels, and preservation of all approval boundaries. Runtime implementation and tests remain separate from this documentation decision.
+
 ---
 
 ## 15. Simulation, testing, diagnostics and assurance
