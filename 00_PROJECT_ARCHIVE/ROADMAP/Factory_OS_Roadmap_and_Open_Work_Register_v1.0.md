@@ -1054,7 +1054,7 @@ This is the ordered delivery path for this milestone. The roadmap records the go
 | 6 | EEPC-06 | Perform a read-only cross-document consistency review across the affected Progress Tracker, Unified Operating System, Command System, Dedicated Work Mode, Control Panel Integration and Requirements-to-Document Crosswalk documents. Check terminology, session/workstream distinction, status model, dependencies, approvals, button behaviour, startup, persistence and runtime limitations. Resolve or record discrepancies. | EEPC-05 | REVIEW COMPLETED — DISCREPANCIES LOGGED; EXIT CRITERION PENDING EEPC-11 |
 | 7 | EEPC-07 | Exercise NEXT STEP incrementally using the existing Work Mode action route. Verify it advances only the next authorised task, respects dependencies and approval gates, reports blockers accurately and preserves the existing button identity and position. | EEPC-04; available conversational control | PARTIALLY TESTED — conversational /next routing verified; native button/runtime unavailable and untested |
 | 8 | EEPC-08 | Exercise RECOMMENDATIONS incrementally. Verify recommendations are grounded in current project state, distinguish suggestions from approved work, appear directly below NEXT STEP and preserve the approved green recommended-action style. | EEPC-04; available conversational control | PARTIALLY TESTED — grounded conversational recommendation passed; native UI/runtime untested |
-| 9 | EEPC-09 | Exercise REALIGN ROADMAP incrementally. Verify it reviews goals, milestones, tasks, dependencies, duplication and priority without silently changing accepted scope or bypassing approval. | EEPC-04; available conversational control | QUEUED |
+| 9 | EEPC-09 | Exercise REALIGN ROADMAP incrementally. Verify it reviews goals, milestones, tasks, dependencies, duplication and priority without silently changing accepted scope or bypassing approval. | EEPC-04; available conversational control | PARTIALLY TESTED — conversational review and no-change recommendation passed; native control untested |
 | 10 | EEPC-10 | Exercise /work and continuation behaviour against the agreed startup and operating rules: silent context application, CONTINUE → STATUS → PROGRESS TRACKER, actual independent AUTO SPEED/FULL AUTO state reporting, and CONTINUE/RESUME dependency-aware coordination. Do not claim unimplemented native runtime features. | EEPC-02 to EEPC-04 | QUEUED |
 | 11 | EEPC-11 | Record every defect, ambiguity, conflict, failed test and user-approved correction in the appropriate authoritative record; make authorised fixes incrementally, fetch back and verify each repository write, then retest affected behaviour. | EEPC-06 to EEPC-10 | QUEUED |
 | 12 | EEPC-12 | Conduct the final evidence review: confirm all affected documents and roadmap references, repository commits/read-backs, button and command test outcomes, outstanding defects, limitations and approval boundaries. Mark the milestone complete only when all exit criteria are evidenced and present it to the user for acceptance. | EEPC-01 to EEPC-11 | QUEUED |
@@ -1218,3 +1218,18 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 **Repository evidence:** Progress Tracker Section 22 and this roadmap execution record were saved and fetched back. No native UI implementation or test is claimed.
 
 **Next task:** EEPC-09 — exercise REALIGN ROADMAP within the available conversational interface, preserving approval and change-control boundaries.
+
+
+### 35.14 EEPC-09 execution record — REALIGN ROADMAP
+
+**Task:** EEPC-09 — Exercise REALIGN ROADMAP incrementally.  
+**Status:** PARTIALLY TESTED — conversational roadmap review and safe no-change recommendation passed; native control remains untested.  
+**Progress Tracker evidence:** Section 23 of `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md`.
+
+**Test result:** Reviewed the EEPC-001 goal/milestone sequence, dependencies, task statuses, known discrepancies, duplicate-work risk and priority. No evidence justified changing the current EEPC-01 to EEPC-12 sequence. The recommendation is to retain the current sequence, proceed to EEPC-10, then resolve/retest the recorded discrepancies in EEPC-11 and complete the evidence review in EEPC-12. No roadmap task order, accepted scope or status was silently changed.
+
+**Verification boundary:** Conversational review, prioritisation and recommendation-versus-approval distinction passed. Native button identity/position, standard orange styling, click handler, canonical dispatcher and persistent roadmap mutation behaviour remain NOT TESTED / NOT VERIFIED because no executable Work Mode menu runtime is available. Full EEPC-09 acceptance is not met.
+
+**Repository evidence:** Progress Tracker Section 23 and this roadmap execution record were saved and fetched back. No native UI implementation or test is claimed.
+
+**Next task:** EEPC-10 — test /work and continuation, preserving silent context application and existing approval boundaries.
