@@ -18,7 +18,7 @@ Build the shortest complete path to a working Android App Builder that Factory O
 - Distinguish proposed, drafted, approved, planned, implemented, tested, verified and accepted work. Never claim success without evidence.
 - AUTO, SPEED, CONTINUE, workflow selection and interface buttons do not grant permissions or bypass approval gates.
 - Source-code changes, builds, execution, installations, downloads, toolchain changes and consequential/destructive actions require explicit approval for the exact scope.
-- Protected Master Specification v1.0 must remain unchanged. Recommendations do not become approved requirements until the user approves them.
+- The planned Master Specification v1.0 is not yet formally created or approved; do not treat it as an existing protected baseline. Recommendations do not become approved requirements until the user approves them.
 
 ## 3. Delivery roadmap
 
