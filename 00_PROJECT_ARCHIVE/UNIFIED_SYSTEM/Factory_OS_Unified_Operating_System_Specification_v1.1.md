@@ -1039,3 +1039,20 @@ When Factory OS makes a recommendation, provide a green, clickable action button
 - In ChatGPT, use an actual supported clickable button. Do not claim a persistent native control or autonomous runtime exists unless implemented and verified.
 
 **Acceptance:** The user can identify the proposed next action from the green button label, and one tap initiates that action (or its required approval request) rather than invoking `/recommend` again. The button never bypasses permissions.
+
+
+## 16.8 Work Menu setting — Auto-select recommended action
+
+**Accepted user requirement:** Add a persistent ON/OFF setting to the Dedicated Work Menu named **AUTO-SELECT RECOMMENDED ACTION**.
+
+- Default state: **ON**, reflecting the user's instruction to automatically select the recommended-action button.
+- When ON, after Factory OS presents a single clear recommended action with its named green action button, automatically select/activate that action without requiring the user to tap the button.
+- Automatic activation is permitted only when the action is already within the active scope and explicitly authorised, is routine and reversible, and does not require a separate user approval.
+- If the action requires approval, changes scope, affects protected documents, writes source code, runs builds or commands, installs/downloads, changes permissions, spends money, publishes/releases, or is destructive/irreversible, do not activate it. Present the named green button as an approval request or leave it for the user to select.
+- If there are multiple materially different recommendations, material ambiguity, missing information, or a safety concern, do not auto-select; explain the choice needed.
+- When OFF, display the named green recommended-action button but wait for the user's tap.
+- The setting controls selection behaviour only. It does not grant authority, broaden scope, or override any approval, safety, privacy or protected-document rule.
+- The user can change the setting at any time from the Dedicated Work Menu. Display its current ON/OFF state clearly.
+- Do not claim the setting is persistently stored across sessions until the future software implementation provides and verifies durable storage. In the ChatGPT operating layer, honour it as the active conversational preference while available in context.
+
+**Acceptance:** With ON, one clear, authorised, low-risk recommendation is automatically initiated through canonical command/workflow routing. Approval-gated or ambiguous recommendations are not initiated and are surfaced for user choice. With OFF, no recommended action is initiated until the user selects its named button.
