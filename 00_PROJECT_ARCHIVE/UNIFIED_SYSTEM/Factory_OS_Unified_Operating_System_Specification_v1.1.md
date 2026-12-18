@@ -12,7 +12,7 @@
 
 ## 1. Purpose and authority
 
-This document defines Factory OS as one integrated operating and control system. Its purpose is to make Factory OS work consistently across planning, documentation, architecture, Android App Builder development, testing, acceptance and future expansion.
+This document defines Factory OS as one integrated operating and control system. Its current purpose is to establish, operate and verify the Factory OS environment inside ChatGPT, consistently across governance, architecture, controls, commands, Work Mode, sessions, records, recovery, testing and acceptance. Android App Builder development is a later downstream capability, considered after the Factory OS foundation is complete and accepted.
 
 It consolidates the operating rules and control concepts previously recorded in:
 - Factory OS Development Rules v1.0.
@@ -60,18 +60,17 @@ No protected document is replaced by this document.
 
 ## 2. Project identity and product direction
 
+**Controlling objective:** FACTORY-DEC-OBJECTIVE-003 in the Factory OS Roadmap and Open Work Register. Where this document's historical product-direction wording conflicts with that decision, the accepted current objective and rebuild sequence control.
+
 Factory OS is an independent development environment.
 
-The agreed product direction is progressive:
-1. Start as an **Android App Builder**, focused on a usable route from project selection to a real APK.
-2. Expand into an independent development environment.
-3. Later progress toward a full Development OS with its own terminal, shell, package manager and broader programming environments.
+The accepted current objective is to complete and verify Factory OS itself as a functioning operating environment inside ChatGPT. The Android App Builder is a later downstream capability and must not displace or redirect the current Factory OS rebuild. MYAI remains a separate project.
 
-Termux is a temporary development foundation only. It is not intended to be a runtime dependency of the finished Factory OS product.
+After Factory OS is complete and accepted, the longer-term product direction may progress through an Android App Builder and, later, a broader independent development environment with terminal, shell, package-management and additional programming capabilities. Termux is a temporary development foundation only; it is not intended to become a runtime dependency of a finished standalone product.
 
 ### 2.1 Central development principle
 
-**Build the shortest complete path to a working APK. Do not build anything else until it is needed.**
+**Complete and verify the Factory OS operating environment first. Defer the Android App Builder until the Factory OS foundation is complete and accepted.**
 
 - Design wider architecture early enough to avoid dead ends.
 - Implement only what the current approved milestone requires.
@@ -80,9 +79,9 @@ Termux is a temporary development foundation only. It is not intended to be a ru
 - Prefer reusable components when they reduce real duplication.
 - Do not trade reliability, safety or evidence for apparent speed.
 
-### 2.2 Goal 0 — first working Android App Builder
+### 2.2 Downstream Goal 0 — first working Android App Builder
 
-Goal 0 is the first end-to-end product milestone. It is not complete until Factory OS can:
+Goal 0 retains its original end-to-end App Builder acceptance requirements, but it is downstream of the current Factory OS objective. It must not be treated as the current programme deliverable or started in a way that displaces completion and acceptance of Factory OS itself. Goal 0 is not complete until the App Builder can:
 1. Open into a usable interface with basic navigation.
 2. Select, open or accept a supported Android project.
 3. Inspect project readiness.
@@ -373,7 +372,7 @@ Workstreams identify the area of project work. A workstream is not a behaviour, 
 | WS-00 | Governance and Unified Control | Rules, control panel, behaviours, commands, workflows, approvals and session management. | Active |
 | WS-01 | Product and Requirements | Product direction, user needs, requirements and acceptance criteria. | Proposed |
 | WS-02 | Architecture and Technical Design | System architecture, modules, interfaces, dependencies and technical decisions. | Proposed |
-| WS-03 | Android App Builder / Goal 0 | Deliver the first genuinely working Android App Builder workflow. | Primary product workstream |
+| WS-03 | Android App Builder / Goal 0 | Deliver the first genuinely working Android App Builder workflow after Factory OS foundation acceptance. | Downstream / deferred until Factory OS acceptance |
 | WS-04 | Build Environment and Toolchain Research | Research and verify viable build environments, backends and toolchains. | Proposed |
 | WS-05 | Quality, Testing and Acceptance | Test planning, verification, defect management, evidence and acceptance. | Proposed |
 | WS-06 | Documentation and Project Records | Specifications, decisions, roadmap, registers, checkpoints and history. | Active support workstream |
