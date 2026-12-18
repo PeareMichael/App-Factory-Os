@@ -37,7 +37,7 @@
 
 The user approved the Progress Tracker as a system capability, including a dedicated button in the Continue/continuation menu and the `/progress` command. Its detailed design is recorded in FOS-DOC-012 and integrated into the unified operating specification and control-panel references. The button is a navigation action, not an execution approval. Runtime implementation remains a separate future task requiring its own approval.
 
-## 3. Protected and required documents not located
+## 3. Protected and required documents and audit prerequisites
 
 | Document | Required handling | Current state |
 |---|---|---|
