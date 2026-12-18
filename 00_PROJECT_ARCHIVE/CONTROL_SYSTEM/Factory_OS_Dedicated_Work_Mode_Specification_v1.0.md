@@ -384,3 +384,38 @@ Selecting a session goal sets the target for that session only. It does not chan
 ## 12. Change history — Work Session goal selector
 
 - 2026-12-18 — user-authorised addition — added a SESSION GOAL selector to the timed Work Session configuration, with authoritative goal choices, optional task-level targeting and a session-only custom goal. Selection does not alter the programme's active goal or permissions.
+
+
+## 3.14 Superseding Work Menu automation controls — user-confirmed decision
+
+**Status:** CONFIRMED BY USER — 18 December 2026  
+**Authority:** This section supersedes conflicting earlier Work Menu toggle-presentation requirements in Sections 3.5 and 3.6. Earlier entries remain in the history for traceability.
+
+The Work Menu must expose exactly two independent ON/OFF automation controls:
+
+1. **AUTO SPEED** — one control for the existing speed/efficiency preference: ON selects the shortest practical safe route; OFF leaves the default pacing/route selection in place. It does not enable FULL AUTO.
+2. **FULL AUTO** — one separate control for the existing Full AUTO orchestration behaviour, subject to its controller specification and all existing approval boundaries.
+
+**Menu and behaviour constraints:**
+- AUTO SPEED and FULL AUTO remain separate controls. Do not merge them into one toggle or make one toggle change the state of the other.
+- Do not show separate AUTO or SPEED toggle buttons in addition to AUTO SPEED.
+- No other hidden command, startup check, recovery routine, continuity feature, supporting subsystem or existing Work Menu feature receives a new ON/OFF button under this decision.
+- All other Work Menu items, hidden commands, startup checks, activation behaviour, labels, order, layout and operating rules remain unchanged unless separately approved.
+- Entering /work must not silently switch AUTO SPEED or FULL AUTO ON. It must recover/read their authoritative states where available and display truthful states; if no authoritative state is available, show NOT VERIFIED or UNAVAILABLE rather than assuming ON.
+- The hidden /work startup integrity/recovery routine remains in place and continues to perform its documented checks. This decision does not disable, expose as buttons, or alter those checks.
+- Neither control grants permission, expands scope or bypasses policy, approval, safety, verification or stop conditions.
+- Existing runtime limitations remain: do not claim persistent toggle storage or operational handlers until implemented and tested.
+
+**Acceptance checks:**
+1. The Work Menu exposes AUTO SPEED and FULL AUTO as the only automation ON/OFF controls.
+2. Each control changes only its own state.
+3. No separate AUTO or SPEED toggle is displayed.
+4. No other hidden feature gains an ON/OFF button.
+5. Entering /work does not silently enable either control.
+6. Existing hidden startup checks and all other menu behaviour remain unchanged.
+7. Missing/unavailable authoritative state is reported truthfully.
+8. All existing approval and safety boundaries remain effective.
+
+## 12. Change history — superseding automation-control decision
+
+- 2026-12-18 — user-confirmed update — Work Menu automation controls standardised to two separate ON/OFF controls, AUTO SPEED and FULL AUTO. Earlier separate AUTO/SPEED toggle presentation is superseded. All other menu features and hidden checks remain unchanged; neither control is silently enabled by /work. Runtime implementation and verification remain pending.
