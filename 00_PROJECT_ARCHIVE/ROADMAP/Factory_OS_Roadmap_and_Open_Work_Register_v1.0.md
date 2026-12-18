@@ -567,3 +567,24 @@ The command reorganises the roadmap and task sequence into a current-goal-first 
 Reordering is organisational only. It must not invent progress, mark tasks complete, silently change approved scope or priorities, remove historical records, bypass dependencies or approval gates, or mix Factory OS and MYAI records. Ambiguous goal references must be clarified. The command does not authorise implementation, builds, execution, external data collection, installations or merges.
 
 - 2026-12-18 — FACTORY-DEC-CMD-REORDER-001 — ACCEPTED — SYSTEM RULE / COMMAND DESIGN — Add `/reorder/` to reorganise roadmap and tasks around the current goal; example `/reorder/New current goal`. Detailed behaviour in the Unified Operating System Specification, Section 17.
+
+
+## 24. Accepted Factory OS `yo` deep recovery command
+
+**Decision ID:** FACTORY-DEC-CMD-YO-001  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE / COMMAND DESIGN  
+**Status:** CONFIRMED BY USER  
+**Implementation status:** RECORDED / PLANNED — runtime and cross-chat retrieval remain unimplemented or unverified.
+
+The Factory OS command `yo` means deep recovery of both the immediately preceding Factory OS conversation and the work associated with it. It is not merely a status report or summary.
+
+On invocation, recover the previous conversation's relevant discussion, reasoning, ideas, explanations, corrections and decisions, together with the associated project state: current goal/milestone, tasks and their status, exact interruption point, next action, workstream/workflow, approvals and scope, dependencies, blockers, evidence, and relevant repository/file references. Reconcile this with authoritative records and the latest verified checkpoint. Resume the unfinished action when clear, feasible and already authorised; otherwise identify the missing information or approval and ask one focused question with buttons wherever supported.
+
+Keep the command namespaces separate: `yo` is Factory OS recovery; `yoyo` is MYAI recovery. Never merge their conversations or records.
+
+Recovery does not grant permission to edit source code, run commands/builds, download or install software, change toolchains, perform destructive actions or merge repositories. Do not claim unavailable cross-chat access or unverified persistence. Clearly distinguish remembered conversation context from saved records and verified implementation.
+
+**Next status:** command specification recorded; automated cross-chat recovery/runtime implementation and tests remain outstanding.
+
+- 2026-12-18 — FACTORY-DEC-CMD-YO-001 — CONFIRMED — SYSTEM RULE / COMMAND DESIGN — `yo` restores Factory OS work and the preceding conversation in depth; `yoyo` remains MYAI recovery.
