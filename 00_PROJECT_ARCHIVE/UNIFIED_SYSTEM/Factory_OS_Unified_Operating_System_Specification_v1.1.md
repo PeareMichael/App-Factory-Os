@@ -982,3 +982,25 @@ This command definition is a durable specification requirement only. It does not
 - No command activation is mistaken for approval to perform a gated action.
 
 This is a saved command specification, not proof of a working automated command runtime. Runtime implementation and testing remain outstanding.
+
+
+## 16.5 CONTINUE-first interaction and clickable work controls — accepted user instruction
+
+**Status:** CONFIRMED BY USER — 18 December 2026  
+**Scope:** ChatGPT operating behaviour and future Factory OS interface contract.
+
+At the end of every Factory OS work cycle or response that leaves authorised work available to resume, present a visible, clickable **CONTINUE** action. Do not merely mention CONTINUE in prose or expect the user to type the command.
+
+Interaction requirements:
+1. CONTINUE must invoke the canonical `/continue` operation and resume the current authorised task/work loop.
+2. Present **SPEED** as a separate control whenever CONTINUE is displayed; it must not be merged into the CONTINUE action.
+3. Where useful, show contextual controls such as **Progress Tracker** (`/progress`) and **STATUS** (`/status`) alongside the primary CONTINUE action.
+4. When a question, decision or approval is genuinely required, provide relevant clickable answer/choice buttons wherever the interface supports them, while still accepting typed answers.
+5. Buttons must perform the action their labels advertise. They must use the same canonical command definitions and policy/approval checks as typed commands.
+6. Do not show CONTINUE as an active action when the task is complete and no eligible work remains, or when a blocker/approval gate prevents continuation. Show the precise waiting/blocker state and the relevant answer or approval controls instead.
+7. A displayed button is an interaction affordance only; it does not grant permission, change scope or bypass approval requirements.
+8. In ChatGPT, render actual supported clickable controls where available. Do not claim a persistent native menu or background execution exists when it does not.
+
+**Acceptance:** At a normal work-cycle boundary with authorised work remaining, the user can resume with one tap. SPEED remains separately selectable. Any required user decision is answerable through relevant buttons. Button actions, command routing and approval checks remain consistent.
+
+This requirement governs the conversational operating layer immediately and the future native Button System when implemented. It does not authorise source-code changes or runtime implementation.
