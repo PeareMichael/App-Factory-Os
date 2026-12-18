@@ -228,7 +228,7 @@ The Dedicated Work Menu must expose a separate FULL AUTO ON/OFF control. Button 
 
 FULL AUTO remains subordinate to the Policy/Permission Engine and Approval Manager. It can independently plan, prioritise, choose routine methods and execute tasks already within approved scope. It must stop before any action requiring explicit approval, missing information, scope expansion, destructive/irreversible operation, security/permission change, cost, build/execution, installation, release or other gated action. ON is not approval and cannot grant new permissions.
 
-FULL AUTO, AUTO, SPEED and CONTINUE are independent controls. Changing one must not silently change another. Detailed controller architecture, state model, recovery, audit and acceptance criteria are authoritative in `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Full_Auto_Controller_Specification_v1.0.md`.
+**FULL AUTO** and **AUTO SPEED** are the two independent automation ON/OFF controls; changing one must not silently change the other. **SPEED** is a non-toggle route-selection action where applicable, and within Dedicated Work Mode it is the always-applied fastest-practical-safe-route policy rather than a separate button or setting. **CONTINUE** is a work-progression command, not an automation toggle. None of these controls or commands grants approval or changes permission boundaries. Detailed FULL AUTO controller architecture, state model, recovery, audit and acceptance criteria are authoritative in `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Full_Auto_Controller_Specification_v1.0.md`.
 
 The current repository is documentation-only; command registration, persistent state, menu runtime and autonomous execution are not yet implemented or tested.
 
