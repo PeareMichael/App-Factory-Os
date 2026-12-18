@@ -298,3 +298,34 @@ The final bounded implementation proposal is recorded in:
 - FULL AUTO actual state: NOT VERIFIED.
 
 Acceptance of this design contract does not authorise implementation, activation or testing. Only a separate explicit approval of the exact implementation scope can do so.
+
+
+## 15. Stage A implementation and test outcome — 18 December 2026
+
+The exact Stage A implementation scope was explicitly approved by the user. The conversational prototype rules have been applied in this conversation context only.
+
+- Conversational command aliases: ACTIVE as assistant-handled conventions; not platform-registered slash commands.
+- Session-scoped state semantics: ACTIVE in current conversation context only.
+- Work Menu setting action controls: provided as explicit user-initiated conversational requests; no hidden/durable setting write.
+- AUTO SPEED route selection: active only after explicit current-session ON confirmation; NOT VERIFIED defaults to standard route policy.
+- FULL AUTO: guided/manual demonstration only; no autonomous/background execution.
+- Recovery and approval boundaries: active.
+
+**Manual acceptance outcome:** 18/18 PASS in controlled conversation-level scenario walkthroughs, with no failures or blocked scenarios. This validates the assistant's conversational rule paths only; it does not validate native ChatGPT UI integration, cross-chat persistence, durable storage or a standalone controller.
+
+The detailed per-test evidence and qualifications are recorded in:
+00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Stage_A_ChatGPT_Prototype_Implementation_Scope_v1.0.md
+
+## 16. Current runtime state and limitations
+
+- Stage A implementation: IMPLEMENTED IN THIS CONVERSATION CONTEXT ONLY.
+- Stage A manual conversational acceptance scenarios: 18/18 PASS (scenario walkthrough; not native/runtime integration testing).
+- AUTO SPEED actual session value: NOT VERIFIED.
+- FULL AUTO actual session preference: NOT VERIFIED.
+- FULL AUTO demonstration lifecycle: IDLE.
+- Durable or cross-chat setting persistence: NOT IMPLEMENTED / EXCLUDED.
+- Native registered slash commands or permanent custom menu: NOT IMPLEMENTED / EXCLUDED.
+- Background execution and live FULL AUTO controller: NOT IMPLEMENTED / EXCLUDED.
+- Stage B standalone runtime: NOT STARTED; host not identified.
+
+A new chat or uncertain context must display both setting values as NOT VERIFIED. Do not claim that this conversation's state is saved or will be restored elsewhere.
