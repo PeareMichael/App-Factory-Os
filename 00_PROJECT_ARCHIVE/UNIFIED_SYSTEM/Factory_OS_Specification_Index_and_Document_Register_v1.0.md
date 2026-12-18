@@ -137,7 +137,7 @@ The System Master must govern the overall integrated architecture and define how
 
 Components may be developed and tested independently, but they must be designed for integration into the single coherent Factory OS program. Maintain consistent user experience and terminology. Prefer the simplest reliable integration architecture; do not introduce speculative frameworks or distributed infrastructure without a demonstrated need.
 
-This is the intended long-term architecture, not a requirement to build every component now. The staged delivery priority remains the first genuine working Android App Builder. This decision does not authorise implementation, builds, execution, installation or merges.
+This is the intended long-term architecture, not a requirement to build every component now. The staged delivery priority stated in this historical decision paragraph (first genuine working Android App Builder) is superseded by the current Roadmap §§35.26–35.27: complete and verify the minimum running Factory OS foundation, then deliver the First Website Capability. Android App Builder remains paused/deferred and is not the current next product or active critical path. This decision does not authorise implementation, builds, execution, installation or merges.
 
 
 
