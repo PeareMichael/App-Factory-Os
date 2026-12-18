@@ -145,3 +145,8 @@ A button never grants permission or bypasses an approval gate. In ChatGPT, use s
 ## 3.4 RECOMMEND control
 
 Show a clickable **RECOMMEND** button with the Factory OS work controls when a recommendation would help. It invokes `/recommend` and returns the strongest practical recommendation for the current task or decision, with a concise reason and relevant trade-offs or approval boundary. It is advisory only and never grants permission or performs a gated action. Keep CONTINUE primary and SPEED separate; RECOMMEND is an additional contextual control.
+
+
+## 3.5 Named recommended-action button
+
+After giving a recommendation, show a green clickable button labelled with the **recommended action itself** (for example, **Continue specification audit**), not a generic **RECOMMEND** label. One tap must start that recommended action in the current Factory OS context, subject to the normal command routing and approval checks. If approval is required, the button must present/request that approval instead of executing. Keep the generic RECOMMEND control separate as the way to ask for advice again. Use the same green primary-action style as the other Factory OS controls.
