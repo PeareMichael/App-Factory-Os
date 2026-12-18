@@ -169,3 +169,13 @@ After giving a recommendation, show a green clickable button labelled with the *
 ## 3.3 Current Work Mode startup order
 
 On /work, complete the established hidden context/integrity checks, then follow: **CONTINUE** (keep SPEED alongside it) → **SPEED** (non-toggle fastest-safe-route action) → **STATUS** → **PROGRESS TRACKER**. Then show **AUTO SPEED** and **FULL AUTO** as separate ON/OFF controls with truthful states. Do not perform a separate AUTO startup activation step or silently enable either toggle. SPEED is an action; AUTO SPEED is the ON/OFF preference. Unverified states must be labelled NOT VERIFIED/UNAVAILABLE. All existing approval gates remain unchanged.
+
+
+## 3.7 Dedicated Work Mode SPEED rule — current approved presentation
+
+In Dedicated Work Mode, SPEED is an always-applied rule: use the fastest practical route that preserves quality, safety, accuracy, verification and approval requirements. Do not show a separate SPEED button or perform a separate SPEED startup action in this mode.
+
+The current /work startup sequence is **CONTINUE → STATUS → PROGRESS TRACKER**. Then display AUTO SPEED and FULL AUTO as independent ON/OFF controls with truthful authoritative states; do not enable either automatically. CONTINUE keeps eligible work moving under the SPEED rule until essential input, approval or a genuine blocker is required.
+
+This is a Work Mode-only exception. Other Factory OS menus retain their separately approved SPEED controls and global paired-button rule. Existing primary Work Mode action buttons and approval gates are unchanged.
+
