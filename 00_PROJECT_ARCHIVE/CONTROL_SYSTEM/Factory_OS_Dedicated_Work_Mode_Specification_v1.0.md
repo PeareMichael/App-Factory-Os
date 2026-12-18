@@ -604,3 +604,19 @@ The update is complete only when:
 ## 12. Change history — Efficiency Engine and incremental update rule
 
 - 2026-12-18 — user-approved standing update — added the Work Mode Efficiency Engine responsibilities, automatic parallel-by-default coordination within one foreground session, incremental durable-record and read-back verification requirements, and user-led testing through the existing Work Mode primary controls. Existing commands, button contract, approval boundaries, protected-document rules and runtime truthfulness are preserved.
+
+
+## 3.21 Superseding RECOMMENDATIONS styling clarification and EEPC-04 alignment — 18 December 2026
+
+**Status:** USER-APPROVED — superseding clarification. This section takes precedence over the earlier blue-outline wording in Sections 3.15 and 3.16.
+
+Preserve the three primary Work Mode controls in their established order and geometry:
+1. **NEXT STEP** — unchanged; full-size rounded/pill-shaped button, black centre, green outline, white/silver lettering.
+2. **RECOMMENDATIONS** — directly beneath NEXT STEP; full-size rounded/pill-shaped button, black centre, **green recommended-action outline/style** (the established green recommendation treatment), white/silver lettering.
+3. **REALIGN ROADMAP** — third; full-size rounded/pill-shaped button, black centre, standard subtle-orange outline, white/silver lettering.
+
+Keep NEXT STEP exactly as already approved. Do not move, rename, resize or otherwise redesign the three controls. RECOMMENDATIONS uses the green outline treatment rather than the earlier blue mock-up/specification. This is the authoritative colour clarification for the primary Work Mode action area.
+
+The current /work startup remains **CONTINUE → STATUS → PROGRESS TRACKER**, followed by display of the actual independent AUTO SPEED and FULL AUTO states. SPEED remains an always-applied fastest-practical-safe-route rule within Dedicated Work Mode, not a separate button or startup action. Neither AUTO SPEED nor FULL AUTO is silently enabled. The silent internal Factory OS context application through /work remains additive and does not create another activation command/system or grant permission.
+
+The three action buttons retain their distinct meanings, canonical routing and approval boundaries. This is a documentation/design clarification only; it does not establish persistent native UI, executable handlers or completed software interaction tests.
