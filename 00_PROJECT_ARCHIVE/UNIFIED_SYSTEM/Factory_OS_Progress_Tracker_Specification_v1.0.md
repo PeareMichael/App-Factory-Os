@@ -566,3 +566,29 @@ The EEPC-06 review originally identified three issues and correctly withheld the
 **Limitations:** These are documentation corrections and textual consistency retests. Native Work Mode controls, command dispatcher, persistent automation state, startup recovery and live CONTINUE/RESUME handlers remain unimplemented or unverified. This task does not claim native runtime acceptance.
 
 **Next task:** EEPC-12 — final evidence review, limitation/defect reconciliation and milestone acceptance report.
+
+
+## 26. EEPC-12 — final evidence review and milestone disposition
+
+**Task:** EEPC-12 — Final evidence review of EEPC-001.  
+**Review status:** COMPLETED — evidence and limitations reconciled and presented.  
+**Milestone status:** **NOT COMPLETE / NOT READY FOR ACCEPTANCE** — native interaction/runtime exit criteria remain unverified; user acceptance has not been recorded.
+
+**Evidence reviewed (18 December 2026):**
+- EEPC-01 to EEPC-06: specification/cross-document work and recorded repository read-backs; EEPC-06's three documentation discrepancies are now resolved under EEPC-11 and its documentation consistency exit criterion is marked passed.
+- EEPC-07 NEXT STEP: PARTIALLY TESTED; conversational `/next` selection passed, native button identity/position, handler, dispatcher and end-to-end dependency/approval/blocker cases remain untested.
+- EEPC-08 RECOMMENDATIONS: PARTIALLY TESTED; grounded recommendation and suggestion-versus-approval boundary passed; native placement, green styling, rendering, handler, refresh and dispatcher remain untested.
+- EEPC-09 REALIGN ROADMAP: PARTIALLY TESTED; conversational review and safe no-change recommendation passed; native control, orange styling, preview/approval UI, handler and persistent roadmap-write integration remain untested.
+- EEPC-10 `/work` and continuation: PARTIALLY TESTED; specification/context reconciliation and conversational task progression passed; native silent activation, hidden startup checks, authoritative AUTO SPEED/FULL AUTO state retrieval, persistent checkpoint and live CONTINUE/RESUME recovery remain untested or not verified.
+- EEPC-11: COMPLETED; three recorded documentation discrepancies corrected, four affected repository files updated and fetched back, and targeted consistency retests passed. Progress Tracker §20.2–§20.3 was then reconciled to show those findings resolved.
+
+**Current approved design evidence:** The reviewed controlling specifications identify the three primary actions in order NEXT STEP → RECOMMENDATIONS → REALIGN ROADMAP; RECOMMENDATIONS uses the approved green recommendation outline/style and REALIGN ROADMAP the standard subtle-orange style. The `/work` contract silently applies the established Factory OS context and specifies CONTINUE → STATUS → PROGRESS TRACKER, followed by truthful display of the independent AUTO SPEED and FULL AUTO states without enabling either. SPEED is a policy in Dedicated Work Mode. The Command System and crosswalk preserve approval and permission boundaries. Superseded older blue styling/startup wording is identified in the crosswalk and later controlling sections.
+
+**Outstanding exit criteria / limitations:**
+1. No executable native Work Mode menu/control runtime or canonical command dispatcher was present in the inspected repository; native button and handler acceptance cannot be established.
+2. Persistent authoritative AUTO SPEED/FULL AUTO state retrieval is unavailable; actual states remain NOT VERIFIED.
+3. Persistent tracker/checkpoint storage, URE integration, hidden startup recovery, live cross-chat recovery and runtime CONTINUE/RESUME remain unverified.
+4. EEPC-07 to EEPC-10 are partial tests, not full acceptance tests. End-to-end native dependency, approval, blocker, preview and write-integration scenarios remain outstanding.
+5. User acceptance of the milestone has not yet been given.
+
+**Disposition:** EEPC-12 evidence review is complete and presented. Do not mark EEPC-001 complete or accepted. The documentation portion is reconciled and verified, but the overall milestone remains **OPEN — AWAITING NATIVE RUNTIME IMPLEMENTATION/TESTING AND USER ACCEPTANCE**. No runtime implementation, live setting state, background work or native interaction success is claimed.
