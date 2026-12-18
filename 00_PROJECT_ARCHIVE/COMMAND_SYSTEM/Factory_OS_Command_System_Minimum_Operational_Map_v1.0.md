@@ -1,0 +1,168 @@
+# Factory OS Command System — Minimum Operational Map v1.0
+
+**Date:** 2026-12-18  
+**Category:** RECOMMENDATION / INVESTIGATION RESULT  
+**Status:** Investigation completed; proposed design awaiting user acceptance.  
+**Implementation status:** DOCUMENTED ONLY — no command runtime or source-code implementation is claimed.  
+**Project:** Factory OS (independent of MYAI)  
+**Branch reviewed:** `integrated-operating-system-redesign`
+
+## 1. Executive finding
+
+Factory OS already has a substantial command architecture in the Master Technical Architecture v1.1, Section 6. The correct direction is to reconcile and operationalise that design, not create a second command framework.
+
+The minimum useful system is one canonical command registry and one dispatcher. Typed commands and control-panel buttons must resolve to the same command definition and operation. Each command must use shared project/session/task state and pass through the same permission and approval checks.
+
+The first version should be deliberately small. It should not implement every command listed in the target architecture catalogue or introduce plugins, a scripting language, distributed services, arbitrary command chaining or a general-purpose automation framework.
+
+## 2. Existing specification map
+
+| Source | What it defines | Finding |
+|---|---|---|
+| `MASTER/Factory_OS_Master_Technical_Architecture_v1.1.md`, Section 6 | Command lifecycle, definition schema, resolution, families, conflict/lifecycle management | Strongest technical design; use as the architectural basis |
+| Same file, Section 7 | Permission and approval engine | Commands must consult a common policy gate; command selection is never approval |
+| `CONTROL_SYSTEM/Factory_OS_Control_System_Specification_v1.0.md`, Section 5 | Initial core, engineering and Source Code Session command register | Useful user-facing command definitions; marked as an initial proposed register |
+| `CONTROL_SYSTEM/Factory_OS_Control_Panel_Integration_Specification_v1.0.md`, Sections 6–8 | Command categories, panel relationship, workflow contract and approval integration | Panel must expose the register, not invent command behaviour |
+| `UNIFIED_SYSTEM/Factory_OS_Unified_Operating_System_Specification_v1.1.md`, Section 17 | Accepted `/reorder/` command | Must be included in the canonical command crosswalk |
+| Roadmap, Sections 24–26 | `yo`, `/yo`, and separation from MYAI `yoyo` | Recovery semantics and project separation must be preserved |
+| Progress Tracker Specification v1.0 | Shared evidence-backed project/task/progress records | Commands should read and update these records, not maintain a competing task store |
+
+## 3. Gaps and conflicts to resolve
+
+1. **No single reconciled register:** the Control System calls its list an initial proposed register; the architecture contains a much larger target catalogue; the Control Panel lists only a subset.
+2. **Missing crosswalk:** accepted commands such as `yo`, `/yo` and `/reorder/` need to be reconciled with the core register. Existing user command conventions such as SPEED/AUTO also need an explicit classification.
+3. **Command versus policy ambiguity:** CONTINUE, SPEED and AUTO are operating behaviours/policies as well as visible controls. They should not become duplicate task handlers. Their state and effect must be defined separately from the command that requests an operation.
+4. **Command versus workflow ambiguity:** a command may launch or control a workflow, but the workflow owns its ordered stages and resumable state. A command must not duplicate workflow logic.
+5. **Panel binding is not runtime dispatch:** button-to-command mappings are specified, but no executable command registry, dispatcher or persistent state runtime exists in the inspected repository.
+6. **Approval cannot be inferred:** command names, buttons, AUTO, SPEED, CONTINUE, modes and workflow selection must never grant permission.
+7. **Implementation scope is too broad if the full target catalogue is attempted first:** most engineering, assurance, backup and recovery commands are not needed to establish the first useful operational command layer.
+
+## 4. Recommended minimum operational system
+
+### 4.1 Minimum components
+
+1. **Canonical command registry** — one definition per operation, with stable ID, canonical name, description, family, inputs, context, preconditions, risk, permission policy, handler reference, allowed state effects, UI mappings, success/failure contract and lifecycle status.
+2. **Input resolver** — accepts typed command text or a button action; normalises safely; resolves only registered names/aliases; identifies missing arguments and ambiguity; never guesses a consequential action.
+3. **Context resolver** — obtains the active Factory OS project, session, goal, workstream, workflow and task from the authoritative state. If essential context is unavailable, it asks rather than inventing it.
+4. **Validator and policy gate** — checks input schema, preconditions, project boundaries, permissions, protected resources and exact approval scope before dispatch.
+5. **Single dispatcher and handlers** — sends the validated request to the one registered handler for that operation. Button and typed routes use the same handler.
+6. **Shared state and event record** — records request, resolved command, context, lifecycle state, result, evidence, blocker and next action. It must use the Progress Tracker/project records rather than a parallel task database.
+7. **Result/help surface** — returns a truthful outcome, errors, required input/approval and next action; supports command discovery and concise help.
+
+### 4.2 Minimal lifecycle
+
+`Requested → Resolved → Validated → Awaiting Approval (if required) → Executing → Completed / Blocked / Failed / Cancelled`
+
+Disabled, deprecated and suspended definitions are not executable. Each transition must be observable. A request that fails validation or approval does not reach its handler.
+
+### 4.3 Minimum command set
+
+The first operational registry should contain only the commands needed to navigate, understand state, resume work and govern safe progress:
+
+| Command | Minimum responsibility | Class |
+|---|---|---|
+| `/menu` | Show the current Factory OS control surface | Navigation |
+| `/help` or `/commands` | Explain available commands and usage | Discovery |
+| `/status` | Report verified current state, blockers and next action | Read-only |
+| `/tasks` | Show active/outstanding tasks from shared records | Read-only |
+| `/progress` | Open the evidence-backed Progress Tracker view | Read/navigation |
+| `/next` | Select the next eligible task within approved scope | Planning/control |
+| `/continue` | Continue authorised routine work until input, approval or blocker | Workflow control |
+| `/hold` | Pause and preserve the current position | State control |
+| `/checkpoint` | Record a verified checkpoint | Record update |
+| `/resume` | Restore the latest verified checkpoint | Session control |
+| `/review` | Review without assuming permission to edit | Read/review |
+| `/approve` | Present and record a specific pending approval decision | Governance |
+| `yo` and `/yo` | Factory OS deep recovery; `/yo` additionally activates SPEED + AUTO | Recovery |
+| `/reorder/` | Reorganise roadmap/tasks around the current goal without changing progress or approvals | Planning |
+
+The exact final aliases and canonical names must be reconciled before implementation. This list is a proposed minimum, not a claim that the commands are implemented. The MYAI command `yoyo` is outside this registry.
+
+### 4.4 Operating policies, not duplicate handlers
+
+- **CONTINUE** is a work-progression policy and visible control. It must stop for essential input, approval or a material blocker.
+- **SPEED** selects the shortest practical safe route; it cannot weaken verification or permissions.
+- **AUTO** permits only routine, reversible work already within approved scope.
+- **STATUS** is a report operation; its view must be derived from shared records.
+- A mode/profile changes how work is approached, not what is authorised.
+- Workflow selection starts or resumes a defined workflow; it does not grant approval.
+
+The command registry may expose commands that change these policy settings, but the settings themselves are not separate task handlers.
+
+## 5. Command definition and execution contract
+
+Every first-version command must define at least:
+
+- Stable command ID and one canonical name.
+- Display label, purpose and family.
+- Aliases, with no alias collisions.
+- Input schema, required/optional arguments and validation.
+- Required active context and preconditions.
+- Risk class and exact permission/approval policy.
+- One handler reference and allowed state effects.
+- Button/menu mappings, if exposed.
+- Success evidence and truthful completion conditions.
+- Failure/blocked behaviour and recovery route.
+- Idempotency or duplicate-request behaviour where state can change.
+- Version, status and change history.
+
+Execution sequence:
+
+1. Receive typed input or button request.
+2. Resolve the canonical command and arguments.
+3. Resolve authoritative Factory OS context.
+4. Validate inputs, preconditions and project boundary.
+5. Evaluate risk, permissions and any required explicit approval.
+6. Dispatch once to the registered handler.
+7. Record the actual result and evidence.
+8. Update shared state and refresh dependent views.
+9. Return result, limitation and next action.
+
+Unknown, ambiguous, malformed, out-of-context or unauthorised requests must not be dispatched.
+
+## 6. Staged delivery recommendation
+
+**Stage 0 — Reconciliation (documentation):** create one command crosswalk from all existing specifications; settle canonical names, aliases, command/policy/workflow classification and authority. Resolve conflicts without silently removing accepted user commands.
+
+**Stage 1 — Minimum operational contract:** finalise the small registry schema, lifecycle, input/context validation, policy gate, handler contract, event/result record and help behaviour. Keep the Progress Tracker as the authoritative task/progress store.
+
+**Stage 2 — First runtime slice:** implement and test a small vertical slice for read-only commands first (`/help`, `/status`, `/tasks`, `/progress`), then safe state/navigation operations (`/hold`, `/checkpoint`, `/resume`). Typed and button requests must share handlers.
+
+**Stage 3 — Controlled progression:** add `/next` and `/continue`, then approval-mediated `/approve` and the remaining accepted planning/recovery commands. Keep source-code/build handlers outside the first slice until their dedicated workflows and exact approvals exist.
+
+**Stage 4 — Extend only from demonstrated need:** add engineering, workflow administration and system-assurance commands as the App Builder and later Factory OS capabilities require them.
+
+## 7. Relationship to delivery roadmap
+
+The command system belongs to Phase A only to the extent that it is necessary for a usable minimum control foundation. It should be developed as a thin layer around the shared Progress Tracker and approval model, not as a separate large platform. The roadmap's stated first working Android App Builder remains the delivery priority.
+
+The existing architecture document currently places Progress Tracker implementation before the core command registry/dispatcher. Preserve that dependency unless a reviewed design change demonstrates that a smaller command slice is required to make the tracker usable. Do not build a complete command platform before the first App Builder.
+
+## 8. Acceptance criteria for a future implementation
+
+- One canonical registry exists; no duplicate handlers or conflicting aliases.
+- Typed commands and buttons resolve to the same definitions and handlers.
+- Context and input validation reject ambiguity and missing prerequisites safely.
+- Every operation passes the same policy/approval gate.
+- AUTO, SPEED, CONTINUE, modes and workflow selection cannot bypass approval.
+- Commands use shared authoritative project/task/progress/checkpoint records.
+- Lifecycle, errors, blocked states and actual results are observable and recorded.
+- Success is reported only when the command's evidence contract is satisfied.
+- Unknown or unauthorised commands never execute.
+- Core command tests cover normal, invalid, ambiguous, duplicate, blocked and approval-required paths.
+- No Factory OS command can operate on MYAI records unless a separately approved integration explicitly permits it.
+- No background, persistence or runtime capability is claimed until built and tested.
+
+## 9. Authority and limitations
+
+This document records an investigation and recommendation only. It does not approve the proposed architecture as a final requirement, create a runtime, authorise source-code changes, builds, execution, toolchain changes, installation, merges or expansion of implementation scope. User acceptance is required before treating the proposed design as approved. Any later implementation requires separate explicit approval for its exact scope.
+
+## 10. Sources reviewed
+
+- `00_PROJECT_ARCHIVE/MASTER/Factory_OS_Master_Technical_Architecture_v1.1.md`, Sections 6–7 and implementation sequence.
+- `00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Control_System_Specification_v1.0.md`, Sections 5–6 and 10–14.
+- `00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Control_Panel_Integration_Specification_v1.0.md`, Sections 6–11.
+- `00_PROJECT_ARCHIVE/BEHAVIOUR_SYSTEM/Factory_OS_ChatGPT_Behaviour_Specification_v1.0.md`, autonomy and approval rules.
+- `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Unified_Operating_System_Specification_v1.1.md`, Section 17.
+- `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md`.
+- `00_PROJECT_ARCHIVE/ROADMAP/Factory_OS_Roadmap_and_Open_Work_Register_v1.0.md`, Sections 1–8 and 23–27.
