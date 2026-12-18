@@ -745,3 +745,23 @@ The Work Menu must remain available throughout the active Work Mode session. Eve
 A response that merely states “Work Mode active”, gives a status report, or silently applies context without presenting the menu is **not compliant** with this requirement.
 
 This is a conversational operating requirement and approved UI specification. It does not claim that ChatGPT provides a persistent native menu between messages; persistent/native rendering and executable handlers remain subject to implementation and verification.
+
+
+## 3.26 USER INPUT field — presentation approved, behaviour deferred
+
+**Status:** USER-APPROVED PRESENTATION REQUIREMENT. The field is included in the Work Mode interface now; its function is deliberately undefined pending a later user decision.
+
+Place a clearly labelled, multi-line **USER INPUT** text-entry box immediately below the three primary Work Mode action buttons, in this order:
+
+1. NEXT STEP.
+2. RECOMMENDATIONS.
+3. REALIGN ROADMAP.
+4. USER INPUT text-entry box.
+
+For this stage, the requirement is visual/presentational only. Do not assume or implement what the text is for, how it is submitted, whether it is attached to a button action, where it is routed, how long it is retained, or how it interacts with AUTO SPEED or FULL AUTO. Those behaviours remain **UNDEFINED — RESERVED FOR LATER USER DECISION**.
+
+The presence of the field does not itself authorise an action, change task state, grant permission or bypass approval gates. Do not claim persistent storage or functional submission behaviour. Preserve the approved positions, labels, styles and meanings of the existing controls.
+
+This clarification supersedes any earlier assumption that USER INPUT text is automatically included with the next selected Work Mode action or routed through command/policy checks. The earlier proposal remains in history but is not an active behaviour specification.
+
+**Implementation status:** Field placement is approved in the design. Native persistent rendering and functional behaviour remain NOT IMPLEMENTED / NOT VERIFIED.
