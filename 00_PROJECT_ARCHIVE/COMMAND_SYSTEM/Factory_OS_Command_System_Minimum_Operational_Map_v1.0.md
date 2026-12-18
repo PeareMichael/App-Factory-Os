@@ -89,6 +89,41 @@ The exact final aliases and canonical names must be reconciled before implementa
 
 The command registry may expose commands that change these policy settings, but the settings themselves are not separate task handlers.
 
+### 4.5 CONTINUE coordination contract — EEPC-03
+
+**Status:** Proposed operational clarification for milestone EEPC-03; it does not approve the wider command architecture or claim runtime implementation.
+
+Before selecting work, CONTINUE reconciles the active session, current goal and milestone, canonical Progress Tracker state, latest verified checkpoint, linked logical workstreams, pending approvals and known blockers.
+
+CONTINUE then:
+1. Identifies eligible tasks across linked logical workstreams, respecting task scope, priority, critical-path order, prerequisites and approval gates. A dependent task is not eligible until its prerequisites are evidenced as satisfied.
+2. Coordinates genuinely independent and authorised tasks in parallel by default where safe and practical. This means coordination within the active foreground session; it does not imply additional foreground sessions, background agents, or simultaneous execution beyond actual platform capability.
+3. Keeps dependent, tightly coupled or order-sensitive tasks sequential. Writes to the same file or shared mutable record are serialised. Before each write, the latest version is checked; after each write, the result is read back and verified.
+4. If a workstream is blocked, records its blocked/waiting state, reason and recovery condition. Other independent work may continue only where doing so does not bypass the blocker, dependency, scope boundary or approval gate.
+5. After each meaningful change, updates the relevant task/workstream status, evidence, checkpoint and next action in the existing authoritative records. A task is not complete without its required evidence.
+
+**Stop and pause conditions:** CONTINUE pauses the affected work when essential user input or approval is required, authority or scope conflicts arise, a material safety/security risk is identified, shared-resource ownership cannot be reconciled, or a genuine technical blocker prevents safe progress. It stops the whole session only when the issue affects all eligible work, no independent authorised task remains, or the user directs it to stop. Otherwise, it may finish independent eligible work before presenting the precise unresolved issue.
+
+CONTINUE does not grant approval, create additional sessions, enable AUTO/FULL AUTO, or authorise work outside the approved scope.
+
+### 4.6 RESUME recovery contract — EEPC-03
+
+**Status:** Proposed operational clarification for milestone EEPC-03; it does not approve the wider command architecture or claim runtime implementation.
+
+RESUME restores work from the latest trustworthy, verified checkpoint; it does not infer progress from conversational claims alone or grant new authority.
+
+Recovery sequence:
+1. Locate the latest checkpoint and verify its referenced authoritative records, files, branches and commits where applicable.
+2. Reconcile checkpoint state with the active session, linked logical workstreams, task records and evidence. Preserve conflicting information; do not silently overwrite or choose between material disagreements.
+3. Restore task/workstream states from verified evidence, then recheck prerequisites, pending approvals, scope boundaries and shared-resource ownership before continuing.
+4. Before repeating an interrupted or potentially non-idempotent action, verify whether its effects already occurred. Do not replay an action merely because the prior session was interrupted.
+5. Identify the exact next eligible action for each workstream. A checkpoint or successful RESUME does not itself approve a pending action or expand permissions.
+6. Record the recovery outcome and establish a new verified checkpoint after any material recovery change.
+
+**Stop and pause conditions:** RESUME pauses affected work if no trustworthy checkpoint can be established, authoritative records materially disagree, a required file or commit cannot be verified, a required approval is missing, or replay could duplicate an action with uncertain effects. It requests user input where the conflict or missing information cannot be resolved safely from authoritative evidence.
+
+RESUME must report what was restored, what remains uncertain or blocked, and the next eligible action. It must not claim successful recovery until the relevant state and evidence have been checked.
+
 ## 5. Command definition and execution contract
 
 Every first-version command must define at least:
