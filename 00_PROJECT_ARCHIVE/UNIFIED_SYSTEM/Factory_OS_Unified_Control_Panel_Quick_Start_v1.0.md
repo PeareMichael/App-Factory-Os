@@ -1,0 +1,118 @@
+# Factory OS — Unified Control Panel Quick Start v1.0
+
+**Companion to:** [Factory OS — Unified Operating System Specification v1.0](../UNIFIED_SYSTEM/Factory_OS_Unified_Operating_System_Specification_v1.0.md)  
+**Project:** Factory OS only; separate from MYAI  
+**Status:** Ready-to-use ChatGPT operating reference  
+**Date:** 18 December 2026
+
+## 1. Start here
+
+Use `/menu` to display the unified conversational control panel.
+
+Default operating setup:
+- Behaviour: Proactive, Practical and Critically Minded.
+- Profile: Normal.
+- Mode: Continue.
+- Autonomy: Level 1 for routine work; Level 2 only for explicitly approved scope.
+- Workstream: WS-00 Governance and Unified Control during system setup; otherwise the verified active workstream.
+- Workflow: Resume from the latest verified checkpoint when continuing prior work.
+
+## 2. The four control families
+
+| Family | What it controls |
+|---|---|
+| Behaviours | How ChatGPT approaches and communicates work. |
+| Commands | Which named operation to invoke. |
+| Workstreams | Which Factory OS area is active. |
+| Workflows | The ordered process used to complete a task. |
+
+Profiles, working modes and sessions support these four families. They are not substitutes for them.
+
+## 3. Everyday commands
+
+| Command | Use |
+|---|---|
+| `/menu` | Open the control panel. |
+| `/status` | Show verified current state. |
+| `/continue` | Continue authorised work until a blocker or approval gate. |
+| `/next` | Do the next already-authorised task. |
+| `/resume` | Restore the latest verified checkpoint. |
+| `/tasks` | Show outstanding tasks. |
+| `/plan` | Plan a task or milestone. |
+| `/roadmap` | Review milestones and dependencies. |
+| `/review` | Review without assuming edit permission. |
+| `/checkpoint` | Record and verify progress. |
+| `/handover` | Prepare a continuity handover. |
+| `/hold` | Pause and preserve the current position. |
+
+## 4. Behaviours and profiles
+
+- `/behaviour` — show current behaviour and profile.
+- `/recommend` — get the strongest practical recommendation.
+- `/challenge` — critically test an idea or plan.
+- `/explain` — explain the current task or concept.
+- `/autonomy` — show the applicable permission level.
+- `/brief` / `/detailed` — change session communication depth.
+
+Profiles: Normal, Developer, Architect, Researcher, Auditor and Teacher.
+
+## 5. Workstreams
+
+- WS-00 Governance and Unified Control.
+- WS-01 Product and Requirements.
+- WS-02 Architecture and Technical Design.
+- WS-03 Android App Builder / Goal 0.
+- WS-04 Build Environment and Toolchain Research.
+- WS-05 Quality, Testing and Acceptance.
+- WS-06 Documentation and Project Records.
+- WS-07 Future Development OS Expansion (deferred).
+
+Workstream priorities and approval status must be checked against the authoritative roadmap. The full register is in the Unified Operating System Specification.
+
+## 6. Workflows
+
+- WF-01 Resume from checkpoint.
+- WF-02 New task intake and scope.
+- WF-03 Requirements capture and review.
+- WF-04 Architecture and design review.
+- WF-05 Specification-package audit.
+- WF-06 Source Code Session.
+- WF-07 Build-readiness review.
+- WF-08 Controlled implementation cycle.
+- WF-09 Build execution and APK verification.
+- WF-10 Test and verification.
+- WF-11 Release readiness.
+- WF-12 Checkpoint and handover.
+
+The full workflow stages, gates and completion criteria are in the Unified Operating System Specification.
+
+## 7. Source Code Session
+
+Use `/code-start` to start the dedicated, session-scoped coding workflow.
+
+Sequence:
+1. Inspect repository, branch, commit and working-tree state.
+2. Establish a verified baseline and preserve existing changes.
+3. Define scope, files, dependencies, risks and acceptance criteria.
+4. Obtain explicit implementation approval.
+5. Make only the approved changes.
+6. Review the full diff.
+7. Run only separately authorised tests/builds.
+8. Record evidence and hand over.
+
+Use `/code-inspect`, `/code-plan`, `/code-review`, `/code-test`, `/code-checkpoint`, `/code-suspend`, `/code-restore` and `/code-end` as needed.
+
+## 8. Approval reminder
+
+Selecting a behaviour, profile, mode, workstream, workflow or command does not grant permission.
+
+Explicit approval remains required for source-code edits, builds, execution, Termux, downloads, installations, toolchain changes, destructive actions, paid services, release/distribution and protected-document changes. GitHub documentation-write permission is not source-code implementation permission.
+
+## 9. Current readiness boundary
+
+The unified ChatGPT operating design is saved and available as the working reference. This does not mean a permanent Android control panel, native application, background service or software implementation exists.
+
+The protected Master Specification v1.0 and Technical Architecture Addendum still need to be located and verified before the complete specification-package audit can be closed.
+
+---
+**End of Quick Start v1.0**
