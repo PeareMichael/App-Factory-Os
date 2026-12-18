@@ -591,7 +591,7 @@ The EEPC-06 review originally identified three issues and correctly withheld the
 4. EEPC-07 to EEPC-10 are partial tests, not full acceptance tests. End-to-end native dependency, approval, blocker, preview and write-integration scenarios remain outstanding.
 5. User acceptance of the milestone has not yet been given.
 
-**Disposition:** EEPC-12 evidence review is complete and presented. Do not mark EEPC-001 complete or accepted. The documentation portion is reconciled and verified, but the overall milestone remains **OPEN — AWAITING NATIVE RUNTIME IMPLEMENTATION/TESTING AND USER ACCEPTANCE**. No runtime implementation, live setting state, background work or native interaction success is claimed.
+**Disposition (reconciled with Roadmap §35.6):** EEPC-12 evidence review is complete. The documentation and ChatGPT-supported conversational Work Mode scope is ready for explicit user acceptance. EEPC-001 remains **AWAITING USER ACCEPTANCE — NOT YET ACCEPTED**; do not mark it accepted until the user decides. Native runtime absence does not block acceptance of this bounded ChatGPT-supported update because unsupported native capabilities are explicitly recorded as NOT IMPLEMENTED / NOT VERIFIED. Native menus, persistent handlers/state, checkpoints, URE integration and live cross-chat recovery remain future native-runtime work outside this completion claim. No native implementation, live setting state, background work or native interaction success is claimed.
 
 ## 27. User-approved Work Mode milestone checklist operating rule — 18 December 2026
 
@@ -610,6 +610,6 @@ The EEPC-06 review originally identified three issues and correctly withheld the
 
 **Implementation state:** APPROVED AND RECORDED IN SPECIFICATION/TRACKER. Native persistent checklist UI and automatic synchronisation are NOT IMPLEMENTED / NOT VERIFIED by this documentation change.
 
-**Current milestone preservation:** This operating-rule decision does not alter EEPC-001 task results or disposition. EEPC-12 evidence review remains complete; EEPC-001 remains OPEN / NOT COMPLETE / NOT ACCEPTED pending native runtime implementation/testing and explicit user acceptance.
+**Current milestone preservation (updated after §26/roadmap reconciliation):** This checklist operating rule remains in force. EEPC-12 evidence review is complete; the documentation and ChatGPT-supported conversational scope is ready for explicit user acceptance. EEPC-001 remains AWAITING USER ACCEPTANCE / NOT YET ACCEPTED. Native runtime work remains future scope and is not represented as implemented or verified.
 
 **Verification:** Work Mode §3.22 was committed and fetched back successfully before this tracker entry was added. This Progress Tracker entry was committed and then fetched back; the exact section heading and content were confirmed present.
