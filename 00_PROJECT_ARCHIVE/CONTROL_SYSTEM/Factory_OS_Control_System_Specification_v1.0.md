@@ -75,6 +75,7 @@ Commands are shortcuts to workflows. They do not bypass permissions or approval 
 | `/continue` | Continue through authorised tasks until user input, approval or a material blocker is required. |
 | `/plan` | Create or update a work plan. |
 | `/tasks` | List outstanding, active, blocked and completed tasks. |
+| `/progress` | Open the evidence-backed Progress Tracker view for the active project. |
 | `/roadmap` | Display milestones, dependencies and current position. |
 | `/resume` | Restore the latest verified checkpoint and continue from its exact next action. |
 | `/checkpoint` | Prepare and verify a progress checkpoint. |
@@ -306,7 +307,7 @@ Before switching:
 
 The main panel should group controls into:
 
-1. **Main controls:** Menu, Status, Continue, Next, Tasks, Roadmap, Resume.
+1. **Main controls:** Menu, Status, Continue, **Progress Tracker**, Next, Tasks, Roadmap, Resume. The Progress Tracker button is also available from the Continue/continuation menu and opens the shared tracker without altering the active task.
 2. **Workflows:** Requirements, Specifications, Architecture, Readiness, Build, Testing, Release, Review.
 3. **Working modes:** Continue, Guided, Planning, Decision, Research, Review, Focused, Manual, Source Code Session.
 4. **Session Manager:** Start, Switch, Suspend, Restore, Checkpoint, End.
@@ -324,7 +325,13 @@ The main panel should group controls into:
 ### 10.2 Interface limitations
 The initial ChatGPT panel is a conversational control surface, not a persistent standalone app. A rendered button may submit a new chat instruction, but does not by itself guarantee persistent mode state, repository changes or cross-chat session storage. Durable state must be recorded in repository documents/checkpoints and reloaded on resume. A later Factory OS application may implement a persistent native control panel.
 
-## 11. Status and progress vocabulary
+## 11. Progress Tracker integration
+
+The Progress Tracker is a shared Factory OS capability, not a separate checklist. It is opened from the Continue/continuation menu using the **Progress Tracker** button or by invoking `/progress`. It shares the same authoritative records as Status, Tasks, Roadmap, Next, Continue and Resume.
+
+The tracker follows the hierarchy Project → Goal → Milestone → Workstream/Workflow → Task → Evidence. It records status, priority, dependencies, blockers, approval requirements, acceptance criteria, evidence references, verification date and exact next action. Progress is derived from verified records; manual ticks cannot override evidence or acceptance requirements. Distinguish Planned, In Progress, Implemented, Tested, Verified and Accepted. Percentages may be shown only when their calculation basis is defined; otherwise use counts and status summaries. The button is navigation only and does not grant execution permission. The detailed design is in [Factory OS Progress Tracker Specification v1.0](../UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md).
+
+## 12. Status and progress vocabulary
 
 Use consistent, evidence-based statuses:
 - **Proposed:** suggested, not approved.
