@@ -7,7 +7,7 @@ Branch: integrated-operating-system-redesign
 
 ## 1. Primary objective
 
-Complete and verify Factory OS itself as a functioning, coherent operating environment inside ChatGPT. The current deliverable is the Factory OS operating environment—not the Android App Builder. Establish its integrated architecture, controls, command system, Work Mode, session and operating policies, goal/task/progress management, Universal Recovery Engine (URE), authoritative records/System Master, permission and approval controls, and verification/acceptance framework. The Android App Builder is a later downstream capability to be considered only after the Factory OS foundation is complete and accepted. MYAI remains a separate future project with independent source, records, approvals and workflows.
+Deliver a working, installable and verified Factory OS Android App Builder by first completing the minimum reliable Factory OS foundation required to build, manage and verify it. Phase A is the minimum foundation; Phase B delivers the genuine Android App Builder. Do not expand Phase A into a full broader Development OS or add speculative infrastructure that does not support the first working App Builder. The wider Factory OS remains the operating environment and control centre for this work, and may be expanded after the first App Builder is working. MYAI remains a separate future project with independent source, records, approvals and workflows.
 
 ## 2. Guiding principles
 
@@ -830,3 +830,77 @@ Dependencies may be handled in parallel where safe, but the URE is foundational 
 Continue with the detailed authority/requirements crosswalk, then the integrated architecture and URE design. Maintain a single evidence-backed task register and identify the exact next eligible task. Do not claim Factory OS is implemented, persistent or verified merely because its design has been documented.
 
 - 2026-12-18 — FACTORY-DEC-OBJECTIVE-003 — ACCEPTED — PROJECT DECISION — Corrected current goal to completion and verification of Factory OS itself inside ChatGPT; App Builder is downstream; rebuild sequence and URE-first foundational scope recorded. Supersedes the earlier App Builder-first priority without deleting its history.
+
+
+## 31. User-confirmed priority goal — deliver the first working Factory OS Android App Builder
+
+**Decision ID:** FACTORY-DEC-OBJECTIVE-004  
+**Date:** 2026-12-18  
+**Category:** PROJECT DECISION  
+**Status:** ACCEPTED — explicitly confirmed by the user after reviewing the recommended goal.  
+**Implementation status:** RECORDED — roadmap and goal record updates saved and verified; product implementation remains outstanding.  
+**Supersedes:** FACTORY-DEC-OBJECTIVE-003 as the current priority objective only. Section 30 and its history are retained; its full-Factory-OS-first sequencing is no longer the active priority.
+
+### 31.1 Current priority goal
+
+Deliver the shortest complete, practical route to a **working, installable and verified Factory OS Android App Builder**. First complete the minimum reliable Factory OS foundation needed to create, manage, build, retrieve and verify the App Builder. Do not require completion of every broader Factory OS capability before delivering the first working App Builder.
+
+The goal is not satisfied by mock screens, documentation alone, simulated build output or an unverified APK. The result must be a genuine installable Android application produced from source, installed on the agreed target and tested for its essential functions.
+
+### 31.2 Delivery phases
+
+**Phase A — Minimum Factory OS foundation**
+
+1. Establish the authoritative System Master and Component Master structure.
+2. Complete the core technical architecture and shared system state required for the first App Builder.
+3. Complete the Universal Recovery Engine (URE) as foundational shared infrastructure.
+4. Complete command routing and the minimum usable Work Mode.
+5. Complete the Control Panel and essential navigation.
+6. Complete decision management and approval boundaries.
+7. Complete progress tracking and continuity.
+8. Verify integration and recovery behaviour proportionately.
+9. Establish the minimum feasible Android App Builder build route and its acceptance criteria.
+
+Phase A is complete only when its minimum required controls, records, recovery, approvals and build route are usable and supported by evidence. Keep the scope lean: no speculative services or broad features unless they are necessary for the first working App Builder.
+
+**Phase B — First working Android App Builder**
+
+1. Define the smallest useful App Builder feature set and acceptance criteria.
+2. Establish the approved source project structure and build configuration.
+3. Implement essential App Builder functions in focused components.
+4. Produce a genuine APK from the application's source code.
+5. Retrieve and install the APK on the agreed Android target.
+6. Test essential functions and record the source revision, build details, artifact identity, test results and limitations.
+7. Present the evidence for user review and acceptance.
+
+**Later work:** broader Factory OS expansion and AI Build Brain capabilities may follow when justified by use of the working App Builder. MYAI remains a separate project and must not be merged into Factory OS.
+
+### 31.3 Goal 3 and existing workstreams
+
+FACTORY-GOAL-003 (System Master and Data Collection Workflows) remains an accepted supporting workstream within Phase A. Its authority mapping and proportionate records/data-workflow requirements must be completed at the appropriate point, but speculative or excessive data infrastructure must not delay the minimum foundation or first App Builder. Preserve its safety, privacy, provenance and project-separation requirements.
+
+Existing accepted controls, URE requirements, approval boundaries, visual masters and relevant specifications remain in force unless specifically changed by this decision. Reuse existing work rather than redesigning it unnecessarily.
+
+### 31.4 Operating and approval rules
+
+- CONTINUE proceeds through routine work within the approved scope until a genuine blocker, essential user input or approval is required.
+- SPEED chooses the fastest practical route without weakening essential quality, security, verification or approval requirements.
+- Work Mode may make routine, reversible planning and design decisions within the approved scope; it must not expand scope or bypass approval gates.
+- Route selections and recommendations are not implementation approval.
+- Source-code changes, builds, execution, installations, downloads, toolchain changes, permission changes, destructive actions and repository merges require explicit approval for the exact scope unless separately authorised.
+- Keep proposed, accepted, planned, implemented, tested, verified and user-accepted states distinct.
+- Maintain evidence-backed progress and never claim a persistent runtime or completed capability without verification.
+
+### 31.5 Immediate work direction
+
+Resume the Phase A foundation at the current documented state. Reconcile authoritative document ownership and accepted requirements first, then proceed through core architecture and URE before further menu/module implementation. Keep the work focused on the minimum foundation needed for the App Builder. The next task must be read-only crosswalk/inventory work unless a separate approval is required.
+
+### 31.6 Supersession and preservation
+
+- This decision supersedes FACTORY-DEC-OBJECTIVE-003 only as the current priority and delivery sequence. Section 30 is retained as historical decision evidence and must not be deleted.
+- The useful architecture, URE, Control Panel, approval, continuity, testing and record requirements from the previous objective remain applicable where they support Phase A.
+- The former requirement to complete the full broader Factory OS before considering the App Builder is replaced by the minimum-foundation-first sequence in this section.
+- The Android App Builder is now the primary delivery outcome; broader Factory OS expansion is subsequent work.
+- No specific source-code edit, build, execution, installation, download, external data collection, toolchain change or merge is authorised by this priority decision. Obtain exact-scope approval where required.
+
+- 2026-12-18 — FACTORY-DEC-OBJECTIVE-004 — ACCEPTED — PROJECT DECISION — Set the first working Factory OS Android App Builder as the current priority, with a lean minimum Factory OS foundation first; supersedes FACTORY-DEC-OBJECTIVE-003 as the active priority while preserving its history.
