@@ -14,6 +14,7 @@ This is the quick-use companion to the Factory OS Control System Specification v
 | `/next` | Next authorised task |
 | `/plan` | Plan work |
 | `/tasks` | Task list |
+| `/progress` | Open Progress Tracker |
 | `/roadmap` | Milestones |
 | `/resume` | Restore checkpoint |
 | `/checkpoint` | Save/verify checkpoint |
@@ -21,6 +22,10 @@ This is the quick-use companion to the Factory OS Control System Specification v
 | `/approve` | Review a specific approval request |
 | `/hold` | Pause |
 | `/handover` | Prepare handover |
+
+## Continue menu button
+
+**Progress Tracker** — opens the active Factory OS project's evidence-backed progress view. It is available alongside Continue in the continuation menu and does not change the active task. Equivalent command: `/progress`.
 
 ## Working modes
 1. Continue (recommended default)
