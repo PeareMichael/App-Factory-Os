@@ -765,3 +765,22 @@ The presence of the field does not itself authorise an action, change task state
 This clarification supersedes any earlier assumption that USER INPUT text is automatically included with the next selected Work Mode action or routed through command/policy checks. The earlier proposal remains in history but is not an active behaviour specification.
 
 **Implementation status:** Field placement is approved in the design. Native persistent rendering and functional behaviour remain NOT IMPLEMENTED / NOT VERIFIED.
+
+## 3.27 Current Work Mode button styling — precedence clarification
+
+**Status:** ACCEPTED CURRENT DESIGN — 18 December 2026. This clarification records the latest approved styling and resolves older conflicting wording without deleting historical decisions.
+
+The controlling Work Mode primary-action presentation is:
+
+1. **NEXT STEP** — first; unchanged; full-size rounded/pill-shaped control, black centre, green outline, white/silver lettering.
+2. **RECOMMENDATIONS** — second, directly beneath NEXT STEP; full-size rounded/pill-shaped control, black centre, **green recommended-action outline/style**, white/silver lettering.
+3. **REALIGN ROADMAP** — third; full-size rounded/pill-shaped control, black centre, standard subtle-orange outline, white/silver lettering.
+
+The active milestone header and compact authoritative checklist remain above the primary action group. The group remains visible on every response while Dedicated Work Mode is active, including blockers, explanations, approval/input requests and completion reports.
+
+**Precedence:** This current clarification and §§3.23–3.25 control the present Work Mode design. Earlier blue RECOMMENDATIONS wording in §§3.15 and 3.9, and any earlier roadmap entries that repeat it, are retained as historical decision records only; they must not be used to render the current interface. This clarification does not change button order, labels, meanings, geometry, action routing, AUTO SPEED/FULL AUTO independence or approval boundaries.
+
+**Implementation boundary:** The repository contains specification/documentation, not an executable Work Mode UI or persistent button handlers. The approved design is recorded; native persistent rendering and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED. In ChatGPT responses while Work Mode is active, provide all three actionable conversational controls in the approved order and styling as closely as the interface supports. Do not claim cross-chat persistence or native runtime implementation.
+
+**Verification:** Repository fetch-back is required after this record is saved. Conversational control display can be checked in Work Mode responses; native persistence and handler execution require a future runtime and repeatable tests.
+
