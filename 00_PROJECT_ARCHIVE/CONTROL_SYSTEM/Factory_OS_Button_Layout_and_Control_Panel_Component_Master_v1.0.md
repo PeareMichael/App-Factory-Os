@@ -502,3 +502,16 @@ The current ChatGPT interaction may provide working session-local toggle state. 
 
 Neither toggle expands the approved task scope, grants permission, bypasses user approval, or overrides platform/safety rules.
 
+
+
+## 3.11 USER INPUT field — presentation-only addition
+
+**Status:** USER-APPROVED PRESENTATION REQUIREMENT; behaviour deferred.
+
+Add a clearly labelled, multi-line **USER INPUT** text-entry box immediately below the three primary Work Mode action buttons. The visible order is NEXT STEP → RECOMMENDATIONS → REALIGN ROADMAP → USER INPUT field.
+
+This addition specifies the presence and placement of the field only. Its purpose, submission mechanism, routing, retention, action binding and interaction with AUTO SPEED or FULL AUTO are intentionally left undefined for a later user decision. Do not infer behaviour or present the field as a working command input until that behaviour is separately specified and implemented.
+
+This section supersedes the behavioural assumptions in §3.10 that the text is automatically included with the next selected action, routed through command/policy checks, or retained until submission/clearing. Preserve §3.10 as historical context; this later clarification controls.
+
+The addition does not alter the existing button order, styling, geometry, mode-state rules or authority boundaries. Persistent native rendering and functional input behaviour remain NOT IMPLEMENTED / NOT VERIFIED.
