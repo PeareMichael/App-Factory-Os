@@ -367,3 +367,17 @@ The **NEXT STEP**, **RECOMMENDATIONS** and **REALIGN ROADMAP** buttons use the e
 This exception applies only to these three primary Work Mode buttons. All other Factory OS controls continue to follow the permanent appearance profile unless separately changed by an approved decision. Button meanings, canonical routing, safety rules and approval boundaries are unchanged.
 
 **Implementation status:** Approved design clarification recorded; native runtime and interaction tests remain unimplemented/unverified.
+
+
+## 3.5 Superseding Work Mode primary-action styling clarification — user-approved
+
+**Status:** USER-APPROVED — 18 December 2026. This section supersedes earlier blue-outline wording for RECOMMENDATIONS in Sections 3.3 and 3.4. It is a narrow clarification to the three primary Dedicated Work Mode buttons only.
+
+Preserve the exact existing order, labels, full-size rounded/pill-shaped geometry, black centres and white/silver lettering:
+1. **NEXT STEP** — first; green outline; unchanged.
+2. **RECOMMENDATIONS** — second, directly beneath NEXT STEP; **green recommended-action outline/style**, replacing the earlier blue mock-up/specification.
+3. **REALIGN ROADMAP** — third; standard subtle-orange outline.
+
+NEXT STEP must remain unchanged. Do not move, rename, resize or redesign any of the three controls. The change is limited to the RECOMMENDATIONS outline treatment. All other Factory OS controls retain the permanent appearance profile and existing exceptions.
+
+The labels, action meanings, shared canonical routing, policy checks and approval boundaries remain unchanged. This is an approved design/documentation clarification, not evidence of native runtime implementation or interaction testing.
