@@ -308,3 +308,20 @@ Each route has its own concise **GOOD POINTS** and **BAD POINTS**. No route is p
 Selecting a route records a design choice only after the authoritative decision-recording operation confirms success. It does not grant implementation or other restricted permissions. Completion of a step requires its work and evidence to meet defined exit criteria. After a confirmed decision update, refresh the path while preserving prior decisions and evidence. If active goal data or durable storage is unavailable, disclose the limitation and do not fabricate state or claim persistence.
 
 The existing visual design, layout, control positions and colour semantics remain unchanged. The three routes and their trade-off notes are content within the existing decision items. Runtime implementation and acceptance remain unverified.
+
+
+## 12. Superseding Work Mode primary action area — user-confirmed
+
+The Dedicated Work Menu's primary action area uses three vertically stacked controls in this order:
+
+1. **NEXT STEP** — green outline, black centre; execute the current authorised next action.
+2. **RECOMMENDATIONS** — blue outline, black centre; directly below NEXT STEP; open grounded recommendations to improve the current plan or route.
+3. **REALIGN ROADMAP** — standard subtle-orange outline, black centre; inspect and realign **MILESTONES → GOALS → TASKS**, identifying overlap, duplication, unnecessary work, priority errors and dependency problems.
+
+The operating cycle is **ORGANISE (REALIGN ROADMAP) → IMPROVE (RECOMMENDATIONS) → EXECUTE (NEXT STEP)**. Preserve the visual order above.
+
+These controls supplement rather than replace the existing Work Menu and hidden startup integrity checks. They route through shared canonical operations and the existing policy/approval gateway. REALIGN ROADMAP may inspect and prepare changes; authoritative roadmap updates remain subject to existing change control. The RECOMMENDATIONS action button is blue and is distinct from the green recommended-task item inside SESSION.
+
+AUTO SPEED and FULL AUTO remain the two independent automation ON/OFF controls. Neither is silently enabled by /work. Other hidden checks and supporting features retain their existing behaviour.
+
+**Implementation status:** Approved integration requirement; executable menu, handlers, persistence and interaction tests are not present in the inspected repository.
