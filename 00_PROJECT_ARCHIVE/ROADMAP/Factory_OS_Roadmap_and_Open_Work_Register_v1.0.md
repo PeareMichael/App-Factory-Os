@@ -1311,3 +1311,25 @@ The documentation/conversational scope is ready to be presented for user accepta
 **Interface boundary:** The approved Work Mode design remains authoritative, including NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP in their approved order and styling. The inspected repository is documentation-only and contains no executable menu runtime, persistent handlers or command dispatcher. This decision records the priority and requirements; it does not claim native interface implementation or authorise source-code changes, builds, execution, installations or merges.
 
 **Verification:** Repository specification and roadmap updates must be fetched back and checked. Command behaviour remains to be tested in ChatGPT; persistent runtime and native interface behaviour remain NOT IMPLEMENTED / NOT VERIFIED.
+
+
+### 35.20 Accepted deferred-work visibility rule — 18 December 2026
+
+**Decision:** ACCEPTED — deferred work must remain visible in authoritative planning records while clearly inactive.
+
+**Required treatment:**
+- Keep deferred items recorded for traceability; do not delete or conceal them.
+- Mark them explicitly DEFERRED / INACTIVE / PAUSED.
+- Do not present them as the current active goal, active milestone, immediate next action or ready task while that status remains in force.
+- Do not reactivate, reprioritise or begin them without an explicit user decision and any required separate approval.
+
+**Items covered by this decision:**
+- URE native implementation — DEFERRED / INACTIVE.
+- Persistent native handlers — DEFERRED / INACTIVE.
+- Background execution — DEFERRED / INACTIVE.
+- Persistent automation-state storage — DEFERRED / INACTIVE.
+- Android App Builder — PAUSED until the Factory OS rebuild exit gate is met and the user accepts that rebuild.
+
+This decision preserves these items as future work; it does not cancel them, approve implementation, or change the current active task hierarchy. URE design/specification work is not automatically prohibited by the specific deferral of native URE implementation.
+
+**Implementation state:** RECORDED IN ROADMAP; corresponding Progress Tracker specification rule recorded separately. No native implementation or task-status transition is claimed.
