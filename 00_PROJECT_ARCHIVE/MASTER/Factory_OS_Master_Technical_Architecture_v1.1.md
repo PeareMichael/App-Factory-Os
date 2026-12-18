@@ -898,3 +898,38 @@ When a capability is implemented as a module:
 
 The shortest safe path to the first working App Builder takes precedence over speculative extensibility work. Build the smallest complete product on sound modular boundaries, then extend it in response to validated requirements. This rule is not permission to implement source code, create modules, run builds or execute tools; existing explicit approval gates continue to apply.
 
+
+
+---
+
+## 17. Approved base UI component architecture — Button Layout & Control Panel Master
+
+**Authority:** `00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Button_Layout_and_Control_Panel_Component_Master_v1.0.md`.  
+**Status:** Approved design baseline, 18 December 2026; runtime implementation remains unverified.
+
+The Button Layout & Control Panel is a permanent Factory OS component and the approved base user-interface design for the ChatGPT operating layer and future native application. Its detailed visual, navigation, SESSION and interaction contracts are defined in its Component Master; this architecture section records the system-level integration requirements.
+
+### 17.1 Shared state and service ownership
+
+- Current Goal is the active programme-priority goal owned by the authoritative Goal/Project state services, not a separate text-only UI value.
+- Applying CHANGE GOAL must call the canonical goal-update operation and then refresh the goal-linked task recommendations from authoritative task, dependency, blocker and approval records.
+- Recommended Next Task options and the single green recommendation are derived views of shared goal/task state; they must not create a competing task database.
+- ACCEPT RECOMMENDATION sets the recommended task as the active next task through the canonical task/session operation. It does not bypass permission checks or start execution unless separately authorised.
+- Session type, intensity, duration, work behaviour and additional instructions belong to session configuration state. AUTO and SPEED remain independent operating settings.
+- Main Menu and SESSION controls are interaction surfaces only; all operations use the Command & Action Gateway and existing policy/approval services.
+
+### 17.2 Refresh and consistency contract
+
+A successful programme-priority goal change invalidates dependent recommendation views. The system must re-read the new goal's outstanding tasks, dependencies, blockers and permission requirements; regenerate relevant options; produce one recommendation; and reset the selected next task to that recommendation. Stale recommendations from the prior goal must not remain displayed as current.
+
+If the authoritative goal update or refresh fails, preserve truthful prior state, report the failure and do not display a false success. If records are unavailable or ambiguous, request the missing information rather than inventing data.
+
+### 17.3 UI state and action semantics
+
+The permanent appearance profile uses black backgrounds/centres, square controls, subtle orange standard outlines, white/silver foreground content and green recommended/selected outlines. Colour is accompanied by text/state indicators and does not itself confer authority.
+
+The SESSION view places Current Goal first, followed by session type, intensity, duration and Session Behaviour. The latter contains Recommended Next Task, Work Behaviour and Additional Behaviour Instructions. Confirm Session preserves AUTO/SPEED and does not claim a timer or background process without runtime evidence.
+
+### 17.4 Lifecycle boundary
+
+The design is approved and documented. It must not be marked Implemented, Tested, Verified or Accepted as a runtime component until the corresponding software, repeatable tests and evidence exist. This architecture update does not authorise source-code implementation or execution.
