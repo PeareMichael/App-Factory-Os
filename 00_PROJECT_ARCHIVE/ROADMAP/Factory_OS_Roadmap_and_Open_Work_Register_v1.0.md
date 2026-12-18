@@ -35,6 +35,7 @@ Open work:
 - Define the minimum viable runtime, repository workflow and Android build route needed for the App Builder.
 - Locate the protected Master Specification v1.0 and confirm the identity/location of the referenced Technical Architecture Addendum before declaring the specification package audit complete.
 - Cross-check specifications, commands, workflows and roadmap entries for omissions, conflicts, dependencies, duplicated requirements, risks and unresolved decisions. Keep recommendations separate from approved requirements.
+- Complete FACTORY-GOAL-003: update and reconcile the authoritative System Master/component specifications, then define and document the required data collection workflows.
 
 Exit criteria:
 - The minimum control foundation is usable and its important commands, controls and records behave consistently.
@@ -529,3 +530,22 @@ Do not present CONTINUE as the only continuation action when SPEED can be offere
 This supplements FACTORY-DEC-LAYOUT-001: the master start menu retains its exact order (CONTINUE, SPEED, STATUS, Progress Tracker), and any other presentation containing CONTINUE must include SPEED alongside it. Runtime-wide enforcement and testing remain outstanding; this record does not authorise source-code implementation, builds, execution, installation or merges.
 
 - 2026-12-18 — FACTORY-DEC-LAYOUT-002 — ACCEPTED — SYSTEM RULE — Whenever a CONTINUE button is shown, show a separate SPEED button alongside it.
+
+## 22. Accepted Goal 3 — System Master and Data Collection Workflows
+
+**Goal ID:** FACTORY-GOAL-003  
+**Status:** ACCEPTED GOAL / PLANNED  
+**Implementation status:** NOT STARTED  
+**Authoritative goal document:** 00_PROJECT_ARCHIVE/GOALS/Factory_OS_Goal_3_System_Master_and_Data_Collection_Workflows_v1.0.md
+
+Complete two coordinated workstreams:
+
+1. **System Master update and reconciliation:** identify the authoritative System Master and component specifications; map accepted Roadmap decisions to their single authoritative homes; update missing accepted requirements; cross-check omissions, contradictions, duplication and stale references; preserve protected baselines; and retrieve/verify every saved document.
+2. **Data collection workflows:** define approved sources, purpose and scope, permission/privacy checks, collection triggers, extraction, validation and provenance, normalisation/linking, authoritative storage, access/retention, refresh, exception handling and audit evidence. Keep Factory OS and MYAI data separate unless explicitly authorised.
+
+**Next action:** identify the authoritative System Master and component-master structure, then create a requirement-to-document mapping before editing masters.
+
+This goal records planning scope only. It does not authorise source-code changes, builds, execution, external data collection, permission changes or repository merges. The protected Master Specification v1.0 remains unchanged.
+
+- 2026-12-18 — FACTORY-GOAL-003 — ACCEPTED / PLANNED — Update the authoritative System Master and relevant component specifications; define Factory OS data collection workflows. Detailed scope in the linked Goal 3 document.
+
