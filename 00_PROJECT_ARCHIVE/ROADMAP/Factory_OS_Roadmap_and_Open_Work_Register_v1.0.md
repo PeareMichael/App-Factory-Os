@@ -509,3 +509,23 @@ CONTINUE resumes routine work within the already approved scope until a genuine 
 This decision confirms the previously provisional Master Start Layout v1.0 as the accepted permanent reference layout. It clarifies the existing layout rather than adding a second SPEED control or changing the order. The runtime menu has not thereby been implemented or tested. This documentation decision does not authorise source-code changes, builds, execution, installation or repository merges.
 
 - 2026-12-18 — FACTORY-DEC-LAYOUT-001 — ACCEPTED — DESIGN CHANGE — Confirm CONTINUE and SPEED as permanent, separate main-menu buttons in the Master Start Layout, in the order CONTINUE, SPEED, STATUS, Progress Tracker.
+
+
+## 21. Accepted CONTINUE and SPEED paired-button rule
+
+**Decision ID:** FACTORY-DEC-LAYOUT-002  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE  
+**Status:** ACCEPTED  
+**Implementation status:** RECORDED / PLANNED — interaction requirement saved; consistent runtime enforcement remains unverified.
+
+Whenever Factory OS presents a **CONTINUE** button as an available action (including continuation prompts, task handovers, progress/status responses that offer continuation, and relevant menus), it must also present a **SPEED** button alongside it. The two buttons must be separate and directly selectable:
+
+- **CONTINUE:** resume/proceed with the current approved work using the normal operating approach.
+- **SPEED:** proceed using the shortest practical safe route, without bypassing quality, security, verification or approval requirements.
+
+Do not present CONTINUE as the only continuation action when SPEED can be offered. This paired-button rule applies across Factory OS modes and components. It does not require unrelated responses to display either button, and it does not make either button an approval for gated actions. Both choices must remain actionable and typed replies must still be accepted.
+
+This supplements FACTORY-DEC-LAYOUT-001: the master start menu retains its exact order (CONTINUE, SPEED, STATUS, Progress Tracker), and any other presentation containing CONTINUE must include SPEED alongside it. Runtime-wide enforcement and testing remain outstanding; this record does not authorise source-code implementation, builds, execution, installation or merges.
+
+- 2026-12-18 — FACTORY-DEC-LAYOUT-002 — ACCEPTED — SYSTEM RULE — Whenever a CONTINUE button is shown, show a separate SPEED button alongside it.
