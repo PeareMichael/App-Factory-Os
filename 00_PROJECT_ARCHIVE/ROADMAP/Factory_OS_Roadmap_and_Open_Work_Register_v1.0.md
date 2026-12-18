@@ -1333,3 +1333,21 @@ The documentation/conversational scope is ready to be presented for user accepta
 This decision preserves these items as future work; it does not cancel them, approve implementation, or change the current active task hierarchy. URE design/specification work is not automatically prohibited by the specific deferral of native URE implementation.
 
 **Implementation state:** RECORDED IN ROADMAP; corresponding Progress Tracker specification rule recorded separately. No native implementation or task-status transition is claimed.
+
+
+### 35.21 Always-present Work Mode action buttons — 18 December 2026
+
+**Decision:** ACCEPTED — whenever Dedicated Work Mode is active, every Work Mode response must supply all three primary action buttons, whether or not the user explicitly asks for them.
+
+**Required order and styling:**
+1. NEXT STEP — first; unchanged; green outline.
+2. RECOMMENDATIONS — second, directly beneath NEXT STEP; green recommended-action outline/style.
+3. REALIGN ROADMAP — third; standard subtle-orange outline.
+
+All three retain their approved full-size rounded/pill geometry, black centres, white/silver lettering, existing meanings, canonical routing and approval boundaries. Supply them on progress updates, explanations, blockers, approval/input requests and completion reports, normally at the end of each Work Mode response. Do not reduce the group or conditionally hide a button because the current task is blocked or awaiting input.
+
+This applies only while Dedicated Work Mode is active; it does not add the buttons to ordinary conversation or alter /work startup, automation settings, hidden checks, task authority or approval rules. Where native persistent buttons are unavailable, provide the three labelled conversational action choices and disclose the limitation; do not claim native UI or handlers are implemented.
+
+**Authoritative detail:** Dedicated Work Mode Specification §3.23 and Button Layout & Control Panel Component Master §3.6.
+
+**Implementation state:** ACCEPTED AND RECORDED IN SPECIFICATIONS/ROADMAP. Persistent native display and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED.
