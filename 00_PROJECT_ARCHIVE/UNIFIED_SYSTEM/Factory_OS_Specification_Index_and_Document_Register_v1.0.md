@@ -2,14 +2,14 @@
 
 **Project:** Factory OS only; independent from MYAI and all MYAI projects.  
 **Repository:** `PeareMichael/App-Factory-Os`  
-**Branch inspected:** `main`  
+**Branch inspected:** `integrated-operating-system-redesign`  
 **Register date:** 18 December 2026  
 **Purpose:** Identify the authoritative Factory OS specification set, preserve document roles, show verification state and prevent accidental modification of protected material.
 
 ## 1. Authority and preservation rules
 
 - The protected **Master Specification v1.0** must remain unchanged. It has not yet been located in the inspected repository tree or in the Library search results for its title. Its absence from those locations does not prove it does not exist elsewhere.
-- The **Technical Architecture Addendum** must remain separate from the protected Master Specification. It has not yet been located in the inspected repository tree or in the Library search results for its title. Its absence from those locations does not prove it does not exist elsewhere.
+- The Technical Architecture Addendum has been located at `00_PROJECT_ARCHIVE/TECHNICAL_ARCHITECTURE_ADDENDUM/Factory_OS_Integrated_Operating_Architecture_v2.0.md` on the inspected redesign branch. Its precise authority and relationship to the current Technical Architecture Master still require reconciliation.
 - The Unified Operating System Specification v1.0 is preserved as the original integration baseline.
 - Unified Operating System Specification v1.1 is the current consolidated operating-system revision. It integrates Amendments 01 and 02.
 - Standalone amendments remain preserved as change-history records. They are not independent operating systems.
@@ -42,7 +42,7 @@ The user approved the Progress Tracker as a system capability, including a dedic
 | Document | Required handling | Current state |
 |---|---|---|
 | Factory OS Master Specification v1.0 | Protected; do not edit | Not located in inspected repository tree or Library title search; user may need to identify its location |
-| Factory OS Technical Architecture Addendum | Separate supplementary architecture document | Not located in inspected repository tree or Library title search; user may need to identify its location |
+| Factory OS Technical Architecture Addendum | Separate supplementary architecture document | Located on redesign branch at the path stated in Section 1; content and authority reconciliation remains open |
 
 Do not recreate, replace, or infer either document from summaries or secondary references. Obtain the authoritative originals before the full package audit can be considered complete.
 
@@ -74,3 +74,34 @@ The full specification-package audit is **not complete**. The following remain r
 ---
 
 **Status:** Register created as a navigation and verification aid. It is not a replacement for any source specification and does not declare Factory OS fully ready.
+
+
+## 7. Permanent system-master register — accepted four-master structure
+
+**Decision:** FACTORY-DEC-MASTER-004  
+**Status:** ACCEPTED — 2026-12-18  
+**Meaning:** A master is the single authoritative document for an entire named Factory OS system, including its subsystems, features and applicable development rules. It is not a separate document for each button or small feature.
+
+| Master ID | Permanent system master | Canonical role | Consolidation status |
+|---|---|---|---|
+| FOS-MASTER-001 | Core Operating System Master | Behaviour, workstreams, workflows, commands, modes, sessions, Control Panel/layout, Decision Assistant, Progress Tracker, governance, approvals, records, continuity and general development rules | To be consolidated |
+| FOS-MASTER-002 | Technical Architecture Master | Architecture, services, interfaces, modular extensibility, integrations, dependencies, technical standards, security, privacy, reliability and recovery | Existing architecture documents identified; canonical content reconciliation required |
+| FOS-MASTER-003 | Android App Builder Master | Product scope, product-specific development rules, project handling, build environment, toolchain, APK pipeline, diagnostics, testing and acceptance | To be consolidated |
+| FOS-MASTER-004 | AI Build Brain Master | AI Build Brain requirements, architecture, operating/development rules, orchestration, diagnostics, automation, verification and recovery | Existing Goal 2 document is source material; master consolidation deferred with implementation |
+
+### Master rules
+
+- Exactly one permanent authoritative master per system.
+- Update the canonical master in place for accepted changes; do not create duplicate numbered master copies.
+- Git history and an internal change log preserve revisions.
+- General Factory OS operating/development rules belong in FOS-MASTER-001.
+- Detailed technical rules belong in FOS-MASTER-002; product-specific rules belong in FOS-MASTER-003 or FOS-MASTER-004.
+- Each rule has one authoritative home; other masters cross-reference it rather than copy it.
+- Existing specifications, guides and drafts are source material or supporting references, not competing masters.
+- Protected Master Specification v1.0 remains unchanged.
+- Documentation consolidation does not authorise source-code implementation or execution.
+
+### Source-document disposition
+
+Existing Control System, Behaviour, Control Panel, Unified Operating System, Progress Tracker, Development Rules, Goal 0 and Goal 2 documents must be mapped to the appropriate master. Retain source/history documents where needed for traceability, but mark their relationship and authority clearly after consolidation. Do not delete or silently supersede them.
+
