@@ -415,3 +415,20 @@ Keep this checklist-and-actions layout present throughout active Work Mode respo
 If no active milestone/checklist can be verified, state that clearly and show only verified progress information, while still supplying all three primary action choices. Deferred or paused work must not be mixed into the active checklist as ready work.
 
 The existing /work startup sequence, AUTO SPEED/FULL AUTO state display, button meanings, canonical routing, styling, authority and approval boundaries remain unchanged. This layout is a presentation contract; it does not claim native persistent UI or executable handlers are implemented.
+
+## 3.8 Work Mode primary interface hierarchy — user-approved clarification
+
+**Status:** ACCEPTED — standard main interface composition for Dedicated Work Mode.
+
+Arrange the Work Mode interface in this visual hierarchy:
+
+1. Active milestone header at the top.
+2. Authoritative milestone checklist/progress area as the central, primary working surface.
+3. Three full-size rounded/pill-shaped primary controls directly below the checklist, in this exact order:
+   - **NEXT STEP** — black centre, green outline, white/silver lettering.
+   - **RECOMMENDATIONS** — black centre, green recommended-action outline/style, white/silver lettering.
+   - **REALIGN ROADMAP** — black centre, subtle-orange standard outline, white/silver lettering.
+
+Use the established black Factory OS background, black control centres and white/silver typography/icons. The checklist and action group together form the main Work Mode interface; they are not optional report elements. Supporting status/automation indicators and explanatory content must remain secondary and must not displace or obscure this hierarchy.
+
+Populate the milestone/checklist only from verified canonical Progress Tracker state. If unavailable, disclose the limitation and do not fabricate milestone or task information. Preserve the established action meanings, order, command routing and approval boundaries. Native persistent UI and executable handlers remain unimplemented/unverified unless separately delivered and tested.
