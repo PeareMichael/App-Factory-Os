@@ -183,3 +183,19 @@ The user authorised implementation of the Full AUTO capability and its Dedicated
 Full AUTO is defined as end-to-end goal orchestration: planning, ordinary decisions, authorised execution coordination, monitoring, safe recovery, verification, continuity and completion reporting. It remains subordinate to the Command Gateway, Policy/Permission Engine and Approval Manager. FULL AUTO, AUTO, SPEED and CONTINUE are independent controls.
 
 **Repository implementation finding (18 December 2026):** the inspected redesign branch contains specification/documentation files only. No executable application source, command dispatcher, persistent state store or menu runtime was present in the recursive tree. Therefore this document establishes the approved component contract and implementation stages; it does not represent a running controller or persistent ON/OFF switch. Runtime acceptance criteria remain open until the software foundation is available and tested.
+
+
+---
+
+## 13. Approved Button Layout & Control Panel Component Master
+
+**Document:** Factory OS — Button Layout & Control Panel Component Master v1.0  
+**Path:** `00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Button_Layout_and_Control_Panel_Component_Master_v1.0.md`  
+**Status:** APPROVED DESIGN BASELINE — 18 December 2026  
+**Role:** Canonical Component Master for the Factory OS permanent appearance profile, Main Menu, SESSION configuration, current programme-priority goal editing, goal-driven task recommendations, button semantics and control-panel interaction rules.
+
+This is the approved base UI design for Factory OS. It is subordinate to the System Master and system-wide governance. The detailed design is authoritative in the Component Master; the approved integration is referenced in Unified Operating System Specification v1.1, Section 16.9, and Master Technical Architecture v1.1, Section 17.
+
+The older Control Panel Integration Specification v1.0 and Control System Specification v1.0 remain preserved source documents. Where their earlier session-only goal selector conflicts with the later approved Current Goal behaviour, the new Component Master governs the current UI design.
+
+**Implementation status:** Documentation/design approved and registered. Native runtime implementation, repeatable tests, verification and acceptance remain outstanding. No source-code changes are included in this documentation update.
