@@ -1351,3 +1351,18 @@ This applies only while Dedicated Work Mode is active; it does not add the butto
 **Authoritative detail:** Dedicated Work Mode Specification §3.23 and Button Layout & Control Panel Component Master §3.6.
 
 **Implementation state:** ACCEPTED AND RECORDED IN SPECIFICATIONS/ROADMAP. Persistent native display and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED.
+
+
+### 35.22 Work Mode activation uses the milestone checklist and three primary buttons — 18 December 2026
+
+**Decision:** ACCEPTED — the milestone checklist and the three primary action buttons define the standard working interface whenever Dedicated Work Mode is activated.
+
+On `/work`, retain the established silent Factory OS context application, integrity/recovery checks and startup sequence. Then present the verified active milestone's authoritative task checklist as the central progress/work view, with **NEXT STEP**, **RECOMMENDATIONS** and **REALIGN ROADMAP** together directly beneath it.
+
+Keep the checklist and all three controls supplied throughout active Work Mode responses, including progress reports, explanations, blockers, approval/input requests and completion reports. Reconcile the checklist from the canonical Progress Tracker after meaningful task/status/evidence changes. Never invent an active milestone or task state; if no active checklist can be verified, disclose that and show verified information while retaining all three action choices.
+
+The buttons keep their accepted order, styling, meanings, canonical routing and approval boundaries. Deferred/paused work stays outside the active ready-task checklist. The existing startup sequence and truthful AUTO SPEED/FULL AUTO state display remain unchanged.
+
+**Authoritative detail:** Dedicated Work Mode Specification §3.24; Button Layout & Control Panel Component Master §3.7; Progress Tracker Specification §30.
+
+**Implementation state:** ACCEPTED AND RECORDED. This defines the ChatGPT-supported Work Mode operating/presentation contract; native persistent checklist rendering, synchronisation and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED.
