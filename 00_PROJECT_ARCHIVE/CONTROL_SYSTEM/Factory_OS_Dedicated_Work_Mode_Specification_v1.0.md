@@ -711,3 +711,20 @@ This is the main Work Mode interface, not merely an optional report, checklist a
 Use only verified active milestone/task state from the canonical Progress Tracker. If that state is unavailable, clearly show that it is unverified rather than inventing a header or checklist. The three primary actions remain available.
 
 This is an accepted interface specification. It does not claim that a persistent native interface or executable handlers have been implemented; those remain NOT IMPLEMENTED / NOT VERIFIED until separately delivered and tested.
+
+
+## Compact Work Mode milestone checklist — user-approved presentation refinement
+
+**Status:** ACCEPTED — standing checklist presentation preference.
+
+Keep the active Work Mode milestone checklist compact and scannable. Use short task labels, one task per line, and a simple status symbol at the start of each line. Avoid long explanatory descriptions inside the checklist; show supporting detail only when it is needed to explain a blocker, dependency, failed check or approval request.
+
+**Status key:**
+- ✓ green tick — completed / passed.
+- ✕ red cross — failed, blocked, or acceptance/check did not pass. State the reason briefly where relevant; do not use a cross merely to mean not started.
+- ● amber marker — in progress or awaiting user input/approval.
+- ○ grey circle — not started / pending.
+
+Use the actual semantic status from the authoritative Progress Tracker. Do not convert unknown or unverified state into a tick or cross. If status cannot be verified, label it **? NOT VERIFIED** rather than guessing. Keep deferred/paused work outside the active checklist.
+
+This is a presentation refinement only. It does not change task state, acceptance criteria, tracker authority, milestone scope, approval boundaries or the three primary action controls and their order/style. The active milestone header remains above the compact checklist, and NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP remain directly below it.
