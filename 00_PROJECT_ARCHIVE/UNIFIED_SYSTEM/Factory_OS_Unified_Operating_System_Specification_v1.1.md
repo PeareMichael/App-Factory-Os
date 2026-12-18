@@ -1102,3 +1102,15 @@ SPEED is a separate non-toggle route-selection action; AUTO SPEED is the ON/OFF 
 
 ### Platform status
 These are approved conversational/design requirements. The repository remains documentation-only for this interface: persistent menu runtime, canonical command dispatcher, authoritative toggle storage and repeatable interaction tests are not established by this documentation update.
+
+
+## 22. Dedicated Work Mode SPEED rule — user-approved superseding clarification
+
+**Status:** ACCEPTED by the user on 18 December 2026. This section supersedes the separate SPEED button and startup action in Dedicated Work Mode only; historical sections remain preserved.
+
+SPEED is an always-applied Work Mode operating rule: choose the fastest practical route that maintains quality, safety, accuracy, verification and approval requirements. CONTINUE progresses eligible work under this rule until essential input, approval or a genuine blocker is required.
+
+The /work startup sequence is **CONTINUE → STATUS → PROGRESS TRACKER**. Then display **AUTO SPEED** and **FULL AUTO** as independent ON/OFF controls using their actual authoritative states. Do not silently enable either. SPEED is not a toggle and is not shown as a separate Work Mode button or startup action.
+
+This narrow exception does not remove SPEED from other Factory OS menus or revise the global CONTINUE/SPEED paired-button rule outside Dedicated Work Mode. The three primary Work Mode actions, hidden startup checks, secondary controls, recovery/continuity features and approval boundaries remain unchanged. Runtime implementation and repeatable interaction testing remain unverified.
+
