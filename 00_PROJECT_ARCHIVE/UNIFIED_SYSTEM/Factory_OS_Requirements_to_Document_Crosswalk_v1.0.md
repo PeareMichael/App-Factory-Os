@@ -131,3 +131,22 @@ This crosswalk is based on named files and repository sources inspected for this
 - 2026-12-18 — v1.0: Initial requirements-to-document crosswalk created alongside the dedicated URE specification and register update.
 - 2026-12-18 — Reconciled revision: corrected XW-001 to XW-012, Objective 005 sequencing, reconstructed Master Specification provenance, URE status, architecture lineage, Work Mode/FULL AUTO requirements, shared-state ownership and command-system gaps. This is a controlled content revision to the existing crosswalk file only.
 - 2026-12-18 — Controlled reconciliation update: corrected XW-001 to XW-012, recorded Objective 005, distinguished the protected original Master Specification from the reconstructed working baseline, clarified architecture/addendum lineage, and updated URE, Work Mode, FULL AUTO, shared-state and implementation-status findings.
+
+
+## 8. Approved Work Mode control update — 18 December 2026
+
+The current approved primary Work Mode action area is defined in the Dedicated Work Mode Specification and Button Layout & Control Panel Component Master:
+
+- NEXT STEP — green; execute the current authorised next action.
+- RECOMMENDATIONS — blue; open grounded recommendations to improve the plan/route.
+- REALIGN ROADMAP — standard control styling; review **MILESTONES → GOALS → TASKS** and identify overlap, duplication, unnecessary work, priority and dependency problems.
+
+The operating cycle is REALIGN ROADMAP (organise) → RECOMMENDATIONS (improve) → NEXT STEP (execute), while the visible button order remains NEXT STEP, RECOMMENDATIONS, REALIGN ROADMAP. These are action/navigation controls, not automation toggles or approvals.
+
+AUTO SPEED and FULL AUTO remain separate independent ON/OFF controls. /work must not silently enable either. Existing hidden startup checks, recovery routines, continuity features and other Work Menu behaviour remain unchanged. Runtime handlers, persistent state and repeatable interaction tests remain unimplemented/unverified because the inspected repository contains specification documents only.
+
+**Open cross-document reconciliation:** Unified Operating System Specification v1.1 Section 16.8 still describes an AUTO-SELECT RECOMMENDED ACTION ON/OFF setting, while the latest Work Mode decision identifies AUTO SPEED and FULL AUTO as the only automation ON/OFF controls. Preserve the older text and record this as a conflict pending controlled reconciliation; do not silently claim it has been removed or that all documents agree.
+
+## 9. Change history
+
+- 2026-12-18 — user-confirmed Work Mode action area recorded; button order, colours, roadmap hierarchy, operating cycle, separation from SESSION's green recommendation item, automation independence and runtime limitations documented.
