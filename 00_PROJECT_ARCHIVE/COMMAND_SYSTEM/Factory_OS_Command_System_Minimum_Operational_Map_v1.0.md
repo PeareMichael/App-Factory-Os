@@ -266,4 +266,14 @@ In Dedicated Work Mode, SPEED is an always-applied operating rule rather than a 
 The /work startup sequence is **CONTINUE → STATUS → PROGRESS TRACKER**, followed by display of the independent **AUTO SPEED** and **FULL AUTO** states. Neither toggle is silently enabled. AUTO SPEED and FULL AUTO remain independent ON/OFF controls; SPEED itself is not a toggle.
 
 This is a narrow Work Mode exception to the global CONTINUE/SPEED paired-button rule. Other Factory OS menus and global layouts retain their separately approved SPEED control unless explicitly changed. The change does not alter command authority, permission gates or runtime implementation status.
+## 11.1 Permanent `/work` menu binding — accepted clarification
 
+**Status:** USER-CONFIRMED — 18 December 2026.
+
+The accepted `/work` command has one mandatory startup outcome: activate Dedicated Work Mode and automatically present/restore its contextual Dedicated Work Menu in the same response. The user must not need to issue `/menu` separately.
+
+“Silent Factory OS context activation” means only that the internal operating context is applied without a separate activation message or second command. It does not mean silent Work Mode activation and does not suppress the visible Work Menu. The hidden startup integrity/recovery checks run first; the Work Menu is then displayed with the active milestone checklist and the required primary Work Mode actions, following the Dedicated Work Mode Specification §§3.23–3.25.
+
+The Work Menu remains available while Work Mode is active. This command-to-menu binding is part of the `/work` command definition and must be preserved by any future command registry, dispatcher, menu redesign or runtime implementation. A response that only announces activation or status without presenting the menu is non-compliant.
+
+No runtime implementation or persistent native menu is claimed by this documentation clarification.
