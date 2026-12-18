@@ -244,3 +244,24 @@ Implemented within the approved boundaries:
 - AUTO SPEED actual session value: NOT VERIFIED.
 - FULL AUTO actual session preference: NOT VERIFIED.
 - FULL AUTO demonstration lifecycle: IDLE.
+
+
+## 13. User-directed Stage A clarification — FULL AUTO primary-action routing — 18 December 2026
+
+The user requested that the prototype be corrected so both modes have independent ON/OFF controls and FULL AUTO is armed by its toggle, then applied when a primary action is selected.
+
+**Revised bounded Stage A behaviour:**
+1. Keep AUTO SPEED and FULL AUTO as independent explicit ON/OFF/STATUS session-scoped conversational controls.
+2. AUTO SPEED ON/OFF affects route selection only and never starts work or changes FULL AUTO.
+3. FULL AUTO ON arms the mode only; FULL AUTO OFF disarms it. Neither toggle alone selects or starts a task.
+4. When FULL AUTO is OFF, NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP retain their normal behaviour.
+5. When FULL AUTO is ON, selecting one of those three primary actions runs only the selected action in foreground conversational orchestration, proceeding through eligible in-scope steps without routine step-by-step confirmation.
+6. Pause and ask when essential user input is required, an exact approval gate is reached, a blocker occurs, or safety/scope/authority requires a stop. User input and approval are both mandatory stop conditions. Never infer approval or continue through a gate.
+7. After the required input/approval is supplied, continue only within the resulting authorised scope. Do not silently activate either of the other main actions.
+8. No background/unattended operation, durable/cross-chat state, native registered slash commands, external side effects, repository writes, source-code/build/deployment activity or other previously excluded capability is added.
+
+This is a user-directed correction to the previously approved Stage A interaction scope. It replaces the earlier FULL AUTO “separate manual demo request only” interaction rule for primary-action routing. All other scope limits, approval boundaries and test qualifications remain unchanged. This does not authorise Stage B or any excluded implementation.
+
+**Implementation state:** The corrected behaviour is active as a conversational rule in this chat. The three main action controls must submit their selected action with the FULL AUTO routing instruction; they must not start work when the toggle is merely changed. The setting remains session-scoped and must be shown as SIMULATION ONLY.
+
+**Current session:** FULL AUTO = SESSION-ON — SIMULATION ONLY; AUTO SPEED = NOT VERIFIED. No primary action has yet been invoked under this clarification.
