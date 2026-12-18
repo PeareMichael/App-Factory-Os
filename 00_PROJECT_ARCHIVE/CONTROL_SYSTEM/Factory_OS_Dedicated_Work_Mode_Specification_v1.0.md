@@ -784,3 +784,42 @@ The active milestone header and compact authoritative checklist remain above the
 
 **Verification:** Repository fetch-back is required after this record is saved. Conversational control display can be checked in Work Mode responses; native persistence and handler execution require a future runtime and repeatable tests.
 
+
+
+## 3.28 Superseding Work Menu secondary-control hierarchy — user-approved 18 December 2026
+
+**Status:** USER-APPROVED — 18 December 2026. This section records the approved reconciliation of the secondary Work Menu and toggle-system placement. It supplements the existing menu and does not replace or remove any approved controls, hidden checks or operating rules.
+
+### Controlling visual hierarchy
+
+The Work Mode interface must appear in this order:
+
+1. Active milestone header.
+2. Compact authoritative milestone checklist / progress area.
+3. The three primary actions immediately beneath the checklist, in their fixed order: **NEXT STEP → RECOMMENDATIONS → REALIGN ROADMAP**.
+4. The multi-line **USER INPUT** field immediately beneath the three primary actions. Its presentation is approved; its behaviour remains undefined/reserved for a later user decision.
+5. A separate supporting-controls area below USER INPUT or in a separate supporting view.
+
+No secondary control, toggle, navigation item, recommendation shortcut or contextual action may be inserted between the checklist and the primary action group, between the primary action buttons, or between the primary action group and USER INPUT. Supporting information must not obscure or displace this hierarchy.
+
+### Supporting-control groups
+
+Retain the existing Work Menu controls, grouped as follows for clarity:
+
+- **Progress and navigation:** CONTINUE, STATUS, PROGRESS TRACKER and WORK MENU.
+- **Session and continuity:** WORK SESSION, CHECKPOINT, HOLD / PAUSE and RESUME when applicable.
+- **Automation settings:** exactly two independent ON/OFF controls — AUTO SPEED and FULL AUTO. Show only their actual verified states; otherwise report NOT VERIFIED/UNAVAILABLE. Never silently enable either control. Neither toggle grants permission, expands scope or bypasses approval.
+- **Recommended next action:** retain the separate dynamically named green recommended-action control required by the Control Panel Integration Specification. It is distinct from the RECOMMENDATIONS primary action button and from SESSION's FACTORY OS RECOMMENDATION item. Display it when a verified eligible recommended action exists and route it through the normal command/policy/approval checks.
+- **Contextual actions:** show only actions relevant to the current project, task, workflow stage, permissions and blockers. Less-used actions may be grouped under MORE or an appropriate category. Examples include repository/specification inspection, dependency review, evidence review, approval review, authorised testing and handover preparation.
+
+### Preservation and precedence
+
+This is a placement/grouping decision only. It does not rename, remove, duplicate, merge or redefine existing commands or controls. It preserves the approved /work startup sequence, hidden integrity/recovery checks, milestone checklist authority, primary-button order and styling, USER INPUT presentation-only status, WORK SESSION launcher behaviour, two-toggle independence, canonical command routing and all safety/approval boundaries.
+
+This section supersedes earlier Work Mode toggle-placement wording that places AUTO SPEED and FULL AUTO immediately above the primary buttons. The current layout places both toggles in the supporting-controls area below USER INPUT (or in a separate supporting view), never between the checklist and primary actions.
+
+**Implementation status:** Approved specification recorded. This does not establish persistent native UI, durable toggle-state storage or executable handlers. Those remain NOT IMPLEMENTED / NOT VERIFIED until separately implemented and acceptance-tested.
+
+## 12. Change history — secondary Work Menu hierarchy
+
+- 2026-12-18 — user-approved reconciliation — preserved the milestone/checklist → three primary actions → USER INPUT hierarchy and grouped existing secondary controls below it; clarified the distinct recommended-next-action control and retained exactly two independent automation toggles.
