@@ -166,3 +166,15 @@ This document records an investigation and recommendation only. It does not appr
 - `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Unified_Operating_System_Specification_v1.1.md`, Section 17.
 - `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md`.
 - `00_PROJECT_ARCHIVE/ROADMAP/Factory_OS_Roadmap_and_Open_Work_Register_v1.0.md`, Sections 1–8 and 23–27.
+
+
+## 11. Accepted command addition — Dedicated Work Mode activation
+
+**Decision ID:** FACTORY-DEC-WORK-001  
+**Status:** ACCEPTED for the activation requirement only; this does not mean the wider proposed command architecture has been accepted.
+
+Add `/work` as the user-facing activation command for the session-scoped Dedicated Work Mode. It resolves to the Work Mode activation operation and presents/restores the contextual Work Menu and current Factory OS work context.
+
+The mode's recommended startup sequence is CONTINUE → SPEED → STATUS → PROGRESS TRACKER → AUTO, followed by its continuous authorised work loop. The mode and its controls must use the canonical command/action pipeline once implemented; no duplicate handlers should be created.
+
+`/work`, AUTO, SPEED, CONTINUE and menu selection do not grant approval or expand permissions. The full command-system architecture proposal and remaining canonical command reconciliation remain subject to their existing decision status. Runtime registration and tests are not yet implemented or verified.
