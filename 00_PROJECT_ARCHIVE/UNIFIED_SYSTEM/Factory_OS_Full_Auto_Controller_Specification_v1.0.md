@@ -329,3 +329,17 @@ A stage is complete only when its deliverables exist and its acceptance evidence
 ---
 
 **Implementation note:** Repository inspection on 18 December 2026 found a documentation-only branch with no executable application source, command dispatcher, persistent state store or menu runtime. This document establishes the approved Full AUTO component contract. Runtime implementation requires the software foundation to exist; until then, Full AUTO is not an operational persistent switch.
+
+
+## 12. Current Work Mode control terminology — superseding clarification
+
+**User-approved Work Mode decision — 18 December 2026:** The Dedicated Work Menu exposes exactly two independent automation ON/OFF controls: **AUTO SPEED** and **FULL AUTO**. The earlier separate AUTO and SPEED toggle/control terminology in this document is historical and must be interpreted under this later rule:
+
+- **AUTO SPEED** is the ON/OFF efficiency preference. It selects the shortest practical safe route when ON; it does not activate FULL AUTO.
+- **SPEED** remains a separate non-toggle route-selection action, available alongside CONTINUE. It is not an ON/OFF setting.
+- **FULL AUTO** remains the separate end-to-end orchestration controller and does not silently change AUTO SPEED.
+- CONTINUE remains a separate progression action.
+
+The controller's responsibilities, authority limits, approval gates, state-verification requirements and safe stop conditions are unchanged. The Work Mode startup sequence is CONTINUE (with SPEED alongside it) → SPEED → STATUS → PROGRESS TRACKER; then display AUTO SPEED and FULL AUTO with truthful states. Do not perform a separate AUTO startup activation or silently enable either toggle.
+
+This clarification supersedes conflicting older menu terminology only; it does not claim executable controller or persistent toggle implementation.
