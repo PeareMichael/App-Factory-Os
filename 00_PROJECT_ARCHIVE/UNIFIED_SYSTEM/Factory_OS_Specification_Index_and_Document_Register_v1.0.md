@@ -226,3 +226,16 @@ The crosswalk is based on inspected repository sources and is not proof that no 
 5. The URE specification and requirements crosswalk are documentation deliverables only. Their existence does not mean the URE, command dispatcher, persistent store, Work Mode, FULL AUTO or Progress Tracker runtime exists.
 6. The next foundational documentation sequence is: confirm authority/source locations; review and approve URE; reconcile Goal 3 and legacy App Builder-first dependencies; complete command classification; finish Component Master inventory; then seek separate implementation approval.
 
+
+
+## 17. Dedicated Work Mode specification and approved primary action area
+
+| ID | Document | Repository path | Role | Current verification |
+|---|---|---|---|---|
+| FOS-DOC-016 | Factory OS Dedicated Work Mode Specification v1.0 | 00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Dedicated_Work_Mode_Specification_v1.0.md | Work Mode activation/startup integrity checks, contextual Work Menu, continuous authorised work loop, primary action controls, AUTO SPEED/FULL AUTO settings, session controls, approval boundaries and acceptance criteria | Fetched and updated on integrated-operating-system-redesign; approved specification recorded; executable runtime and repeatable interaction tests remain outstanding |
+
+The approved primary Work Mode action area is NEXT STEP (green), RECOMMENDATIONS (blue), and REALIGN ROADMAP (standard styling), stacked in that order. Their operating cycle is organise → improve → execute. The detailed definitions are in FOS-DOC-016 and the Button Layout & Control Panel Component Master.
+
+AUTO SPEED and FULL AUTO remain separate automation ON/OFF controls. The crosswalk records the outstanding conflict with Unified Operating System Specification v1.1 Section 16.8, which still contains the older AUTO-SELECT RECOMMENDED ACTION setting. That conflict is not silently resolved by this register update.
+
+**Implementation status:** The approved design and its document references are saved. The inspected repository remains documentation-only; executable menu handlers, persistent settings, runtime wiring and repeatable tests have not been implemented or verified.
