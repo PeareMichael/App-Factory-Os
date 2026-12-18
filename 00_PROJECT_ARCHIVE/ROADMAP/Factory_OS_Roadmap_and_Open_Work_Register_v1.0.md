@@ -1047,8 +1047,8 @@ This is the ordered delivery path for this milestone. The roadmap records the go
 | Order | Task ID | Task and required outcome | Dependency | Initial status |
 |---|---|---|---|---|
 | 1 | EEPC-01 | Align the Progress Tracker specification with coordinated logical workstreams: canonical registry/view, per-stream scope and owner/context, task state, dependencies, readiness, priority/critical path, blockers, checkpoint, evidence, acceptance criteria and exact next action; duplicate/conflict handling; safe parallel-versus-sequential rules; incremental updates. Preserve one authoritative state model and existing tracker hierarchy. | Work Mode §3.20 already recorded | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
-| 2 | EEPC-02 | Reconcile the Unified Operating System specification: distinguish multiple logical workstreams inside one coordinated foreground session from separate parallel foreground sessions; preserve the one-foreground-session default and explicit-intent rule for separate sessions; clarify safe parallel-by-default coordination. | EEPC-01 | QUEUED |
-| 3 | EEPC-03 | Reconcile the Command System Minimum Operational Map: define CONTINUE and RESUME coordination, dependency-aware sequencing, independent-stream continuation around blockers, checkpoint/recovery behaviour and stop conditions; do not add /parallel or duplicate commands. | EEPC-02 | QUEUED |
+| 2 | EEPC-02 | Reconcile the Unified Operating System specification: distinguish multiple logical workstreams inside one coordinated foreground session from separate parallel foreground sessions; preserve the one-foreground-session default and explicit-intent rule for separate sessions; clarify safe parallel-by-default coordination. | EEPC-01 | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
+| 3 | EEPC-03 | Reconcile the Command System Minimum Operational Map: define CONTINUE and RESUME coordination, dependency-aware sequencing, independent-stream continuation around blockers, checkpoint/recovery behaviour and stop conditions; do not add /parallel or duplicate commands. | EEPC-02 | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
 | 4 | EEPC-04 | Reconcile Work Mode and Control Panel specifications with the approved silent /work context application, startup order, independent AUTO SPEED/FULL AUTO states, SPEED route-selection rule, three-button order, names, styling and meanings. Preserve existing controls and approval gates. | Existing Work Mode decisions and §3.20 | QUEUED |
 | 5 | EEPC-05 | Update the Requirements-to-Document Crosswalk and roadmap references: map every accepted rule to its authoritative document, identify superseded/conflicting wording, distinguish approved/planned/implemented/tested/verified states, and record unresolved ownership or runtime gaps. | EEPC-01 to EEPC-04 | QUEUED |
 | 6 | EEPC-06 | Perform a read-only cross-document consistency review across the affected Progress Tracker, Unified Operating System, Command System, Dedicated Work Mode, Control Panel Integration and Requirements-to-Document Crosswalk documents. Check terminology, session/workstream distinction, status model, dependencies, approvals, button behaviour, startup, persistence and runtime limitations. Resolve or record discrepancies. | EEPC-05 | QUEUED |
@@ -1117,3 +1117,23 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 - This execution record and task-table status update are being recorded separately in this roadmap. They do not imply native runtime implementation or testing.
 
 **Next task:** EEPC-02 — reconcile the Unified Operating System specification, preserving the distinction between logical workstreams within one foreground session and separate parallel foreground sessions.
+
+
+
+### 35.8 EEPC-02 and EEPC-03 execution records
+
+**EEPC-02 — Unified Operating System reconciliation**
+- **Status:** COMPLETED — specification saved and read-back verified.
+- **Repository commit:** `1c58156973de7796aace450f97dc363acc32c5a9`.
+- **Verification:** The six documented checks passed: logical workstream coordination, one-foreground-session default, safe parallel-by-default coordination, explicit intent for separate foreground sessions, linked workstreams in session records, and shared-resource write serialisation.
+- **Scope:** Documentation only; no separate sessions, background agents or persistent runtime are claimed.
+
+**EEPC-03 — Command System coordination**
+- **Status:** COMPLETED — specification saved and read-back verified.
+- **Authoritative document:** `00_PROJECT_ARCHIVE/COMMAND_SYSTEM/Factory_OS_Command_System_Minimum_Operational_Map_v1.0.md`.
+- **Repository commit:** `d7485da8af5c3d00fba8a0cf657e4f8fedd0aa4f`.
+- **Progress Tracker record:** Section 17 of `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md`.
+- **Verification:** Nine read-back checks passed for CONTINUE coordination, dependency-aware sequencing, safe independent-stream continuation, shared-write serialisation, blocker/stop conditions, RESUME checkpoint reconciliation, duplicate-action protection, approval boundaries and documentation-only status.
+- **Scope:** Documentation only; command runtime, persistent automatic recovery and autonomous/background execution remain unimplemented/unverified.
+
+**Next task:** EEPC-04 — align Work Mode and Control Panel requirements while preserving the approved button order, styling, startup sequence and independent AUTO SPEED/FULL AUTO states.
