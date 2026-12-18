@@ -636,3 +636,30 @@ For every active milestone, Work Mode must use the milestone's authoritative tas
 7. Preserve the distinction between documentation/specification completion and native runtime implementation/testing. A green task marker requires the evidence standard defined by the task and tracker; it must not imply untested runtime capability.
 
 The checklist is a Work Mode presentation and operating method, not a new source of truth. The Progress Tracker remains authoritative for milestone/task status, dependencies, blockers, acceptance criteria and evidence. Native persistent checklist rendering/automatic synchronisation remains subject to implementation and testing; conversational display does not prove native UI functionality.
+
+
+## 3.23 Always-present primary Work Mode action buttons — accepted update
+
+**Status:** ACCEPTED — standing presentation requirement.
+
+Whenever Dedicated Work Mode is active, every Work Mode response must supply the three primary action buttons. They are not optional, must not be hidden merely because the user did not ask for them, and must not appear only at selected workflow stages.
+
+**Required controls and order:**
+1. **NEXT STEP** — first; unchanged; full-size rounded/pill-shaped button, black centre, green outline, white/silver lettering.
+2. **RECOMMENDATIONS** — second, directly beneath NEXT STEP; full-size rounded/pill-shaped button, black centre, green recommended-action outline/style, white/silver lettering.
+3. **REALIGN ROADMAP** — third; full-size rounded/pill-shaped button, black centre, standard subtle-orange outline, white/silver lettering.
+
+**Availability and behaviour:**
+- Supply all three controls on every response while Work Mode remains active, including progress updates, explanations, blockers, approval/input requests and completion reports.
+- Keep their labels, order, appearance, meanings and canonical routing unchanged.
+- NEXT STEP must remain available when work is blocked or awaiting input; selecting it must report or request the exact required input/approval rather than bypassing the gate.
+- RECOMMENDATIONS remains advisory and must not silently apply a recommendation.
+- REALIGN ROADMAP remains review-first; authoritative record changes continue to require the existing approval/change-control process.
+- Do not replace the three primary controls with a reduced set, and do not add unrelated controls to this primary action group.
+- The three controls are presented as the standard Work Mode action area, normally at the end of each Work Mode response so they remain easy to find.
+
+**Capability truthfulness:** Where the current ChatGPT interface supports actionable buttons, provide the corresponding actions. If persistent/native buttons are unavailable, provide the three clearly labelled conversational action choices in the response and do not claim that a persistent menu, native handler or runtime control exists. This requirement does not itself implement native UI or persistent handlers.
+
+**Scope:** Applies only while Dedicated Work Mode is active. It does not add these controls to ordinary non-Work-Mode conversation or change /work startup, AUTO SPEED/FULL AUTO settings, the hidden startup checks, task authority or approval boundaries.
+
+**Verification:** This is an accepted specification change. Native persistent display and handlers remain NOT IMPLEMENTED / NOT VERIFIED until implemented and tested.
