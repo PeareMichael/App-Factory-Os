@@ -38,12 +38,17 @@ Profiles, working modes and sessions support these four families. They are not s
 | `/next` | Do the next already-authorised task. |
 | `/resume` | Restore the latest verified checkpoint. |
 | `/tasks` | Show outstanding tasks. |
+| `/progress` | Open the evidence-backed Progress Tracker. |
 | `/plan` | Plan a task or milestone. |
 | `/roadmap` | Review milestones and dependencies. |
 | `/review` | Review without assuming edit permission. |
 | `/checkpoint` | Record and verify progress. |
 | `/handover` | Prepare a continuity handover. |
 | `/hold` | Pause and preserve the current position. |
+
+## 3.1 Continue/continuation menu
+
+The Continue menu includes a dedicated **Progress Tracker** button alongside Continue. Select it to open the active project's tracker without changing the current task or session. The same view is available with `/progress`. Progress is based on verified records and evidence; the button does not grant permission to execute restricted work.
 
 ## 4. Behaviours and profiles
 
@@ -83,6 +88,7 @@ Workstream priorities and approval status must be checked against the authoritat
 - WF-10 Test and verification.
 - WF-11 Release readiness.
 - WF-12 Checkpoint and handover.
+- WF-13 Progress tracking.
 
 The full workflow stages, gates and completion criteria are in the Unified Operating System Specification.
 
