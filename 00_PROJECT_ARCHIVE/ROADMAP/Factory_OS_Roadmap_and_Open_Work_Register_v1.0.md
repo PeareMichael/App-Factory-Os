@@ -26,19 +26,11 @@ Build the shortest complete path to a working Android App Builder that Factory O
 
 Purpose: establish only the reliable control, record and workflow foundation required to create the first App Builder.
 
-Open work:
-- Reconcile the Progress Tracker, AUTO, SPEED, CONTINUE, NEXT, STATUS and RESUME behaviours into one coherent control model.
-- Make the Progress Tracker operational and evidence-backed, not merely a documented button or specification.
-- Ensure commands and controls use shared authoritative task, milestone, evidence, blocker, approval and checkpoint records.
-- Provide clear clickable answer choices when the assistant asks the user to make a decision, including an Other/type-my-own-answer route where useful; ordinary text answers must also work.
-- Implement and verify the Source Code Workflow: inspect repository/branch/working tree; establish baseline; define scope; plan; obtain approval; make focused changes; review diff; run only authorised tests/builds; record evidence; checkpoint and hand over.
-- Define the minimum viable runtime, repository workflow and Android build route needed for the App Builder.
-- Review the proposed Termux build route and its interface: assess feasibility, build workflow, user interaction/interface requirements, limitations and whether Termux is suitable as a temporary build foundation. Record recommendations and dependencies before any execution.
-- Locate the protected Master Specification v1.0 and confirm the identity/location of the referenced Technical Architecture Addendum before declaring the specification package audit complete.
-- Cross-check specifications, commands, workflows and roadmap entries for omissions, conflicts, dependencies, duplicated requirements, risks and unresolved decisions. Keep recommendations separate from approved requirements.
-- Complete FACTORY-GOAL-003: update and reconcile the authoritative System Master/component specifications, then define and document the required data collection workflows.
+**Sequencing authority:** Section 29 is the ordered Phase A work register and dependency map. The existing accepted decisions and scopes remain in force; Section 29 organises their delivery and does not approve implementation or change priorities.
 
-Exit criteria:
+**Work scope:** control and record reconciliation; evidence-backed Progress Tracker; Source Code Workflow; minimum runtime/repository/build-route definition; protected-document and architecture audit; specification crosswalk; and accepted Goal 3 work. The Termux review remains a review-only item until its findings and route recommendation are documented and accepted.
+
+**Phase A exit criteria:**
 - The minimum control foundation is usable and its important commands, controls and records behave consistently.
 - The tracker reports only evidence-backed status and identifies the exact next action.
 - The minimum development/build route is feasible, documented and ready for a separately approved implementation task.
@@ -117,7 +109,7 @@ Rationale: relevant checks during development can catch faults early and reduce 
 ## 6. Current baseline and repository safeguards
 
 - Protected product baseline: Master Specification v1.0 — do not modify.
-- Working technical baseline: 00_PROJECT_ARCHIVE/MASTER/Factory_OS_Master_Technical_Architecture_v1.0.md on integrated-operating-system-redesign; review and acceptance are required before any merge to main.
+- Working technical baseline: `00_PROJECT_ARCHIVE/MASTER/Factory_OS_Master_Technical_Architecture_v1.1.md` on `integrated-operating-system-redesign`; the file's internal document title/role identifies it as Architecture v1.0. Preserve this filename/title discrepancy explicitly until a controlled metadata review resolves it. Review and acceptance are required before any merge to main.
 - Goal 2 AI Build Brain is separately documented and deferred as described in Phase D.
 - The previously referenced Technical Architecture Addendum must be positively identified; do not assume a similarly named architecture document is the same artifact.
 - Recheck the current branch, file tree and file contents before future repository writes. Preserve existing IDs and records where applicable.
@@ -147,7 +139,6 @@ Changes of this kind that the user accepts as part of the Factory OS system must
 - After saving, fetch the saved file again and verify the new content. Report the exact file, branch and commit, and distinguish a saved specification from an implemented or tested feature.
 - If a save fails, say clearly that it was not saved; do not imply that a chat agreement alone has made it persistent.
 - This rule does not authorise source-code changes, builds, execution, merges or other actions that require separate approval.
-
 Current accepted control layout reference: Factory OS Master Start Layout v1.0 — CONTINUE, SPEED, STATUS and Progress Tracker. Treat this as the provisional master layout until a later user-approved revision.
 
 ## 10. Permanent roadmap recording rule — new system rules, changes and decisions
@@ -297,7 +288,6 @@ The superseded proposal listed Core Operating System, Technical Architecture, An
 **Implementation status:** RECORDED / PLANNED — the structure is approved and recorded; document inventory, consolidation and verification remain outstanding.
 
 ### Terminology
-
 - **The System** means Factory OS as a whole: the complete operating environment, all permanent parts, their relationships, rules, workflows, records and supporting capabilities.
 - **System Master** means the single authoritative master document governing Factory OS as a whole. It is a document, not a synonym for the whole System.
 - **Component Master** means the authoritative master document for one substantial, named and permanent component of Factory OS.
@@ -447,8 +437,7 @@ The implementation must include repeatable checks covering at least:
 
 - A direct question produces relevant clickable answer buttons.
 - A recommendation includes the recommended option as a button.
-- A question with an unanticipated answer includes Other/free-text where appropriate.
-- Typed replies remain accepted when buttons are shown.
+- A question with an unanticipated answer includes Other/free-text where appropriate.- Typed replies remain accepted when buttons are shown.
 - A short follow-up question is caught by the same pre-send validator.
 - A response with a missing required button is rejected or corrected before release.
 - A platform that genuinely cannot render buttons uses the explicit fallback without falsely claiming button compliance.
@@ -598,7 +587,6 @@ Recovery does not grant permission to edit source code, run commands/builds, dow
 **Category:** SYSTEM RULE / INTERACTION DESIGN  
 **Status:** ACCEPTED  
 **Implementation status:** RECORDED / PLANNED — runtime presentation and behaviour remain to be implemented or verified.
-
 After every successful Factory OS `yo` or `/yo` deep recovery, the recovery response must end with a clearly visible, actionable button or compact set of buttons at the bottom. The user must be able to move directly from recovery into the next useful Factory OS action without having to ask for the controls again.
 
 - The post-recovery control must be placed at the bottom of the recovery response, after the recovered context and current position.
@@ -734,3 +722,46 @@ This is a documented system requirement only. It does not claim that the ChatGPT
 **Authority boundary:** Review and planning only. This item does not authorise Termux commands, package/tool installation, downloads, builds, execution, device changes, source-code edits or interface implementation. Obtain separate explicit approval for any such action.
 
 - 2026-12-18 — FACTORY-REV-TERMUX-UI-001 — PLANNED — Review the Termux Android build route and its operating interface before implementation or execution.
+
+## 29. Phase A — ordered work register and dependency plan
+
+**Purpose:** turn the existing Phase A scope into an actionable, dependency-led sequence without replacing or silently changing any accepted decision, specification, approval boundary or delivery phase.
+
+**Status rule:** statuses below describe only evidence available in the repository and this review. They are not percentage estimates. A documented design is not a runtime implementation; a conversation-level review is not a saved/accepted deliverable.
+
+### 29.1 Ordered work packages
+
+| Order | Work package | Current status | Dependencies | Outcome / exit condition |
+|---|---|---|---|---|
+| PA-01 | Confirm protected sources and authoritative baselines | IN PROGRESS — repository review has started; protected Master Specification v1.0 and the referenced Technical Architecture Addendum remain unlocated/unconfirmed in the inspected repository material. | None | Positively identify the protected Master Specification and referenced addendum, confirm their authority and location, and retain the Master Technical Architecture filename/internal-title discrepancy as an explicit metadata issue until resolved. |
+| PA-02 | Build the specification and decision crosswalk | PLANNED | PA-01 | Map accepted roadmap decisions, specifications, component documents and implementation claims to one authoritative home; list conflicts, gaps, duplicates and unresolved authority questions. Do not consolidate or modify protected material. |
+| PA-03 | Establish the evidence-backed Progress Tracker foundation | SPECIFIED — user-approved Progress Tracker specification exists; runtime implementation and testing are not evidenced. | PA-01; PA-02 | Define/confirm the minimum shared goal, milestone, task, dependency, approval, checkpoint and evidence records; then implement and test the tracker only under a separately approved source-code scope. Preserve the tracker-first sequencing recorded in the command-system investigation. |
+| PA-04 | Reconcile controls, commands and operating policies | PARTIALLY INVESTIGATED — command-system map is documented as a recommendation; acceptance of its proposed design and runtime implementation remain outstanding. | PA-02; PA-03 | Crosswalk the Control System, Technical Architecture, Control Panel, accepted command decisions and Progress Tracker. Treat CONTINUE, SPEED and AUTO as operating policies/controls, not duplicate task handlers. Resolve command aliases, shared state, dispatcher, policy gate and button mappings before implementation. |
+| PA-05 | Define and verify the Source Code Workflow | PLANNED — Phase A requirement; a complete verified workflow/runtime is not evidenced by this roadmap review. | PA-02; PA-03; PA-04 | Establish the session-scoped workflow from repository/branch/working-tree inspection through scope, approval, focused changes, diff review, authorised tests, evidence, checkpoint and handover. Verify its operation only within an explicitly approved implementation scope. |
+| PA-06 | Complete the Termux build-route and interface review | PLANNED — review item FACTORY-REV-TERMUX-UI-001 remains planned; initial discussion occurred in chat, but a durable review result and accepted route recommendation are not recorded. | PA-01; may proceed alongside PA-03 to PA-05 | Compare Termux with the simplest practical alternative; document device/toolchain compatibility, dependencies, storage/permissions, workflow, user interface, risks and recommendation. Review only; no commands, installs, downloads, builds or device changes are authorised. |
+| PA-07 | Define the minimum runtime, repository workflow and App Builder build route | PLANNED | PA-02; PA-05; PA-06 | Specify the minimum project type, repository structure, build environment, artifact retrieval, installation/verification path, target Android device/version and acceptance criteria. Produce an implementation-ready plan without executing it. |
+| PA-08 | Complete Goal 3 — System Master mapping and data-collection workflows | ACCEPTED GOAL / PLANNED — not started. This is a supporting Phase A workstream, not permission to collect external data. | PA-01; PA-02; relevant architecture/record decisions | First identify the System Master and Component Master structure and create the requirement-to-document map. Then define the approved-source, permission/privacy, validation/provenance, storage, refresh, exception and audit workflows in Goal 3. Keep this work proportionate and do not let speculative data infrastructure delay the first working App Builder. |
+| PA-09 | Phase A integration and exit review | NOT STARTED | PA-03 to PA-08, with PA-01/PA-02 resolved | Verify the Phase A exit criteria in Section 3 using actual records and evidence; list remaining blockers and the exact next approved task. Do not mark Phase A complete merely because specifications exist. |
+
+### 29.2 Critical path and supporting work
+
+The minimum foundation-to-App-Builder preparation path is:
+
+**PA-01 → PA-02 → PA-03 → PA-04 → PA-05 → PA-07**, with **PA-06** feeding PA-07 and able to proceed in parallel once the relevant baseline constraints are clear.
+
+**PA-08 (Goal 3)** remains an accepted Phase A workstream and must be tracked to its own acceptance criteria. Its detailed data-collection design is supporting work and must not introduce speculative infrastructure or delay the first working App Builder, consistent with the accepted Goal 3 scope and primary delivery objective.
+
+PA-09 is the evidence-based Phase A gate. Phase B must not begin on the assumption that Phase A is complete; its exit criteria must be checked and any separately required implementation approvals obtained.
+
+### 29.3 Immediate next action
+
+Continue **PA-01**: verify the protected Master Specification v1.0 and the identity/location of the referenced Technical Architecture Addendum, and reconcile the architecture filename/internal-title discrepancy without renaming or modifying protected documents.
+
+### 29.4 Preservation and authority
+
+- Sections 1–28 and their historical decision records remain authoritative unless a later explicit user decision supersedes a specific item.
+- This register is a sequencing overlay. It does not reject, rewrite or revoke any accepted decision, goal, command meaning, menu layout, product direction or approval boundary.
+- Existing decision IDs and statuses remain unchanged. The command-system map remains a recommendation awaiting acceptance; Goal 3 remains accepted/planned; the Termux review remains planned until its review outcome is durably recorded.
+- This organisation does not authorise source-code changes, builds, execution, installations, downloads, toolchain changes, external data collection, protected-document modification or repository merges.
+- Update task statuses only when the corresponding work and evidence exist. Record implementation, testing, verification and acceptance as distinct states.
+
