@@ -398,3 +398,20 @@ All three remain available during ordinary progress updates, explanations, block
 This requirement applies only within active Dedicated Work Mode. It does not add the buttons to ordinary conversation or change other menus and controls.
 
 If persistent/native buttons are not supported by the current interface, present the three labelled conversational action choices and state the limitation truthfully. This design rule does not claim native persistent UI or executable handlers have been implemented.
+
+
+## 3.7 Work Mode activation layout: milestone checklist with primary actions
+
+**Status:** ACCEPTED — standard Dedicated Work Mode presentation.
+
+When Work Mode is activated, present the active milestone's authoritative task checklist as the central working/progress view, with the three primary action controls together directly beneath it:
+
+1. **NEXT STEP** — unchanged; full-size rounded/pill-shaped button, black centre, green outline, white/silver lettering.
+2. **RECOMMENDATIONS** — directly beneath NEXT STEP; full-size rounded/pill-shaped button, black centre, green recommended-action outline/style, white/silver lettering.
+3. **REALIGN ROADMAP** — third; full-size rounded/pill-shaped button, black centre, standard subtle-orange outline, white/silver lettering.
+
+Keep this checklist-and-actions layout present throughout active Work Mode responses, not only at activation or on request. Refresh the checklist from the canonical Progress Tracker after meaningful task/status/evidence changes. Include the verified active milestone, task statuses and relevant next task/blockers/dependencies; never invent missing tracker state.
+
+If no active milestone/checklist can be verified, state that clearly and show only verified progress information, while still supplying all three primary action choices. Deferred or paused work must not be mixed into the active checklist as ready work.
+
+The existing /work startup sequence, AUTO SPEED/FULL AUTO state display, button meanings, canonical routing, styling, authority and approval boundaries remain unchanged. This layout is a presentation contract; it does not claim native persistent UI or executable handlers are implemented.
