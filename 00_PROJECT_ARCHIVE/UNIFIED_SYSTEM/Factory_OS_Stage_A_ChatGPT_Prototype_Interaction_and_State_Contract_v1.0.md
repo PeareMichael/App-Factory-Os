@@ -329,3 +329,21 @@ The detailed per-test evidence and qualifications are recorded in:
 - Stage B standalone runtime: NOT STARTED; host not identified.
 
 A new chat or uncertain context must display both setting values as NOT VERIFIED. Do not claim that this conversation's state is saved or will be restored elsewhere.
+
+
+## 18. User-directed clarification — FULL AUTO toggle and primary-action routing — 18 December 2026
+
+The user directed that the Work Mode controls be corrected so both AUTO SPEED and FULL AUTO are independent ON/OFF toggles, and FULL AUTO is applied only when one of the three primary actions is selected.
+
+**Canonical behaviour:**
+- AUTO SPEED ON/OFF changes only route-selection policy. ON chooses the shortest practical route that preserves quality, accuracy, safety, verification and approvals; OFF uses the standard route.
+- FULL AUTO ON arms the mode only; toggling it does not start work. FULL AUTO OFF disarms it.
+- With FULL AUTO OFF, NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP retain their normal existing behaviour.
+- With FULL AUTO ON, selecting any one of those three actions invokes that selected action in guided foreground conversational mode. It continues through eligible, in-scope steps without asking for routine step-by-step confirmation, until essential user input, an explicit approval gate, a blocker, a safety issue or a scope/authority boundary is reached.
+- Both essential user input and explicit approval are mandatory stop conditions. Ask for input or exact approval and pause. Never infer or bypass approval. After the gate is satisfied, continue only within the user's instruction and existing authority boundaries.
+- Selecting one primary action does not silently select either of the other two actions. FULL AUTO ON does not grant permissions, authorise external side effects, enable background work or create a live controller.
+- This is foreground conversational orchestration across available turns only; it is not unattended/background execution. If the ChatGPT host cannot continue a step, report the limitation truthfully.
+
+This user-directed clarification supersedes the earlier Stage A rule that FULL AUTO ON only permitted a separately requested manual demonstration. It does not alter the two independent toggle state models, session-only limitation, protected primary-button order/design, USER INPUT reservation, or any approval/safety exclusions.
+
+**Current session:** FULL AUTO = SESSION-ON — SIMULATION ONLY, explicitly selected by the user in this conversation. AUTO SPEED = NOT VERIFIED. No main action has yet been selected under the corrected routing rule.
