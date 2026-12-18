@@ -34,7 +34,7 @@ Profiles, working modes and sessions support these four families. They are not s
 |---|---|
 | `/menu` | Open the control panel. |
 | `/status` | Show verified current state. |
-| `/continue` | Continue authorised work until a blocker or approval gate. |
+| `/continue` | Continue authorised work until a blocker or approval gate. |\n| `/full-auto on` | Request Full AUTO for the active goal/session. |\n| `/full-auto off` | Request safe Full AUTO deactivation. |\n| `/full-auto status` | Show actual Full AUTO state and current work position. |
 | `/next` | Do the next already-authorised task. |
 | `/resume` | Restore the latest verified checkpoint. |
 | `/tasks` | Show outstanding tasks. |
@@ -122,3 +122,12 @@ The protected Master Specification v1.0 and Technical Architecture Addendum stil
 
 ---
 **End of Quick Start v1.0**
+
+
+## 3.2 Full AUTO
+
+**FULL AUTO** is a distinct ON/OFF control in the Dedicated Work Menu. When ON, it manages the route from the user's goal through planning, ordinary decisions, authorised task execution, monitoring, safe recovery and verification. It is separate from CONTINUE, AUTO and SPEED.
+
+FULL AUTO does not grant permission. It must stop at approval gates, missing information, material scope changes and unsafe or restricted operations. Its detailed controller and acceptance contract is in [Factory OS Full AUTO Controller Specification v1.0](Factory_OS_Full_Auto_Controller_Specification_v1.0.md).
+
+The repository currently contains the specification only; the persistent toggle and autonomous runtime are not yet implemented.
