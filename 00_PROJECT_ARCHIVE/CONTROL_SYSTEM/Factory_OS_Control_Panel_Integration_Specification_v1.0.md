@@ -325,3 +325,8 @@ These controls supplement rather than replace the existing Work Menu and hidden 
 AUTO SPEED and FULL AUTO remain the two independent automation ON/OFF controls. Neither is silently enabled by /work. Other hidden checks and supporting features retain their existing behaviour.
 
 **Implementation status:** Approved integration requirement; executable menu, handlers, persistence and interaction tests are not present in the inspected repository.
+
+
+## 5.4 Work Mode startup sequence — approved clarification
+
+The Dedicated Work Menu startup order is CONTINUE (with SPEED alongside it) → SPEED (non-toggle route-selection action) → STATUS → PROGRESS TRACKER. After these steps, display AUTO SPEED and FULL AUTO as the only independent automation ON/OFF controls, showing their actual authoritative states. Do not perform a separate AUTO activation step or silently enable either toggle. SPEED is not an ON/OFF control; AUTO SPEED is. If state is unavailable, show NOT VERIFIED/UNAVAILABLE. This does not remove or reorder other Work Menu items or hidden checks. The executable runtime and handlers remain unimplemented/unverified.
