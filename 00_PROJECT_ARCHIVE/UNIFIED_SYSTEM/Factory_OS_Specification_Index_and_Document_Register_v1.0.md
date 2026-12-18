@@ -242,3 +242,10 @@ AUTO SPEED and FULL AUTO remain separate automation ON/OFF controls. The crosswa
 
 
 **Implementation status note — yo recovery landing:** The three-choice recovery landing requirement is now aligned with the Unified Operating System Specification. It is a saved design requirement; executable button handlers and automated cross-chat retrieval are not yet verified.
+
+
+## 18. `yo` command alias and interface work priority
+
+The canonical Factory OS deep-recovery command is `yo`; `/yo` is an accepted alias invoking the identical procedure. Neither form activates AUTO SPEED or FULL AUTO. `yoyo` remains MYAI-only. The former separate `/yo` workflow with automatic activation remains retired.
+
+The current priority is to verify both command spellings, then complete the approved Work Mode interface and its canonical command routing. The approved interface design is documented, but the inspected repository contains no executable interface runtime, persistent button handlers or dispatcher. Implementation and repeatable interaction tests remain outstanding; this register entry does not claim otherwise.
