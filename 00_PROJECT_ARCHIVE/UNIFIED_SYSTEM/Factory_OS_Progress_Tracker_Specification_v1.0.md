@@ -650,3 +650,21 @@ The EEPC-06 review originally identified three issues and correctly withheld the
 This rule does not cancel any item, approve implementation, or alter the current active goal/milestone/task hierarchy. The deferral of native URE implementation does not by itself prohibit separately authorised URE design/specification work.
 
 **Implementation state:** RULE RECORDED IN TRACKER SPECIFICATION. This is a documentation rule, not implementation of native tracking automation, persistent state or runtime behaviour.
+
+
+## 30. Work Mode activation checklist-and-actions operating interface
+
+**Status:** ACCEPTED — standard Work Mode operating/presentation rule.
+
+Whenever Dedicated Work Mode is activated, present the verified active milestone's task checklist as the central work/progress view and supply the three primary action controls together directly beneath it: **NEXT STEP**, **RECOMMENDATIONS**, **REALIGN ROADMAP**.
+
+- Derive the checklist only from the authoritative Progress Tracker records. Do not create a parallel task store or fabricate missing milestone/task state.
+- Show the active milestone, task statuses and relevant next eligible task, dependencies, blockers, acceptance criteria and evidence as available.
+- Keep the checklist and all three action controls present throughout active Work Mode responses, including progress updates, blockers, approvals/input requests and completion reports.
+- Reconcile the presentation from the tracker after every meaningful task/status/dependency/blocker/evidence change.
+- If no active milestone/checklist can be verified, state that clearly and display only verified progress information; the three action choices remain present.
+- Deferred/paused items remain visible in their proper future-work context but are excluded from the active milestone checklist, ready-task queue and immediate next action until explicitly reactivated.
+- The three controls retain their existing order, styling, action semantics, canonical routing and approval boundaries. A blocked NEXT STEP surfaces the required input/approval; RECOMMENDATIONS remains advisory; REALIGN ROADMAP remains review-first.
+- Preserve the established /work startup sequence and truthful AUTO SPEED/FULL AUTO state display. This rule does not silently enable automation or grant action authority.
+
+This is a presentation and operating rule using the existing authoritative tracker. It does not establish native persistent checklist rendering, automatic synchronisation, executable button handlers or background execution. Those capabilities remain separately subject to implementation and verification.
