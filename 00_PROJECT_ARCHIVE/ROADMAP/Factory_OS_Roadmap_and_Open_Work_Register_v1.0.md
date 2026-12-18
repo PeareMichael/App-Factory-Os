@@ -1005,3 +1005,96 @@ The decision is cross-referenced in the Dedicated Work Mode Specification, Comma
 
 - 2026-12-18 — FACTORY-DEC-WORK-SPEED-002 — ACCEPTED — SYSTEM RULE / DESIGN CHANGE — SPEED made an always-applied fastest-practical-safe-route rule in Dedicated Work Mode; separate SPEED button/startup action removed from that mode; startup simplified to CONTINUE → STATUS → PROGRESS TRACKER; global SPEED controls outside Work Mode preserved.
 
+
+
+## 35. Efficiency Engine, coordinated work and Work Mode update completion milestone
+
+**Milestone ID:** FACTORY-MILESTONE-EEPC-001  
+**Date recorded:** 2026-12-18  
+**Status:** ACCEPTED MILESTONE / TASK PATH PLANNED — IN PROGRESS  
+**Scope:** The complete user-discussed Efficiency Engine and Parallel Coordination update to Factory OS, including its operating rules, Work Mode controls and startup behaviour, Progress Tracker, command coordination, document alignment, incremental repository persistence, user-led testing and final verification. This is a bounded update milestone within the wider Factory OS rebuild; it does not replace or complete the wider rebuild milestone.
+
+### 35.1 Milestone outcome
+
+Deliver one coherent, evidence-backed update in which:
+
+- One foreground Work Mode session can coordinate multiple logical workstreams.
+- Eligible independent workstreams are coordinated in parallel by default when safe, practical, permitted and genuinely independent; dependencies and tightly coupled work remain sequential where appropriate.
+- Separate parallel foreground sessions remain distinct and require explicit user intent. No background agents, autonomous ongoing execution or extra foreground sessions are implied.
+- Shared mutable resources and shared-file writes are coordinated safely; writes to the same file are serialised, conflicts and duplicate work are prevented, and independent eligible work can continue when another stream is blocked.
+- The canonical Progress Tracker exposes the coordinated workstreams, their tasks, dependencies, readiness, blockers, checkpoints, evidence, acceptance criteria and exact next actions without creating duplicate task databases or competing sources of truth.
+- CONTINUE and RESUME coordinate eligible work automatically, respect dependencies and approvals, recover from the latest verified checkpoint and continue until essential user input, approval or a genuine blocker is required. No new /parallel command or second operating system is introduced.
+- The existing Work Mode startup sequence and controls remain consistent with the latest accepted decisions: /work silently applies the established Factory OS context; startup proceeds CONTINUE → STATUS → PROGRESS TRACKER; AUTO SPEED and FULL AUTO are then displayed as independent actual ON/OFF states and neither is silently enabled. SPEED remains the always-applied fastest-practical-safe-route rule, not a separate Work Mode toggle or startup action.
+- The existing primary Work Mode controls retain their names, order and meanings: NEXT STEP first, RECOMMENDATIONS directly beneath it, REALIGN ROADMAP third. NEXT STEP remains unchanged; RECOMMENDATIONS retains the approved green recommended-action outline/style; REALIGN ROADMAP retains its existing action and standard styling. The agreed Work Mode button presentation is preserved.
+- The user can exercise these existing controls during the update. Their conversational action routing is tested incrementally, defects are recorded and retested, and no conversational control is misrepresented as a persistent native Factory OS runtime.
+- Every meaningful approved increment is recorded in the appropriate authoritative repository document, with history and status distinctions preserved; each write is fetched back and verified before it is reported as saved.
+- The affected documents are cross-checked and the milestone is presented for explicit user acceptance. Documentation completion is not represented as proof of native software implementation, persistent runtime state, background execution or unperformed tests.
+
+### 35.2 Goal
+
+**Goal ID:** FACTORY-GOAL-EEPC-001 — Complete and verify the full Efficiency Engine / Parallel Coordination and Work Mode update.
+
+**Goal statement:** Implement the approved update consistently across the authoritative Factory OS documentation and available ChatGPT Work Mode interaction, preserve existing architecture and authority boundaries, exercise the existing controls incrementally, resolve or explicitly record material conflicts and defects, and provide a complete evidence-backed milestone review for user acceptance.
+
+**Goal status:** ACCEPTED / IN PROGRESS.  
+**Completion authority:** The user accepts the final evidence-backed milestone review.  
+**Standing rule:** The user-approved incremental save-and-verify rule remains active until this milestone is complete and accepted.
+
+### 35.3 Ordered task path
+
+This is the ordered delivery path for this milestone. The roadmap records the goal and planned sequence; the Progress Tracker is the canonical live status view. Update task states only when the stated evidence exists.
+
+| Order | Task ID | Task and required outcome | Dependency | Initial status |
+|---|---|---|---|---|
+| 1 | EEPC-01 | Align the Progress Tracker specification with coordinated logical workstreams: canonical registry/view, per-stream scope and owner/context, task state, dependencies, readiness, priority/critical path, blockers, checkpoint, evidence, acceptance criteria and exact next action; duplicate/conflict handling; safe parallel-versus-sequential rules; incremental updates. Preserve one authoritative state model and existing tracker hierarchy. | Work Mode §3.20 already recorded | READY |
+| 2 | EEPC-02 | Reconcile the Unified Operating System specification: distinguish multiple logical workstreams inside one coordinated foreground session from separate parallel foreground sessions; preserve the one-foreground-session default and explicit-intent rule for separate sessions; clarify safe parallel-by-default coordination. | EEPC-01 | QUEUED |
+| 3 | EEPC-03 | Reconcile the Command System Minimum Operational Map: define CONTINUE and RESUME coordination, dependency-aware sequencing, independent-stream continuation around blockers, checkpoint/recovery behaviour and stop conditions; do not add /parallel or duplicate commands. | EEPC-02 | QUEUED |
+| 4 | EEPC-04 | Reconcile Work Mode and Control Panel specifications with the approved silent /work context application, startup order, independent AUTO SPEED/FULL AUTO states, SPEED route-selection rule, three-button order, names, styling and meanings. Preserve existing controls and approval gates. | Existing Work Mode decisions and §3.20 | QUEUED |
+| 5 | EEPC-05 | Update the Requirements-to-Document Crosswalk and roadmap references: map every accepted rule to its authoritative document, identify superseded/conflicting wording, distinguish approved/planned/implemented/tested/verified states, and record unresolved ownership or runtime gaps. | EEPC-01 to EEPC-04 | QUEUED |
+| 6 | EEPC-06 | Perform a read-only cross-document consistency review across the affected Progress Tracker, Unified Operating System, Command System, Dedicated Work Mode, Control Panel Integration and Requirements-to-Document Crosswalk documents. Check terminology, session/workstream distinction, status model, dependencies, approvals, button behaviour, startup, persistence and runtime limitations. Resolve or record discrepancies. | EEPC-05 | QUEUED |
+| 7 | EEPC-07 | Exercise NEXT STEP incrementally using the existing Work Mode action route. Verify it advances only the next authorised task, respects dependencies and approval gates, reports blockers accurately and preserves the existing button identity and position. | EEPC-04; available conversational control | QUEUED |
+| 8 | EEPC-08 | Exercise RECOMMENDATIONS incrementally. Verify recommendations are grounded in current project state, distinguish suggestions from approved work, appear directly below NEXT STEP and preserve the approved green recommended-action style. | EEPC-04; available conversational control | QUEUED |
+| 9 | EEPC-09 | Exercise REALIGN ROADMAP incrementally. Verify it reviews goals, milestones, tasks, dependencies, duplication and priority without silently changing accepted scope or bypassing approval. | EEPC-04; available conversational control | QUEUED |
+| 10 | EEPC-10 | Exercise /work and continuation behaviour against the agreed startup and operating rules: silent context application, CONTINUE → STATUS → PROGRESS TRACKER, actual independent AUTO SPEED/FULL AUTO state reporting, and CONTINUE/RESUME dependency-aware coordination. Do not claim unimplemented native runtime features. | EEPC-02 to EEPC-04 | QUEUED |
+| 11 | EEPC-11 | Record every defect, ambiguity, conflict, failed test and user-approved correction in the appropriate authoritative record; make authorised fixes incrementally, fetch back and verify each repository write, then retest affected behaviour. | EEPC-06 to EEPC-10 | QUEUED |
+| 12 | EEPC-12 | Conduct the final evidence review: confirm all affected documents and roadmap references, repository commits/read-backs, button and command test outcomes, outstanding defects, limitations and approval boundaries. Mark the milestone complete only when all exit criteria are evidenced and present it to the user for acceptance. | EEPC-01 to EEPC-11 | QUEUED |
+
+### 35.4 Incremental persistence and testing rule
+
+For the duration of this milestone, after each meaningful approved increment:
+
+1. Identify the affected authoritative record and preserve its document identity, version lineage and history.
+2. Record the change and its status accurately: proposed, approved, planned, implemented, tested, verified or user-accepted.
+3. Save only within the authorised repository and scope.
+4. Fetch the saved file back and verify the exact change and resulting commit before reporting it as saved.
+5. Update the canonical Progress Tracker and roadmap cross-reference when the task state genuinely changes.
+6. Use the existing Work Mode controls for incremental user-led testing where available.
+7. Record defects and failed tests; do not conceal them or mark the affected behaviour verified until retested successfully.
+
+If repository access, write permission or verification is unavailable, prepare the exact change and report it as unsaved/unverified. Never imply persistence.
+
+### 35.5 Operating boundaries and preservation
+
+- The previously saved Dedicated Work Mode Specification §3.20 is the authoritative initial record of the Efficiency Engine, parallel coordination and incremental update/testing rule. This milestone operationalises and cross-references it; it does not replace it.
+- Preserve the wider Factory OS rebuild priority and its existing roadmap history. This milestone is a defined work package within that rebuild, not a competing programme goal.
+- Preserve the postponed Android App Builder route; do not reactivate it through this milestone.
+- Preserve the paused URE work and all protected-master, approval and source-code/build boundaries. This milestone does not authorise URE implementation, source-code changes, builds, installations, downloads, toolchain or permission changes, destructive actions, external data collection or repository merges.
+- Do not create a second operating system, new /parallel command, duplicate task database, implied agent authority or background execution claim.
+- Use the existing /work context and established controls; do not display a separate /factory-os activation or create another activation system.
+- Keep updates concise and conversational while maintaining the required durable records and evidence.
+
+### 35.6 Milestone exit criteria
+
+The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE COMPLETE — AWAITING USER ACCEPTANCE** only when:
+
+- EEPC-01 through EEPC-06 are completed with repository read-back evidence and no unresolved material contradiction across the affected documents.
+- EEPC-07 through EEPC-10 have been exercised to the extent the current ChatGPT interface supports; each result is recorded honestly, and unsupported native-runtime behaviour is explicitly marked unimplemented/unverified rather than passed.
+- All identified material defects have been corrected and retested, or explicitly listed with impact, reason and user decision required.
+- Every meaningful change has an authoritative record and verified persistence evidence, or is clearly disclosed as not saved.
+- The Progress Tracker and roadmap agree on the active milestone, task states, blockers and next action.
+- The final review distinguishes documentation, conversational interaction tests, native runtime implementation and user acceptance.
+- The user explicitly accepts the evidence-backed completion review.
+
+**Current verified starting evidence:** Dedicated Work Mode Specification §3.20 was saved and read-back verified in commit `5e87f1b558983003659d6be8e37c9de6b77f597e`. This evidence covers that specification change only; it does not mark any of the tasks above complete.
+
+- 2026-12-18 — FACTORY-DEC-EEPC-001 — ACCEPTED — MILESTONE / TASK PATH — Record the complete Efficiency Engine, coordinated workstream and Work Mode update as a bounded milestone with an ordered, evidence-based task path and incremental save/test/verification rules.
