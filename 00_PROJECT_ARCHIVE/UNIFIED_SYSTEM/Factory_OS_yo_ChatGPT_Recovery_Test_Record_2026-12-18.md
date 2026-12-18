@@ -63,3 +63,12 @@ The test does not pass URE implementation acceptance. URE-T01 (valid persistent 
 4. Repeat the test matrix with persistent storage and executable handlers, retaining evidence for each result.
 
 No source-code implementation, build, execution, installation, merge or automation-setting change was performed by this test.
+
+
+## 7. Follow-up checkpoint persistence check
+
+After the initial test record was created, a durable transitional checkpoint was saved at `00_PROJECT_ARCHIVE/CHECKPOINTS/Factory_OS_yo_Recovery_Checkpoint_2026-12-18.md`.
+
+- **T19 — checkpoint write/read-back:** PASS for repository persistence. The file was created on the target branch and fetched again; the returned content SHA was `ee9511fedf2b6bfc2bfb45e50aa5db5c8f6617a3`.
+- The `yo` ChatGPT-native procedure was then updated to inspect `00_PROJECT_ARCHIVE/CHECKPOINTS/`, verify the latest checkpoint references and reconcile it against current authoritative records before resuming.
+- This validates a durable checkpoint document, not the canonical Recovery Manifest, automatic checkpoint triggers, manifest schema validation or a software checkpoint service. Overall URE status remains AMBER / PARTIAL PASS.
