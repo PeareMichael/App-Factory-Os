@@ -246,3 +246,12 @@ The START WORK button and typed focus commands must use the same canonical handl
 Add a **WORK SESSION** button to the main Dedicated Work Menu. It opens the separate timed-session configuration view, where the user can enter a duration, select a session profile and intensity, and then explicitly select **START WORK**.
 
 The launcher is navigation only: it does not start a session or timer and does not change AUTO, SPEED or FULL AUTO. The user can return to the main Work Menu without losing the active task or checkpoint. Provide **`/work-session`** as the matching command to open the same configuration view. The detailed configuration and session rules remain defined in the Dedicated Work Mode Specification.
+
+
+### Work Session — session goal selection
+
+Add a **SESSION GOAL** selector to the WORK SESSION configuration view, positioned after the session profile choices and before work intensity. Populate it from the authoritative Factory OS goal/roadmap records and show the current active goal where available. Let the user choose another recorded goal or narrow the session to an eligible task. Also provide **Custom session goal**, clearly marked as session-only.
+
+The user selects one primary target for the session. The target controls which goal the session works towards; it does not replace or reorder the programme's active goal, alter roadmap priorities, switch workstreams, grant permissions or bypass approvals. Eligible dependencies may be worked only within the selected goal's approved scope. Show the chosen target before **START WORK** and preserve the current checkpoint if the selection changes.
+
+If authoritative goal records are unavailable, do not fabricate a list: disclose that limitation and permit a user-entered session-only goal. If a selected target is blocked or outside authorised scope, surface the issue and request the necessary decision rather than silently choosing another goal.
