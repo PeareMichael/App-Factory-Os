@@ -1051,7 +1051,7 @@ This is the ordered delivery path for this milestone. The roadmap records the go
 | 3 | EEPC-03 | Reconcile the Command System Minimum Operational Map: define CONTINUE and RESUME coordination, dependency-aware sequencing, independent-stream continuation around blockers, checkpoint/recovery behaviour and stop conditions; do not add /parallel or duplicate commands. | EEPC-02 | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
 | 4 | EEPC-04 | Reconcile Work Mode and Control Panel specifications with the approved silent /work context application, startup order, independent AUTO SPEED/FULL AUTO states, SPEED route-selection rule, three-button order, names, styling and meanings. Preserve existing controls and approval gates. | Existing Work Mode decisions and §3.20 | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
 | 5 | EEPC-05 | Update the Requirements-to-Document Crosswalk and roadmap references: map every accepted rule to its authoritative document, identify superseded/conflicting wording, distinguish approved/planned/implemented/tested/verified states, and record unresolved ownership or runtime gaps. | EEPC-01 to EEPC-04 | COMPLETED — CROSSWALK UPDATED AND READ-BACK VERIFIED |
-| 6 | EEPC-06 | Perform a read-only cross-document consistency review across the affected Progress Tracker, Unified Operating System, Command System, Dedicated Work Mode, Control Panel Integration and Requirements-to-Document Crosswalk documents. Check terminology, session/workstream distinction, status model, dependencies, approvals, button behaviour, startup, persistence and runtime limitations. Resolve or record discrepancies. | EEPC-05 | QUEUED |
+| 6 | EEPC-06 | Perform a read-only cross-document consistency review across the affected Progress Tracker, Unified Operating System, Command System, Dedicated Work Mode, Control Panel Integration and Requirements-to-Document Crosswalk documents. Check terminology, session/workstream distinction, status model, dependencies, approvals, button behaviour, startup, persistence and runtime limitations. Resolve or record discrepancies. | EEPC-05 | REVIEW COMPLETED — DISCREPANCIES LOGGED; EXIT CRITERION PENDING EEPC-11 |
 | 7 | EEPC-07 | Exercise NEXT STEP incrementally using the existing Work Mode action route. Verify it advances only the next authorised task, respects dependencies and approval gates, reports blockers accurately and preserves the existing button identity and position. | EEPC-04; available conversational control | QUEUED |
 | 8 | EEPC-08 | Exercise RECOMMENDATIONS incrementally. Verify recommendations are grounded in current project state, distinguish suggestions from approved work, appear directly below NEXT STEP and preserve the approved green recommended-action style. | EEPC-04; available conversational control | QUEUED |
 | 9 | EEPC-09 | Exercise REALIGN ROADMAP incrementally. Verify it reviews goals, milestones, tasks, dependencies, duplication and priority without silently changing accepted scope or bypassing approval. | EEPC-04; available conversational control | QUEUED |
@@ -1170,3 +1170,21 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 **Verification:** Crosswalk read-back passed seven checks. Progress Tracker Section 19 was fetched after update and its completion record verified. This is documentation reconciliation only; no native runtime or interaction tests are claimed.
 
 **Next task:** EEPC-06 — read-only cross-document consistency review across the affected specifications and crosswalk.
+
+
+### 35.11 EEPC-06 execution record
+
+**Task:** EEPC-06 — Read-only cross-document consistency review.  
+**Status:** REVIEW COMPLETED — discrepancies recorded; no source specification edits made during this task.  
+**Progress Tracker evidence:** Section 20 of `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md`.
+
+**Review result:** The core session/workstream, CONTINUE/RESUME, approved Work Mode startup, primary action order/styling, supersession and runtime-limit rules align in their latest controlling sections. Three discrepancies were recorded:
+- **D-EEPC06-01:** Dedicated Work Mode §3.8 uses ambiguous legacy AUTO/SPEED/FULL AUTO setting terminology against the later two-toggle AUTO SPEED/FULL AUTO rule.
+- **D-EEPC06-02:** Command System §12 describes AUTO, SPEED, FULL AUTO and CONTINUE as independent controls without distinguishing toggles, non-toggle route selection and progression.
+- **D-EEPC06-03:** Historical “Next task” pointers in earlier roadmap execution entries can be mistaken for the current active next task.
+
+**Verification:** The affected specifications and crosswalk were fetched from the target branch and inspected. Progress Tracker Section 20 was saved and fetched back; all section and discrepancy-presence checks passed. No affected source specification was edited during the read-only review.
+
+**Exit-criterion impact:** The EEPC-001 no-material-contradiction criterion is not yet satisfied because D-EEPC06-01 and D-EEPC06-02 remain ambiguous. These are assigned for minimal correction and read-back verification under EEPC-11, after the planned conversational control exercises. D-EEPC06-03 is a historical-record clarity correction.
+
+**Next task:** EEPC-07 — exercise NEXT STEP incrementally using the existing Work Mode action route. This is a conversational control test only; it cannot establish persistent native UI or runtime behaviour.
