@@ -613,3 +613,13 @@ The EEPC-06 review originally identified three issues and correctly withheld the
 **Current milestone preservation (updated after §26/roadmap reconciliation):** This checklist operating rule remains in force. EEPC-12 evidence review is complete; the documentation and ChatGPT-supported conversational scope is ready for explicit user acceptance. EEPC-001 remains AWAITING USER ACCEPTANCE / NOT YET ACCEPTED. Native runtime work remains future scope and is not represented as implemented or verified.
 
 **Verification:** Work Mode §3.22 was committed and fetched back successfully before this tracker entry was added. This Progress Tracker entry was committed and then fetched back; the exact section heading and content were confirmed present.
+
+## 28. EEPC-001 user acceptance record — 18 December 2026
+
+**User decision:** ACCEPTED — explicit user acceptance received for the bounded ChatGPT-supported documentation and conversational Work Mode deliverable under FACTORY-MILESTONE-EEPC-001 / FACTORY-GOAL-EEPC-001.
+
+**Accepted:** Work Mode's documented architecture, operating rules, command/workflow specifications, control design and ChatGPT-supported conversational operating layer, supported by the completed EEPC-01–EEPC-12 evidence review.
+
+**Not included in this acceptance:** Native/standalone runtime implementation; persistent native menus, buttons or command handlers; authoritative persistent automation-state storage; background execution; automatic persistent checkpoints; URE runtime integration; live cross-chat recovery. These remain NOT IMPLEMENTED / NOT VERIFIED future work.
+
+**Acceptance status:** USER ACCEPTED. This is acceptance of the bounded ChatGPT-supported milestone only, not a claim that future native capabilities exist or have passed tests.
