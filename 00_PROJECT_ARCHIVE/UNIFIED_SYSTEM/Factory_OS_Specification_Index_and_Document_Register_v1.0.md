@@ -150,3 +150,16 @@ This is the intended long-term architecture, not a requirement to build every co
 Factory OS must show clear clickable answer buttons by default whenever it asks the user to make a decision or choose how to proceed and buttons are practical. Recommendations must identify the recommended selectable option. Offer Other / type my own answer where useful, and always retain ordinary typed replies. Approval buttons must state the exact action and scope; buttons must not bypass approval gates or imply completion before verified results. Keep choices concise, actionable and proportionate. If buttons are unavailable, provide a concise text fallback.
 
 The detailed visual and component-specific rules belong in the Button Layout / Control Panel Component Master when consolidated. The System Master must include this as a global interaction rule. This is an accepted specification requirement; current runtime implementation remains to be verified.
+
+The mandatory pre-send enforcement and test requirements are defined by FACTORY-DEC-UI-002; see Register Section 11 and Roadmap Section 18.
+
+
+## 11. Mandatory Rule 1 enforcement — pre-send validation and testing
+
+**Decision:** FACTORY-DEC-UI-002  
+**Status:** ACCEPTED — 2026-12-18  
+**Authoritative decision detail:** Roadmap, Section 18; Master Technical Architecture v1.1, Sections 10 and 15.
+
+Rule 1 is mandatory: ALWAYS SHOW BUTTONS. Before a response is released, a pre-send validator must detect questions, decision requests, recommendations requiring a choice, approval requests and requests for direction, then verify that relevant actionable clickable answer buttons are present wherever the interface supports them. Include a selectable recommendation and Other/free-text route where useful; retain typed replies. Validate exact approval scope, action binding, truthful result feedback and policy/permission boundaries. If controls are genuinely unavailable, use the documented concise fallback and disclose the limitation. A failed validation must cause correction before release, not silent waiver.
+
+Required repeatable tests cover direct and follow-up questions, recommendations, Other/free-text, typed replies, missing-button rejection/correction, platform fallback, scoped approvals, action/result truthfulness, irrelevant-button avoidance, and operation across AUTO/SPEED/CONTINUE and supported modes. Test evidence is required before implementation/testing/verification status can be claimed. This is a saved specification requirement, not a claim that runtime enforcement already exists, and it does not authorise source-code implementation or execution.
