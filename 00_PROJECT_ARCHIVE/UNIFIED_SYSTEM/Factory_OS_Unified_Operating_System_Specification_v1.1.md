@@ -1041,18 +1041,20 @@ When Factory OS makes a recommendation, provide a green, clickable action button
 **Acceptance:** The user can identify the proposed next action from the green button label, and one tap initiates that action (or its required approval request) rather than invoking `/recommend` again. The button never bypasses permissions.
 
 
-## 16.8 Work Menu setting — Auto-select recommended action
+## 16.8 Work Menu setting — Continuous auto-select recommended action
 
-**Accepted user requirement:** Add a persistent ON/OFF setting to the Dedicated Work Menu named **AUTO-SELECT RECOMMENDED ACTION**.
+**Accepted user requirement:** Add an ON/OFF setting to the Dedicated Work Menu named **AUTO-SELECT RECOMMENDED ACTION**.
 
-- Default state: **ON**, reflecting the user's instruction to automatically select the recommended-action button.
-- When ON, after Factory OS presents a single clear recommended action with its named green action button, automatically select/activate that action without requiring the user to tap the button.
-- Automatic activation is permitted only when the action is already within the active scope and explicitly authorised, is routine and reversible, and does not require a separate user approval.
-- If the action requires approval, changes scope, affects protected documents, writes source code, runs builds or commands, installs/downloads, changes permissions, spends money, publishes/releases, or is destructive/irreversible, do not activate it. Present the named green button as an approval request or leave it for the user to select.
-- If there are multiple materially different recommendations, material ambiguity, missing information, or a safety concern, do not auto-select; explain the choice needed.
-- When OFF, display the named green recommended-action button but wait for the user's tap.
-- The setting controls selection behaviour only. It does not grant authority, broaden scope, or override any approval, safety, privacy or protected-document rule.
-- The user can change the setting at any time from the Dedicated Work Menu. Display its current ON/OFF state clearly.
-- Do not claim the setting is persistently stored across sessions until the future software implementation provides and verifies durable storage. In the ChatGPT operating layer, honour it as the active conversational preference while available in context.
+- **Default state: ON.**
+- **ON — continuous mode:** Whenever Factory OS completes an action and identifies one clear next recommended action, automatically activate that action through its named green recommended-action control. When that action completes, evaluate the result, identify the next recommended action and automatically activate it. Repeat this recommendation → activation → completion/review → next recommendation cycle continuously; do not wait for the user to press CONTINUE between eligible steps.
+- Continue this cycle until the current goal/task is complete, a genuine blocker occurs, essential information or a user decision is required, the next action is materially ambiguous, or an approval/safety boundary is reached.
+- **OFF — manual mode:** Show the named green recommended-action button and wait for the user to tap it. Do not automatically start the recommended action.
+- Auto-activation is permitted only for a single clear action that is already within the active scope and explicitly authorised, routine, reversible and low risk.
+- If an action requires approval, changes scope, affects protected documents, writes source code, runs builds or commands, downloads or installs, changes permissions, spends money, publishes/releases, or is destructive/irreversible, stop the automatic cycle and present the exact approval request or user choice. Do not activate the gated action.
+- If multiple materially different recommendations exist, information is missing, the result is uncertain, or a safety concern arises, stop and ask only for the necessary input.
+- After each action, assess the actual result before selecting the next step. Do not assume success, skip verification, or continue past a failed action as though it succeeded.
+- The setting controls whether the recommendation loop automatically activates eligible actions. It does not grant authority, broaden scope, or override any approval, safety, privacy or protected-document rule.
+- Display the current ON/OFF state clearly in the Dedicated Work Menu. The user can change it at any time.
+- Do not claim persistent storage across sessions until the future software implementation provides and verifies durable storage. In the ChatGPT operating layer, honour ON as the active conversational preference while available in context.
 
-**Acceptance:** With ON, one clear, authorised, low-risk recommendation is automatically initiated through canonical command/workflow routing. Approval-gated or ambiguous recommendations are not initiated and are surfaced for user choice. With OFF, no recommended action is initiated until the user selects its named button.
+**Acceptance:** With ON, Factory OS repeatedly initiates each single clear, authorised, in-scope, routine and reversible next recommendation without requiring a CONTINUE tap between steps. The loop stops at completion, a genuine blocker, missing input, ambiguity or an approval/safety gate. With OFF, it waits for the user's tap for each recommended action. Every step uses canonical routing, checks authority, and verifies the actual result before proceeding.
