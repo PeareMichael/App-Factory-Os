@@ -1469,3 +1469,26 @@ Apply the established Factory OS appearance and approved Work Mode button geomet
 **Implementation status:** ROADMAP REALIGNMENT RECORDED. This is a planning/documentation change only. No software, website, development toolchain, native runtime, build, installation or deployment has been implemented or verified by this decision.
 
 **Supersession and legacy wording map:** This entry supersedes the Android-first delivery priority in Sections 1, 3, 4, 6, 7 and 29, and supersedes the downstream Android-first delivery order recorded in Sections 16, 31, 32 and 33 wherever those sections identify the Android App Builder as the next product or active critical path. Sections 31–33 and the saved Android App Builder task path remain preserved as historical/downstream records, but their execution is PAUSED / DEFERRED and they do not define the current next milestone. Older references to Phase C MYAI-through-App-Builder, Phase D AI Build Brain, Phase E broader Development OS, Android APK acceptance, or an Android-specific Termux route are historical or deferred; they are not active first-website tasks. The keep-simple, approval, privacy, safety, project-separation and other compatible principles remain in force. Section 35.26 remains the accepted milestone definition and is operationalised by this approved roadmap sequence.
+
+### 35.28 Current Work Mode button styling and presentation repair — 18 December 2026
+
+**Decision:** ACCEPTED — the current Work Mode primary-action styling is NEXT STEP (green), RECOMMENDATIONS (green recommended-action outline/style), and REALIGN ROADMAP (subtle orange), in that exact vertical order.
+
+**Required presentation:**
+- Keep the verified active-milestone header first.
+- Keep the compact authoritative milestone checklist/progress area immediately beneath it.
+- Place the three full-size rounded/pill-shaped primary controls directly beneath the checklist:
+  1. **NEXT STEP** — unchanged; green outline, black centre, white/silver lettering.
+  2. **RECOMMENDATIONS** — directly beneath NEXT STEP; green recommended-action outline/style, black centre, white/silver lettering.
+  3. **REALIGN ROADMAP** — third; subtle-orange standard outline, black centre, white/silver lettering.
+- Keep all three controls visible on every response while Dedicated Work Mode is active, including explanations, progress updates, blockers, approval/input requests and completion reports.
+- Preserve each control's established meaning, canonical routing and approval boundaries. RECOMMENDATIONS remains advisory; REALIGN ROADMAP remains review-first; NEXT STEP must surface required input/approval rather than bypassing it.
+
+**Supersession:** This entry is the latest controlling roadmap record for the three-button styling. Earlier blue RECOMMENDATIONS wording, including the conflicting description in §35.24, remains in history but is superseded for current Work Mode presentation. No other button, mode selector, menu, startup sequence or automation setting is changed.
+
+**Repository investigation:** The current redesign branch contains specification/documentation files only; no executable Work Mode interface, persistent button renderer or button handlers were found in the repository tree. The authoritative specifications and roadmap are being reconciled to the accepted green styling. This is a documentation/configuration repair, not a claim that native persistent buttons or executable handlers have been implemented.
+
+**ChatGPT presentation requirement:** While Dedicated Work Mode is active, each response must include the three actionable conversational controls in the approved order and use the green recommended-action treatment for RECOMMENDATIONS wherever the ChatGPT interface supports it. Do not omit controls on blocked or waiting responses. Do not claim native cross-chat persistence.
+
+**Verification status:** Repository record updates must be fetched back and checked. Conversational button presentation can be checked in Work Mode responses. Native persistent rendering, executable handlers and automated interaction tests remain NOT IMPLEMENTED / NOT VERIFIED pending a software runtime.
+
