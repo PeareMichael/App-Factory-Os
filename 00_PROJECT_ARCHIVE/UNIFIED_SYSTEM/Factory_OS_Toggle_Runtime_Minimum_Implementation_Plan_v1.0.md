@@ -112,14 +112,26 @@ The UI must load both values from the authoritative store on Work Mode entry and
 
 This plan does not authorise or include: native URE implementation; a general background job service; cross-chat automation inside ChatGPT without a real supported runtime; a new universal task orchestrator; a replacement policy/approval engine; a new development platform; Android App Builder; first-website capability work; MYAI; or unrelated Factory OS modules.
 
-## 10. Current decision and next gate
+## 10. Approved runtime direction and next gate
+
+On 18 December 2026, the user approved the two-stage runtime direction:
+
+1. **Stage A — ChatGPT-first session-scoped prototype:** demonstrate the Work Menu interaction, explicit setting requests, session-scoped state labels and approval boundaries. Do not claim durable storage, cross-chat persistence, native permanent controls or background FULL AUTO execution.
+2. **Stage B — durable standalone Factory OS runtime:** implement authoritative settings storage, native controls and the real controller only after an actual application host and its interfaces are identified.
+
+The detailed host capability and integration map is recorded in:
+`00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Toggle_Runtime_Host_Capability_and_Integration_Map_v1.0.md`.
 
 - **Planning/reactivation:** USER AUTHORISED.
-- **Minimum architecture and test plan:** PREPARED IN THIS DOCUMENT.
-- **Runtime host and integration dependencies:** NOT IDENTIFIED — first blocker.
+- **Two-stage runtime direction:** USER APPROVED.
+- **Host capability/integration map:** DOCUMENTED; fetch-back verification pending.
+- **Stage A prototype:** NOT IMPLEMENTED / NOT TESTED.
+- **Stage B application host and integration dependencies:** NOT IDENTIFIED.
 - **Source-code changes/builds/execution/install/deployment:** NOT AUTHORISED.
-- **Exact implementation scope:** AWAITING USER APPROVAL after Stage 0 host/dependency discovery and file-level change map.
+- **Exact Stage A prototype scope:** to be prepared for separate approval before implementation.
+- **Exact Stage B implementation scope:** AWAITING actual host identification, file-level map and separate approval.
 - **Actual AUTO SPEED state:** NOT VERIFIED.
 - **Actual FULL AUTO state:** NOT VERIFIED.
 
-The next authorised step is read-only host/dependency discovery and an exact file-level implementation proposal. No implementation action is implied by approval of this plan.
+The next authorised step is to review and approve the Stage A prototype's exact interaction/state contract, then implement only that separately approved scope. In parallel, Stage B remains at read-only host discovery; do not select a framework, database, storage provider or execution environment without evidence. No implementation action is implied by approval of the two-stage direction.
+
