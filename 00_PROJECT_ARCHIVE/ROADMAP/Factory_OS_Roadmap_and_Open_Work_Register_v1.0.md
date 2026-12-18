@@ -1055,7 +1055,7 @@ This is the ordered delivery path for this milestone. The roadmap records the go
 | 7 | EEPC-07 | Exercise NEXT STEP incrementally using the existing Work Mode action route. Verify it advances only the next authorised task, respects dependencies and approval gates, reports blockers accurately and preserves the existing button identity and position. | EEPC-04; available conversational control | PARTIALLY TESTED — conversational /next routing verified; native button/runtime unavailable and untested |
 | 8 | EEPC-08 | Exercise RECOMMENDATIONS incrementally. Verify recommendations are grounded in current project state, distinguish suggestions from approved work, appear directly below NEXT STEP and preserve the approved green recommended-action style. | EEPC-04; available conversational control | PARTIALLY TESTED — grounded conversational recommendation passed; native UI/runtime untested |
 | 9 | EEPC-09 | Exercise REALIGN ROADMAP incrementally. Verify it reviews goals, milestones, tasks, dependencies, duplication and priority without silently changing accepted scope or bypassing approval. | EEPC-04; available conversational control | PARTIALLY TESTED — conversational review and no-change recommendation passed; native control untested |
-| 10 | EEPC-10 | Exercise /work and continuation behaviour against the agreed startup and operating rules: silent context application, CONTINUE → STATUS → PROGRESS TRACKER, actual independent AUTO SPEED/FULL AUTO state reporting, and CONTINUE/RESUME dependency-aware coordination. Do not claim unimplemented native runtime features. | EEPC-02 to EEPC-04 | QUEUED |
+| 10 | EEPC-10 | Exercise /work and continuation behaviour against the agreed startup and operating rules: silent context application, CONTINUE → STATUS → PROGRESS TRACKER, actual independent AUTO SPEED/FULL AUTO state reporting, and CONTINUE/RESUME dependency-aware coordination. Do not claim unimplemented native runtime features. | EEPC-02 to EEPC-04 | PARTIALLY TESTED — conversational/specification checks passed; runtime activation, state retrieval and recovery untested |
 | 11 | EEPC-11 | Record every defect, ambiguity, conflict, failed test and user-approved correction in the appropriate authoritative record; make authorised fixes incrementally, fetch back and verify each repository write, then retest affected behaviour. | EEPC-06 to EEPC-10 | QUEUED |
 | 12 | EEPC-12 | Conduct the final evidence review: confirm all affected documents and roadmap references, repository commits/read-backs, button and command test outcomes, outstanding defects, limitations and approval boundaries. Mark the milestone complete only when all exit criteria are evidenced and present it to the user for acceptance. | EEPC-01 to EEPC-11 | QUEUED |
 
@@ -1233,3 +1233,18 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 **Repository evidence:** Progress Tracker Section 23 and this roadmap execution record were saved and fetched back. No native UI implementation or test is claimed.
 
 **Next task:** EEPC-10 — test /work and continuation, preserving silent context application and existing approval boundaries.
+
+
+### 35.15 EEPC-10 execution record — `/work` and continuation
+
+**Task:** EEPC-10 — Exercise `/work` and continuation behaviour against the agreed startup and operating rules.  
+**Status:** PARTIALLY TESTED — conversational/specification checks passed; runtime activation, state retrieval and recovery untested.  
+**Progress Tracker evidence:** Section 24 of `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md`.
+
+**Test result:** Reconciled the current controlling Work Mode, Control Panel, Command System and Progress Tracker sections. Confirmed the approved silent `/work` context application, the startup sequence CONTINUE → STATUS → PROGRESS TRACKER, and the separate AUTO SPEED/FULL AUTO state display. Confirmed SPEED is an always-applied Work Mode route-selection policy and neither automation toggle may be silently enabled. Conversational `/next` progression selected EEPC-10 after the verified EEPC-09 record and maintained the approved task order. The documented CONTINUE/RESUME dependency, checkpoint, approval and blocker contracts were reviewed.
+
+**State and verification limits:** No authoritative live source for AUTO SPEED/FULL AUTO state was available; actual states remain NOT VERIFIED. No executable Work Mode activation, command dispatcher, persistent checkpoint/recovery runtime or cross-chat state service was found in the inspected repository. Consequently actual `/work` startup, hidden integrity checks, live CONTINUE/RESUME recovery and native state reporting remain NOT TESTED / NOT VERIFIED. No automation setting was changed and no runtime implementation is claimed.
+
+**Repository evidence:** Progress Tracker Section 24 and this roadmap record were saved and fetched back. This is a partial conversational/specification test only.
+
+**Next task:** EEPC-11 — reconcile and correct the recorded specification discrepancies, verify each authorised repository write and retest affected behaviour.
