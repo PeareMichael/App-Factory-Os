@@ -164,3 +164,16 @@ The `/work` command also silently applies the established Factory OS operating e
 ## 8.2 Resolution — legacy AUTO-SELECT toggle superseded
 
 The apparent third automation toggle in Unified Operating System Specification v1.1 Section 16.8 is resolved by the later, explicit Work Mode decision in Dedicated Work Mode Specification v1.0 Section 3.14. AUTO SPEED and FULL AUTO are the only automation ON/OFF controls. The older AUTO-SELECT RECOMMENDED ACTION ON/OFF control is superseded and retained as historical context only; it must not be displayed or enabled as a third toggle. Reintroducing that behaviour requires a new explicit user decision. This resolution does not alter the three primary action buttons or the existing approval boundaries.
+
+
+## 8.3 Resolution — Work Mode startup sequence
+
+The user approved the following current /work startup arrangement. The earlier CONTINUE → SPEED → STATUS → PROGRESS TRACKER → AUTO sequence is superseded only insofar as it includes a separate AUTO activation step:
+
+- CONTINUE, with SPEED available alongside it.
+- SPEED as a non-toggle action selecting the fastest practical safe route.
+- STATUS.
+- PROGRESS TRACKER.
+- Then display AUTO SPEED and FULL AUTO as the two independent ON/OFF controls with truthful authoritative states; do not activate either during startup.
+
+SPEED (action) and AUTO SPEED (ON/OFF preference) are distinct. There is no separate SPEED toggle or AUTO startup activation. Other menu items, hidden startup checks, recovery/continuity features and approval boundaries remain unchanged. If authoritative toggle state is unavailable, report NOT VERIFIED/UNAVAILABLE. This is a documentation/operating-contract update; runtime implementation and interaction testing remain unverified.
