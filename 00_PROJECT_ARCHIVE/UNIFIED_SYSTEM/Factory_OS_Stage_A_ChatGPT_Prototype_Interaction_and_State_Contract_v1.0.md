@@ -271,24 +271,30 @@ This contract does not define or authorise:
 - Changes to existing Work Menu geometry, primary action order, startup sequence, USER INPUT behaviour or unrelated Factory OS modules.
 - Actual setting activation during specification review.
 
-## 13. Review questions and proposed decision
+## 13. User review outcome — accepted 18 December 2026
 
-Please review these design choices:
+The user reviewed and accepted all five design choices without amendment:
 
-1. Accept the two distinct state models: AUTO SPEED session preference, and FULL AUTO session preference plus separate demonstration lifecycle.
-2. Accept NOT VERIFIED as the initial/recovery state for both settings.
-3. Accept SESSION-ON — SIMULATION ONLY as the only truthful Stage A FULL AUTO ON label.
-4. Accept the proposed conversational command aliases in §7, or request changes.
-5. Accept the manual acceptance test plan in §11.
+1. Separate AUTO SPEED and FULL AUTO state models: ACCEPTED.
+2. NOT VERIFIED as the initial/recovery state for both settings: ACCEPTED.
+3. SESSION-ON — SIMULATION ONLY as the Stage A FULL AUTO ON label: ACCEPTED.
+4. The seven proposed conversational command aliases: ACCEPTED.
+5. The 18 manual acceptance tests: ACCEPTED.
 
-**No implementation is authorised by this proposal.** Following user review, record any amendments and present the final exact Stage A implementation scope for a separate explicit approval.
+No amendments or comments were requested.
+
+The final bounded implementation proposal is recorded in:
+00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Stage_A_ChatGPT_Prototype_Implementation_Scope_v1.0.md
 
 ## 14. Current status
 
 - Two-stage runtime direction: USER APPROVED.
-- Stage A interaction/state contract: PROPOSED FOR USER REVIEW.
-- Stage A implementation: NOT AUTHORISED / NOT IMPLEMENTED.
+- Stage A interaction/state contract: USER REVIEWED AND ACCEPTED — NO AMENDMENTS.
+- Stage A implementation scope: FINAL PROPOSAL PRESENTED — AWAITING SEPARATE EXPLICIT APPROVAL.
+- Stage A implementation: NOT STARTED.
 - Stage A tests: NOT RUN.
 - Stage B host and runtime dependencies: NOT IDENTIFIED / NOT VERIFIED.
 - AUTO SPEED actual state: NOT VERIFIED.
 - FULL AUTO actual state: NOT VERIFIED.
+
+Acceptance of this design contract does not authorise implementation, activation or testing. Only a separate explicit approval of the exact implementation scope can do so.
