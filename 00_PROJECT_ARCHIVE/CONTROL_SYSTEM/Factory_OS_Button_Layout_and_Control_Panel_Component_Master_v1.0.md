@@ -101,6 +101,25 @@ The first checklist instance is the URE Interface Decision Review and contains t
 
 These are proposed choices in the initial checklist, not pre-approved decisions. All nine begin unchecked. The checklist records the user's selections; it does not automatically approve implementation or alter authoritative specifications.
 
+### Balanced decision notes — advantages and drawbacks
+
+Each checklist item must display both **GOOD POINTS** (benefits) and **BAD POINTS** (drawbacks, risks or costs) directly beneath its decision description. Keep the notes concise, neutral and specific to the choice. Do not imply that a drawback makes a choice unacceptable or that a benefit proves it is correct.
+
+| Decision | GOOD POINTS | BAD POINTS |
+|---|---|---|
+| **GOV-01 — Authority hierarchy** | Reduces conflicting instructions; protects safety and user authority; gives a clear way to resolve superseded documents. | Requires careful rules for scope, precedence and supersession; can slow decisions when authority is unclear; hierarchy maintenance creates governance work. |
+| **GOV-02 — System Master** | Creates one authoritative system-level reference; reduces duplication and drift; clarifies component ownership and integration dependencies. | Consolidation takes time; can expose unresolved contradictions; premature consolidation may freeze incomplete architecture or create a documentation bottleneck. |
+| **GOV-03 — Technical Architecture Addendum** | Avoids falsely treating an unapproved document as authoritative; preserves useful prior work; allows its conflicting sections to be reviewed safely. | Leaves some architecture guidance provisional; creates temporary uncertainty about which details can be relied upon; formal review may delay downstream specification work. |
+| **URE-01 — Gateway sequence** | Preserves one command entry point; makes recovery a consistent preflight; separates request intake from validated dispatch and avoids recursive routing. | Adds a recovery step and potential latency; Gateway/URE boundary must be precisely defined; recovery unavailability can block otherwise valid commands unless safe degraded behaviour is specified. |
+| **URE-02 — Record ownership** | Keeps domain expertise with existing services; avoids a central data bottleneck; reduces duplicate authoritative records and migration cost. | Cross-service queries and updates are more complex; ownership boundaries and shared metadata must be maintained; consistency and availability depend on several services. |
+| **URE-03 — Recovery Manifest** | Gives recovery one clear starting point; simplifies locating active projects and sessions; reduces ambiguity about the current recovery index. | A single Manifest can become a critical dependency or bottleneck; must safely represent multiple projects and isolation boundaries; corruption or interrupted publication needs robust recovery. |
+| **URE-04 — Checkpoints** | Preserves history and provenance; supports rollback/recovery comparisons; prevents accidental loss of earlier recovery points. | Uses more storage; requires retention and cleanup policies; immutable records need careful handling of sensitive data and corrections through superseding records. |
+| **URE-05 — State consistency** | Detects stale writes and conflicting updates; makes partial failures recoverable; improves agreement between state, events and Manifest. | Adds implementation complexity and coordination overhead; concurrent updates may need retries; atomic transactions may not be available across all persistence systems. |
+| **URE-06 — Events and duplicates** | Improves auditability and cross-service traceability; prevents duplicate consequential effects; supports reliable retries and recovery. | Requires shared event schemas and disciplined adoption; idempotency keys and event history need storage/retention; exactly-once effects are difficult across external systems and need explicit limits. |
+
+**Checklist interaction:** Show GOOD POINTS and BAD POINTS as readable expandable notes or compact two-column content on larger screens and stacked content on narrow screens. Keep both visible before submission, not hidden behind a preselected recommendation. Notes explain trade-offs; they do not change the decision status or grant approval.
+
+
 ## 4. SESSION configuration — approved base layout
 
 The SESSION screen is opened by `/session`. Its section order is:
