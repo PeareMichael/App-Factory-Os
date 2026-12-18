@@ -205,3 +205,17 @@ The current repository is documentation-only; command registration, persistent s
 The `/work` activation operation silently applies the established Factory OS operating environment as internal context: architecture, shared infrastructure, commands, terminology, approved decisions, operating rules and authority/approval boundaries relevant to the active task. It must not display a separate `/factory-os` activation message or create a second system/command.
 
 This is additive to the existing `/work` startup behaviour and hidden integrity checks. It does not change the active project, grant permissions, approve actions or enable AUTO SPEED or FULL AUTO. Missing/inaccessible context must be reported truthfully. This requirement does not establish an executable dispatcher or persistent cross-chat runtime.
+
+
+## 14. User-approved /work startup sequence
+
+The current startup arrangement supersedes the older sequence that included a final AUTO activation step:
+
+1. CONTINUE — establish/resume the current authorised task, with SPEED available alongside it.
+2. SPEED — non-toggle action to choose the fastest practical safe route; it is not an ON/OFF setting.
+3. STATUS — establish the evidence-backed current state.
+4. PROGRESS TRACKER — open/use the shared evidence-backed tracker.
+
+Then display the independent AUTO SPEED and FULL AUTO ON/OFF controls with their actual authoritative states. Reading/displaying states does not change them. /work never silently enables either. Do not perform a separate AUTO activation step. If state is unavailable, report NOT VERIFIED/UNAVAILABLE.
+
+**Terminology:** SPEED is a non-toggle route-selection action; AUTO SPEED is the independent ON/OFF efficiency preference. They are distinct. No separate SPEED toggle or AUTO toggle is exposed.
