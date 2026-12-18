@@ -904,3 +904,22 @@ Resume the Phase A foundation at the current documented state. Reconcile authori
 - No specific source-code edit, build, execution, installation, download, external data collection, toolchain change or merge is authorised by this priority decision. Obtain exact-scope approval where required.
 
 - 2026-12-18 — FACTORY-DEC-OBJECTIVE-004 — ACCEPTED — PROJECT DECISION — Set the first working Factory OS Android App Builder as the current priority, with a lean minimum Factory OS foundation first; supersedes FACTORY-DEC-OBJECTIVE-003 as the active priority while preserving its history.
+
+
+## 32. Primary Goal task path and active task register
+
+**Goal:** FACTORY-GOAL-PRIMARY-001 — First Working Android App Builder.  
+**Task path:** `00_PROJECT_ARCHIVE/GOALS/Factory_OS_Primary_Goal_Task_Path_v1.0.md`  
+**Status:** ACCEPTED DELIVERY PATH / TASKS PLANNED.  
+**Active task:** A-01 — Read-only repository and authority inventory.  
+**Task status:** READY / NOT STARTED IN THIS TASK PATH.
+
+The task-path document defines the ordered Phase A minimum-foundation tasks (A-01 to A-11), Phase B App Builder delivery tasks (B-01 to B-07), dependencies, evidence requirements, exit gates, approval boundaries and later non-critical-path work.
+
+The task path is the delivery sequencing map, not a competing task database. The authoritative roadmap and future Progress Tracker remain the central status sources. Update task states only when the specified evidence exists.
+
+**Immediate action:** execute A-01 as read-only repository/document inspection, then produce the A-02 requirement-to-document crosswalk. Do not edit protected masters during A-01/A-02. Any later master/document edits must follow the established authority and approval gates.
+
+This task-path creation records planning only. It does not authorise source-code changes, builds, execution, downloads, installations, toolchain or permission changes, external data collection, destructive actions or repository merges.
+
+- 2026-12-18 — FACTORY-DEC-TASKPATH-001 — ACCEPTED — PROJECT PLAN — Created the ordered delivery task path for FACTORY-GOAL-PRIMARY-001; A-01 is the immediate read-only task.
