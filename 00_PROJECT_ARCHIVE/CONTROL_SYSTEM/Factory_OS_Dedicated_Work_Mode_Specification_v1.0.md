@@ -504,3 +504,20 @@ Displaying or reading either state is not an instruction to change it. /work mus
 **Control distinction:** SPEED is a one-shot/non-toggle route-selection action; AUTO SPEED is the independent ON/OFF efficiency preference control. They are not duplicate buttons or aliases. No separate AUTO or SPEED toggle is shown.
 
 **Implementation status:** Approved operating sequence recorded; command/menu runtime and repeatable interaction tests remain unimplemented/unverified.
+
+
+## 3.19 User-approved SPEED operating rule and Work Mode presentation — 18 December 2026
+
+**Status:** ACCEPTED — user approved the preview on 18 December 2026. This section supersedes the separate SPEED button and SPEED startup action in Work Mode only. Earlier wording is retained as historical decision context.
+
+- SPEED is an always-applied Work Mode operating rule: choose the fastest practical route that maintains quality, safety, accuracy, verification and all approval requirements.
+- CONTINUE keeps eligible work moving under that rule until essential user input, explicit approval or a genuine blocker is required.
+- Do not display SPEED as a separate Work Mode button and do not run a separate SPEED startup action.
+- The Work Mode startup sequence is now: **CONTINUE → STATUS → PROGRESS TRACKER**. Then display **AUTO SPEED** and **FULL AUTO** as independent ON/OFF controls with their actual authoritative states. Do not silently enable either setting.
+- AUTO SPEED and FULL AUTO remain separate toggles; this decision does not merge them, change their states or grant permissions. The SPEED operating rule is not a toggle.
+- This is a Work Mode-specific presentation exception. It does not remove SPEED from other Factory OS menus or global layouts where it is separately specified.
+- The existing CONTINUE/SPEED paired-button rule is not applied to the Dedicated Work Mode startup/menu presentation; it remains in force elsewhere unless separately revised.
+- Existing hidden startup checks, recovery/continuity features, the three primary action buttons, other supporting controls and all approval boundaries remain unchanged.
+
+**Implementation status:** Specification decision recorded; executable menu/dispatcher, persistent setting storage and repeatable interaction tests remain unimplemented/unverified.
+
