@@ -231,3 +231,29 @@ Button and text command paths must invoke the same canonical operations. A comma
 ## 12. Change history — Full AUTO addition
 
 - 2026-12-18 — user-authorised Full AUTO addition — distinct ON/OFF control added to the Dedicated Work Menu contract; independent from AUTO, SPEED and CONTINUE; controller and approval boundaries defined in the Full AUTO Controller Specification. Runtime implementation remains pending the software foundation.
+
+## 3.8 Hidden `/work` startup system-integrity check — accepted addition
+
+Every invocation of `/work` must automatically run a hidden startup recovery and validation routine before the Work Mode interface is activated or work begins. This is an internal startup procedure, not a separate user-facing command.
+
+The routine must:
+
+1. **Recover authoritative system context:** inspect the available Factory OS system memory, accepted decisions, governing specifications and current-chat context. Prefer the latest authoritative source; distinguish accepted rules from proposals, superseded rules and unverified assumptions.
+2. **Validate interface requirements:** check the current menu contract, required visible controls, button labels/order, navigation behaviour, input availability and the always-show-active-mode requirement.
+3. **Validate command wiring:** check that visible buttons and typed commands map to the correct registered command definitions and handlers, and that unavailable or unverified handlers are not represented as working.
+4. **Recover operating settings:** establish the available authoritative states for AUTO, SPEED, FULL AUTO and other applicable independent settings. Never infer an ON/OFF state from an earlier conversation if a current authoritative state is available; if no authoritative state can be read, mark it **NOT VERIFIED** or **UNAVAILABLE**.
+5. **Recover work continuity:** identify the active Factory OS project, session, goal, workstream, current task, latest verified checkpoint, outstanding work, blockers and pending approvals. Keep Factory OS separate from MYAI.
+6. **Run a consistency check:** identify conflicts, missing dependencies, stale interface definitions or incompatible command rules. Apply the highest-authority current rule where the hierarchy resolves the conflict; otherwise preserve the conflict and stop only the affected operation for clarification.
+7. **Activate the interface:** after the checks, show the Work Mode menu with CONTINUE clearly available, show the active mode and truthful setting states, and proceed with the normal `/work` startup sequence and authorised work loop.
+
+The check must be performed automatically on every `/work` activation, including in a new chat when the relevant system memory and project records are available. The user must not need to issue a separate recovery or validation command.
+
+**Visibility and truthfulness:** The routine itself is hidden; its outcome is reflected in the correct visible interface and truthful status. Do not expose internal diagnostic detail unless a material conflict, missing source, unavailable capability or user decision requires it. Do not claim that memory, repositories, runtime stores or interface handlers were checked unless the relevant source/tool was actually accessible and checked. Record unavailable checks as unavailable rather than silently passing them.
+
+**Authority and limits:** This startup check does not create new permissions, change AUTO/SPEED/FULL AUTO settings, approve actions, bypass approval gates or authorise repository writes, code changes, builds, execution, installations, releases or destructive actions. It validates and restores the existing authorised system context only. If the check detects a material conflict affecting safety, authority or the next action, pause that action and request the minimum necessary input.
+
+**Acceptance tests:** Future implementation must verify that (a) every `/work` invocation triggers the routine before menu activation; (b) the latest authoritative system rules and interface requirements are recovered; (c) the Work Menu always exposes CONTINUE; (d) commands and buttons resolve to the same registered handlers; (e) independent mode states are recovered without inference; (f) stale/conflicting rules are detected and handled by authority; (g) unavailable memory or runtime sources are reported honestly; and (h) no approval or permission boundary is bypassed.
+
+## 12. Change history — hidden startup integrity check
+
+- 2026-12-18 — user-authorised addition — every `/work` activation must run a hidden system-memory recovery, interface/command validation, operating-state recovery, continuity restoration and consistency check before activating the Work Mode menu. The routine is a specification requirement; runtime implementation and cross-chat persistence remain unverified.
