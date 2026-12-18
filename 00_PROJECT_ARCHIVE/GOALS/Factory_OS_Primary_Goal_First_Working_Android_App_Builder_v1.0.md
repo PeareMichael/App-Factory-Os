@@ -60,7 +60,7 @@ Reuse accepted Factory OS decisions, architecture, URE requirements, Control Pan
 
 ## 7. Immediate next action
 
-Resume Phase A from the current documented state. Continue the read-only authority inventory and requirement-to-document crosswalk, then proceed through core architecture and URE before further menu/module implementation. Keep the work focused on the minimum foundation needed for the first App Builder.
+Follow the authoritative task path: `00_PROJECT_ARCHIVE/GOALS/Factory_OS_Primary_Goal_Task_Path_v1.0.md`. The active task is A-01 — read-only repository and authority inventory — followed by A-02, the requirement-to-document crosswalk. Then proceed through core architecture and URE before dependent menu/module implementation. Keep the work focused on the minimum foundation needed for the first App Builder.
 
 ## 8. Acceptance criteria
 
