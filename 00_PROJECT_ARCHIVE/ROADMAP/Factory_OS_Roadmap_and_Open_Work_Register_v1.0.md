@@ -488,3 +488,24 @@ Factory OS must provide an integrated operating-status display and notification 
 Detailed requirements: 00_PROJECT_ARCHIVE/MASTER/Factory_OS_Master_Technical_Architecture_v1.1.md, Section 14.4; 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md, Section 8.
 
 - 2026-12-18 — FACTORY-DEC-STATUS-001 — ACCEPTED — SYSTEM RULE — Integrated operating-status display and future-goal notifications; AUTO + SPEED shown green only when confirmed active; current task/goal and next task/future goal visible; meaningful lifecycle notifications; runtime implementation deferred.
+
+## 20. Accepted permanent Master Start Layout — CONTINUE and SPEED
+
+**Decision ID:** FACTORY-DEC-LAYOUT-001  
+**Date:** 2026-12-18  
+**Category:** DESIGN CHANGE  
+**Status:** ACCEPTED  
+**Implementation status:** RECORDED / PLANNED — permanent layout requirement saved; runtime menu implementation and testing remain unverified.
+
+The Factory OS Master Start Layout must include both **CONTINUE** and **SPEED** as permanent, separate, directly accessible main-menu buttons. Preserve this exact master order:
+
+1. CONTINUE
+2. SPEED
+3. STATUS
+4. Progress Tracker
+
+CONTINUE resumes routine work within the already approved scope until a genuine blocker, essential user input or approval is required. SPEED selects the shortest practical safe route for the current work without bypassing quality, security, verification or approval requirements. SPEED is not a replacement for CONTINUE; both buttons must remain available together.
+
+This decision confirms the previously provisional Master Start Layout v1.0 as the accepted permanent reference layout. It clarifies the existing layout rather than adding a second SPEED control or changing the order. The runtime menu has not thereby been implemented or tested. This documentation decision does not authorise source-code changes, builds, execution, installation or repository merges.
+
+- 2026-12-18 — FACTORY-DEC-LAYOUT-001 — ACCEPTED — DESIGN CHANGE — Confirm CONTINUE and SPEED as permanent, separate main-menu buttons in the Master Start Layout, in the order CONTINUE, SPEED, STATUS, Progress Tracker.
