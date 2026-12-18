@@ -1,0 +1,136 @@
+# Factory OS Roadmap and Open Work Register v1.0
+
+Status: Working roadmap draft
+Project: Factory OS (independent of MYAI)
+Repository: PeareMichael/App-Factory-Os
+Branch: integrated-operating-system-redesign
+
+## 1. Primary objective
+
+Build the shortest complete path to a working Android App Builder that Factory OS can use to develop, build, test and produce its own genuine Android application. Once that Factory OS App Builder is working and verified, use it as the downstream toolchain to develop, build and test the separate MYAI Android application. Do not build a full Development OS before this first working product exists.
+
+## 2. Guiding principles
+
+- ChatGPT is the initial Factory OS control centre and development workspace; GitHub is the durable source and record repository.
+- Prefer the fastest practical route, free/open-source tools where suitable, and the minimum foundation needed for a genuine working product.
+- Termux or another Android-compatible environment may be used as a temporary build foundation only after feasibility review and explicit execution approval. Termux must not be a runtime dependency of the finished product.
+- Keep Factory OS and MYAI repositories, source, records, specifications and development workflows separate.
+- Distinguish proposed, drafted, approved, planned, implemented, tested, verified and accepted work. Never claim success without evidence.
+- AUTO, SPEED, CONTINUE, workflow selection and interface buttons do not grant permissions or bypass approval gates.
+- Source-code changes, builds, execution, installations, downloads, toolchain changes and consequential/destructive actions require explicit approval for the exact scope.
+- Protected Master Specification v1.0 must remain unchanged. Recommendations do not become approved requirements until the user approves them.
+
+## 3. Delivery roadmap
+
+### Phase A — Minimum Factory OS foundation
+
+Purpose: establish only the reliable control, record and workflow foundation required to create the first App Builder.
+
+Open work:
+- Reconcile the Progress Tracker, AUTO, SPEED, CONTINUE, NEXT, STATUS and RESUME behaviours into one coherent control model.
+- Make the Progress Tracker operational and evidence-backed, not merely a documented button or specification.
+- Ensure commands and controls use shared authoritative task, milestone, evidence, blocker, approval and checkpoint records.
+- Provide clear clickable answer choices when the assistant asks the user to make a decision, including an Other/type-my-own-answer route where useful; ordinary text answers must also work.
+- Implement and verify the Source Code Workflow: inspect repository/branch/working tree; establish baseline; define scope; plan; obtain approval; make focused changes; review diff; run only authorised tests/builds; record evidence; checkpoint and hand over.
+- Define the minimum viable runtime, repository workflow and Android build route needed for the App Builder.
+- Locate the protected Master Specification v1.0 and confirm the identity/location of the referenced Technical Architecture Addendum before declaring the specification package audit complete.
+- Cross-check specifications, commands, workflows and roadmap entries for omissions, conflicts, dependencies, duplicated requirements, risks and unresolved decisions. Keep recommendations separate from approved requirements.
+
+Exit criteria:
+- The minimum control foundation is usable and its important commands, controls and records behave consistently.
+- The tracker reports only evidence-backed status and identifies the exact next action.
+- The minimum development/build route is feasible, documented and ready for a separately approved implementation task.
+- Approval boundaries and project separation remain intact.
+
+### Phase B — Factory OS Android App Builder
+
+Purpose: develop the first genuine Factory OS Android App Builder using the minimum foundation from Phase A.
+
+Open work:
+- Define the smallest useful App Builder scope and acceptance criteria.
+- Establish the approved source-code project structure and build configuration.
+- Implement the essential Android App Builder functions in focused components.
+- Produce a real APK from the application's source; do not substitute mock screens or simulated build results.
+- Retrieve the APK, install it on an agreed Android target and verify that it works.
+- Record source revision, build details, test results, APK identity and verification evidence.
+
+Exit criteria:
+- A genuine installable APK has been produced from source.
+- Installation and essential functions have been tested on the agreed target.
+- Results and known limitations are recorded; the user can review and accept the working App Builder.
+
+### Phase C — Use Factory OS to develop MYAI
+
+Purpose: use the working Factory OS App Builder to develop/build/test the separate MYAI Android application.
+
+Open work:
+- Establish a separate MYAI project/repository context and verify that Factory OS project data cannot be accidentally mixed with MYAI source or records.
+- Use the proven App Builder workflow for MYAI development, builds, diagnostics and APK verification.
+- Preserve each project's independent approvals, source history, records and release evidence.
+
+Exit criteria:
+- MYAI is built and tested through the Factory OS App Builder workflow without merging the projects or their records.
+
+### Phase D — AI Build Brain
+
+Purpose: implement the separately documented AI Build Brain only after the minimum Factory OS foundation and working App Builder/build pipeline are in place.
+
+Reference: 00_PROJECT_ARCHIVE/GOALS/Factory_OS_Goal_2_AI_Build_Brain_v1.0.md
+Goal ID: FACTORY-GOAL-002
+
+Do not start this phase prematurely or allow it to delay the first working App Builder.
+
+### Phase E — Broader Development OS
+
+Purpose: expand beyond Android App Builder capabilities only when real requirements arise from using the working product.
+
+Potential future scope includes a broader terminal/shell, package management, additional language and platform environments, richer project management and expanded automation. These are future possibilities, not prerequisites for the first working App Builder.
+
+## 4. Testing rule — relevance-led testing as work proceeds
+
+Test during development, but only when testing is relevant to the work being performed. Testing should provide useful evidence or reduce a meaningful risk; it must not become ceremony or interrupt routine work unnecessarily.
+
+- Test a system button, command or control when it is first built, materially changed, or when its behaviour is directly relevant to the current task.
+- Test an App Builder component when it is developed or changed and a meaningful component-level check is available.
+- Run integration checks when components are connected or a change could affect their interaction.
+- Run focused regression checks when a change could reasonably break an already working behaviour.
+- Perform end-to-end build, installation and essential-function verification at the appropriate product/release milestones, especially before accepting the App Builder APK.
+- Do not run every possible test after every minor action. Do not create a separate upfront testing phase solely to test controls before work begins.
+- Keep tests lightweight and proportionate during development; record what was actually tested, the result, and any remaining limitation.
+- Testing, builds and execution remain subject to the relevant approval boundaries. This rule does not authorise execution.
+
+Rationale: relevant checks during development can catch faults early and reduce expensive rework. The small time cost is justified when the check validates changed or newly connected behaviour; irrelevant repetitive testing slows delivery without adding useful confidence.
+
+## 5. Control and workflow requirements
+
+- CONTINUE proceeds through routine work already within the approved scope until a genuine blocker, essential user input or approval is required.
+- SPEED selects the shortest practical safe route; it must not weaken quality, security, verification or approval requirements.
+- AUTO may handle routine, reversible work within the approved scope; it never expands that scope.
+- NEXT, STATUS and RESUME must report and restore state from authoritative records rather than inventing progress.
+- The Progress Tracker is a read/navigation and evidence-recording mechanism; opening it does not change the active task or authorise execution.
+- Buttons must clearly state the choice/action they submit. A choice button must not imply approval unless the exact action and scope are explicitly stated.
+- When asking the user to choose, provide concise clickable choices where supported and accept ordinary text responses.
+- Do not claim persistent menus, background activity or cross-chat live state unless actually implemented and verified.
+
+## 6. Current baseline and repository safeguards
+
+- Protected product baseline: Master Specification v1.0 — do not modify.
+- Working technical baseline: 00_PROJECT_ARCHIVE/MASTER/Factory_OS_Master_Technical_Architecture_v1.0.md on integrated-operating-system-redesign; review and acceptance are required before any merge to main.
+- Goal 2 AI Build Brain is separately documented and deferred as described in Phase D.
+- The previously referenced Technical Architecture Addendum must be positively identified; do not assume a similarly named architecture document is the same artifact.
+- Recheck the current branch, file tree and file contents before future repository writes. Preserve existing IDs and records where applicable.
+- Do not merge the redesign branch into main until the full review and acceptance checks pass.
+
+## 7. Open decisions and blockers register
+
+1. Locate and verify the protected Master Specification v1.0 in the repository/archive.
+2. Confirm whether the integrated architecture v2.0 document is the previously referenced Technical Architecture Addendum or whether a separate addendum exists.
+3. Complete the Phase A control/workflow crosswalk and identify what is specified versus actually implemented.
+4. Determine and document the minimum feasible Android build environment and its constraints before any execution.
+5. Define the minimum App Builder feature scope and agreed Android verification target before implementation.
+
+## 8. Change control
+
+This roadmap is a planning and tracking document. It does not itself approve source-code changes, builds, execution, installations, toolchain changes, repository merges or other consequential actions. Obtain explicit approval for the exact work when required. Keep new recommendations visibly separate from approved scope until the user accepts them.
+
+End of document.
