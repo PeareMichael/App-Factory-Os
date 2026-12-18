@@ -478,3 +478,27 @@ Keep the three existing primary actions directly beneath the mode-selector row, 
 The active milestone header and compact authoritative checklist remain above the mode-selector row. The complete hierarchy is: milestone header → compact checklist/progress area → side-by-side AUTO SPEED and FULL AUTO toggles → NEXT STEP → RECOMMENDATIONS → REALIGN ROADMAP.
 
 This is an approved interface and behaviour specification. It does not claim that persistent native controls, durable toggle-state storage, executable handlers, or automation runtime have been implemented or tested. Until those capabilities are independently implemented and verified, represent the controls and their state truthfully and do not simulate persistence.
+
+## 3.10 Work Mode action input and interactive toggle presentation — user-approved addition
+
+**Status:** USER-REQUESTED — 18 December 2026. Add this requirement without changing the approved Work Mode control order, colours, geometry or authority boundaries.
+
+### Action input
+
+Place a clearly labelled, multi-line **USER INPUT** text-entry box immediately below the three primary action buttons, in this order:
+
+1. NEXT STEP.
+2. RECOMMENDATIONS.
+3. REALIGN ROADMAP.
+4. USER INPUT text-entry box.
+
+The user may enter instructions, context, corrections or task details. The text is included with the next selected Work Mode action and routed through the normal command/policy checks. Typing or submitting text alone does not authorise an otherwise restricted action. Preserve the text until the user submits an action or explicitly clears it; do not claim durable storage unless implemented and verified.
+
+### Interactive toggle controls
+
+AUTO SPEED and FULL AUTO must be independently operable ON/OFF toggle buttons. Each click changes only its own state and immediately displays the resulting state. Both may be ON, either may be ON, or both may be OFF. Their current states are applied as mode context when one of the three primary action buttons is selected; toggling alone never starts work.
+
+The current ChatGPT interaction may provide working session-local toggle state. Do not represent that state as persistent across chats, sessions, devices or reloads. Persistent settings require a separate implementation with durable storage and read-back verification. If persistence is unavailable, label the state as session-only; if actual state cannot be read, show NOT VERIFIED rather than inventing a value.
+
+Neither toggle expands the approved task scope, grants permission, bypasses user approval, or overrides platform/safety rules.
+
