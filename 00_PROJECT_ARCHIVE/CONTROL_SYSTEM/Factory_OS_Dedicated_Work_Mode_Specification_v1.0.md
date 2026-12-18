@@ -693,3 +693,21 @@ When `/work` activates Work Mode, the user-facing working interface must be buil
 **Scope:** Applies whenever Dedicated Work Mode is active. It does not add these controls/checklist to ordinary non-Work-Mode conversation or change other Factory OS menus.
 
 **Verification:** Accepted operating specification. Persistent native activation, checklist rendering/synchronisation and executable button handlers remain NOT IMPLEMENTED / NOT VERIFIED until separately implemented and tested.
+
+## 3.25 Work Mode primary interface composition — user-approved clarification
+
+**Status:** ACCEPTED — the milestone checklist and three primary action controls define both how Work Mode operates and how its main interface is organised.
+
+The Dedicated Work Mode interface must use this hierarchy whenever active:
+
+1. **Active milestone header** — clearly identify the current verified milestone.
+2. **Milestone checklist / progress area** — the main working area; show the authoritative milestone tasks and their current states, with the next eligible task and relevant blockers/dependencies visible.
+3. **Primary action group** — immediately below the checklist, always show the three controls in this order: **NEXT STEP**, **RECOMMENDATIONS**, **REALIGN ROADMAP**.
+
+Apply the approved Factory OS visual language: black background and button centres, white/silver lettering and icons; NEXT STEP green outline; RECOMMENDATIONS green recommended-action outline/style; REALIGN ROADMAP subtle-orange standard outline. Retain the approved full-size rounded/pill-shaped Work Mode buttons.
+
+This is the main Work Mode interface, not merely an optional report, checklist attachment or workflow description. Other information (such as startup state, automation-state indicators, supporting detail or notices) must not displace or obscure the milestone/checklist/action hierarchy. Preserve the established startup sequence and all existing command, authority, approval and automation boundaries.
+
+Use only verified active milestone/task state from the canonical Progress Tracker. If that state is unavailable, clearly show that it is unverified rather than inventing a header or checklist. The three primary actions remain available.
+
+This is an accepted interface specification. It does not claim that a persistent native interface or executable handlers have been implemented; those remain NOT IMPLEMENTED / NOT VERIFIED until separately delivered and tested.
