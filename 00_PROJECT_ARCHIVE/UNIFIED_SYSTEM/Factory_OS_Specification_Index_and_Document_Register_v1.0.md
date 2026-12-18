@@ -139,3 +139,14 @@ Components may be developed and tested independently, but they must be designed 
 
 This is the intended long-term architecture, not a requirement to build every component now. The staged delivery priority remains the first genuine working Android App Builder. This decision does not authorise implementation, builds, execution, installation or merges.
 
+
+
+## 10. Accepted system-wide interaction rule — clickable choices by default
+
+**Decision:** FACTORY-DEC-UI-001  
+**Status:** ACCEPTED — 2026-12-18  
+**Authoritative decision detail:** Roadmap, Section 17.
+
+Factory OS must show clear clickable answer buttons by default whenever it asks the user to make a decision or choose how to proceed and buttons are practical. Recommendations must identify the recommended selectable option. Offer Other / type my own answer where useful, and always retain ordinary typed replies. Approval buttons must state the exact action and scope; buttons must not bypass approval gates or imply completion before verified results. Keep choices concise, actionable and proportionate. If buttons are unavailable, provide a concise text fallback.
+
+The detailed visual and component-specific rules belong in the Button Layout / Control Panel Component Master when consolidated. The System Master must include this as a global interaction rule. This is an accepted specification requirement; current runtime implementation remains to be verified.
