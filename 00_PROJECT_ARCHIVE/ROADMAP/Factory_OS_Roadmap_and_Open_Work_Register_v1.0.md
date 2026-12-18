@@ -373,3 +373,38 @@ Although Factory OS is intended to become one integrated system program, its arc
 
 This rule qualifies how FACTORY-DEC-INT-001 is to be achieved; it does not cancel the long-term integrated-system goal or authorise implementation, builds, execution, installation or merges.
 
+
+
+## 17. Accepted system-wide interaction rule — clickable choices by default
+
+**Decision ID:** FACTORY-DEC-UI-001  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE  
+**Status:** ACCEPTED  
+**Implementation status:** RECORDED / PLANNED — approved interaction requirement; runtime consistency and implementation remain to be verified.
+
+Whenever Factory OS asks the user to make a decision, choose between recommendations, select how work should proceed, or provide a response that can reasonably be represented as a choice, it must present clear clickable answer buttons by default wherever the interface supports them.
+
+### Requirements
+
+- Present concise, clearly labelled buttons for the meaningful available answers instead of relying on a text-only question when a practical button choice is possible.
+- When making a recommendation, identify the recommended option clearly and include it as a selectable button.
+- Include an **Other / type my own answer** option when the available choices may not cover the user's intention. The user must also be free to type a different answer without selecting a button.
+- Keep choices proportionate to the decision. Do not create large forms or unnecessary button sets for simple questions.
+- For approval requests, each button must state the specific action and scope being approved. Distinguish approval from ordinary selection, acknowledgement or navigation.
+- Never imply that pressing a button completes an action before the action has actually run and its result has been confirmed. Provide clear success or failure feedback through the supported interface.
+- Buttons must not bypass approval gates, expand authorised scope, or convert a recommendation into an approved requirement.
+- Apply this interaction convention consistently across the System, including the Control Panel, commands, workflows, modes, session management, progress reporting and future components.
+- Preserve ordinary typed responses as a fully supported alternative. If clickable controls are unavailable, provide a concise text-based fallback.
+- Do not use buttons decoratively or make them inert: every presented choice must perform the stated selection or action.
+
+### Quality guidance
+
+Use a small set of mutually exclusive choices for straightforward decisions; identify the recommended choice and explain it briefly in nearby text. Use a separate confirmation step for consequential actions where needed. Avoid combining unrelated decisions into one button, and make cancellation or "not now" available when appropriate.
+
+This rule governs Factory OS interaction design. The detailed button layout, visual conventions and component-specific behaviour belong in the Button Layout / Control Panel Component Master when that master is consolidated. The System Master must include this rule as a global interaction requirement.
+
+This decision records an approved specification requirement; it does not claim that every Factory OS interface currently implements it, and it does not authorise source-code changes, builds, execution, installation or repository merges.
+
+
+- 2026-12-18 — FACTORY-DEC-UI-001 — ACCEPTED — SYSTEM RULE — Clickable choices by default: when Factory OS asks the user to decide or choose how to proceed, show clear actionable buttons wherever practical; identify recommended choices, offer Other/type-your-own-answer where useful, preserve typed replies, and keep approval boundaries explicit. Detailed rule in Section 17. Implementation remains to be verified.
