@@ -392,6 +392,19 @@ Each workstream record should define:
 
 Only one primary foreground workstream should be active in a session by default. Supporting workstreams may be linked when a task genuinely crosses boundaries. Switching workstreams must preserve the previous checkpoint.
 
+### 7.2 Coordinated logical workstreams
+
+A foreground session may coordinate multiple logical workstreams at the same time. A logical workstream is a tracked stream of related tasks within the shared session; it is not a separate foreground session, background agent or independent execution process.
+
+- The default is one coordinated foreground session. Do not create or imply additional foreground sessions unless the user explicitly requests them.
+- Within that session, maintain one canonical workstream registry and shared project state. Each stream retains its own scope, responsibility, task state, dependencies, readiness, priority, blockers, checkpoint, evidence, acceptance criteria and next action.
+- Coordinate eligible independent workstreams in parallel by default when this is safe, practical, authorised and genuinely independent. Keep dependent, tightly coupled or order-sensitive work sequential.
+- Before parallelising, check shared mutable resources, approval boundaries, dependencies and file ownership. Writes to the same file or shared mutable record must be serialised; do not permit conflicting edits or duplicate task execution.
+- If one stream is blocked by missing input or approval, continue other independent streams only where doing so does not bypass the blocked stream's dependency or approval gate.
+- The session has one overall coordinator and one coherent foreground interaction. Workstream-level progress must roll up into the same session and Progress Tracker; do not create competing task databases or disconnected state.
+- A separate parallel foreground session is a distinct session with its own identity, scope, state and checkpoint. It may be opened only on explicit user intent. Its existence must never be inferred from multiple logical workstreams.
+- This coordination model does not imply background execution, autonomous agents, simultaneous tool calls, or work continuing between user interactions. Actual execution remains subject to platform capability and approval rules.
+
 ---
 
 ## 8. Workflow register
@@ -519,7 +532,9 @@ Each session should record:
 - Project and repository.
 - Objective and approved scope.
 - Profile and working mode.
-- Primary workstream.
+- One primary workstream plus all linked logical workstreams coordinated within the session.
+- For each linked workstream: scope/responsibility, task state, dependencies, readiness, priority, blockers, checkpoint, evidence, acceptance criteria and exact next action.
+- The session coordinator and the shared state/Progress Tracker reference.
 - Active workflow and stage.
 - Start/update context.
 - Status.
@@ -532,11 +547,11 @@ Each session should record:
 
 Session statuses: Planned, Active, Suspended, Awaiting Input, Blocked, Completed, Abandoned.
 
-Only one foreground session is active by default. Parallel sessions require explicit user intent.
+Only one foreground session is active by default. Multiple logical workstreams may be coordinated within that one session under Section 7.2. Separate parallel foreground sessions require explicit user intent and retain distinct session records, scopes and checkpoints. Do not confuse workstream-level parallel coordination with multiple foreground sessions.
 
 ### 9.3 Session lifecycle
 
-Start → establish objective and scope → select controls → work → checkpoint → switch/suspend/restore as needed → end with handover.
+Start → establish objective and scope → select controls → register the primary and any linked logical workstreams → coordinate eligible independent streams subject to dependencies and shared-resource safeguards → checkpoint shared and stream-level state → switch/suspend/restore as needed → end with handover. Separate foreground sessions are created only on explicit user intent.
 
 Ending a session does not imply commit, push, merge, build, install or release. Each has its own permission requirements.
 
