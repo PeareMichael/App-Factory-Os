@@ -134,3 +134,16 @@ Rationale: relevant checks during development can catch faults early and reduce 
 This roadmap is a planning and tracking document. It does not itself approve source-code changes, builds, execution, installations, toolchain changes, repository merges or other consequential actions. Obtain explicit approval for the exact work when required. Keep new recommendations visibly separate from approved scope until the user accepts them.
 
 End of document.
+## 9. Save-and-persist rule for accepted system changes
+
+Changes of this kind that the user accepts as part of the Factory OS system must be recorded in the appropriate durable project document or register, not left only in chat history.
+
+- Save accepted changes to the authoritative document for the affected feature, control, workflow, layout, operating rule or roadmap item.
+- For a master control layout, preserve the agreed version and its button order/labels, purpose and behaviour as the reference for later implementation.
+- Update related indexes, registers or cross-references when needed so the saved change can be found and applied consistently.
+- Before editing, inspect the current branch and document; preserve existing content and protected baselines.
+- After saving, fetch the saved file again and verify the new content. Report the exact file, branch and commit, and distinguish a saved specification from an implemented or tested feature.
+- If a save fails, say clearly that it was not saved; do not imply that a chat agreement alone has made it persistent.
+- This rule does not authorise source-code changes, builds, execution, merges or other actions that require separate approval.
+
+Current accepted control layout reference: Factory OS Master Start Layout v1.0 — CONTINUE, SPEED, STATUS and Progress Tracker. Treat this as the provisional master layout until a later user-approved revision.
