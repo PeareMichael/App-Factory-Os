@@ -123,3 +123,19 @@ The earlier four proposed peer masters (Core Operating System, Technical Archite
 5. Establish stable canonical paths and update this register as each master is consolidated and verified.
 6. Preserve the protected Master Specification v1.0 unchanged and keep implementation outside this documentation scope.
 
+## 9. Accepted architecture direction — one integrated Factory OS program
+
+**Decision:** FACTORY-DEC-INT-001  
+**Date:** 2026-12-18  
+**Category:** SYSTEM RULE  
+**Status:** ACCEPTED  
+**Implementation status:** RECORDED / PLANNED — approved long-term direction; not yet implemented.
+
+Factory OS is intended to become one integrated system program. Its Component Masters describe permanent logical and architectural parts of that one program; they do not imply separate standalone applications.
+
+The System Master must govern the overall integrated architecture and define how components cooperate. Component Masters must define their responsibilities, interfaces, dependencies, data ownership and integration requirements. The design should support shared system-wide foundations and coordinated state, records, permissions, commands, navigation, diagnostics and workflows, avoiding duplicate sources of truth and disconnected functionality.
+
+Components may be developed and tested independently, but they must be designed for integration into the single coherent Factory OS program. Maintain consistent user experience and terminology. Prefer the simplest reliable integration architecture; do not introduce speculative frameworks or distributed infrastructure without a demonstrated need.
+
+This is the intended long-term architecture, not a requirement to build every component now. The staged delivery priority remains the first genuine working Android App Builder. This decision does not authorise implementation, builds, execution, installation or merges.
+
