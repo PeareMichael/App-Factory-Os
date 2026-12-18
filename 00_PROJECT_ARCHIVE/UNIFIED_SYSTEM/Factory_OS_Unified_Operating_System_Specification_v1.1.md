@@ -300,6 +300,7 @@ Commands are named entry points into the control system. Each command must have 
 | `/next` | Identify and perform the next task already authorised within scope. |
 | `/continue` | Continue authorised work until user input, approval or a material blocker is required. |
 | `/resume` | Restore the latest verified checkpoint and continue from its exact next action. |
+| `yo` | Deep-recover the immediately preceding Factory OS conversation and its associated work state, then resume from the exact interruption point where possible. |
 | `/checkpoint` | Create and verify a checkpoint. |
 | `/checkpoint-review` | Review checkpoint completeness and accuracy. |
 | `/handover` | Prepare a structured handover. |
@@ -912,3 +913,37 @@ Sections 16.1 and 16.2 apply across all Factory OS behaviours, commands, workstr
 **Acceptance checks:** The command resolves the active goal; groups milestones and tasks correctly; preserves statuses and dependencies; separates future goals; identifies blockers/approval gates; does not invent or delete records; and reports unresolved ambiguities.
 
 The command definition is durable specification only. Runtime implementation and testing remain outstanding.
+
+
+## 18. Accepted `yo` command — deep Factory OS work and conversation recovery
+
+**Command:** `yo`  
+**Category:** Navigation and continuity  
+**Status:** CONFIRMED BY USER — 18 December 2026  
+**Implementation status:** SPECIFIED / PLANNED; cross-chat retrieval and runtime behaviour are not yet implemented or verified.
+
+**Purpose:** Recover both the work and the conversation from the immediately preceding Factory OS chat. `yo` is a deep recovery command, not merely a status report or short project summary.
+
+**Required recovery behaviour:**
+1. Identify and recover the immediately preceding relevant Factory OS conversation, including its discussion, explanations, ideas, questions, decisions, corrections and context that led to the current work.
+2. Recover the associated project/work state: active goal and milestone, workstream/workflow, current and completed tasks, exact interruption point, next action, decisions, approvals and their scope, blockers, dependencies, relevant files/repository/branch references, evidence and unresolved questions.
+3. Reconcile the conversation with authoritative Factory OS records and the latest verified checkpoint. Prefer verified records for actual saved/implemented/tested status; preserve conversational decisions and reasoning that have not yet been entered into permanent records, clearly labelling their status.
+4. Resume from the precise unfinished action when it is clear, authorised and feasible. Do not restart completed work, ask the user to repeat information already recovered, or silently treat a proposal as an accepted decision.
+5. If the exact interruption point or a necessary source cannot be recovered, state what is missing and the last verified position. Ask only the most useful focused question, with actionable answer buttons wherever supported.
+6. Report recovered work and conversation context sufficiently to establish continuity, but do not substitute a generic recap for resuming the task.
+
+**Project separation and command distinction:**
+- `yo` is reserved for Factory OS deep work-and-conversation recovery.
+- `yoyo` is reserved for MYAI work-and-conversation recovery.
+- Never use one command to recover, merge or modify the other project's records.
+
+**Safety and truthfulness:**
+- Recovery and inspection do not grant approval for source-code changes, builds, execution, downloads, installations, toolchain changes, destructive actions or repository merges.
+- Preserve all existing approval boundaries and project separation.
+- Do not claim access to a prior chat, file, live state, checkpoint or execution result unless it is actually available and verified.
+- Distinguish recovered conversation context from authoritative saved records, and distinguish planned, implemented, tested, verified and accepted work.
+- If cross-chat access is unavailable, use available saved context and repository records, disclose the limitation, and do not fabricate missing discussion.
+
+**Acceptance checks:** A `yo` recovery restores both the previous Factory OS discussion and its associated work state; identifies the interruption point and next action; preserves decisions, approvals and blockers; distinguishes conversation context from verified records; keeps MYAI separate; and does not bypass approval gates.
+
+This command definition is a durable specification requirement only. It does not claim that an automated cross-chat recovery engine or standalone Factory OS command runtime exists. Runtime implementation and testing remain outstanding.
