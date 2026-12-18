@@ -492,3 +492,23 @@ EEPC-06 review work is complete. The discrepancies are assigned for controlled, 
 **Overall status:** PARTIAL. Conversational recommendation behaviour was exercised; full RECOMMENDATIONS control acceptance is not met until native UI/runtime checks are possible. No native implementation is claimed.
 
 **Next task:** EEPC-09 — exercise REALIGN ROADMAP within the available conversational interface, preserving approval and change-control boundaries.
+
+
+## 23. EEPC-09 — REALIGN ROADMAP conversational route test
+
+**Task:** EEPC-09 — Exercise REALIGN ROADMAP incrementally.  
+**Result:** PARTIALLY TESTED — roadmap review and recommendation performed conversationally; native control remains untested.
+
+**Test performed (18 December 2026):** Reviewed the current EEPC-001 goal/milestone task sequence, task dependencies, status evidence, known discrepancies and outstanding runtime limitations. The current task table orders EEPC-01 through EEPC-12 and identifies EEPC-09 as the active task after the partial EEPC-08 test. EEPC-11 already owns correction/retest of the recorded specification discrepancies; EEPC-12 is the final evidence/acceptance review. No duplicate task or dependency defect was established that justified changing this sequence. Historical next-action statements in earlier roadmap sections remain a known documentation clarity issue already recorded for EEPC-11.
+
+**Recommendation:** Retain the current EEPC-001 sequence. Continue EEPC-10 next, then use EEPC-11 for the logged consistency corrections/retests, followed by EEPC-12 final evidence review. This is a recommendation only; it does not approve or enact a roadmap change.
+
+**Checks and limits:**
+- Current goal, milestone, task order, statuses, dependencies and next action reviewed against the roadmap and tracker: PASS for conversational review.
+- Duplicate-task and priority review: no new actionable duplication or priority defect identified; historical next-action clarity issue remains logged.
+- Recommendation distinguished from approval; no accepted scope, task order, task status or authoritative roadmap content changed: PASS.
+- Native button identity/position, orange styling, click handler, canonical dispatcher and persistent roadmap mutation behaviour: NOT TESTABLE / NOT VERIFIED; no executable Work Mode menu runtime is available.
+
+**Overall status:** PARTIAL. Conversational roadmap review and safe no-change recommendation were exercised. Full REALIGN ROADMAP control acceptance remains pending native runtime tests and EEPC-11 resolution of known documentation discrepancies.
+
+**Next task:** EEPC-10 — test /work and continuation, preserving silent context application and the existing approval boundaries.
