@@ -17,7 +17,7 @@ The Android App Builder remains a future capability and is PAUSED / DEFERRED fro
 
 - ChatGPT is the initial Factory OS control centre and development workspace; GitHub is the durable source and record repository.
 - Prefer the fastest practical route, free/open-source tools where suitable, and the minimum foundation needed for a genuine working product.
-- Termux or another Android-compatible environment may be used as a temporary build foundation only after feasibility review and explicit execution approval. Termux must not be a runtime dependency of the finished product.
+- Select the simplest practical development environment for the first website only after a proportionate feasibility review and the required approval. Do not assume Termux, an Android-specific toolchain or any particular hosting/runtime choice in advance.
 - Keep Factory OS and MYAI repositories, source, records, specifications and development workflows separate.
 - Distinguish proposed, drafted, approved, planned, implemented, tested, verified and accepted work. Never claim success without evidence.
 - AUTO, SPEED, CONTINUE, workflow selection and interface buttons do not grant permissions or bypass approval gates.
@@ -72,10 +72,10 @@ MYAI remains an independent future project. The first-website milestone does not
 Test during development, but only when testing is relevant to the work being performed. Testing should provide useful evidence or reduce a meaningful risk; it must not become ceremony or interrupt routine work unnecessarily.
 
 - Test a system button, command or control when it is first built, materially changed, or when its behaviour is directly relevant to the current task.
-- Test an App Builder component when it is developed or changed and a meaningful component-level check is available.
+- Test a first-website component when it is developed or changed and a meaningful component-level check is available.
 - Run integration checks when components are connected or a change could affect their interaction.
 - Run focused regression checks when a change could reasonably break an already working behaviour.
-- Perform end-to-end build, installation and essential-function verification at the appropriate product/release milestones, especially before accepting the App Builder APK.
+- Perform end-to-end run/deployment (where applicable) and essential-function verification at the appropriate website milestone, especially before accepting the first working website.
 - Do not run every possible test after every minor action. Do not create a separate upfront testing phase solely to test controls before work begins.
 - Keep tests lightweight and proportionate during development; record what was actually tested, the result, and any remaining limitation.
 - Testing, builds and execution remain subject to the relevant approval boundaries. This rule does not authorise execution.
@@ -97,7 +97,7 @@ Rationale: relevant checks during development can catch faults early and reduce 
 
 - Master Specification v1.0: NOT YET FORMALLY CREATED OR APPROVED. It is a planned authoritative document, not an existing protected baseline. Do not represent it as an existing file or approved specification.
 - Working technical baseline: `00_PROJECT_ARCHIVE/MASTER/Factory_OS_Master_Technical_Architecture_v1.1.md` on `integrated-operating-system-redesign`; the file's internal document title/role identifies it as Architecture v1.0. Preserve this filename/title discrepancy explicitly until a controlled metadata review resolves it. Review and acceptance are required before any merge to main.
-- Goal 2 AI Build Brain is separately documented and deferred as described in Phase D.
+- Goal 2 AI Build Brain is separately documented and DEFERRED / INACTIVE future work; it is not on the first-website critical path.
 - Technical Architecture Addendum: NOT YET FORMALLY CREATED OR APPROVED. The existing Master Technical Architecture file is a separate working architecture document unless and until the user explicitly approves its designation as the addendum.
 - Recheck the current branch, file tree and file contents before future repository writes. Preserve existing IDs and records where applicable.
 - Do not merge the redesign branch into main until the full review and acceptance checks pass.
@@ -332,7 +332,7 @@ The user's long-term intention is for Factory OS to become **one integrated syst
 - Develop incrementally: components may be implemented and verified separately, but integration must be planned and tested as part of the overall System.
 - The System Master remains the top-level authority for the integrated program; Component Masters provide detailed specifications for its permanent parts.
 
-**Scope clarification:** This principle establishes the intended end state and architecture direction. It does not require every component to be implemented immediately, does not override the staged delivery roadmap, and does not authorise source-code changes, builds, execution, installation or repository merges. The first working Android App Builder remains the immediate delivery priority.
+**Scope clarification:** This principle establishes the intended end state and architecture direction. It does not require every component to be implemented immediately, does not override the staged delivery roadmap, and does not authorise source-code changes, builds, execution, installation or repository merges. The first working website is the immediate product-delivery priority after the minimum Factory OS foundation is complete.
 
 ## 16. Accepted implementation principle — keep the integrated System simple until needed
 
@@ -751,6 +751,10 @@ The old Android App Builder build-route, APK and Android-device verification tas
 
 Continue PA-02: complete the read-only Factory OS document crosswalk while keeping the planned System Master, missing original Master Specification v1.0, reconstructed Master Specification and existing technical architecture documents separate until provenance and authority are verified. Record unresolved items; do not create, promote, merge or edit protected master documents.
 
+
+### 29.5 Historical sequencing preservation and realignment — 18 December 2026
+
+The former Android App Builder-first delivery plan (Phase A foundation for App Builder, Phase B Android App Builder, Phase C MYAI through that builder, Phase D AI Build Brain and Phase E broader Development OS) is retained as superseded planning history. Its former PA-06 Termux/Android build-route review and PA-07 Android build-route definition are not current first-website requirements. The current controlling sequence is Phase A minimum running Factory OS foundation, followed by Phase B First Website Capability. Android App Builder, AI Build Brain and broader platform work remain deferred as stated in Section 3 and the accepted decision record in Section 35.27.
 
 ### 29.4 Preservation and authority
 
@@ -1442,10 +1446,6 @@ Apply the established Factory OS appearance and approved Work Mode button geomet
 
 
 
-### 29.5 Historical sequencing preservation and realignment — 18 December 2026
-
-The former Android App Builder-first delivery plan (Phase A foundation for App Builder, Phase B Android App Builder, Phase C MYAI through that builder, Phase D AI Build Brain and Phase E broader Development OS) is retained as superseded planning history. Its former PA-06 Termux/Android build-route review and PA-07 Android build-route definition are not current first-website requirements. The current controlling sequence is Phase A minimum running Factory OS foundation, followed by Phase B First Website Capability. Android App Builder, AI Build Brain and broader platform work remain deferred as stated in Section 3 and the accepted decision record in Section 35.27.
-
 
 ### 35.27 User-approved roadmap realignment — First Website Capability critical path — 18 December 2026
 
@@ -1468,4 +1468,4 @@ The former Android App Builder-first delivery plan (Phase A foundation for App B
 
 **Implementation status:** ROADMAP REALIGNMENT RECORDED. This is a planning/documentation change only. No software, website, development toolchain, native runtime, build, installation or deployment has been implemented or verified by this decision.
 
-**Supersession:** This entry supersedes the earlier Android-first objective and delivery sequence in Sections 1, 3 and 29 only to the extent described above. Earlier decisions and historical records remain preserved. Section 35.26 remains the accepted milestone definition and is now operationalised by this approved roadmap sequence.
+**Supersession and legacy wording map:** This entry supersedes the Android-first delivery priority in Sections 1, 3, 4, 6, 7 and 29, and supersedes the downstream Android-first delivery order recorded in Sections 16, 31, 32 and 33 wherever those sections identify the Android App Builder as the next product or active critical path. Sections 31–33 and the saved Android App Builder task path remain preserved as historical/downstream records, but their execution is PAUSED / DEFERRED and they do not define the current next milestone. Older references to Phase C MYAI-through-App-Builder, Phase D AI Build Brain, Phase E broader Development OS, Android APK acceptance, or an Android-specific Termux route are historical or deferred; they are not active first-website tasks. The keep-simple, approval, privacy, safety, project-separation and other compatible principles remain in force. Section 35.26 remains the accepted milestone definition and is operationalised by this approved roadmap sequence.
