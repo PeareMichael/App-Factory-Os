@@ -60,11 +60,46 @@ The Main Menu is opened by `/menu`. It uses the permanent appearance profile and
 4. **PROGRESS** — opens progress and outstanding tasks.
 5. **MASTER PLAN** — opens the programme roadmap.
 6. **DOCUMENTS** — opens specifications and records.
-7. **SETTINGS** — opens system settings, including AUTO and SPEED controls.
+7. **DECISIONS & APPROVALS** — opens pending decision checklists, approval requests and recorded outcomes.
+8. **SETTINGS** — opens system settings, including AUTO and SPEED controls.
 
 The Main Menu may use a compact two-column grid, with SETTINGS spanning the full row where appropriate. The Overview/programme area lists the major Factory OS components and workstreams as information, not as extra submenu buttons. Current programme structure references DEV1, DEV2, ExMod and other registered Factory OS components only where supported by authoritative records. MYAI remains a separate programme and must not be merged into Factory OS.
 
 The `/work` command activates Factory OS Work Mode and automatically displays the Work Menu. The `/menu` command displays the Main Menu. The `/session` command displays SESSION configuration.
+
+## 3.1 DECISIONS & APPROVALS — decision checklist view
+
+The **DECISIONS & APPROVALS** Main Menu button opens a secondary view containing pending decision checklists, individual decision reviews, approval requests and recorded outcomes. It is a navigation/control surface, not an approval shortcut.
+
+### Decision Checklist
+
+The view must support a reusable, compact checklist for a defined decision set:
+- Display each decision with a stable identifier, short title and concise description of the available/recommended choice.
+- Provide one independent checkbox per decision so the user can mark the decisions they select.
+- Show a live selected/decided count and progress indicator.
+- Provide a notes field for corrections, exceptions or alternative choices.
+- Provide a **SUBMIT DECISIONS** action that submits the selected choices and notes for recording against the relevant decision register.
+- Provide **CLEAR CHECKLIST** to clear the current unsent selections only.
+- Preserve unselected items as undecided; never infer acceptance from silence or an unchecked item.
+- On submission, distinguish selected design decisions from formal implementation approval. A selected recommendation does not authorise repository edits, implementation, builds, releases or other gated actions.
+- Show the submission result and any remaining undecided items. Do not claim a decision was recorded until the authoritative decision-recording operation confirms success.
+- Where durable storage is unavailable, identify the checklist as session-local and do not claim cross-session persistence.
+
+### Initial URE Interface Decision Checklist
+
+The first checklist instance is the URE Interface Decision Review and contains these nine decisions:
+
+1. **GOV-01 — Authority hierarchy:** adopt an explicit authority hierarchy with platform/safety constraints protected and clear scope/supersession rules.
+2. **GOV-02 — System Master:** consolidate the single Factory OS System Master and map component ownership before approving URE interfaces.
+3. **GOV-03 — Technical Architecture Addendum:** retain the existing v2.0 document as supporting architecture pending formal review and approval.
+4. **URE-01 — Gateway sequence:** Gateway ingress, mandatory URE recovery preflight, then Gateway validation/routing and authorised execution.
+5. **URE-02 — Record ownership:** retain distributed ownership in existing services; do not introduce a central Records Engine without a separate decision.
+6. **URE-03 — Recovery Manifest:** use one canonical Factory OS Manifest referencing active projects and sessions.
+7. **URE-04 — Checkpoints:** use immutable, versioned checkpoints and a separate pointer to the latest verified checkpoint.
+8. **URE-05 — State consistency:** use version checks, conflict detection, event reconciliation and recoverable Manifest updates.
+9. **URE-06 — Events and duplicates:** adopt a shared event contract and idempotency rules to prevent duplicate consequential effects.
+
+These are proposed choices in the initial checklist, not pre-approved decisions. All nine begin unchecked. The checklist records the user's selections; it does not automatically approve implementation or alter authoritative specifications.
 
 ## 4. SESSION configuration — approved base layout
 
@@ -196,7 +231,7 @@ Those actions retain their existing specific approval requirements. Documentatio
 
 The design is accepted when:
 1. Main Menu and SESSION use the permanent black/orange/green appearance profile.
-2. Main Menu contains the seven listed navigation controls, including SESSION.
+2. Main Menu contains the eight listed navigation controls, including SESSION and DECISIONS & APPROVALS.
 3. SESSION displays Current Goal at the top and an editable input immediately above CHANGE GOAL.
 4. Current Goal represents the programme priority, not a session-only override.
 5. Session Type, Work Intensity and Duration contain the exact options listed here.
@@ -214,3 +249,4 @@ Design approval is recorded. Implementation, repeatable tests, verification and 
 ## 8. Change history
 
 - **2026-12-18 — v1.0:** Created as the canonical Button Layout & Control Panel Component Master. Consolidates the approved permanent appearance profile, Main Menu, SESSION layout, Current Goal editing, goal-driven task recommendation refresh, accept-recommendation behaviour and session controls.
+- **2026-12-18 — additive menu design update:** Added the DECISIONS & APPROVALS Main Menu entry and reusable Decision Checklist view. Added the nine-item URE Interface Decision Checklist as its initial proposed checklist. Selections remain distinct from implementation approval; runtime persistence and execution remain unverified.
