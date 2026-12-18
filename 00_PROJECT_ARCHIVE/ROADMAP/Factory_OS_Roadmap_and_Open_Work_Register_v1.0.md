@@ -1492,3 +1492,20 @@ Apply the established Factory OS appearance and approved Work Mode button geomet
 
 **Verification status:** Repository record updates must be fetched back and checked. Conversational button presentation can be checked in Work Mode responses. Native persistent rendering, executable handlers and automated interaction tests remain NOT IMPLEMENTED / NOT VERIFIED pending a software runtime.
 
+### 35.29 Reactivation and minimum plan for AUTO SPEED / FULL AUTO toggle runtime — 18 December 2026
+
+**User decision:** ACCEPTED — the user explicitly authorised reactivating the previously deferred Factory OS toggle runtime work and requested a minimum implementation plan.
+
+**Reactivation scope:** Reactivate planning and read-only runtime/dependency discovery for exactly the two independent Work Mode controls, AUTO SPEED and FULL AUTO. The two controls remain independent. AUTO SPEED is a route/efficiency preference only; FULL AUTO is the separate goal-orchestration mode. No separate AUTO or SPEED toggle is introduced.
+
+**Planning record:** `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Toggle_Runtime_Minimum_Implementation_Plan_v1.0.md`.
+
+**Minimum sequence:** (0) identify the actual runtime host and existing interfaces; (1) durable, versioned mode-state store and canonical state manager/command operations; (2) wire the two existing Work Menu controls to confirmed state; (3) connect AUTO SPEED to route selection only; (4) connect FULL AUTO to the existing orchestrator, policy and approval services; (5) run repeatable persistence, independence, UI, integration and approval-boundary tests.
+
+**Repository finding:** The inspected branch contains Markdown documentation only; no executable source files, application host, UI runtime, command dispatcher, persistent state store or test harness were found. Therefore the runtime host and file-level integration points remain unidentified and are the first planning blocker.
+
+**Authority boundary:** This decision reactivates planning and read-only discovery only. It does not authorise source-code changes, builds, execution, installations, dependency/toolchain changes, deployment, or either automation mode being switched ON. Exact implementation scope must be presented for separate explicit approval after host/dependency discovery. Existing source-change, build/execution, repository-write, security, safety and approval gates remain in force.
+
+**Unchanged exclusions:** Native URE implementation, general background execution, cross-device synchronisation, Android App Builder, First Website Capability, MYAI and unrelated modules are not reactivated by this decision. The current foundation milestone and PA-02 immediate task remain unchanged; this toggle workstream is a separately reactivated planning stream and does not displace PA-02.
+
+**Status:** PLANNING REACTIVATED; MINIMUM PLAN RECORDED; HOST/DEPENDENCY DISCOVERY NEXT; IMPLEMENTATION AWAITING EXACT-SCOPE APPROVAL; NO SOURCE CHANGES OR BUILDS AUTHORISED OR PERFORMED.
