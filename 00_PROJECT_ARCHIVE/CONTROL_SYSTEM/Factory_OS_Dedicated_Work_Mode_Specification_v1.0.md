@@ -663,3 +663,33 @@ Whenever Dedicated Work Mode is active, every Work Mode response must supply the
 **Scope:** Applies only while Dedicated Work Mode is active. It does not add these controls to ordinary non-Work-Mode conversation or change /work startup, AUTO SPEED/FULL AUTO settings, the hidden startup checks, task authority or approval boundaries.
 
 **Verification:** This is an accepted specification change. Native persistent display and handlers remain NOT IMPLEMENTED / NOT VERIFIED until implemented and tested.
+
+
+## 3.24 Work Mode activation: milestone checklist and primary action controls
+
+**Status:** ACCEPTED — standard operating interface for every activation of Dedicated Work Mode.
+
+When `/work` activates Work Mode, the user-facing working interface must be built around the active milestone's authoritative task checklist and the three primary action buttons. This is the normal Work Mode experience, not an optional view or a presentation shown only when requested.
+
+**Activation presentation:**
+1. Preserve the established silent application of the Factory OS operating context and the existing startup integrity/recovery checks.
+2. Preserve the established startup sequence: **CONTINUE → STATUS → PROGRESS TRACKER**, then truthfully display the independent **AUTO SPEED** and **FULL AUTO** states. Do not silently enable either setting.
+3. Present the active milestone and its authoritative task checklist as the central work/progress view. Derive it from the canonical Progress Tracker; show task status, the current eligible next task, blockers/dependencies and acceptance/evidence state where relevant.
+4. Supply the three primary action buttons together with the checklist on every Work Mode response, normally directly below the checklist and at the end of the response:
+   - **NEXT STEP** — execute the next authorised task/action.
+   - **RECOMMENDATIONS** — show grounded improvements or useful route/test recommendations; do not silently apply them.
+   - **REALIGN ROADMAP** — review milestone/goal/task structure and present proposed corrections; authoritative changes remain subject to approval/change control.
+
+**Continuous operation:**
+- Keep the checklist and all three buttons present throughout the active Work Mode session, including progress updates, explanations, blockers, approval/input requests and completion reports.
+- After every meaningful task, status, dependency, blocker or evidence change, reconcile the displayed checklist from the authoritative Progress Tracker.
+- The buttons are the user's standard controls for progressing, improving and organising the work. Typed equivalents remain accepted and must follow the same canonical routing and policy checks.
+- Keep the three buttons in their approved order and styling under §3.23. Do not conditionally hide one because work is blocked or awaiting input.
+- If there is no verified active milestone/checklist, say so plainly and show the available verified state or ask for the one essential decision. Do not invent a milestone or fabricate checklist entries. The three primary action choices must still be supplied.
+- Deferred/inactive work remains visible only in its proper deferred/future-work context and must not be inserted into the active milestone checklist or presented as an immediate next action.
+
+**Authority and capability boundary:** The Progress Tracker remains the sole authority for live task state. This interface does not create a second task database, alter milestone acceptance, grant permissions, bypass approval gates or change automation settings. Where native persistent buttons are unavailable, provide the three labelled conversational action choices and the checklist in the response; do not claim native UI or handlers are implemented.
+
+**Scope:** Applies whenever Dedicated Work Mode is active. It does not add these controls/checklist to ordinary non-Work-Mode conversation or change other Factory OS menus.
+
+**Verification:** Accepted operating specification. Persistent native activation, checklist rendering/synchronisation and executable button handlers remain NOT IMPLEMENTED / NOT VERIFIED until separately implemented and tested.
