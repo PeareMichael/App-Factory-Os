@@ -154,10 +154,13 @@ After giving a recommendation, show a green clickable button labelled with the *
 
 ## 3.6 AUTO-SELECT RECOMMENDED ACTION setting
 
-Add an ON/OFF setting to the Dedicated Work Menu named **AUTO-SELECT RECOMMENDED ACTION**. Default: **ON**.
+**Dedicated Work Menu setting — default ON.**
 
-- **ON:** Automatically activate a single clear recommended action when it is already authorised, in scope, routine and reversible. Do not wait for a button tap in that case.
-- **OFF:** Show the named green recommended-action button and wait for the user to tap it.
-- If approval is required, the action is outside scope, destructive/irreversible, or materially ambiguous, do not auto-activate. Show the required approval or ask the user to choose.
-- This setting never grants permission or bypasses Factory OS approval and safety rules. Show the current setting state in the Work Menu.
-- Treat persistence across sessions as unverified until a durable software setting is implemented and tested.
+- **ON:** Run a continuous recommendation loop. After each completed action, automatically activate the next single, clear, recommended action when it is already authorised, in scope, routine, reversible and low risk. Review the actual result, then repeat. Do not wait for a CONTINUE tap between eligible steps.
+- Keep going until the task is complete, a genuine blocker occurs, essential information or a user decision is needed, the next action is materially ambiguous, or an approval/safety boundary is reached.
+- **OFF:** Show the named green recommended-action button and wait for the user's tap at each step.
+- Never auto-activate actions requiring approval, scope changes, protected-document changes, source-code writes, builds/commands, downloads/installs, permission changes, spending, publication/releases, or destructive/irreversible operations. Stop and present the exact approval request or user choice.
+- Check the result of every action before recommending or starting the next one. Do not assume success or skip verification.
+- This setting never grants authority or bypasses Factory OS rules. Show its ON/OFF state in the Work Menu.
+- Persistence across sessions remains unverified until durable software storage is implemented and tested. In the ChatGPT operating layer, honour ON while this context is available.
+
