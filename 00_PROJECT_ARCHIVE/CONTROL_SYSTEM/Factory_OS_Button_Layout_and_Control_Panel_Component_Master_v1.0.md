@@ -562,3 +562,30 @@ The supporting area retains the existing Work Menu features and meanings; this l
 This decision preserves all existing Work Menu items, hidden startup checks, commands, meanings, canonical routing, toggle independence, session behaviour, and authority/approval boundaries. It changes their visual grouping/placement only. The Work Session launcher remains navigation to the separate configuration view and does not start a session or change automation states.
 
 **Runtime status:** Approved design reconciliation recorded. Persistent native rendering, durable toggle storage and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED until independently implemented and tested.
+
+
+## 3.13 Work Mode compact mode-toggle layout — user-approved 18 December 2026
+
+**Status:** USER-APPROVED LAYOUT CHANGE — 18 December 2026.
+
+The two independent mode controls, AUTO SPEED and FULL AUTO, must be presented as compact, single-button ON/OFF toggles positioned underneath the complete three-button primary action group. They must not appear between or above the primary action buttons.
+
+**Required hierarchy:**
+1. NEXT STEP.
+2. RECOMMENDATIONS.
+3. REALIGN ROADMAP.
+4. Compact mode-toggle row/area beneath all three primary actions:
+   - AUTO SPEED — one compact toggle button.
+   - FULL AUTO — one compact toggle button.
+
+**Toggle appearance and interaction:**
+- OFF: black button centre/background with the established standard subtle outline and white/silver OFF label.
+- ON: green button using the established recommended-action green treatment, with a clear ON label.
+- Each setting is represented by one button, not separate ON and OFF buttons.
+- Pressing a toggle changes only that toggle's own preselected mode state. It does not start, queue, or activate work.
+- The two settings remain independent.
+- Only a subsequent selection of NEXT STEP, RECOMMENDATIONS, or REALIGN ROADMAP starts that selected action and applies the currently selected modes, subject to all existing approval, safety, scope, authority and host boundaries.
+
+This is a placement and control-presentation change only. It does not change the primary action order, button styling, toggle semantics, command routing rules, session-only limitation, or execution permissions.
+
+**Implementation status:** Layout specification saved. This does not establish that persistent native controls or repository runtime handlers have been implemented or tested.
