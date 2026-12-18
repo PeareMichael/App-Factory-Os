@@ -7,7 +7,11 @@ Branch: integrated-operating-system-redesign
 
 ## 1. Primary objective
 
-Deliver a working, installable and verified Factory OS Android App Builder by first completing the minimum reliable Factory OS foundation required to build, manage and verify it. Phase A is the minimum foundation; Phase B delivers the genuine Android App Builder. Do not expand Phase A into a full broader Development OS or add speculative infrastructure that does not support the first working App Builder. The wider Factory OS remains the operating environment and control centre for this work, and may be expanded after the first App Builder is working. MYAI remains a separate future project with independent source, records, approvals and workflows.
+Deliver a running, reliable Factory OS operating environment and then use its minimum essential development capability to produce, test and verify the first working website. Complete the minimum Factory OS foundation first; the next major delivery milestone is First Website Capability. Keep the immediate scope strictly limited to what is necessary for that outcome. Do not expand it into a complete Development OS, comprehensive Website Builder or broad software-development platform.
+
+Development Mode is a separate Factory OS mode/module from Work Mode. Website Builder is a distinct development capability alongside the planned Android App Builder. They may share essential Factory OS infrastructure but retain separate responsibilities and workflows. For the first website, implement only the minimum necessary slice of Development Mode and Website Builder.
+
+The Android App Builder remains a future capability and is PAUSED / DEFERRED from the active critical path. The prior Android-first delivery assumption is superseded by the accepted First Website Capability decision. MYAI remains a separate future project with independent source, records, approvals and workflows; it is not part of this first-website scope.
 
 ## 2. Guiding principles
 
@@ -22,63 +26,46 @@ Deliver a working, installable and verified Factory OS Android App Builder by fi
 
 ## 3. Delivery roadmap
 
-### Phase A — Minimum Factory OS foundation
+### Phase A — Minimum running Factory OS foundation (current priority)
 
-Purpose: establish only the reliable control, record and workflow foundation required to create the first App Builder.
+Purpose: complete and verify the smallest reliable Factory OS operating environment needed to manage work and deliver the first website.
 
-**Sequencing authority:** Section 29 is the ordered Phase A work register and dependency map. The existing accepted decisions and scopes remain in force; Section 29 organises their delivery and does not approve implementation or change priorities.
+**Sequencing authority:** Section 29 is the ordered foundation work register and dependency map. Section 35.26 establishes First Website Capability as the next major milestone after the foundation is running; Section 35.27 records the user's approval of this realignment.
 
-**Work scope:** control and record reconciliation; evidence-backed Progress Tracker; Source Code Workflow; minimum runtime/repository/build-route definition; protected-document and architecture audit; specification crosswalk; and accepted Goal 3 work. The Termux review remains a review-only item until its findings and route recommendation are documented and accepted.
+**Work scope:** read-only authority/document crosswalk; reconciliation of approved controls, commands and workflows; evidence-backed Progress Tracker and continuity foundations; minimum source-code workflow; and a proportionate feasibility definition for the first website's project, development and verification route. Keep the planned System Master, missing original Master Specification v1.0, reconstructed Master Specification and existing technical architecture documents distinct until provenance and authority are verified. Do not create or promote protected master documents as part of the crosswalk.
 
 **Phase A exit criteria:**
-- The minimum control foundation is usable and its important commands, controls and records behave consistently.
-- The tracker reports only evidence-backed status and identifies the exact next action.
-- The minimum development/build route is feasible, documented and ready for a separately approved implementation task.
-- Approval boundaries and project separation remain intact.
+- The minimum Factory OS operating environment and its essential Work Mode workflow are usable to the extent supported by the current platform.
+- Current task, decisions, dependencies, approvals and evidence can be reconciled against authoritative records without inventing runtime capability.
+- The minimum source-code/repository workflow and first-website production/verification route are documented and feasible.
+- Scope, authority and approval boundaries are clear; no unsupported native runtime, background execution or persistent UI is claimed.
 
-### Phase B — Factory OS Android App Builder
+### Phase B — First Website Capability (next major milestone)
 
-Purpose: develop the first genuine Factory OS Android App Builder using the minimum foundation from Phase A.
+Purpose: use the running Factory OS environment to produce, test and verify its first working website.
 
-Open work:
-- Define the smallest useful App Builder scope and acceptance criteria.
-- Establish the approved source-code project structure and build configuration.
-- Implement the essential Android App Builder functions in focused components.
-- Produce a real APK from the application's source; do not substitute mock screens or simulated build results.
-- Retrieve the APK, install it on an agreed Android target and verify that it works.
-- Record source revision, build details, test results, APK identity and verification evidence.
-
-Exit criteria:
-- A genuine installable APK has been produced from source.
-- Installation and essential functions have been tested on the agreed target.
-- Results and known limitations are recorded; the user can review and accept the working App Builder.
-
-### Phase C — Use Factory OS to develop MYAI
-
-Purpose: use the working Factory OS App Builder to develop/build/test the separate MYAI Android application.
-
-Open work:
-- Establish a separate MYAI project/repository context and verify that Factory OS project data cannot be accidentally mixed with MYAI source or records.
-- Use the proven App Builder workflow for MYAI development, builds, diagnostics and APK verification.
-- Preserve each project's independent approvals, source history, records and release evidence.
+Open work, limited to what is essential:
+- Define the first website's minimum purpose, scope and acceptance criteria.
+- Confirm the simplest practical project structure, development environment and toolchain.
+- Establish only the minimum Development Mode workflow needed to create and manage this website.
+- Establish only the minimum Website Builder capability needed to produce it; do not build a comprehensive builder.
+- Create the working website from source.
+- Run relevant tests and verify the website against its acceptance criteria.
+- Record source revision, build/run method, test results, verification evidence and known limitations.
 
 Exit criteria:
-- MYAI is built and tested through the Factory OS App Builder workflow without merging the projects or their records.
+- A real working website exists from the approved source project.
+- Its essential user-facing behaviour has been tested and verified.
+- Reproduction/run instructions, source revision, evidence and known limitations are recorded.
+- The user can review and accept the first website deliverable.
 
-### Phase D — AI Build Brain
+### Phase C — Deferred future development capabilities
 
-Purpose: implement the separately documented AI Build Brain only after the minimum Factory OS foundation and working App Builder/build pipeline are in place.
+The Android App Builder remains PAUSED / DEFERRED and is not on the active critical path. Broader Development OS features, a comprehensive Website Builder, additional platforms/languages, package management, advanced terminal/shell capabilities and AI Build Brain remain future work. Reconsider them only after the first website milestone or when a demonstrated essential dependency requires a narrowly scoped addition.
 
-Reference: 00_PROJECT_ARCHIVE/GOALS/Factory_OS_Goal_2_AI_Build_Brain_v1.0.md
-Goal ID: FACTORY-GOAL-002
+### Project separation
 
-Do not start this phase prematurely or allow it to delay the first working App Builder.
-
-### Phase E — Broader Development OS
-
-Purpose: expand beyond Android App Builder capabilities only when real requirements arise from using the working product.
-
-Potential future scope includes a broader terminal/shell, package management, additional language and platform environments, richer project management and expanded automation. These are future possibilities, not prerequisites for the first working App Builder.
+MYAI remains an independent future project. The first-website milestone does not authorise MYAI development, merging project records or source, or changing MYAI's separate approvals and workflows.
 
 ## 4. Testing rule — relevance-led testing as work proceeds
 
@@ -117,11 +104,12 @@ Rationale: relevant checks during development can catch faults early and reduce 
 
 ## 7. Open decisions and blockers register
 
-1. Define the purpose, scope, authority, required contents and creation sequence for the Master Specification v1.0 and Technical Architecture Addendum. Both are not yet formally created or approved.
-2. Establish how the planned documents will relate to existing Factory OS specifications and the current working Master Technical Architecture; do not assume any existing file is either planned document.
-3. Complete the Phase A control/workflow crosswalk and identify what is specified versus actually implemented.
-4. Determine and document the minimum feasible Android build environment and its constraints before any execution.
-5. Define the minimum App Builder feature scope and agreed Android verification target before implementation.
+1. Complete the read-only authority/document crosswalk. Keep the planned System Master, missing original Master Specification v1.0, reconstructed Master Specification and existing technical architecture documents separate until each document's provenance, purpose and authority are verified.
+2. Define the relationship, scope, contents, sequence and approval gates for the planned System Master, original Master Specification v1.0 (if recovered/verified) and Technical Architecture Addendum. No creation, promotion or protected-baseline designation is implied.
+3. Reconcile the minimum Factory OS foundation requirements and identify which controls/workflows are specified, conversationally available, implemented or still unverified.
+4. Define the minimum feasible website production route: first website purpose and acceptance criteria, project/repository structure, development environment, execution/hosting approach, testing and verification path. Select tools only where essential.
+5. Confirm the minimum Development Mode responsibility and first-website Website Builder slice. Development Mode's broader responsibility for developing Factory OS itself and external projects remains unconfirmed and must not be assumed.
+6. Preserve the Android App Builder as PAUSED / DEFERRED; do not reactivate its build-environment or device-verification work as current priorities without a new explicit decision.
 
 ## 8. Change control
 
@@ -731,33 +719,38 @@ This is a documented system requirement only. It does not claim that the ChatGPT
 
 **Status rule:** statuses below describe only evidence available in the repository and this review. They are not percentage estimates. A documented design is not a runtime implementation; a conversation-level review is not a saved/accepted deliverable.
 
-### 29.1 Ordered work packages
+### 29.1 Ordered work packages — realigned foundation path
+
+**Status discipline:** Existing statuses are carried forward only where supported. A revised sequence does not itself mean a task has started or completed.
 
 | Order | Work package | Current status | Dependencies | Outcome / exit condition |
 |---|---|---|---|---|
-| PA-01 | Plan creation of the Master Specification and Technical Architecture Addendum | PLANNED — creation-planning task only. Neither document is yet formally created or approved; prior claims that they were existing protected baselines are withdrawn. | None | Define each document's purpose, authority, scope, required contents, relationship to existing specifications and working architecture, creation sequence, review/approval gates and acceptance criteria. Do not draft, create, approve or designate either document as protected in this task. |
-| PA-02 | Build the specification and decision crosswalk | PLANNED | PA-01 | Map accepted roadmap decisions, specifications, component documents and implementation claims to one authoritative home; list conflicts, gaps, duplicates and unresolved authority questions. Do not consolidate or modify protected material. |
-| PA-03 | Establish the evidence-backed Progress Tracker foundation | SPECIFIED — user-approved Progress Tracker specification exists; runtime implementation and testing are not evidenced. | PA-01; PA-02 | Define/confirm the minimum shared goal, milestone, task, dependency, approval, checkpoint and evidence records; then implement and test the tracker only under a separately approved source-code scope. Preserve the tracker-first sequencing recorded in the command-system investigation. |
-| PA-04 | Reconcile controls, commands and operating policies | PARTIALLY INVESTIGATED — command-system map is documented as a recommendation; acceptance of its proposed design and runtime implementation remain outstanding. | PA-02; PA-03 | Crosswalk the Control System, Technical Architecture, Control Panel, accepted command decisions and Progress Tracker. Treat CONTINUE, SPEED and AUTO as operating policies/controls, not duplicate task handlers. Resolve command aliases, shared state, dispatcher, policy gate and button mappings before implementation. |
-| PA-05 | Define and verify the Source Code Workflow | PLANNED — Phase A requirement; a complete verified workflow/runtime is not evidenced by this roadmap review. | PA-02; PA-03; PA-04 | Establish the session-scoped workflow from repository/branch/working-tree inspection through scope, approval, focused changes, diff review, authorised tests, evidence, checkpoint and handover. Verify its operation only within an explicitly approved implementation scope. |
-| PA-06 | Complete the Termux build-route and interface review | PLANNED — review item FACTORY-REV-TERMUX-UI-001 remains planned; initial discussion occurred in chat, but a durable review result and accepted route recommendation are not recorded. | PA-01; may proceed alongside PA-03 to PA-05 | Compare Termux with the simplest practical alternative; document device/toolchain compatibility, dependencies, storage/permissions, workflow, user interface, risks and recommendation. Review only; no commands, installs, downloads, builds or device changes are authorised. |
-| PA-07 | Define the minimum runtime, repository workflow and App Builder build route | PLANNED | PA-02; PA-05; PA-06 | Specify the minimum project type, repository structure, build environment, artifact retrieval, installation/verification path, target Android device/version and acceptance criteria. Produce an implementation-ready plan without executing it. |
-| PA-08 | Complete Goal 3 — System Master mapping and data-collection workflows | ACCEPTED GOAL / PLANNED — not started. This is a supporting Phase A workstream, not permission to collect external data. | PA-01; PA-02; relevant architecture/record decisions | First identify the System Master and Component Master structure and create the requirement-to-document map. Then define the approved-source, permission/privacy, validation/provenance, storage, refresh, exception and audit workflows in Goal 3. Keep this work proportionate and do not let speculative data infrastructure delay the first working App Builder. |
-| PA-09 | Phase A integration and exit review | NOT STARTED | PA-03 to PA-08, with PA-01/PA-02 resolved | Verify the Phase A exit criteria in Section 3 using actual records and evidence; list remaining blockers and the exact next approved task. Do not mark Phase A complete merely because specifications exist. |
+| PA-01 | Plan authority and creation sequence for the System Master, Master Specification v1.0 and Technical Architecture Addendum | PLANNED — planning only. The planned System Master and missing original Master Specification v1.0 remain distinct; the reconstructed file is not the original. | None | Define provenance, purpose, authority, scope, relationships, contents, sequence and approval gates. Do not create, promote or designate protected baselines in this task. |
+| PA-02 | Complete the read-only specification and decision crosswalk | IN PROGRESS — current foundation review focus; no protected-document edits or consolidation implied. | PA-01 (authority questions may be recorded as unresolved while the read-only review proceeds) | Map accepted requirements, decisions, specifications and implementation claims to their authoritative homes; identify conflicts, gaps, duplicates and unresolved authority. Preserve the separation of all master/architecture candidates. |
+| PA-03 | Establish the evidence-backed Progress Tracker foundation | SPECIFIED — user-approved Progress Tracker specification exists; persistent runtime implementation and testing are not evidenced. | PA-01; PA-02 | Confirm the minimum shared goal, milestone, task, dependency, approval, checkpoint and evidence model; implement only under a separately approved source-code scope. |
+| PA-04 | Reconcile controls, commands and operating policies | PARTIALLY INVESTIGATED — the command-system map is documented as a recommendation; proposed design acceptance and runtime implementation remain outstanding. | PA-02; PA-03 | Crosswalk accepted Work Mode, controls, command and tracker requirements; resolve ownership and conflicts before implementation. Preserve all approval gates. |
+| PA-05 | Define and verify the minimum Source Code Workflow | PLANNED — a complete verified workflow/runtime is not evidenced by this roadmap review. | PA-02; PA-03; PA-04 | Define repository/branch inspection, task scope, approvals, focused changes, diff review, authorised tests, evidence, checkpoint and handover. Verify only within a separately approved implementation scope. |
+| PA-06 | Review the minimum website development environment and toolchain | PLANNED — review only; no environment installation, download, execution or build is authorised. The earlier Termux review remains historical input, not a predetermined tool choice. | PA-01; may proceed alongside PA-03 to PA-05 | Compare only practical options needed for the first website; document compatibility, dependencies, permissions, local/hosted execution, risks and recommendation. Avoid general-purpose platform expansion. |
+| PA-07 | Define the first-website production and verification route | PLANNED | PA-02; PA-05; PA-06 | Define the first website's minimum purpose, project structure, source repository, run/hosting method, essential tests, verification target and acceptance criteria. Produce an implementation-ready plan without executing it. |
+| PA-08 | Accepted Goal 3 — System Master mapping and data-collection workflows | ACCEPTED GOAL / PLANNED; SUPPORTING, NOT ON THE FIRST-WEBSITE CRITICAL PATH unless an essential dependency is demonstrated. | PA-01; PA-02; relevant architecture/record decisions | Retain the accepted goal and its history. Do not expand data-collection infrastructure or let it delay the first website; re-evaluate only if an essential, approved dependency arises. |
+| PA-09 | Phase A integration and exit review | NOT STARTED | PA-03 to PA-07, with PA-01/PA-02 reconciled | Verify the Phase A exit criteria in Section 3 using actual records and evidence. Do not mark the foundation complete merely because specifications exist. |
 
 ### 29.2 Critical path and supporting work
 
-The minimum foundation-to-App-Builder preparation path is:
+The minimum path to the first website is:
 
-**PA-01 → PA-02 → PA-03 → PA-04 → PA-05 → PA-07**, with **PA-06** feeding PA-07 and able to proceed in parallel once the relevant baseline constraints are clear.
+**PA-01 / PA-02 → PA-03 → PA-04 → PA-05 → PA-06 → PA-07 → PA-09 → Phase B (First Website Capability).**
 
-**PA-08 (Goal 3)** remains an accepted Phase A workstream and must be tracked to its own acceptance criteria. Its detailed data-collection design is supporting work and must not introduce speculative infrastructure or delay the first working App Builder, consistent with the accepted Goal 3 scope and primary delivery objective.
+PA-01 authority planning and PA-02 read-only crosswalk must preserve the separation of planned/missing/reconstructed master documents. The crosswalk may record unresolved questions without resolving them by assumption or editing protected material.
 
-PA-09 is the evidence-based Phase A gate. Phase B must not begin on the assumption that Phase A is complete; its exit criteria must be checked and any separately required implementation approvals obtained.
+PA-08 Goal 3 remains an accepted planning item but is not on the first-website critical path unless a concrete essential dependency is demonstrated and separately approved.
+
+The old Android App Builder build-route, APK and Android-device verification tasks are PAUSED / DEFERRED. They are not prerequisites for Phase A exit or the first website.
 
 ### 29.3 Immediate next action
 
-Continue **PA-01**: plan the creation of the Master Specification v1.0 and Technical Architecture Addendum. Establish their purpose, scope, authority, contents, relationship to existing records, dependencies and approval gates. Do not create or draft either document until separately instructed.
+Continue PA-02: complete the read-only Factory OS document crosswalk while keeping the planned System Master, missing original Master Specification v1.0, reconstructed Master Specification and existing technical architecture documents separate until provenance and authority are verified. Record unresolved items; do not create, promote, merge or edit protected master documents.
+
 
 ### 29.4 Preservation and authority
 
@@ -1447,3 +1440,32 @@ Apply the established Factory OS appearance and approved Work Mode button geomet
 
 **Implementation state:** DECISION ACCEPTED AND RECORDED. Milestone work has not started by virtue of this entry. No website, development tooling, source-code changes, builds or runtime capabilities are claimed as implemented or verified. Any separately gated implementation or execution still requires the applicable approval.
 
+
+
+### 29.5 Historical sequencing preservation and realignment — 18 December 2026
+
+The former Android App Builder-first delivery plan (Phase A foundation for App Builder, Phase B Android App Builder, Phase C MYAI through that builder, Phase D AI Build Brain and Phase E broader Development OS) is retained as superseded planning history. Its former PA-06 Termux/Android build-route review and PA-07 Android build-route definition are not current first-website requirements. The current controlling sequence is Phase A minimum running Factory OS foundation, followed by Phase B First Website Capability. Android App Builder, AI Build Brain and broader platform work remain deferred as stated in Section 3 and the accepted decision record in Section 35.27.
+
+
+### 35.27 User-approved roadmap realignment — First Website Capability critical path — 18 December 2026
+
+**Decision:** ACCEPTED — the user approved the proposed roadmap realignment and authorised updates to the authoritative roadmap and relevant Progress Tracker records.
+
+**Controlling delivery direction:** Complete and verify the minimum running Factory OS foundation first; then deliver the First Website Capability as the next major milestone. The first-website scope is limited to the minimum Development Mode, Website Builder, development environment, source workflow and testing/verification capabilities essential to produce one real working website.
+
+**Realignment applied:**
+- Replaced the Android App Builder-first primary objective with the running-Factory-OS → first-working-website objective.
+- Replaced the old Phase B Android App Builder priority with Phase B First Website Capability.
+- Moved Android App Builder, AI Build Brain and broader Development OS expansion to deferred future work; preserved their records and history.
+- Re-scoped Phase A work packages around the minimum operating foundation and first-website production route.
+- Kept the read-only document crosswalk as the current foundation task.
+- Kept the planned System Master, missing original Master Specification v1.0, reconstructed Master Specification and existing technical architecture documents separate pending provenance/authority verification.
+- Retained Goal 3 as an accepted item but removed it from the first-website critical path unless an essential dependency is demonstrated.
+- Kept Development Mode separate from Work Mode and Website Builder separate from Android App Builder. Only the minimum first-website slice is in scope.
+- Did not assume Development Mode's broader responsibility for developing Factory OS itself and external projects; that scope remains unconfirmed.
+
+**Scope boundary:** No complete Development OS, comprehensive Website Builder, broad language/platform support, speculative infrastructure, Android App Builder implementation, MYAI development or unrelated feature work is authorised by this realignment.
+
+**Implementation status:** ROADMAP REALIGNMENT RECORDED. This is a planning/documentation change only. No software, website, development toolchain, native runtime, build, installation or deployment has been implemented or verified by this decision.
+
+**Supersession:** This entry supersedes the earlier Android-first objective and delivery sequence in Sections 1, 3 and 29 only to the extent described above. Earlier decisions and historical records remain preserved. Section 35.26 remains the accepted milestone definition and is now operationalised by this approved roadmap sequence.
