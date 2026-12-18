@@ -668,3 +668,13 @@ Whenever Dedicated Work Mode is activated, present the verified active milestone
 - Preserve the established /work startup sequence and truthful AUTO SPEED/FULL AUTO state display. This rule does not silently enable automation or grant action authority.
 
 This is a presentation and operating rule using the existing authoritative tracker. It does not establish native persistent checklist rendering, automatic synchronisation, executable button handlers or background execution. Those capabilities remain separately subject to implementation and verification.
+
+## 31. Work Mode interface hierarchy and tracker presentation
+
+**Status:** ACCEPTED — authoritative tracker data supplies the central Work Mode interface.
+
+Work Mode presents the verified active milestone as a clear header, followed by its authoritative task checklist/progress area as the main working surface. The three primary controls appear directly below the checklist in this order: **NEXT STEP**, **RECOMMENDATIONS**, **REALIGN ROADMAP**.
+
+The checklist is a presentation derived from this canonical tracker, not a second task database. Show only verified active milestone/task state; include relevant next eligible task, statuses, dependencies, blockers and evidence as available. If the active milestone state cannot be verified, disclose that and do not fabricate a checklist. Keep deferred/paused items out of the active ready-task view.
+
+Supporting status, automation indicators and explanatory information are secondary and must not displace or obscure the milestone/checklist/action hierarchy. Preserve all existing tracker authority, action semantics, styling and approval boundaries. This specification does not assert that persistent native UI or executable handlers exist.
