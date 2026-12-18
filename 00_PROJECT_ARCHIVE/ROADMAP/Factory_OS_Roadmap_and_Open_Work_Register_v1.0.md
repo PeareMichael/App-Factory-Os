@@ -633,3 +633,30 @@ The separate `yoyo` command remains reserved for MYAI recovery. Do not merge Fac
 This decision clarifies and extends FACTORY-DEC-CMD-YO-001; it does not supersede the meaning of `yo` recorded there. Runtime implementation and testing remain outstanding.
 
 - 2026-12-18 — FACTORY-DEC-CMD-YO-002 — CONFIRMED — SYSTEM RULE / COMMAND DESIGN — `yo` means deep Factory OS recovery only; `/yo` means deep recovery with SPEED and AUTO activated; `yoyo` remains MYAI recovery.
+
+
+## 27. Investigate a dedicated native Factory OS command system
+
+**Decision ID:** FACTORY-INV-CMD-001  
+**Date:** 2026-12-18  
+**Category:** RECOMMENDATION / INVESTIGATION  
+**Status:** PROPOSED — investigation requested by the user; implementation and architecture are not approved.  
+**Implementation status:** RECORDED / NOT STARTED.
+
+**Purpose:** Investigate giving Factory OS its own dedicated command system so the system can become more capable, consistent and operationally useful as it develops.
+
+**Investigation scope:**
+- Assess what a native Factory OS command system should be able to do beyond the current conversational command conventions.
+- Review the existing command register and identify gaps, overlaps, ambiguities and commands that need stronger or more reliable behaviour.
+- Consider how commands should be defined, interpreted, validated, routed and executed across Factory OS components.
+- Consider command inputs/arguments, outputs, command help/discovery, context and state access, error handling, permissions, approval gates, audit records and extensibility.
+- Assess how commands should connect to the shared project/task records, workflows, Progress Tracker, session continuity and future App Builder.
+- Compare a lightweight implementation with more elaborate alternatives; follow the keep-simple-until-needed rule.
+- Identify the minimum useful first version, dependencies, risks, feasibility and acceptance criteria.
+- Keep Factory OS commands separate from MYAI commands and records.
+
+**Expected outcome:** A concise recommendation describing the capability gap, practical design options, recommended minimum approach, staged implementation path and any decisions requiring user approval.
+
+**Priority guidance:** Investigate this in relation to the minimum Factory OS foundation and first working Android App Builder. Do not let speculative command infrastructure delay the shortest complete path to a genuine working APK.
+
+**Authority boundary:** This is an investigation item only. It does not approve implementation, source-code changes, builds, execution, toolchain changes, repository merges or expansion of the current approved scope. Any implementation proposal must be presented for user approval before work begins.
