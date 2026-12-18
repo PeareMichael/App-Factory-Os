@@ -1046,7 +1046,7 @@ This is the ordered delivery path for this milestone. The roadmap records the go
 
 | Order | Task ID | Task and required outcome | Dependency | Initial status |
 |---|---|---|---|---|
-| 1 | EEPC-01 | Align the Progress Tracker specification with coordinated logical workstreams: canonical registry/view, per-stream scope and owner/context, task state, dependencies, readiness, priority/critical path, blockers, checkpoint, evidence, acceptance criteria and exact next action; duplicate/conflict handling; safe parallel-versus-sequential rules; incremental updates. Preserve one authoritative state model and existing tracker hierarchy. | Work Mode §3.20 already recorded | READY |
+| 1 | EEPC-01 | Align the Progress Tracker specification with coordinated logical workstreams: canonical registry/view, per-stream scope and owner/context, task state, dependencies, readiness, priority/critical path, blockers, checkpoint, evidence, acceptance criteria and exact next action; duplicate/conflict handling; safe parallel-versus-sequential rules; incremental updates. Preserve one authoritative state model and existing tracker hierarchy. | Work Mode §3.20 already recorded | COMPLETED — SPECIFICATION SAVED AND READ-BACK VERIFIED |
 | 2 | EEPC-02 | Reconcile the Unified Operating System specification: distinguish multiple logical workstreams inside one coordinated foreground session from separate parallel foreground sessions; preserve the one-foreground-session default and explicit-intent rule for separate sessions; clarify safe parallel-by-default coordination. | EEPC-01 | QUEUED |
 | 3 | EEPC-03 | Reconcile the Command System Minimum Operational Map: define CONTINUE and RESUME coordination, dependency-aware sequencing, independent-stream continuation around blockers, checkpoint/recovery behaviour and stop conditions; do not add /parallel or duplicate commands. | EEPC-02 | QUEUED |
 | 4 | EEPC-04 | Reconcile Work Mode and Control Panel specifications with the approved silent /work context application, startup order, independent AUTO SPEED/FULL AUTO states, SPEED route-selection rule, three-button order, names, styling and meanings. Preserve existing controls and approval gates. | Existing Work Mode decisions and §3.20 | QUEUED |
@@ -1098,3 +1098,22 @@ The milestone may be marked **DOCUMENTATION AND CONVERSATIONAL WORKFLOW UPDATE C
 **Current verified starting evidence:** Dedicated Work Mode Specification §3.20 was saved and read-back verified in commit `5e87f1b558983003659d6be8e37c9de6b77f597e`. This evidence covers that specification change only; it does not mark any of the tasks above complete.
 
 - 2026-12-18 — FACTORY-DEC-EEPC-001 — ACCEPTED — MILESTONE / TASK PATH — Record the complete Efficiency Engine, coordinated workstream and Work Mode update as a bounded milestone with an ordered, evidence-based task path and incremental save/test/verification rules.
+
+
+### 35.7 EEPC-01 execution record
+
+**Task:** EEPC-01 — Align the Progress Tracker specification with coordinated logical workstreams.  
+**Task status:** COMPLETED — specification update saved and read-back verified.  
+**Implementation status:** Documentation implemented and repository-verified; persistent tracker runtime and coordinated execution remain unimplemented/unverified.
+
+**Authoritative detail updated:**
+- `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md`, Section 15, “Coordinated logical workstreams — EEPC-01”.
+- Added the canonical workstream registry model within the existing hierarchy; workstream scope and owner/context; readiness and task-state distinctions; dependencies, priority and critical path; blockers, checkpoints, evidence and exact next action; safe parallel/sequential coordination; serialised shared-file writes; duplicate/conflict handling; incremental updates; and EEPC-01 acceptance criteria.
+
+**Repository evidence:**
+- Branch: `integrated-operating-system-redesign`.
+- Specification commit: `f2193d0979741ba954d364b9e05719eb3dc6f6c9`.
+- Specification read-back: fetched after the write; Section 15 and its EEPC-01 acceptance criteria were confirmed present.
+- This execution record and task-table status update are being recorded separately in this roadmap. They do not imply native runtime implementation or testing.
+
+**Next task:** EEPC-02 — reconcile the Unified Operating System specification, preserving the distinction between logical workstreams within one foreground session and separate parallel foreground sessions.
