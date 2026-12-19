@@ -134,3 +134,33 @@ No source code, build, installation, deployment, dependency or automation-mode c
 
 ---
 **End of FWI-01 Interface Specification Reconciliation v1.0**
+
+
+## 9. Current-authority correction — Work Mode menu-first flow and locked compact theme
+
+**Recorded:** 19 December 2026. **Authority:** Roadmap §§35.32, 35.34 and 35.35; Component Master §9; latest user-approved Work Mode rules.
+
+This addendum corrects the active interpretation of this reconciliation. Sections 2, 3, 6 and 7 above preserve earlier decision snapshots and are not to be used where they conflict with this later authority. Their historical wording is retained; it is not deleted.
+
+### Current controlling Work Mode presentation
+- Preserve the compact black background and dark bordered panel, original rounded/pill control shapes, typography, spacing, proportions and menu structure.
+- Keep the three primary controls vertically stacked in this exact order, with black centres and silver lettering:
+  1. NEXT STEP — muted forest-green outline (`#426B50`; label reference `#789B80`).
+  2. RECOMMENDATIONS — muted slate-blue outline (`#465F7C`; label reference `#8198B5`).
+  3. REALIGN ROADMAP — muted amber-orange outline (`#80633E`; label reference `#B99A6D`).
+- Keep USER INPUT and the compact mode controls in their established positions and dark treatment. USER INPUT remains RESERVED / NOT WIRED.
+- Do not use square corners, nested/double outline strokes, bright filled pills, or the former green RECOMMENDATIONS treatment. Those descriptions are historical and superseded for the current Work Mode presentation.
+
+### Current controlling interaction sequence
+1. `/work` silently applies Factory OS context and displays only the Work Mode menu. No activation preamble and no second `/menu` command.
+2. The menu visibly includes AUTO SPEED and FULL AUTO in the established compact mode-controls area. Showing them does not change either setting.
+3. The user selects an existing menu option. Complete that option's exchange without displaying the three primary continuation controls prematurely.
+4. Show NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP only when that exchange reaches a genuine completion, decision or blocked endpoint.
+5. Preserve the existing action meanings, approval boundaries, checklist continuity and recovery behaviour.
+
+The three primary actions are not required to appear continuously throughout every intermediate response. This later menu-first timing rule supersedes the standing always-show instruction in earlier FWI text. No new controls, menus or features are authorised.
+
+### Status and scope
+This is a documentation reconciliation only. The accepted consolidated delivery sequence in Roadmap §35.35 remains WM-01 through WM-05; no proposed alternative priority realignment is adopted by this addendum. It does not authorise source edits, builds, execution, installation, dependency changes, deployment, Stage B, USER INPUT processing or automation-mode changes. Runtime, durable persistence and native UI capabilities remain unclaimed.
+
+**Change history:** Added to preserve the prior FWI-01 crosswalk while making the later approved compact theme and menu-first exchange rule unambiguous.
