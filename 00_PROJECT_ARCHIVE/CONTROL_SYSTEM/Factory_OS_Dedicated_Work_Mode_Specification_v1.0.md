@@ -927,3 +927,28 @@ This priority decision authorises documentation and read-only discovery/planning
 ## 12. Change history — Work Mode interface priority
 
 - **2026-12-19 — §3.31:** User approved completion of the Work Mode buttons and interface as the next priority goal; PA-02 is paused/resumable and First Website Capability remains downstream.
+
+
+## 3.32 Approved Work Mode interface delivery sequence and task binding
+
+**Status:** USER-APPROVED REALIGNMENT — 19 December 2026. This section aligns Dedicated Work Mode with the approved five-stage delivery sequence and the canonical tracker tasks FWI-01 to FWI-05.
+
+### Controlling task sequence
+- **FWI-01 — Specification reconciliation:** IN PROGRESS. Reconcile approved interface requirements against the roadmap, this specification and Button Component Master. Identify stale/conflicting text and preserve the approved design.
+- **FWI-02 — Runtime and integration discovery:** PLANNED; depends on FWI-01. Read-only identification of the actual host/runtime, UI entry points, command routing, state/persistence, policy/approval interfaces and test harness.
+- **FWI-03 — Minimum implementation plan and approval package:** PLANNED; depends on FWI-02. Produce a file-level change map, dependencies, safety/permission implications, repeatable test plan and exact-scope approval request.
+- **FWI-04 — Approved interface implementation:** AWAITING SEPARATE EXACT-SCOPE APPROVAL; depends on FWI-03. No source changes or builds are authorised by this roadmap acceptance.
+- **FWI-05 — Verification and user acceptance:** PLANNED/GATED; depends on FWI-04 and applicable approval for builds/execution/tests. Requires inspected evidence and explicit user acceptance.
+
+The canonical Progress Tracker (§37) owns task status, dependencies and evidence. This specification describes the required interface behaviour and presentation; it must not create a parallel task list.
+
+### Priority and historical-reference rule
+The Work Mode interface completion goal is the immediate active priority. PA-02 is paused, preserved and resumable; it is not cancelled. Older references in this specification or related tracker/roadmap sections that identify PA-02 as the current immediate task are historical and superseded for current task selection by the later approved interface-priority decision and FWI task sequence. First Website Capability remains downstream of this goal and applicable foundation exit checks.
+
+### USER INPUT
+The approved USER INPUT presentation/placement remains valid. Its submission behaviour remains undecided and deferred. Until defined and separately approved, show it as reserved/not wired and do not imply it accepts or processes submissions.
+
+### Approval and capability boundary
+This realignment authorises specification reconciliation, documentation, tracker alignment and read-only discovery/planning only. It does not authorise source-code edits, builds, execution, installation, dependency/toolchain changes, deployment or automation-mode changes. Obtain separate explicit approval for FWI-04 and any gated build/test actions. Do not claim native persistence, executable handlers or completed tests without implementation evidence.
+
+**Change history:** 2026-12-19 — Added the accepted five-stage delivery sequence, FWI task binding, PA-02 historical-reference rule and USER INPUT decision boundary.
