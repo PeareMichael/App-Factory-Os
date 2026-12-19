@@ -88,7 +88,7 @@ button { font: inherit; }
   background: #24292d;
   margin: 13px 0 12px;
 }
-.mode-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.mode-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .mode-toggle {
   min-width: 0;
   min-height: 150px;
@@ -105,7 +105,7 @@ button { font: inherit; }
   text-align: left;
   cursor: pointer;
 }
-.auto-speed, .full-auto { background: #080a0b; }
+.auto-speed, .full-auto, .focus-mode { background: #080a0b; }
 .mode-heading { font-size: 15px; line-height: 1.2; font-weight: 700; }
 .mode-state { font-size: 11px; color: #858d93; white-space: nowrap; }
 .mode-action {
@@ -154,6 +154,9 @@ button { font: inherit; }
   body { padding: 10px 8px; }
   .work-panel { padding: 14px 12px 11px; }
   .primary { min-height: 41px; }
-  .mode-row { gap: 6px; }
-  .mode-toggle { padding-inline: 7px; }
+  .mode-row { gap: 5px; }
+  .mode-toggle { padding-inline: 6px; }
+  .mode-heading { font-size: 12px; }
+  .mode-state { font-size: 9px; }
+  .mode-action { font-size: 10px; }
 }
