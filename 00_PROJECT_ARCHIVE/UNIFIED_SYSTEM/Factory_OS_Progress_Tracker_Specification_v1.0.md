@@ -771,3 +771,28 @@ The Work Mode checklist is a presentation of this programme's current goal and t
 ## 35. Change history — Work Mode checklist goal binding
 
 - **2026-12-19 — §34:** Bound the Work Mode checklist to the current programme goal and canonical Progress Tracker; clarified authority, selection, separation of future/deferred work and unverified-state handling.
+
+
+## 35. Work Mode interface completion — new next-priority goal
+
+**Status:** USER-APPROVED — 19 December 2026. The next priority goal is to finish the Factory OS buttons and Work Mode interface. It supersedes PA-02 as the immediate active work priority; PA-02 is paused, preserved and resumable, not cancelled.
+
+**Goal and task scope:**
+1. Reconcile the approved Work Mode dashboard, menus, button hierarchy, labels, styling, action meanings and routing against the dedicated Work Mode specification and button component master.
+2. Identify the actual target runtime/host, executable UI entry points, command dispatcher, state/persistence services and available test harness through read-only discovery.
+3. Define the minimum implementation plan and exact approval scope for the remaining interface work.
+4. Implement the approved interface and wire each in-scope button/control only after separate explicit approval for source changes and any required execution/build steps.
+5. Verify mobile/narrow-screen layout, control visibility, correct action routing, state reporting, errors/blockers, persistence where required, and all approval boundaries using repeatable tests and inspected evidence.
+6. Resolve the USER INPUT field's intended behaviour; clearly label it reserved/not wired until real submission functionality is implemented and verified.
+
+**Current evidence:** Design and behaviour are partly specified and conversational controls have been shown in ChatGPT. The inspected branch contains Markdown specifications only; no executable interface source, persistent button renderer, runtime host, command dispatcher, durable state store or test harness has been evidenced. Native implementation and end-to-end tests are NOT IMPLEMENTED / NOT VERIFIED.
+
+**Authority:** This is a priority and planning decision. It authorises documentation and read-only discovery/planning only. It does not authorise source-code changes, builds, code execution, installation, dependency/toolchain changes, deployment or automation-mode changes. Obtain separate explicit approval for the exact implementation scope.
+
+**Dependencies and exit criteria:** Runtime/host identification precedes implementation planning. Completion requires the actual target interface, working in-scope controls, verified state and approval handling, responsive checks, repeatable passing tests, inspected evidence and user acceptance.
+
+**Programme alignment:** Work Mode interface completion is now the immediate active priority within the Factory OS foundation. PA-02 is paused and resumable. First Website Capability remains downstream; do not start it ahead of this priority and the applicable foundation exit checks. Android App Builder remains paused/deferred; MYAI remains separate.
+
+## 36. Change history — Work Mode interface priority
+
+- **2026-12-19 — §35:** User approved Work Mode buttons and interface completion as the next priority goal, ahead of PA-02 and First Website Capability. PA-02 is paused, not cancelled; implementation remains subject to separate exact-scope approval.
