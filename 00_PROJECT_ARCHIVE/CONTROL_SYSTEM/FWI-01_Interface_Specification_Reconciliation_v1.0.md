@@ -164,3 +164,13 @@ The three primary actions are not required to appear continuously throughout eve
 This is a documentation reconciliation only. The accepted consolidated delivery sequence in Roadmap §35.35 remains WM-01 through WM-05; no proposed alternative priority realignment is adopted by this addendum. It does not authorise source edits, builds, execution, installation, dependency changes, deployment, Stage B, USER INPUT processing or automation-mode changes. Runtime, durable persistence and native UI capabilities remain unclaimed.
 
 **Change history:** Added to preserve the prior FWI-01 crosswalk while making the later approved compact theme and menu-first exchange rule unambiguous.
+
+
+
+### Clarification — primary controls are part of the entry menu
+
+The Work Mode menu displayed by /work includes the existing three primary action controls, USER INPUT in its RESERVED / NOT WIRED presentation, and the two compact independent mode controls. “Display only the Work Mode menu” means do not add an activation preamble, separate status report or second menu; it does **not** mean hide the three primary actions from the entry menu.
+
+The user may select one of the three primary actions from that menu. Once selected, do not repeat the primary controls during the selected action's active multi-step exchange. When that exchange reaches a genuine completion, decision point or blocked endpoint, show the same three controls again in their approved order and locked theme. This preserves both the entry-menu composition and the no-premature-continuation rule in Roadmap §35.34.
+
+This clarification changes no menu inventory, action meaning, layout, visual treatment, mode state, approval boundary or scope. It adds no control or feature.
