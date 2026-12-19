@@ -1505,3 +1505,13 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Result:** PARTIAL. Prototype routing and limited test contracts exist; complete per-action UI coverage, common typed/button routing and live integration are not verified. No tests were executed in this review.
 
 **Next:** Continue automation verification, then compile the current-state/gap register. Any test execution, code changes or live gateway integration requires separate exact-scope approval.
+
+## 70. Automation source-review result — 19 December 2026
+
+**Review scope:** Read-only inspection of Work Menu runtime/state/tests and the toggle host capability, minimum implementation and Full AUTO controller specifications. No tests were executed; no source/runtime/settings changes were made.
+
+**Findings:** AUTO SPEED and FULL AUTO are independent browser session controls stored in sessionStorage, not durable Factory OS settings. AUTO SPEED is carried in action requests but has no route-planner/router consumer in the inspected runtime, so it does not yet demonstrate an actual route-selection effect. FULL AUTO is explicitly SIMULATION ONLY; selecting it changes a preselector, while the runtime has no real controller, orchestrator, policy/approval service, durable store or background worker. Existing UI tests check independent values and the simulation label, but not authoritative persistence, actual route effects, controller operation or explicitly that selecting FULL AUTO alone dispatches no action. Actual setting states remain NOT VERIFIED; this review changed neither.
+
+**Result:** PARTIAL. Prototype semantics exist; route-policy consumption, authoritative durable state, live controller integration and integrated acceptance are not verified/implemented in the inspected runtime.
+
+**Next:** First-three source-review tranche is complete with all three overall statuses PARTIAL. Proceed to the formal current-state/gap register. Test execution and any runtime/code/controller integration require separate exact-scope approval.
