@@ -1838,3 +1838,18 @@ This clarification changes no menu inventory, action meaning, layout, visual tre
 The runtime presentation was tightened after static review to remove the added decorative header, footer/status strip and explanatory mode note. The visible entry menu is now limited to the approved primary action group, USER INPUT reserved presentation, divider and compact AUTO SPEED/FULL AUTO controls. FULL AUTO's simulation-only state is shown within its own toggle label when ON. The action exchange remains a transient response to a selected action, not an added menu control.
 
 This correction preserves the locked menu inventory and avoids introducing unapproved visual elements. It does not establish screenshot pixel fidelity. Browser/device visual acceptance remains NOT TESTED; the local headless-browser attempt did not produce a reliable rendered capture in this environment.
+
+
+### 35.45 Priority reset — finish ChatGPT Work Mode and Work Menu first — 19 December 2026
+
+**Priority decision:** The user's immediate and controlling priority is to FINISH FACTORY OS WORK MODE AND ITS MENU INTERFACE INSIDE CHATGPT so the completed Work Mode can be used as the working control centre to rebuild Factory OS. This is the active priority goal and takes precedence over browser-runtime development, standalone/browser delivery, future hosting, and unrelated Factory OS work.
+
+**Delivery target:** A usable in-conversation Work Mode experience with the approved frozen Work Menu, the three primary action paths (NEXT STEP, RECOMMENDATIONS, REALIGN ROADMAP), independent AUTO SPEED and FULL AUTO controls with their approved semantics, correct action-exchange sequencing, and return to the menu only at genuine completion/decision/blocked endpoints. Preserve the existing visual and behavioural specification exactly; do not redesign, add controls, wire USER INPUT, or silently activate either mode.
+
+**Platform clarification:** The browser runtime is future implementation material only and is parked. It is not the current deliverable and must not displace the ChatGPT-first Work Mode goal. The immediate implementation surface is the ChatGPT conversation response surface. Be truthful about platform limits: a conversational /work convention and response-rendered controls are not a natively registered global slash command, permanently pinned panel, durable cross-chat state, or background agent. Do not claim those capabilities without evidence.
+
+**Execution order:** (1) Complete and present the frozen Work Menu in ChatGPT; (2) implement the three action exchanges and their sequencing; (3) implement the two mode controls within their approved boundaries; (4) manually exercise the complete menu-to-action-to-return cycle and record actual results; (5) freeze the accepted Work Mode interface and use it as the control centre for the Factory OS rebuild. Do not spend time extending the browser prototype while this priority goal is unfinished.
+
+**Autonomy:** Continue the work directly without repeatedly asking the user to reconfirm this priority or choose obvious next steps. Ask only when a genuine user decision, external permission, or access barrier is indispensable. Do not imply work continues in the background after a response ends.
+
+**Status:** PRIORITY GOAL — ACTIVE / NOT YET COMPLETE. Browser runtime — PARKED FOR FUTURE. Factory OS rebuild using Work Mode — downstream of this completion.
