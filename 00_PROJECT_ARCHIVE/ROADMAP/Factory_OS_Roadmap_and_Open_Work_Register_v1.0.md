@@ -1944,7 +1944,7 @@ This correction preserves the locked menu inventory and avoids introducing unapp
 
 | ID | Acceptance check | Evidence required | Current status |
 |---|---|---|---|
-| WM-C01 | NEXT STEP action submits the intended continuation request and the assistant continues only within authorised scope. | User-triggered control interaction and observed response. | NOT TESTED |
+| WM-C01 | NEXT STEP action submits the intended continuation request and the assistant continues only within authorised scope. | User-triggered control interaction and observed response. | PARTIAL — user reports tapping rendered control and reaching the next step; authorised-scope continuation and no unintended action remain to be verified. |
 | WM-C02 | RECOMMENDATIONS action produces recommendations relevant to the active Factory OS task without silently changing scope. | User-triggered control interaction and observed response. | PARTIAL — user reports tapping rendered control and seeing recommendations; relevance of displayed content and scope adherence not independently verified. |
 | WM-C03 | REALIGN ROADMAP action reviews the current authoritative roadmap and does not treat a recommendation as approval. | User-triggered control interaction and observed response. | NOT TESTED |
 | WM-C04 | AUTO SPEED remains independent and does not grant authority or bypass approvals. | Explicit state-change interaction and observed behaviour. | NOT TESTED |
@@ -2036,3 +2036,16 @@ The user approved all four proposed clarifications:
 **Status boundary:** WM-02 remains IN PROGRESS because its other action journeys and overall response-surface acceptance conditions remain outstanding. WM-04 remains PARTIAL and WM-05 remains BLOCKED. Overall Phase A is not complete or accepted. No source code, runtime, scope, task order, mode state or approval boundary changes.
 
 **Change history:** 2026-12-19 — Updated the evidence record following the user's explicit description of the rendered RECOMMENDATIONS control outcome. This is an evidence clarification only.
+
+
+### 35.56 User-reported NEXT STEP control outcome — 19 December 2026
+
+**Observed report:** The user reported that after tapping the separately rendered NEXT STEP control, “It went to next step.” Record this as USER-REPORTED CONTROL TAP WITH EXPECTED NAVIGATION/CONTINUATION RESPONSE REPORTED.
+
+**Acceptance interpretation:** This supports marking the visible NEXT STEP journey (WM-C01) as USER-REPORTED PARTIAL PASS for the observed interaction: the user reports that the control led to the next step. The report alone does not establish precisely which task/action was entered, whether the subsequent work stayed within all authorised scope boundaries, whether the native callback implementation is correct, or whether the interface is persistent or device-perfect. Those aspects remain NOT VERIFIED unless separately evidenced.
+
+**Checklist reconciliation:** WM-C01 is updated from NOT TESTED to PARTIAL, with the remaining scope/continuation evidence stated explicitly. WM-C02 remains PARTIAL: the user-reported recommendations view appeared, while content relevance and scope adherence remain to be checked. WM-02 remains IN PROGRESS; WM-04 remains PARTIAL; WM-05 remains BLOCKED. Phase A remains ACTIVE and Work Mode is NOT COMPLETE / NOT ACCEPTED.
+
+**Authority and scope:** Evidence clarification only. No source code, runtime, task order, project scope, automation state, USER INPUT wiring, approval boundary or Phase B work changed. Browser runtime remains parked.
+
+**Change history:** 2026-12-19 — Recorded the user's reported result after tapping the rendered NEXT STEP control.
