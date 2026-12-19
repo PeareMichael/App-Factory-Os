@@ -2157,3 +2157,17 @@ The user explicitly accepted the bounded ChatGPT Work Mode closeout, including i
 **Scope:** This transition authorises the approved minimum rebuild work and documentation-level operating verification. It does not authorise source-code changes, builds, execution, installation, deployment, settings changes, merges or destructive actions. Those still require separate exact-scope approval.
 
 **Minimum-input rule:** Continue eligible authorised tasks without repeatedly asking the user to select NEXT STEP. Ask only for essential information, genuine decisions, explicit approvals, material blockers or capability limits.
+
+
+### 35.62 Minimum foundation baseline and phase records — read-back verified — 19 December 2026
+
+**Verification:** The new Minimum Operational Foundation v1.0, this Roadmap and the Progress Tracker were fetched back from branch integrated-operating-system-redesign after saving. The expected minimum completion definition, end-to-end cycle, acceptance checklist, bounded Phase A closeout and active Phase B status were present.
+
+**Repository evidence:**
+- Minimum Operational Foundation v1.0 — creation commit e37e3cd941da04a9e2b1c23309d609db94a146f3; verified blob cf5a9c2857f153e56676eafbea4e65e8982461e5.
+- Roadmap bounded-closeout/Phase B update — commit bbe86974d5e48a15e0eac8ad2b2ae824f5377c24; verified blob 50f3ef259f81f5c457990669d8c8eeed7cc433e3.
+- Progress Tracker activation/evidence update — commit 301746bed60524176c5cb9cb9ad37a9b1fc45445; verified blob b160cc03fc32ce9aef8539d1184e432e28eb7221.
+
+**Result:** Documentation save/read-back check MOF-07 is PASS for this cycle. This verifies durable GitHub documentation only; it does not prove a runtime, native command dispatcher, persistent UI or background execution. The full recover-to-resume operating cycle remains to be tested.
+
+**Next:** Continue with the first repeatable operating-cycle verification, beginning with recovery and authoritative state reconciliation.
