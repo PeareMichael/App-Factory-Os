@@ -1141,3 +1141,14 @@ Static review identified decorative elements in the initial runtime draft that w
 
 **Next eligible work:** Continue the existing WM-02 response-surface action journeys. Do not replace the approved sequence with assistant-created tests or expand scope.
 
+
+
+## 51. ChatGPT Work Mode typed RECOMMENDATIONS journey and review — 19 December 2026
+
+**Observed action:** The user explicitly selected RECOMMENDATIONS for Factory OS Work Mode and instructed the assistant to continue the review. The assistant retrieved the controlling Dedicated Work Mode specification, Progress Tracker and Roadmap from the active branch and reviewed the current WM-02/WM-C02 evidence boundary.
+
+**Recommendation delivered:** Keep Phase A and WM-02 within the already-approved ChatGPT response-surface scope. Treat the typed RECOMMENDATIONS selection as conversational-path evidence only; do not promote the separately rendered RECOMMENDATIONS button, callback, native UI, device rendering or persistence to verified. Do not extend the browser runtime, change application source, enable automation modes, wire USER INPUT or treat the recommendation as implementation approval. The next strongest acceptance evidence for WM-C02 is a user-observed interaction with the separately rendered RECOMMENDATIONS control, if that control is available in the ChatGPT interface, followed by reporting the actual response. If it is unavailable, retain NOT TESTED / NOT VERIFIED and do not simulate a tap.
+
+**Status and authority:** WM-C02 remains PARTIAL — typed conversational path observed; separately rendered control not independently tapped. WM-02 remains IN PROGRESS; WM-04 remains PARTIAL; WM-05 remains BLOCKED. No task order, approval, implementation permission, mode state or scope was changed. No user acceptance of any further implementation is inferred from selecting RECOMMENDATIONS.
+
+**Decision boundary:** The recommendation has been presented for consideration. Any later action requiring a different primary menu selection or separate approval must be explicitly selected/approved by the user. Other work may continue only where already authorised by the controlling checklist.
