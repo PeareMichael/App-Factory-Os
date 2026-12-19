@@ -53,9 +53,12 @@ button { font: inherit; }
   outline-offset: 3px;
 }
 .primary:hover { background: #101315; }
-.next-step { border-color: var(--green); color: var(--green-label); }
-.recommendations { border-color: var(--blue); color: var(--blue-label); }
-.realign-roadmap { border-color: var(--amber); color: var(--amber-label); }
+.next-step { border-color: var(--green); color: var(--green-label); background: rgba(66,107,80,.10); }
+.recommendations { border-color: var(--blue); color: var(--blue-label); background: rgba(70,95,124,.10); }
+.realign-roadmap { border-color: var(--amber); color: var(--amber-label); background: rgba(128,99,62,.10); }
+.next-step:hover { background: rgba(66,107,80,.16); }
+.recommendations:hover { background: rgba(70,95,124,.16); }
+.realign-roadmap:hover { background: rgba(128,99,62,.16); }
 .user-input { margin-top: 13px; }
 .field-label {
   color: #858c91;
@@ -100,6 +103,10 @@ button { font: inherit; }
   text-align: left;
   cursor: pointer;
 }
+.auto-speed { border-color: rgba(66,107,80,.62); background: rgba(66,107,80,.07); }
+.full-auto { border-color: rgba(70,95,124,.62); background: rgba(70,95,124,.07); }
+.auto-speed:hover { background: rgba(66,107,80,.12); }
+.full-auto:hover { background: rgba(70,95,124,.12); }
 .mode-heading { font-size: 15px; line-height: 1.2; font-weight: 700; }
 .mode-state { font-size: 11px; color: #858d93; white-space: nowrap; }
 .mode-action {
