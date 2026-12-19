@@ -910,3 +910,32 @@ This clarification changes no menu inventory, action meaning, layout, visual tre
 **Evidence boundary:** Rule-level review only. Actual toggle callbacks, durable settings and controller execution remain NOT IMPLEMENTED / NOT VERIFIED. No setting was activated.
 
 **Next:** WM-04 scenario verification; retain native/device checks as NOT TESTABLE unless a supported runtime and evidence become available.
+
+
+## 41. WM-04 scenario verification and WM-05 closeout checkpoint — 19 December 2026
+
+**WM-04 status:** **PARTIAL — conversational/specification scenario review completed; rendered-control/device acceptance not demonstrated.**
+
+| Scenario | Result | Evidence boundary |
+|---|---|---|
+| Entry/menu inventory | PASS | Compared with current specification; not a native render test. |
+| NEXT STEP dependency/blocker/input/approval path | PASS | Rule-level scenario inspection. |
+| RECOMMENDATIONS choose/decline without implicit approval | PASS | Rule-level scenario inspection. |
+| REALIGN ROADMAP review/proposal/explicit approval | PASS | Rule-level scenario inspection. |
+| Decline/cancel | PASS | No gated action is executed; preserve current position. |
+| Missing input/dependency blocker | PASS | Stop and request only essential input or identify blocker. |
+| Re-entry/duplicate-action prevention | PASS | Navigation/recovery does not repeat consequential work. |
+| Interruption/recovery | PASS at conversation-record level | Current state and decisions were recovered from authoritative project records; durable native checkpointing is not proven. |
+| Checklist refresh/authority | PASS at record/rule level | Roadmap and tracker authority remain distinct. |
+| Exact screenshot-level visual match | NOT VERIFIED | No pixel-level comparison evidence. |
+| Actual button callback/repeatable UI event test | NOT TESTABLE | No verified native renderer or test harness. |
+| Narrow-screen/device rendering | NOT TESTABLE | No device viewport evidence. |
+| Persistent cross-chat toggle/checklist state | NOT TESTABLE | Not available in Stage A. |
+
+**WM-05 status:** CLOSEOUT PREPARED; OVERALL GOAL NOT COMPLETE / NOT ACCEPTED.
+
+**Outstanding gate:** WM-02 remains IN PROGRESS because the exact frozen screenshot-matched interface and real supported control interactions have not been demonstrated. WM-04 remains PARTIAL because callback, pixel-level and device tests cannot be evidenced. WM-03 is complete only at Stage A response-policy level.
+
+**Platform blocker:** The currently evidenced ChatGPT response surface and repository contain no verified native UI renderer/test harness for proving the frozen screenshot-level controls, actual callback execution, narrow-screen rendering or durable state. The repository branch contains Markdown specifications, not an identified standalone application runtime. Do not resolve this by redesigning the interface, inventing controls, claiming unsupported capabilities or expanding approved scope.
+
+**Closeout decision:** Keep the supported conversational rule checks recorded as PASS and unavailable capabilities as NOT VERIFIED/NOT TESTABLE. Do not mark the consolidated goal COMPLETE or request acceptance until the WM-02/WM-04 evidence gap is resolved within the approved design and scope.
