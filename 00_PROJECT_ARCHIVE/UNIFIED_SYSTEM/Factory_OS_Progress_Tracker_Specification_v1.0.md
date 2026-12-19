@@ -1539,3 +1539,13 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Result:** Stage 5 PARTIAL; current authority is clear enough for minimum-core planning, while provenance/master-consolidation issues remain open.
 
 **Next:** Stage 6 — define the minimum integrated core using the controlling records, without broad architecture rewrite.
+
+## 73. Minimum Integrated Core Definition v0.1 drafted — 19 December 2026
+
+**Deliverable:** 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Minimum_Integrated_Core_Definition_v0.1_DRAFT.md
+
+**Status:** DRAFT / NOT YET USER-ACCEPTED as final architecture. Draft covers minimum components, authority, task recovery, command/action semantics, Work Mode, approval gates, records, recovery/resume, operating workflow, acceptance criteria, exclusions and dependencies. It does not replace existing accepted authorities and does not authorise implementation or test execution.
+
+**Verified commit:** 03ff0cefabd908b3dcf04fc231e074d0dd96e7b4. **Read-back blob:** 815815689ca35ea5deae07bc1fd6f06c61cbeb14.
+
+**Next:** Map the single workflow against current conversational/GitHub capabilities and the isolated browser prototype.
