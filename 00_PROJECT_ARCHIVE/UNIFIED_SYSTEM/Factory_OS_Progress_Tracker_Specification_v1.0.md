@@ -1242,3 +1242,24 @@ Static review identified decorative elements in the initial runtime draft that w
 **Boundaries:** No design/inventory change, mode-state change, source/runtime implementation, USER INPUT wiring, background execution, durable cross-chat persistence or approval bypass is implied. This is a response-surface operating rule only. Existing Work Mode and phase statuses remain unchanged; this record does not close WM-02 or Phase A.
 
 **Change history:** 2026-12-19 — Recorded the user's explicit approval to save the Work Menu visibility rule into Factory OS.
+
+
+## 58. Accepted minimum-rebuild route and minimum-input operating rule — 19 December 2026
+
+**Decision:** The user approved the minimum-rebuild route as the controlling Factory OS delivery plan. The central decision is Roadmap §35.60; the controlling route is Roadmap §3.1.
+
+**Controlling sequence:**
+1. Close Work Mode proportionately: use the user's USER-CONFIRMED PASS for interactive Work Menu buttons; complete only remaining supported response-surface checks material to safe operation; document unavailable host capabilities honestly; obtain closeout/acceptance without treating native UI, pixel-level fidelity, durable cross-chat state or background execution as mandatory prerequisites where the ChatGPT host cannot provide them.
+2. Define the minimum Factory OS completion criteria and dependency-led plan; resolve only authority/document conflicts that affect the minimum build.
+3. Establish the minimum operating foundation: identity/authority, one authoritative goal-task-approval state, a small coherent command/action set, Work Mode controls and stop conditions, durable records/evidence, and progress/next-action handling.
+4. Integrate recovery/continuity through authoritative GitHub records; verify retrieval of current state and read-back of saved checkpoints.
+5. Verify one end-to-end operating cycle: recover → select task → check authority → perform permitted work → stop for input/approval when required → record → read back → resume.
+6. Complete final review and obtain user acceptance before Phase C.
+
+**Minimum-input rule:** The assistant should use existing context and repository records, make routine decisions, resolve minor issues and continue authorised work without repeated prompts. Ask the user only for essential information, a genuine decision, explicit approval, a material blocker or a capability limit. Do not ask the user to repeat information already available. This does not bypass approval gates or permit background work/new turns after the active response ends.
+
+**Scope and status:** Work Mode closeout remains first; Phase B minimum rebuild follows. Phase C First Website remains downstream. Android App Builder remains PAUSED / DEFERRED; browser-runtime development remains PARKED FOR FUTURE. Standalone/native runtime, background automation, a full command catalogue and speculative modules are not prerequisites. Earlier task IDs, evidence, blockers and sequence records remain preserved; no task is automatically completed by this decision.
+
+**Authority:** This is a documentation/roadmap decision only. No source-code changes, builds, execution, deployment, settings changes, USER INPUT wiring or repository merge are authorised. Existing exact-scope approval requirements remain in force.
+
+**Change history:** 2026-12-19 — Recorded the user's approval of Roadmap §3.1 and §35.60. No implementation status was promoted.
