@@ -1525,3 +1525,17 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Verified commit:** 3124ba8836bc34082ec49aa6a251f42d14189d35. **Read-back blob:** 8ed1da895beb643da625bbd6d20d4e0d7e21a90b.
 
 **Next:** Stage 5 — reconcile foundations and document authority through read-only review and bounded documentation only.
+
+## 72. Foundation/document-authority reconciliation — 19 December 2026
+
+**Review:** Read-only comparison of current Roadmap/Progress Tracker, accepted MOF, Work Mode specification, Unified OS v1.1, Master Technical Architecture v1.1, Integrated Operating Architecture v2.0, Command System Minimum Operational Map, Specification Index/Register and Requirements-to-Document Crosswalk.
+
+**Resolved for current work:** Roadmap controls active delivery order and latest pause decisions; Progress Tracker controls evidence/status discipline; MOF is the accepted bounded ChatGPT + GitHub foundation; Dedicated Work Mode specification and frozen theme govern Work Mode; named component specifications govern their own component scopes. Current-State and Gap Register is supporting evidence, not a replacement authority.
+
+**Conflicts:** Android-first priority wording remains in Integrated Operating Architecture v2.0, Master Technical Architecture v1.1 and Command System Minimum Operational Map. Unified OS v1.1 treats Android as downstream. The latest Roadmap decision pauses both website and Android work and selects stabilisation/core integration; old priority statements are historical for current delivery order.
+
+**Unresolved:** Protected original Master Specification v1.0 remains unlocated and must not be reconstructed or replaced; Technical Architecture Addendum lineage is unresolved; accepted System Master/Component Master structure is not yet canonically consolidated. No protected source was edited or promoted.
+
+**Result:** Stage 5 PARTIAL; current authority is clear enough for minimum-core planning, while provenance/master-consolidation issues remain open.
+
+**Next:** Stage 6 — define the minimum integrated core using the controlling records, without broad architecture rewrite.
