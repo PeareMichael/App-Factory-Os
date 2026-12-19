@@ -1363,3 +1363,28 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Scope:** Read-only repository retrieval and documentation updates only. No code/runtime/build/deployment/settings/merge/destructive changes or scope expansion were performed.
 
 **Change history:** 2026-12-19 — Recorded second fresh-turn repository-backed recovery/resume verification.
+
+
+## 62. Final minimum-foundation evidence reconciliation — 19 December 2026
+
+**Review:** Reconciled the Minimum Operational Foundation checklist against the observed first end-to-end operating cycle, the second fresh-turn recovery/resume run and post-save read-back evidence.
+
+**Current MOF disposition:**
+- MOF-01 — PASS: project identity/separation verified in the observed cycle and both recovery runs.
+- MOF-02 — PASS: Roadmap and Progress Tracker consistently recovered authoritative phase/task state.
+- MOF-03 — PASS for bounded documentation-only work; consequential actions remain separately approval-gated.
+- MOF-04 — USER-ACCEPTED bounded Work Mode closeout.
+- MOF-05 — PARTIAL PASS: conversational routes demonstrated; no global dispatcher/native persistent UI claimed.
+- MOF-06 — PASS for two fresh-turn GitHub-backed recovery/resume runs within the same conversation; no separate-conversation persistence claim.
+- MOF-07 — PASS: repeated save/read-back verification across the three controlling records.
+- MOF-08 — PARTIAL PASS: policy/tabletop stop-boundary review only; no prohibited action execution or live adversarial test claimed.
+- MOF-09 — PASS for one bounded end-to-end documentation cycle, supplemented by a second fresh-turn recovery/resume run; native runtime and separate-conversation behaviour remain unverified.
+- MOF-10 — AWAITING USER DECISION.
+
+**Conclusion:** Evidence is sufficient to present the bounded minimum foundation for user acceptance. MOF-05 and MOF-08 remain partial by design because native runtime capabilities are outside the accepted ChatGPT-based minimum and prohibited actions must not be executed simply to test a stop gate. No broader implementation is required before asking for bounded acceptance.
+
+**Decision requested:** User acceptance or decline of Factory OS Minimum Operational Foundation v1.0 as the minimum ChatGPT + GitHub operating foundation, with the above partial statuses and limitations retained. Phase C remains downstream until acceptance.
+
+**Next active task:** Await the user's MOF-10 acceptance decision. Do not begin First Website work or broaden scope before acceptance.
+
+**Change history:** 2026-12-19 — Completed final focused minimum-foundation evidence reconciliation.
