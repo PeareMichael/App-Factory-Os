@@ -1263,3 +1263,38 @@ Static review identified decorative elements in the initial runtime draft that w
 **Authority:** This is a documentation/roadmap decision only. No source-code changes, builds, execution, deployment, settings changes, USER INPUT wiring or repository merge are authorised. Existing exact-scope approval requirements remain in force.
 
 **Change history:** 2026-12-19 — Recorded the user's approval of Roadmap §3.1 and §35.60. No implementation status was promoted.
+
+
+## 59. Bounded Work Mode closeout accepted; minimum Factory OS foundation active — 19 December 2026
+
+**User decision:** The user accepted the bounded ChatGPT Work Mode closeout with its documented platform limitations and instructed continuation with the minimum Factory OS rebuild. Roadmap §35.61 is the central programme decision; Roadmap §3.2 controls the current phase status.
+
+**Phase transition:**
+- Phase A — Work Mode: CLOSED / ACCEPTED WITH DOCUMENTED CHATGPT LIMITATIONS for the supported ChatGPT response-surface scope.
+- Phase B — Minimum Factory OS foundation: ACTIVE.
+- Phase C — First Website: DOWNSTREAM; begins only after Phase B minimum-foundation acceptance.
+- Phase D — Android App Builder and broader capabilities: PAUSED / DEFERRED.
+
+**Historical evidence preservation:** Do not rewrite WM-01 to WM-05 statuses or promote unverified native UI, screenshot fidelity, persistent cross-chat state, global command registration or background execution to PASS. The user's acceptance is bounded programme-level closeout, not retroactive proof of unavailable host capabilities.
+
+**Minimum foundation definition:** Created 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Minimum_Operational_Foundation_v1.0.md. It defines the minimum completion objective, authority model, Roadmap/Tracker state ownership, conversational action surface, approval gate, minimum-input rule, GitHub-backed recovery, end-to-end cycle, acceptance checklist and explicit non-requirements.
+
+**Initial work performed:** Recovered and inspected the current Roadmap, Progress Tracker, Command System Minimum Operational Map, Unified Operating System Specification, Universal Recovery Engine, Requirements Crosswalk, Specification Index, Master Technical Architecture and reconstructed Master Specification. Confirmed that the active branch remains documentation-only and that the command map is still a proposal; avoided treating it as an accepted executable registry. Applied the user-approved bounded closeout and minimum-input operating rule. Created the minimum foundation contract. No source-code, runtime, build, execution, installation, deployment, settings, merge or destructive changes were made.
+
+**Acceptance checklist status:**
+- MOF-01 identity/project boundary: PASS for this recovery and planning cycle; repeatable recovery remains to be tested.
+- MOF-02 authoritative Roadmap/Tracker use: PASS for this cycle; repeatability remains to be tested.
+- MOF-03 approval gate: PASS for this bounded documentation cycle; broader scenarios remain to be tested.
+- MOF-04 bounded Work Mode closeout: USER-ACCEPTED.
+- MOF-05 minimum action surface: SPECIFIED; operational cycle verification pending.
+- MOF-06 recovery: PARTIAL; records retrieved, full repeatable recovery test pending.
+- MOF-07 durable save/read-back: IN PROGRESS; new foundation record and this tracker update require fetch-back verification.
+- MOF-08 stop conditions: SPECIFIED; scenario evidence pending.
+- MOF-09 full recover-to-resume cycle: NOT YET TESTED.
+- MOF-10 final user acceptance: NOT STARTED.
+
+**Next active task:** Complete and verify the first minimum operating cycle (recovery → task selection → authority check → permitted work → correct stop → record → read-back → resume). Use existing records; do not create a parallel task database or broad command framework.
+
+**Approval boundary:** The user authorised continuation of the minimum rebuild. This does not authorise source-code changes, builds, execution, installations, deployments, settings changes, repository merges, destructive operations or scope expansion. Obtain separate exact-scope approval before any such action.
+
+**Change history:** 2026-12-19 — Recorded bounded Work Mode acceptance and Phase B activation following the user's explicit instruction.
