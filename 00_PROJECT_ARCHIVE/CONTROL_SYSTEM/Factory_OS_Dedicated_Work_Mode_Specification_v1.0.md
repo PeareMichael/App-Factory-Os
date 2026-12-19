@@ -936,7 +936,7 @@ This priority decision authorises documentation and read-only discovery/planning
 ### Controlling task sequence
 - **FWI-01 — Specification reconciliation:** VERIFIED. Crosswalk saved and read-back verified at `../CONTROL_SYSTEM/FWI-01_Interface_Specification_Reconciliation_v1.0.md`; approved interface hierarchy, button treatment, Main Menu, supporting controls, stale references, USER INPUT boundary and runtime limitations reconciled.
 - **FWI-02 — Runtime and integration discovery:** VERIFIED for Stage A ChatGPT host; Stage B standalone host NOT IDENTIFIED. Evidence: `../CONTROL_SYSTEM/FWI-02_Runtime_and_Integration_Discovery_v1.0.md`. Read-only capability and dependency map completed.
-- **FWI-03 — Minimum implementation plan and approval package:** PLANNED; depends on FWI-02. Produce a file-level change map, dependencies, safety/permission implications, repeatable test plan and exact-scope approval request.
+- **FWI-03 — Minimum implementation plan and approval package:** VERIFIED; exact Stage A scope, dependencies, 20 manual conversational acceptance checks and rollback saved/read-back verified at `../CONTROL_SYSTEM/FWI-03_Stage-A_Work-Mode_Interface_Implementation_and_Approval_Package_v1.0.md`. FWI-04 exact-scope approval requested.
 - **FWI-04 — Approved interface implementation:** AWAITING SEPARATE EXACT-SCOPE APPROVAL; depends on FWI-03. No source changes or builds are authorised by this roadmap acceptance.
 - **FWI-05 — Verification and user acceptance:** PLANNED/GATED; depends on FWI-04 and applicable approval for builds/execution/tests. Requires inspected evidence and explicit user acceptance.
 
