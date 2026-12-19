@@ -1790,3 +1790,18 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Interpretation:** The first scheduled opportunity at 08:00 UTC coincided with GitHub's documented high-load period; the 08:15 UTC opportunity has not appeared by the follow-up check. This is not yet enough evidence to attribute the issue to a bad cron expression or to change the workflow. GitHub may delay scheduled events; do not claim a successful schedule run or treat a manual/push run as a substitute.
 
 **Next action:** Check the full Actions history after the 08:30 UTC opportunity. If no schedule event appears after that opportunity and a reasonable queue delay, prepare a schedule-only change to an off-hour minute for exact approval; keep all job logic, branch checkout, permissions and other triggers unchanged. No workflow changes or manual dispatch were made.
+
+
+### 35.90 — Scheduled monitor pre-trigger integrity check
+
+**Date:** 19 December 2026 (UTC)  
+**Purpose:** Preserve the latest verification while awaiting the next genuine scheduled GitHub Actions event.
+
+- Rechecked workflow ID `460159478`: still active; workflow configuration on `main` remains unchanged, with cron `*/15 * * * *`, `workflow_dispatch`, and the scoped push trigger.
+- Rechecked the complete Actions run history for this workflow at approximately 08:19 UTC. The only observed run remains `50462258725`, event `push`, conclusion `success`; no genuine `schedule` event has appeared.
+- Independently fetched all four authoritative records from `integrated-operating-system-redesign`; each exists and is non-empty: Roadmap (284,109 characters), Progress Tracker (181,446), Current-State and Gap Register (16,497), and WorkAuto Command Specification (4,194).
+- This confirms the repository inputs are currently present, but does not prove the scheduled trigger works. The successful push run remains push-only evidence.
+- Next check: after the 08:30 UTC cron opportunity, inspect the workflow's full run history and, if a schedule run exists, inspect its job and logs. If no schedule run appears after a reasonable delay, prepare a narrowly scoped cron-only adjustment for approval; do not apply it without approval.
+- No workflow, source, permission, secret, deployment, or project-record content other than this progress entry was changed. The monitor remains read-only and free.
+
+**Verification boundary:** This checkpoint records a pre-trigger integrity check, not completion of scheduled automation.
