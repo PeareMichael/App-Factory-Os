@@ -1899,3 +1899,22 @@ This correction preserves the locked menu inventory and avoids introducing unapp
 **Affected records:** This roadmap's §§1, 3 and 7, together with this decision entry; Progress Tracker §48. Historical sections and prior checkpoints remain intact.
 
 **Status:** ACCEPTED SEQUENCE — Phase A ACTIVE; Phase B NEXT; Phase C DOWNSTREAM; Phase D DEFERRED. This is a planning/priority decision and does not itself mark any implementation, test, verification or acceptance milestone complete.
+
+
+### 35.47 PA-02 automated test execution evidence — 19 December 2026
+
+**Status:** EXECUTED LOCALLY — 7 PASSED, 0 FAILED, 0 SKIPPED.
+
+**Method:** Retrieved the exact committed test inputs from `integrated-operating-system-redesign` and reconstructed an isolated temporary workspace without modifying repository files. Ran the repository-defined command `npm test` from `work-menu-runtime/` using Node.js v22.16.0 and npm 10.9.2.
+
+**Verified input revisions:**
+- `work-menu-runtime/package.json` — blob `bd1d01c48e4da02fa71819df8a98b0038d5f4bf2`
+- `work-menu-runtime/ui.test.js` — blob `0cd39eaedc484d86e5a5c963d506bfb9d0198fed`
+- `work-menu-runtime/app.js` — blob `2225757d8ea2937c92ba542ffe27d77e68bb05d6`
+- `work-menu-runtime/state.js` — blob `899d4156f979dfab1d2ed91c89e43e4a742b497b`
+
+**Observed result:** Node test runner reported 7 tests, 7 passed, 0 failed, 0 cancelled, 0 skipped, 0 todo. Covered FOCUS default/toggling; independent mode controls; primary action foreground request and truthful blocker; registered handler routing/menu return; `/workauto` safe stop without gateway; `/workauto status` and `off`; and continuation stopping at approval.
+
+**Scope and limitations:** This is actual Node.js execution evidence for the committed state-contract harness. It is not a real-browser rendering test, screenshot pixel comparison, mobile viewport test, live ChatGPT integration test or end-to-end project-backend test. The temporary workspace was isolated; no application source, tests or repository runtime files were changed by test execution.
+
+**Phase A status:** PA-01 README reconciliation — VERIFIED. PA-02 Node state-contract tests — EXECUTED / PASS. PA-03 integration and remaining acceptance checks — OPEN. Phase A and the overall Factory OS goal remain NOT COMPLETE pending remaining evidence and explicit user acceptance.
