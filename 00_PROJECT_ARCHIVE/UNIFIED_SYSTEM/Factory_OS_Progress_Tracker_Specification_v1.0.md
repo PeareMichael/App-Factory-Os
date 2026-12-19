@@ -1025,3 +1025,9 @@ Added `work-menu-runtime/ui.test.js` and reran the full Node test suite against 
 | Real Factory OS command gateway | NOT IMPLEMENTED | No project backend connected |
 
 **Interpretation:** The runtime control wiring and state contract now have repeatable Node-based test evidence. The test harness does not substitute for browser/device acceptance or real project action integration. WM-02 remains IN PROGRESS, WM-04 remains PARTIAL, WM-05 remains BLOCKED, and the consolidated goal remains NOT COMPLETE.
+
+
+## 46. Frozen-menu presentation correction — 19 December 2026
+Static review identified decorative elements in the initial runtime draft that were not part of the frozen menu inventory. The runtime source was corrected to remove the extra header, footer/status strip and explanatory mode note. The entry view now contains only the approved primary controls, USER INPUT reserved presentation, divider and the two compact mode controls. FULL AUTO shows SIMULATION ONLY within its own ON label. The transient action-exchange region appears only after a primary action is selected.
+
+**Verification:** source read-back confirms the extra decorative elements are absent. The eight Node state/control-contract tests remain the available repeatable evidence. A real browser screenshot/device viewport check remains NOT TESTED; the local headless-browser attempt did not complete reliably and is not counted as a pass. Screenshot pixel match remains NOT VERIFIED.
