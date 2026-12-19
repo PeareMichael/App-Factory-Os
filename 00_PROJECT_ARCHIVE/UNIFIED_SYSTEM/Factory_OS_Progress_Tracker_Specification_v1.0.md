@@ -1231,3 +1231,14 @@ Static review identified decorative elements in the initial runtime draft that w
 **Current disposition:** WM-C03 review complete (user-confirmed button operation plus assistant review of roadmap content); no roadmap change proposed. WM-02 remains IN PROGRESS pending response-surface/host acceptance closeout. WM-04 remains PARTIAL; WM-05 remains BLOCKED. Phase A ACTIVE; Phase B NEXT. No source, runtime, deployment, settings or approval boundary changed.
 
 **Change history:** 2026-12-19 — Reconciled the user's all-buttons verification and recorded the completed no-change roadmap review.
+
+
+## 57. User-approved Work Menu visibility at action endpoints — 19 December 2026
+
+**Decision:** The user approved saving the recommendation that the Work Menu must be displayed at the end of every completed Work Mode action and whenever continuation is blocked or cannot proceed.
+
+**Operational rule:** Show the existing frozen Work Menu controls at those endpoints: NEXT STEP, RECOMMENDATIONS, REALIGN ROADMAP, plus the established USER INPUT (RESERVED / NOT WIRED), AUTO SPEED, FULL AUTO and FOCUS controls. Briefly state any blocker or required input/approval, then present the menu so the user can choose the next action.
+
+**Boundaries:** No design/inventory change, mode-state change, source/runtime implementation, USER INPUT wiring, background execution, durable cross-chat persistence or approval bypass is implied. This is a response-surface operating rule only. Existing Work Mode and phase statuses remain unchanged; this record does not close WM-02 or Phase A.
+
+**Change history:** 2026-12-19 — Recorded the user's explicit approval to save the Work Menu visibility rule into Factory OS.
