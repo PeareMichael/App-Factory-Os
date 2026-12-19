@@ -1441,3 +1441,21 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Remaining input:** The programme purpose is known, but the website subject/audience and what visitors should see or do remain unspecified in the inspected saved decisions. Next step is one focused product-brief question. Phase C remains read-only/planning only; all implementation/execution gates remain intact.
 
 **Change history:** 2026-12-19 — Recorded recovered purpose and read-only feasibility review of existing static runtime/test workflow; no gated activity performed.
+
+
+## 66. User decision — pause website and Android app goals — 19 December 2026
+
+**User decision (explicit):** The user confirmed that the First Website goal and the Android app development goal are to be paused for now. The clarification was specifically about those two goals; the user did not request deletion of all Factory OS goals or records.
+
+**Current state:**
+- Minimum Factory OS foundation / Phase B: COMPLETE / ACCEPTED.
+- First Website / Phase C: PAUSED / NOT CURRENT PRIORITY. The previous next action asking the user to define the website's purpose is suspended.
+- Android App Builder / Android app development: PAUSED / NOT CURRENT PRIORITY.
+- Replacement goal: NOT SELECTED. Assistant-proposed replacement goals are not adopted.
+- Existing Factory OS foundations, controls, records, evidence, history and approval boundaries remain unchanged.
+
+**Record handling:** Retain website/app records and historical decisions. Pause is not deletion or cancellation. No source-code, runtime, build, execution, installation, deployment, settings, merge or destructive action was performed.
+
+**Next task:** Await the user's direction before selecting a new active goal. Do not resume website or app planning/development without a new explicit user decision.
+
+**Change history:** 2026-12-19 — Recorded explicit pause of website and Android app goals.
