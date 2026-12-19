@@ -12,6 +12,8 @@
   --amber: #80633e;
   --amber-label: #b99a6d;
   --active: #365d43;
+  --red: #754343;
+  --red-label: #bd8585;
   font-family: Arial, Helvetica, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -103,10 +105,7 @@ button { font: inherit; }
   text-align: left;
   cursor: pointer;
 }
-.auto-speed { border-color: rgba(66,107,80,.62); background: rgba(66,107,80,.07); }
-.full-auto { border-color: rgba(70,95,124,.62); background: rgba(70,95,124,.07); }
-.auto-speed:hover { background: rgba(66,107,80,.12); }
-.full-auto:hover { background: rgba(70,95,124,.12); }
+.auto-speed, .full-auto { background: #080a0b; }
 .mode-heading { font-size: 15px; line-height: 1.2; font-weight: 700; }
 .mode-state { font-size: 11px; color: #858d93; white-space: nowrap; }
 .mode-action {
@@ -120,12 +119,20 @@ button { font: inherit; }
   font-weight: 700;
   letter-spacing: .2px;
 }
-.mode-toggle[data-mode="on"] { border-color: #426b50; }
-.mode-toggle[data-mode="on"] .mode-action { color: #159447; }
-.mode-toggle[data-mode="on"] .mode-state { color: #789b80; }
-.mode-toggle[data-mode="off"] { border-color: #465f7c; }
-.mode-toggle[data-mode="off"] .mode-action { color: #1674c9; }
-.mode-toggle[data-mode="off"] .mode-state { color: #8198b5; }
+.mode-toggle[data-mode="on"] {
+  border-color: var(--green);
+  background: rgba(66,107,80,.10);
+}
+.mode-toggle[data-mode="on"] .mode-action { color: var(--green-label); }
+.mode-toggle[data-mode="on"] .mode-state { color: var(--green-label); }
+.mode-toggle[data-mode="on"]:hover { background: rgba(66,107,80,.16); }
+.mode-toggle[data-mode="off"] {
+  border-color: var(--red);
+  background: rgba(117,67,67,.10);
+}
+.mode-toggle[data-mode="off"] .mode-action { color: var(--red-label); }
+.mode-toggle[data-mode="off"] .mode-state { color: var(--red-label); }
+.mode-toggle[data-mode="off"]:hover { background: rgba(117,67,67,.16); }
 .mode-toggle[data-mode="unknown"] { border-color: #353b40; }
 .mode-toggle[data-mode="unknown"] .mode-action { color: #858d93; }
 .mode-toggle:focus-visible { outline: 2px solid #aab3b8; outline-offset: 3px; }
