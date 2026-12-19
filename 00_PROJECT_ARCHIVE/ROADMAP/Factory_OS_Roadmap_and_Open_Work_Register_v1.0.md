@@ -2007,3 +2007,21 @@ The existing approved checklist remains the controlling work plan. Assistant-cre
 **Recommendation:** Keep WM-02 within the existing ChatGPT response-surface scope. The strongest next acceptance evidence for WM-C02 is a user-observed interaction with the separately rendered RECOMMENDATIONS control, if available, followed by recording the actual response. A typed selection demonstrates only the conversational command path; it does not prove a rendered-button tap, callback, native UI, device rendering or persistent state. If the rendered control is unavailable, retain NOT TESTED / NOT VERIFIED rather than simulating interaction.
 
 **Boundaries preserved:** No browser-runtime work, source-code changes, builds, deployment, automation activation, USER INPUT wiring, roadmap realignment or unrelated work was performed. The recommendation is not approval for implementation or a different primary menu action. WM-02 remains IN PROGRESS; WM-C02 remains PARTIAL; WM-04 remains PARTIAL; WM-05 remains BLOCKED.
+
+
+### 35.54 Approved REALIGN ROADMAP clarifications — 19 December 2026
+
+**Decision category:** PROJECT DECISION. **Status:** ACCEPTED by the user. **Change type:** Documentation-only clarification. **Approval boundary:** No source-code changes, runtime work, scope expansion, task resequencing or implementation permission is granted by this entry.
+
+The user approved all four proposed clarifications:
+
+1. **Browser-runtime history and current priority:** Preserve §§35.41–35.44 as historical records of the previously approved and implemented browser-runtime work, including its recorded source and Node-based test evidence. Distinguish that existing implementation from current active work: under §§35.45–35.46, further browser-runtime development remains PARKED FOR FUTURE and is not a Phase A prerequisite. Do not delete, rewrite or extend the existing runtime as part of this clarification.
+2. **RECOMMENDATIONS tap evidence:** Record the user's report that they tapped the separately rendered RECOMMENDATIONS control. The actual on-screen result has not yet been supplied in the evidence available for this record. Therefore classify this as USER-REPORTED TAP / OUTCOME UNKNOWN; retain WM-C02 as PARTIAL. Do not infer callback execution, native event delivery, device rendering, persistence or acceptance.
+3. **Phase A completion blocker:** Keep WM-02 IN PROGRESS, WM-04 PARTIAL and WM-05 BLOCKED. The remaining gaps are the observed outcome of the reported RECOMMENDATIONS interaction and any other acceptance evidence that the current supported ChatGPT response surface can genuinely provide; screenshot-level fidelity, native callback/device behaviour and durable cross-chat state must remain NOT VERIFIED / NOT TESTABLE where the host cannot demonstrate them. Do not create replacement tasks or promote statuses without evidence.
+4. **Phase B dependency:** Preserve the approved Phase A → Phase B → Phase C → Phase D sequence in §§35.45–35.46. Phase B remains NEXT, not active; do not begin the minimum Factory OS rebuild until Phase A has met its evidence-backed exit/acceptance conditions. Phase C remains downstream and Phase D deferred.
+
+**No change:** The frozen Work Menu, WM-01 to WM-05 task order, approved checklist authority, scope, project boundaries, automation states, USER INPUT status and all existing approval gates remain unchanged. This entry clarifies the interpretation of existing records; it does not resolve the outstanding evidence blocker or declare Work Mode complete.
+
+**Cross-reference:** Progress Tracker §52. Existing historical implementation and decision records remain intact.
+
+**Disposition:** FOUR CLARIFICATIONS ACCEPTED AND RECORDED; DOCUMENTATION ONLY; NO SOURCE OR RUNTIME CHANGES; PHASE A ACTIVE; PHASE B NEXT.
