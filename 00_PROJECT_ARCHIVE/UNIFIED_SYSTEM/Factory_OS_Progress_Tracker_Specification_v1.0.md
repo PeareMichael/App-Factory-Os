@@ -1609,3 +1609,27 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Stage 8 disposition:** **PARTIAL.** The existing browser-runtime suite is tested and passing, but the runtime acceptance criteria are not all covered and integrated Factory OS acceptance is not established. The passing suite does not close the gaps above.
 
 **Next safe action:** Prepare a narrowly scoped proposed test-only change list for the missing browser-runtime cases. Do not edit tests or source, install dependencies, build, deploy or integrate a host gateway without separate explicit approval. Any live host/controller implementation remains a distinct, separately gated scope.
+
+### 35.82 Stage 8 — proposed test-only coverage plan prepared; implementation approval outstanding — 19 December 2026
+
+**Controlling checkpoint:** Roadmap §35.71 remains the approved work order. Stage 8 follows the successful existing runtime CI result (§35.80) and the read-only gap review (§35.81). No roadmap reorder or new product goal is introduced.
+
+**Existing verified baseline:** GitHub Actions run `50453380387` completed on the `push` event at tested commit `b3c1768f6d2cfdea2ff3fa1ac6e2898205e111d3`; Node.js 22.24.0; `npm test`; 12 passed, 0 failed, 0 skipped. The workflow/runtime/test inputs were checked unchanged at the current branch head when this result was recorded. This is isolated browser-runtime test evidence, not integrated Factory OS acceptance.
+
+**Proposed test-only additions (not implemented):**
+1. **REALIGN_ROADMAP handler/return:** register a test handler, click only the REALIGN_ROADMAP button, assert the exact action identifier and foreground-only request, await the handler, and assert its result is displayed and the menu is restored.
+2. **Primary-action stop outcomes:** for NEXT_STEP, RECOMMENDATIONS and REALIGN_ROADMAP, exercise handler returns for `requiresApproval`, `requiresInput`, `blocked` and `completed`; assert /workauto stops when active and the primary menu returns. Keep each result tied to the exact returned stop reason.
+3. **Handler error:** exercise a thrown/rejected handler error; assert truthful error display, menu restoration and safe /workauto stop.
+4. **FULL AUTO preselection-only:** from a fresh test fixture, click FULL AUTO without clicking a primary action; assert no `factoryos:work-action` event, no handler invocation and no active action. Do not assert a separate lifecycle state such as IDLE unless the implementation actually exposes one.
+5. **FOCUS request propagation and stop boundaries:** verify a primary request carries the current FOCUS value when ON and OFF, and verify approval/input/blocker/completion stops are respected during /workauto. This can test the current handler contract; it cannot prove interruption suppression or a full operational FOCUS controller.
+
+**Explicitly not testable as a meaningful current-runtime feature:** AUTO SPEED route-selection effect. No route planner/router consumer exists in the inspected app.js/state.js runtime. Do not add a fake route consumer or a test that merely asserts the preference was copied into a request and call it route verification. A real route consumer would be a separate implementation scope requiring exact approval.
+
+**Separate integration gaps (not covered by test-only additions):** live ChatGPT host gateway, canonical command routing, durable/cross-chat state, real FULL AUTO controller, authoritative approval service, background execution, pixel-exact visual certification and integrated-system acceptance. Do not simulate these with mocks and report them as live integration.
+
+**Suggested file scope if later approved:** `work-menu-runtime/ui.test.js` only, unless test isolation proves a minimal test-only helper in that same test file is insufficient. No production source changes, package/dependency changes, workflow changes or settings changes are included. The existing `npm test` command would be the verification command, but its execution after edits needs to be explicitly included in the user's approval.
+
+**Current status:** PLAN PREPARED / NOT IMPLEMENTED / AWAITING EXACT USER APPROVAL. The user has approved the overall stabilisation roadmap and previously approved the existing CI run, but has not yet approved these new test-file edits or a post-edit test run. No test/source files were changed and no additional tests were executed in this step.
+
+**Next gated action:** Obtain approval for the exact test-only additions above in `work-menu-runtime/ui.test.js`, followed by the existing `npm test` command. If not approved, continue only with read-only evidence reconciliation and documentation within the approved roadmap.
+
