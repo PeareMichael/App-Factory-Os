@@ -643,6 +643,8 @@ Keep the existing order, labels, dimensions, placement, action routing and all o
 **Implementation status:** Permanent default presentation specification recorded. Native persistent rendering and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED unless independently implemented and tested.
 
 
+- **2026-12-19 — §3.18:** Added the professional dashboard visual refinement for the compact Work Mode milestone checklist.
+
 ## 3.17 Compact Work Mode checklist — approved colour-marker system
 
 **Status:** USER-APPROVED — 19 December 2026. This section is the current controlling colour-marker definition for the compact Work Mode checklist and supersedes conflicting marker meanings in earlier checklist wording. It changes presentation semantics only; it does not change task state, milestone scope, Progress Tracker authority, action controls or approval boundaries.
@@ -662,3 +664,25 @@ Populate and refresh the checklist only from the authoritative Progress Tracker 
 The checklist remains part of the Work Mode interface, alongside the existing primary actions and supporting controls in their already-approved hierarchy. All established button labels, order, colours, placement, command routing and approval boundaries remain unchanged.
 
 **Implementation status:** Approved presentation specification recorded. This documentation change does not establish native persistent UI, executable handlers or automatic Progress Tracker synchronisation; those remain separately subject to implementation and verification.
+
+
+## 3.18 Professional Work Mode checklist dashboard — approved visual refinement
+
+**Status:** USER-APPROVED — 19 December 2026. This section refines the visual presentation of the compact Work Mode checklist governed by §3.17. It does not alter the checklist's status meanings, tracker authority, milestone/task state, or existing action hierarchy.
+
+Render the checklist as a compact professional dashboard panel using the established Factory OS visual language:
+
+- Black/dark panel background with a restrained, subtle border and consistent internal spacing.
+- Active milestone identifier and concise title at the top, with a clearly legible textual state label aligned opposite it.
+- A thin divider between the milestone header, task list and next-action footer.
+- One task per row, with consistent alignment: a small status icon in a subtle status-tinted square, short task label, and concise uppercase state text aligned to the right where space allows.
+- Use restrained green, amber, grey and red accents only for their established status meanings. Keep the main text white/silver and secondary labels muted.
+- Highlight the current/next action in a dedicated footer row with a subtle divider and directional icon.
+- Use consistent row spacing, typography, icon sizing and alignment. Avoid decorative clutter, oversized headings, bright filled backgrounds, progress claims unsupported by the tracker, and long descriptions.
+- On narrow screens, keep task labels readable; allow state labels to move below or wrap rather than compressing the task text.
+
+**Required panel hierarchy:** active milestone header → compact task rows → next-action footer. The existing NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP controls remain immediately below the checklist in their separately approved order and colours. USER INPUT and supporting controls retain their existing approved positions.
+
+Use only the authoritative Progress Tracker state. A status icon and its text label must agree. Use **? NOT VERIFIED** if the underlying status cannot be confirmed. The professional styling must not imply that tracker synchronisation, native persistence or executable handlers exist when they have not been implemented and tested.
+
+**Implementation status:** Visual design approved and specified. ChatGPT conversational rendering may implement this presentation within the response; native persistent UI and application-level rendering/handlers remain separate implementation work.
