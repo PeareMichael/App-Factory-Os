@@ -7,7 +7,7 @@ Branch: integrated-operating-system-redesign
 
 ## 1. Primary objective
 
-Deliver a running, reliable Factory OS operating environment and then use its minimum essential development capability to produce, test and verify the first working website. Complete the minimum Factory OS foundation first; the next major delivery milestone is First Website Capability. Keep the immediate scope strictly limited to what is necessary for that outcome. Do not expand it into a complete Development OS, comprehensive Website Builder or broad software-development platform.
+Complete and verify the Factory OS Work Mode and Work Menu inside ChatGPT first, then use that working control centre to rebuild the minimum reliable Factory OS foundation. Once the rebuilt Factory OS is usable, deliver its first working website as the next downstream product milestone. Keep each stage limited to what is necessary for the agreed outcome; do not expand the immediate work into a complete Development OS, comprehensive Website Builder or broad software-development platform.
 
 Development Mode is a separate Factory OS mode/module from Work Mode. Website Builder is a distinct development capability alongside the planned Android App Builder. They may share essential Factory OS infrastructure but retain separate responsibilities and workflows. For the first website, implement only the minimum necessary slice of Development Mode and Website Builder.
 
@@ -26,23 +26,46 @@ The Android App Builder remains a future capability and is PAUSED / DEFERRED fro
 
 ## 3. Delivery roadmap
 
-### Phase A — Minimum running Factory OS foundation (current priority)
+### Phase A — ChatGPT Work Mode and Work Menu completion (current priority)
 
-Purpose: complete and verify the smallest reliable Factory OS operating environment needed to manage work and deliver the first website.
+Purpose: finish and verify the frozen Factory OS Work Mode and Work Menu as a usable in-conversation control centre.
 
-**Sequencing authority:** Section 29 is the ordered foundation work register and dependency map. Section 35.26 establishes First Website Capability as the next major milestone after the foundation is running; Section 35.27 records the user's approval of this realignment.
+Scope:
+- Preserve the approved frozen menu design, inventory, order, colours, positions and behaviour.
+- Complete the NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP action exchanges and correct menu-return sequencing.
+- Preserve independent AUTO SPEED and FULL AUTO semantics; FULL AUTO remains SIMULATION ONLY and neither mode bypasses input, approval, safety, scope or dependency gates.
+- Keep USER INPUT RESERVED / NOT WIRED.
+- Exercise the supported menu-to-action-to-return cycle and record only observed results.
+- Be truthful about ChatGPT response-surface limitations; do not claim a globally registered slash command, permanently pinned panel, durable cross-chat state or background execution without evidence.
 
-**Work scope:** read-only authority/document crosswalk; reconciliation of approved controls, commands and workflows; evidence-backed Progress Tracker and continuity foundations; minimum source-code workflow; and a proportionate feasibility definition for the first website's project, development and verification route. Keep the planned System Master, missing original Master Specification v1.0, reconstructed Master Specification and existing technical architecture documents distinct until provenance and authority are verified. Do not create or promote protected master documents as part of the crosswalk.
+**Sequencing authority:** Roadmap §35.45 and the accepted realignment in §35.46. The detailed WM-01 to WM-05 evidence and limitations remain preserved in the historical checkpoints.
 
 **Phase A exit criteria:**
-- The minimum Factory OS operating environment and its essential Work Mode workflow are usable to the extent supported by the current platform.
-- Current task, decisions, dependencies, approvals and evidence can be reconciled against authoritative records without inventing runtime capability.
-- The minimum source-code/repository workflow and first-website production/verification route are documented and feasible.
-- Scope, authority and approval boundaries are clear; no unsupported native runtime, background execution or persistent UI is claimed.
+- The supported ChatGPT Work Mode menu and all three action exchanges have been exercised.
+- Menu return sequencing and mode semantics are consistent with the frozen specification.
+- Actual evidence and remaining platform limitations are recorded accurately.
+- The interface is frozen after completion; no unapproved redesign or additional controls are introduced.
 
-### Phase B — First Website Capability (next major milestone)
+### Phase B — Rebuild the minimum Factory OS using Work Mode (next priority)
 
-Purpose: use the running Factory OS environment to produce, test and verify its first working website.
+Purpose: use the completed Work Mode as the control centre to rebuild and verify the minimum reliable Factory OS operating foundation.
+
+Open work, limited to what is essential:
+- Reconcile authoritative requirements, commands, workflows, records, dependencies and approval boundaries.
+- Establish the minimum reliable progress, continuity and repository/source workflow.
+- Identify and resolve only the dependencies necessary for a usable Factory OS foundation.
+- Verify the essential operating workflows and record evidence, blockers and limitations.
+- Keep browser-runtime work parked for future unless a separately approved, necessary dependency changes that decision.
+
+Exit criteria:
+- The minimum Factory OS operating environment is usable to the extent supported by the selected platform.
+- Current task, decisions, dependencies, approvals and evidence can be reconciled against authoritative records.
+- Essential workflows and the minimum source/repository process have been exercised and verified.
+- Scope, authority and platform limitations are explicit; no unsupported runtime or background capability is claimed.
+
+### Phase C — First Website Capability (downstream milestone)
+
+Purpose: use the rebuilt, running Factory OS environment to produce, test and verify its first working website.
 
 Open work, limited to what is essential:
 - Define the first website's minimum purpose, scope and acceptance criteria.
@@ -59,7 +82,7 @@ Exit criteria:
 - Reproduction/run instructions, source revision, evidence and known limitations are recorded.
 - The user can review and accept the first website deliverable.
 
-### Phase C — Deferred future development capabilities
+### Phase D — Deferred future development capabilities
 
 The Android App Builder remains PAUSED / DEFERRED and is not on the active critical path. Broader Development OS features, a comprehensive Website Builder, additional platforms/languages, package management, advanced terminal/shell capabilities and AI Build Brain remain future work. Reconsider them only after the first website milestone or when a demonstrated essential dependency requires a narrowly scoped addition.
 
@@ -104,12 +127,12 @@ Rationale: relevant checks during development can catch faults early and reduce 
 
 ## 7. Open decisions and blockers register
 
-1. Complete the read-only authority/document crosswalk. Keep the planned System Master, missing original Master Specification v1.0, reconstructed Master Specification and existing technical architecture documents separate until each document's provenance, purpose and authority are verified.
-2. Define the relationship, scope, contents, sequence and approval gates for the planned System Master, original Master Specification v1.0 (if recovered/verified) and Technical Architecture Addendum. No creation, promotion or protected-baseline designation is implied.
-3. Reconcile the minimum Factory OS foundation requirements and identify which controls/workflows are specified, conversationally available, implemented or still unverified.
-4. Define the minimum feasible website production route: first website purpose and acceptance criteria, project/repository structure, development environment, execution/hosting approach, testing and verification path. Select tools only where essential.
-5. Confirm the minimum Development Mode responsibility and first-website Website Builder slice. Development Mode's broader responsibility for developing Factory OS itself and external projects remains unconfirmed and must not be assumed.
-6. Preserve the Android App Builder as PAUSED / DEFERRED; do not reactivate its build-environment or device-verification work as current priorities without a new explicit decision.
+1. Complete the ChatGPT Work Mode and frozen Work Menu action-cycle acceptance work under Phase A; retain the actual evidence boundaries and unresolved platform limitations.
+2. After Phase A is complete, rebuild and verify the minimum Factory OS operating foundation using Work Mode, including the read-only authority/document crosswalk and essential command, workflow, progress, continuity and repository capabilities.
+3. Keep the planned System Master, missing original Master Specification v1.0, reconstructed Master Specification and existing technical architecture documents separate until each document's provenance, purpose and authority are verified. Define their relationship, scope, contents, sequence and approval gates without implying creation or protected-baseline designation.
+4. After the rebuilt Factory OS foundation is usable, define the first website's purpose, acceptance criteria, project/repository structure, development environment, execution/hosting approach, testing and verification path.
+5. Confirm only the minimum Development Mode responsibility and first-website Website Builder slice needed for Phase C. Do not assume broader responsibilities without a separate decision.
+6. Preserve browser-runtime work as PARKED FOR FUTURE and the Android App Builder as PAUSED / DEFERRED; do not reactivate either as current priorities without a new explicit decision.
 
 ## 8. Change control
 
@@ -1853,3 +1876,26 @@ This correction preserves the locked menu inventory and avoids introducing unapp
 **Autonomy:** Continue the work directly without repeatedly asking the user to reconfirm this priority or choose obvious next steps. Ask only when a genuine user decision, external permission, or access barrier is indispensable. Do not imply work continues in the background after a response ends.
 
 **Status:** PRIORITY GOAL — ACTIVE / NOT YET COMPLETE. Browser runtime — PARKED FOR FUTURE. Factory OS rebuild using Work Mode — downstream of this completion.
+
+
+### 35.46 Accepted roadmap realignment — ChatGPT Work Mode first, Factory OS rebuild second — 19 December 2026
+
+**Decision category:** PROJECT DECISION. **Status:** ACCEPTED by the user. **Implementation status:** ROADMAP AND TRACKER RECORDS UPDATED AND READ-BACK VERIFIED.
+
+**Approved sequence:**
+1. **Phase A — Finish and verify ChatGPT Work Mode and the frozen Work Menu.** Complete the three existing action paths, independent mode-control semantics, correct exchange/return sequencing and evidence-labelled manual checks.
+2. **Phase B — Rebuild the minimum Factory OS using the completed Work Mode.** Use Work Mode as the control centre to reconcile authoritative records and establish and verify the minimum reliable operating foundation and essential workflows.
+3. **Phase C — First Website Capability.** Begin only after the rebuilt Factory OS foundation is usable; produce, test and verify the first working website.
+4. **Phase D — Deferred future development capabilities.** Preserve the Android App Builder as PAUSED / DEFERRED and broader capabilities as future work.
+
+**Additional approved sequencing and scope corrections:**
+- ChatGPT Work Mode completion is the immediate active priority and takes precedence over the previous Phase A foundation-first ordering.
+- The Factory OS rebuild is the next goal after Work Mode completion; it is no longer treated as already complete or as a prerequisite that displaces Work Mode.
+- First Website Capability remains an approved downstream milestone, not the immediate next delivery target.
+- Browser-based Work Menu runtime development remains PARKED FOR FUTURE and is not a prerequisite for the current ChatGPT-first goal.
+- Preserve the frozen Work Menu design, all existing approval boundaries, USER INPUT RESERVED / NOT WIRED, and honest implementation/testing statuses.
+- Preserve all earlier roadmap decisions and historical checkpoints. This entry changes current sequencing; it does not erase the rationale or evidence recorded by earlier decisions.
+
+**Affected records:** This roadmap's §§1, 3 and 7, together with this decision entry; Progress Tracker §48. Historical sections and prior checkpoints remain intact.
+
+**Status:** ACCEPTED SEQUENCE — Phase A ACTIVE; Phase B NEXT; Phase C DOWNSTREAM; Phase D DEFERRED. This is a planning/priority decision and does not itself mark any implementation, test, verification or acceptance milestone complete.
