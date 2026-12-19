@@ -1459,3 +1459,29 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Next task:** Await the user's direction before selecting a new active goal. Do not resume website or app planning/development without a new explicit user decision.
 
 **Change history:** 2026-12-19 — Recorded explicit pause of website and Android app goals.
+
+## 67. User-approved stabilisation and core-integration work order — 19 December 2026
+
+**User instruction:** Start with the three identified problems, then add the remaining work to the Roadmap as an ordered sequence.
+
+**Approved order:**
+1. FOCUS verification.
+2. Work Mode command verification: NEXT STEP, RECOMMENDATIONS, REALIGN ROADMAP.
+3. Automation verification: AUTO SPEED and FULL AUTO.
+4. Formal current-state/gap register.
+5. Reconcile foundations and document authority.
+6. Define the minimum integrated core.
+7. Connect the single operating workflow.
+8. Verify reliability and acceptance.
+9. Decide evidence-based expansion.
+
+**Initial evidence review (source review only; no tests executed):**
+- FOCUS: UI test source covers default ON and ON/OFF switching, not full operational behaviour. Current conversational handling demonstrates minimum-interruption behaviour and retained approval boundaries in a bounded exchange. **PARTIAL.**
+- Work Mode commands: browser runtime supports registered handlers and test source covers a handler/return path; no connected live host handler was evidenced, and the documented no-handler path is BLOCKED. **PARTIAL.**
+- Automation: independent prototype controls and session-scoped state are present; FULL AUTO is SIMULATION ONLY; actual authoritative settings and real controller execution are NOT VERIFIED. **PARTIAL.**
+
+**Current active task:** Continue FOCUS verification first, then proceed to command verification, then automation verification. Do not skip ahead or treat prototype/test-source inspection as live integration evidence.
+
+**Authority:** User approval covers this ordered plan and documentation/roadmap recording. It does not authorise source edits, test execution, builds, installs, downloads, runtime/settings changes, deployments, merges, destructive actions or scope expansion. Obtain separate exact-scope approval before gated work. Preserve the accepted Minimum Operational Foundation, the frozen Work Mode theme, and the website/Android pause decisions.
+
+**Change history:** 2026-12-19 — Added the approved work order and preliminary evidence status; no source-code or runtime changes performed.
