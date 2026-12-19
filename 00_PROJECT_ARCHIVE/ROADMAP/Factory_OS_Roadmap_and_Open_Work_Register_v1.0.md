@@ -2350,3 +2350,18 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Current active task:** Complete the first verification tranche in the order above, beginning with FOCUS. The evidence review recorded here is preliminary and does not mark any of the three problems fully resolved.
 
 **Change history:** 2026-12-19 — Recorded the user's approved order: FOCUS verification → Work Mode command verification → automation verification → formal current-state/gap register → foundation reconciliation → minimum core definition → workflow integration → reliability/acceptance → expansion decision.
+
+### 35.72 FOCUS verification — bounded ChatGPT operating check — 19 December 2026
+
+**Check performed:** During the current authorised Factory OS review, FOCUS behaviour was checked against the approved operating rule: continue authorised work with minimum interruption; make routine decisions; preserve scope and approval gates; stop before actions requiring separate approval; disclose capability limits.
+
+**Observed results:**
+- Continued the read-only repository/specification review without asking the user to repeat available project context.
+- Made routine retrieval/order decisions without unnecessary interruption.
+- Kept the response and work narration concise.
+- Did not execute tests, change source/runtime/settings, install, build, deploy or merge; these remain separately gated and were not authorised by the planning instruction.
+- Explicitly distinguished source/test review from tests actually executed and from live integrated behaviour.
+
+**Result:** **PASS for this bounded ChatGPT conversational operating check.** Overall FOCUS remains **PARTIAL**, because this does not prove a connected runtime's continuous task handling, interruption suppression or live stop enforcement. The browser UI test source verifies the FOCUS toggle state only; no connected host handler or full FOCUS controller was evidenced.
+
+**Next:** Continue the approved first-three verification tranche with Work Mode command behaviour, then automation. Do not claim full FOCUS implementation or runtime acceptance from this bounded conversational check.
