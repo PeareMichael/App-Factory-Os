@@ -2435,3 +2435,15 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Verification:** Commit 03ff0cefabd908b3dcf04fc231e074d0dd96e7b4; read-back blob 815815689ca35ea5deae07bc1fd6f06c61cbeb14.
 
 **Next:** Map the single workflow against existing ChatGPT/GitHub capabilities and the browser prototype. Distinguish the bounded conversational workflow already demonstrated from missing live runtime integration.
+
+### 35.78 Minimum workflow capability map — bounded documentation route demonstrated — 19 December 2026
+
+**Deliverable:** Added Sections 10–11 to `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Minimum_Integrated_Core_Definition_v0.1_DRAFT.md`.
+
+**Result:** Mapped RECOVER → STATUS → NEXT STEP → CONTINUE → authority/approval check → permitted work → checkpoint/save → read-back verification → RESUME against the current ChatGPT + GitHub documentation workflow and isolated browser prototype. This work cycle demonstrated a bounded documentation route: recover authoritative records, select approved work, check scope, perform read-only review, save records, fetch them back and verify commits.
+
+**Disposition:** Stage 7 PARTIAL. The bounded conversational documentation workflow is demonstrated; a single integrated executable workflow is NOT IMPLEMENTED / NOT VERIFIED. The browser runtime has no connected host gateway, task-state service or approval service. ChatGPT cannot create future turns or continue after the chat becomes inactive.
+
+**Draft update verification:** Commit b439afea40ae60d2ff8545fa8a663d3620d08364; read-back blob 34b905437eb258a0d3238e1c524a2687f2776b9b.
+
+**Next:** Prepare the reliability test matrix and exact test-execution approval package. Do not execute tests until separately approved.
