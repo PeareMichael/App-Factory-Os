@@ -999,3 +999,20 @@ The Work Mode menu displayed by /work includes the existing three primary action
 The user may select one of the three primary actions from that menu. Once selected, do not repeat the primary controls during the selected action's active multi-step exchange. When that exchange reaches a genuine completion, decision point or blocked endpoint, show the same three controls again in their approved order and locked theme. This preserves both the entry-menu composition and the no-premature-continuation rule in Roadmap §35.34.
 
 This clarification changes no menu inventory, action meaning, layout, visual treatment, mode state, approval boundary or scope. It adds no control or feature.
+
+
+## 3.34 Work Mode completion menu visibility rule — user-approved
+
+**Status:** USER-APPROVED — 19 December 2026. This rule records the user's approval that the Work Mode action controls must be shown whenever an action cannot continue or reaches its completed/blocked endpoint, so the user can choose the next action without having to request the menu again.
+
+### Required response behaviour
+- At the end of every completed Work Mode action/exchange, display the existing Work Menu controls in their frozen approved layout and order: NEXT STEP, RECOMMENDATIONS, REALIGN ROADMAP.
+- Also retain the existing USER INPUT reserved/not-wired presentation and the compact AUTO SPEED, FULL AUTO and FOCUS controls in their established positions. Do not silently change any mode state.
+- If continuation cannot proceed because of a blocker, capability limit, missing essential input or approval gate, explain the specific reason briefly and show the same existing Work Menu controls so the user can choose or provide the required input.
+- Do not hide the controls merely because the assistant has reached the end of its current response. Do not claim the controls create background work, persistent settings or native/global command registration.
+- This is a response-presentation and interaction rule only. It does not add controls, change the frozen design, alter task order, grant authority, bypass approvals, wire USER INPUT, or authorise source/runtime changes.
+
+### Control and evidence boundaries
+The rendered controls are available in the current ChatGPT response only. Their display does not prove durable cross-chat persistence, native callbacks, background execution or platform-level registration. AUTO SPEED, FULL AUTO and FOCUS retain their separately defined meanings and authority limits. USER INPUT remains RESERVED / NOT WIRED.
+
+**Change history:** 2026-12-19 — Added following the user's explicit approval to save the Work Menu visibility recommendation into Factory OS.
