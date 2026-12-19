@@ -2244,3 +2244,45 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Next active task:** Review the existing Phase C First Website specification, scope, dependencies and approval requirements. Do not perform gated implementation.
 
 **Change history:** 2026-12-19 — Recorded explicit user MOF-10 acceptance and Phase B completion.
+
+
+### 35.68 Phase C First Website — read-only scope, specification, dependency and approval review — 19 December 2026
+
+**User instruction:** Begin Phase C with a read-only review of the First Website scope, specifications, dependencies and approval requirements; minimum input; no gated implementation.
+
+**Current authority:** MOF-10 acceptance and Phase B completion are confirmed by §35.67. The accepted First Website milestone in §§35.26–35.27 remains the controlling scope. The top-level historical roadmap wording and older architecture/Development Rules documents contain stale Android-first or earlier phase sequencing; those passages are preserved as history and do not override the accepted First Website decision. The Development Rules v1.0 document is explicitly DRAFT / NOT APPROVED. Do not treat it as an independent implementation approval.
+
+**Accepted minimum scope:**
+- Produce one real working website as the first end-to-end proof of Factory OS development capability.
+- Use only the minimum Development Mode workflow, Website Builder capability, development environment/toolchain, source workflow and testing/verification route needed for that website.
+- Keep Development Mode distinct from Work Mode and Website Builder distinct from Android App Builder.
+- Do not expand into a complete Development OS, comprehensive Website Builder, broad language/platform support, advanced terminal/package management, AI Build Brain, Goal 3 data-collection infrastructure, Android App Builder or MYAI. MYAI remains a separate project.
+
+**Specification and repository findings:**
+- The Roadmap §§3 Phase C, 35.26 and 35.27 provide the accepted milestone definition and scope boundary.
+- The repository tree on `integrated-operating-system-redesign` contains the Work Menu browser runtime and its tests, but no first-website project/source, dedicated First Website specification, Website Builder implementation, or website-specific test suite was found in the inspected tree.
+- No first-website purpose, audience, required pages/features, content, or measurable website acceptance criteria are yet specified in the controlling records inspected. This is the one essential product decision needed before the website requirements can be baselined.
+- No website project repository, target branch, development host/toolchain, run/build method, hosting/deployment target, or website test/verification environment is yet selected or evidenced.
+- The existing Master Technical Architecture v1.1 and Development Rules v1.0 include older Android-first framing. Preserve them; use the later accepted Roadmap decision §§35.26–35.27 for the current product direction. Do not undertake a broad architecture rewrite.
+
+**Dependency review:**
+1. Confirm the first website's purpose and essential user-facing outcome; derive measurable acceptance criteria.
+2. Confirm the project/repository location and minimum project structure.
+3. Complete the proportionate environment/toolchain feasibility review (legacy work package PA-06; review only).
+4. Define the minimum source-code workflow and repository safeguards (PA-05; planning only).
+5. Define the implementation/run/hosting and test/verification route (PA-07; implementation-ready plan only).
+6. Present an exact-scope implementation and execution approval package before any source edits, dependency/toolchain changes, downloads, installations, builds, code execution or deployment.
+
+**Legacy work-package dependency caution:** Roadmap §29.1/§29.2 lists PA-07 as dependent on PA-02, PA-05 and PA-06, and identifies PA-01/PA-02 authority/provenance work. Their recorded statuses are not silently changed by this Phase C review. Do not assume the entire old master-document workstream is required for the first website; resolve only dependencies demonstrably essential to the minimum deliverable. In particular, do not make Goal 3 a critical-path dependency without evidence and separate approval.
+
+**Approval boundaries:**
+- This instruction authorises read-only repository/specification review and documentation of findings.
+- It does not authorise website source-code edits, new project files, dependency changes, downloads, toolchain installation, build/run/test execution, deployment/public hosting, paid services, repository merges or destructive actions.
+- Each gated activity requires separate explicit approval for its exact scope. Approval to plan or specify is not implementation approval. Deployment/public release is not implied by permission to create or test a website.
+- Testing should be proportionate and relevant, but any execution/build/test action remains subject to its own approval gate.
+
+**Review result:** Phase C scope and governance are sufficiently defined at milestone level, but the website product brief and implementation prerequisites are not yet baselined. Phase C is ACTIVE for read-only discovery/planning only; implementation remains NOT AUTHORISED / NOT STARTED. The next essential input is the intended purpose of the first website.
+
+**Next action:** Ask the user what the first website should do. After that, prepare the minimum purpose/features/acceptance brief and continue read-only repository, environment and dependency planning. Do not implement until the separate exact-scope approval is received.
+
+**Change history:** 2026-12-19 — Recorded the Phase C read-only scope/specification/dependency/approval review; no implementation or execution performed.
