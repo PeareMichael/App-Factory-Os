@@ -2383,3 +2383,19 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Disposition:** PARTIAL. Prototype action construction and limited handler/blocked-path coverage exist. Full per-action interaction coverage, common typed/button routing and live host integration remain unverified/not implemented in the inspected runtime.
 
 **Required next verification:** With separate approval for test execution, run the existing test suite and add/verify a REALIGN_ROADMAP UI-handler case plus explicit per-action blocked/approval/return cases. Live gateway integration remains a separate implementation scope and requires its own exact approval.
+
+### 35.74 Automation verification — source and test-contract review — 19 December 2026
+
+**Review performed:** Read-only inspection of the Work Menu runtime, state model/tests, toggle host capability map, minimum implementation plan and Full AUTO Controller specification. No tests were executed and no source/runtime/settings changes were made.
+
+**Findings:**
+- AUTO SPEED and FULL AUTO are independent session controls. Their browser values are stored in sessionStorage for the current tab session; this is not durable account/project storage. Initial values are NOT VERIFIED until explicitly selected in that browser session.
+- AUTO SPEED is included in action requests, but the inspected runtime contains no route planner/router consumer. Selecting it changes the stored session preference only; an actual fastest-safe-route effect is not implemented/evidenced in this runtime.
+- FULL AUTO is displayed as SIMULATION ONLY. Selecting it changes only the preselector value in the inspected UI code; actual foreground action requests are still dependent on the user's later primary-action selection. The browser code contains no real controller, task orchestrator, policy/approval service, durable state store or background worker.
+- The UI test verifies independent toggle values and the SIMULATION ONLY label. It does not establish authoritative durable state, route-selection effects, a real controller, or background execution. The test does not explicitly assert that selecting FULL AUTO alone dispatches no action event.
+- The specifications correctly require AUTO SPEED to affect route choice only and FULL AUTO to stop at approval/input/blocker/completion boundaries. Those remain contracts, not proof of an integrated controller.
+- The current authoritative AUTO SPEED and FULL AUTO values remain NOT VERIFIED; no user setting was changed by this review.
+
+**Disposition:** **PARTIAL.** Prototype toggle semantics and session-scoped UI state are present. AUTO SPEED route consumption, authoritative durable state, live FULL AUTO controller integration and repeatable integrated acceptance remain unverified/not implemented in the inspected runtime.
+
+**Recommended verification gap:** If/when exact test execution approval is given, verify that selecting either mode alone starts no task; AUTO SPEED ON/OFF changes route selection only; FULL AUTO ON is READY/PRESELECTED while execution remains IDLE until a primary action; and approval/input/blocker/completion outcomes stop continuation. Real host/controller integration requires separate exact-scope approval.
