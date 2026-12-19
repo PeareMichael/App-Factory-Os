@@ -2171,3 +2171,16 @@ The user explicitly accepted the bounded ChatGPT Work Mode closeout, including i
 **Result:** Documentation save/read-back check MOF-07 is PASS for this cycle. This verifies durable GitHub documentation only; it does not prove a runtime, native command dispatcher, persistent UI or background execution. The full recover-to-resume operating cycle remains to be tested.
 
 **Next:** Continue with the first repeatable operating-cycle verification, beginning with recovery and authoritative state reconciliation.
+
+
+### 35.63 First GitHub-backed recovery cycle — observed and recorded — 19 December 2026
+
+**Test performed:** Re-fetched the controlling Roadmap, Progress Tracker and Minimum Operational Foundation from the active branch, then reconstructed the Factory OS project boundary, accepted bounded Work Mode closeout, active Phase B objective, downstream/deferred phases, current minimum-foundation checklist, approval limits and next active task.
+
+**Result:** The recovered state matched the saved records. MOF-06 is PASS for this observed GitHub-backed recovery run. This demonstrates recovery from the durable repository records during the active conversation; it does not demonstrate automatic cross-chat retrieval, persistent live state or background execution.
+
+**Evidence:** Minimum Operational Foundation v1.0 latest verified blob 62be509e1519c5805a6c8816cb0990106cd44084. Progress Tracker §59 records the recovery result and MOF-06 status. The full recover-to-resume cycle remains open pending remaining task-selection, stop-condition and resume evidence.
+
+**Next:** Continue the minimum end-to-end operating-cycle verification. Keep all source/runtime/build/deployment and other consequential changes behind their separate exact-scope approval gates.
+
+**Change history:** 2026-12-19 — Recorded the first observed GitHub-backed recovery test.
