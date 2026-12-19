@@ -1,0 +1,128 @@
+# FACTORY OS — CURRENT-STATE AND GAP REGISTER v1.0
+
+**Review date:** 19 December 2026  
+**Repository:** PeareMichael/App-Factory-Os  
+**Review branch:** integrated-operating-system-redesign  
+**Purpose:** A concise evidence-based baseline separating accepted foundations, implemented prototypes, tested contracts, verified behaviour, unresolved gaps and paused work. This register supplements — it does not replace — the authoritative Roadmap, Progress Tracker or component specifications.
+
+## 1. Status language
+
+- **USER-ACCEPTED:** explicitly accepted by the user against a stated scope.
+- **IMPLEMENTED:** source or a concrete working artefact exists.
+- **TESTED:** an identified test was actually executed and its result recorded.
+- **VERIFIED:** observed evidence supports the stated behaviour within the named scope.
+- **PARTIAL:** some evidence exists, but required behaviour/integration is missing or unverified.
+- **SPECIFIED:** documented design/contract exists; implementation is not implied.
+- **NOT VERIFIED / NOT IMPLEMENTED:** no sufficient evidence of the capability.
+- **PAUSED:** deliberately not current work; preserve records and do not resume without user direction.
+
+These statuses are not interchangeable. A source file or test case is not proof that a test passed; a passing isolated test is not proof of system integration.
+
+## 2. Accepted baseline
+
+| Area | Current status | Evidence / boundary |
+|---|---|---|
+| Minimum Operational Foundation (MOF v1.0) | USER-ACCEPTED; Phase B COMPLETE | User accepted MOF-10 with MOF-05 and MOF-08 retained as PARTIAL and ChatGPT limitations retained. See Roadmap §35.67 and Progress Tracker §63. |
+| Work Mode design and visual theme | USER-ACCEPTED / FROZEN | Preserve approved compact dark menu, labels, order, controls, spacing and behaviours. No redesign or rebuild without exact approval. |
+| ChatGPT + GitHub documentation cycle | VERIFIED within observed bounded cycles | Save/read-back and same-conversation fresh-turn recovery evidenced. Does not prove cross-chat automatic persistence or a native runtime. |
+| Website goal | PAUSED | Preserve all specifications/history. Do not resume without user reactivation. |
+| Android app goal | PAUSED | Preserve all specifications/history. Do not resume without user reactivation. |
+| Replacement Factory OS goal | NOT SELECTED | No assistant-proposed alternative goal is adopted without user approval. |
+
+## 3. Current Work Menu runtime
+
+The repository contains a small static browser runtime under work-menu-runtime using HTML, CSS and JavaScript modules. It is separate from the ChatGPT response interface and is not a live integrated Factory OS host.
+
+| Capability | Status | Evidence-based conclusion |
+|---|---|---|
+| Work Menu browser UI | IMPLEMENTED | index.html, styles.css and app.js render the compact menu and controls. |
+| State model and action request construction | IMPLEMENTED; test contracts exist | state.js defines three primary actions and foreground-only request objects. Test-source presence is not itself a test pass. |
+| Browser UI/state tests | TESTS PRESENT; historical CI successes recorded separately | Existing test suite and GitHub Actions workflow exist. No tests were executed during the 19 December source-review tranche. |
+| Live ChatGPT UI integration | NOT IMPLEMENTED / NOT VERIFIED | Runtime README explicitly says it is not connected to the ChatGPT conversation UI. |
+| Canonical Factory OS command gateway | NOT IMPLEMENTED / NOT VERIFIED | No connected live host handler was evidenced. |
+| Durable/cross-chat runtime state | NOT IMPLEMENTED | Browser sessionStorage is tab-session scoped; GitHub records remain the authoritative project records. |
+| Background worker / unattended execution | NOT AVAILABLE | No background controller or automatic future ChatGPT turns. |
+| Screenshot-exact visual certification | NOT VERIFIED | Original screenshot asset is not in the repository; written visual contract is followed but pixel match is not certified. |
+
+## 4. First three operating problems — source-review disposition
+
+### 4.1 FOCUS behaviour — PARTIAL
+
+**Evidence:** Browser UI test source verifies FOCUS defaults ON and can be switched OFF/ON. The runtime includes FOCUS in action requests. A bounded ChatGPT conversational operating check was recorded as PASS for minimum interruption, routine decisions, continuing permitted read-only work and preserving approval/capability boundaries.
+
+**Gap:** The browser runtime does not itself enforce continuous task handling or approval stops through a connected host/controller. The UI test checks toggle state, not operational FOCUS behaviour. The conversational check is not live runtime evidence.
+
+**Next verification:** Separately approved tests should cover eligible continuation, suppression of nonessential interruptions, essential-input stops, approval stops, blockers, completion and capability limits.
+
+### 4.2 Work Mode primary commands — PARTIAL
+
+**Evidence:** The state model recognises NEXT_STEP, RECOMMENDATIONS and REALIGN_ROADMAP. The three visible buttons use a common dispatcher and produce foreground-only requests. With no connected handler, the runtime reports BLOCKED, confirms no project work was executed, restores the menu and stops /workauto. Existing UI test source covers the NEXT_STEP no-gateway path and a RECOMMENDATIONS test-handler return path.
+
+**Gaps:**
+- No dedicated REALIGN_ROADMAP UI-handler/return test was found.
+- State tests construct all three requests, but do not test all three full UI/handler paths.
+- No typed command equivalents for all three primary actions were found in app.js.
+- No live Factory OS host handler or canonical command gateway was evidenced.
+- The browser event alone is not proof of connected execution.
+
+**Next verification:** With separate test-execution approval, run the existing suite and test each button's handler, blocked, approval and menu-return behaviour. Live gateway implementation is a separate approval-gated scope.
+
+### 4.3 AUTO SPEED / FULL AUTO — PARTIAL
+
+**Evidence:** The controls are independent. Browser values are stored in sessionStorage for the current tab. FULL AUTO is explicitly labelled SIMULATION ONLY. Selecting it preselects a mode; the runtime still requires a subsequent primary action request.
+
+**Gaps:**
+- AUTO SPEED is carried in action requests but no route planner/router consumer exists in the inspected runtime; actual route-selection effect is not implemented/evidenced.
+- FULL AUTO has no real controller, task orchestrator, policy/approval service, durable state store or background worker in the inspected runtime.
+- Existing UI tests cover independent values and the simulation label, but not authoritative persistence, real route effects or controller operation.
+- The test source does not explicitly assert that selecting FULL AUTO alone dispatches no action event.
+- Actual AUTO SPEED and FULL AUTO authoritative states remain NOT VERIFIED.
+
+**Next verification:** With separate test-execution approval, verify that selecting either mode alone starts no task; AUTO SPEED changes route preference only; FULL AUTO remains READY/PRESELECTED with execution IDLE until a primary action; and approval/input/blocker/completion outcomes stop continuation. Real controller integration is a separate exact-scope approval.
+
+## 5. Wider system gaps
+
+| Gap | Status | Practical consequence |
+|---|---|---|
+| Command system | SPECIFIED / PARTIAL | Command map exists, but no complete canonical dispatcher connected to a live host. |
+| Shared authoritative live task/session state | NOT IMPLEMENTED / NOT VERIFIED | Roadmap and Progress Tracker are document authorities, not a live runtime state service. |
+| Universal Recovery Engine | SPECIFIED; implementation not evidenced | Recovery contract exists, but no integrated engine is established. |
+| Approval enforcement in an integrated runtime | SPECIFIED / NOT VERIFIED | Policy and stop rules exist in documentation; live enforcement has not been demonstrated. |
+| Durable runtime store | NOT IMPLEMENTED | Browser sessionStorage is not durable project/account state. |
+| System-level integration test suite | NOT VERIFIED | Existing Work Menu tests are isolated runtime tests, not full Factory OS acceptance. |
+| Master architecture/document authority | PARTIAL / NEEDS RECONCILIATION | Overlapping documents and legacy direction statements create ambiguity. |
+| Repository branch integration | OPEN GOVERNANCE GAP | Active branch is integrated-operating-system-redesign; main was 426 commits behind at the audit point; no open PR was found. Do not merge without exact approval. |
+| Full system acceptance | NOT COMPLETE | MOF acceptance is bounded and must not be misrepresented as full integrated OS acceptance. |
+
+## 6. Architecture/document reconciliation rules
+
+1. Preserve historical specifications and accepted decisions; do not silently delete or rewrite them.
+2. Use the current accepted Roadmap and Progress Tracker for active work order and status.
+3. Keep the accepted MOF as the bounded operational foundation.
+4. Keep the approved Work Mode specification and frozen visual contract authoritative for menu appearance and semantics.
+5. Mark older Android-first or website-first architecture language as historical where it conflicts with the user's later pause decisions; do not reactivate either goal.
+6. Resolve only material authority/conflict/duplication needed for the minimum integrated core. Do not create another large architecture set.
+
+## 7. Recommended ordered work
+
+1. FOCUS verification.
+2. Work Mode command verification.
+3. AUTO SPEED / FULL AUTO verification.
+4. Complete and maintain this current-state/gap register.
+5. Reconcile foundation documents, architecture direction and document ownership.
+6. Define the minimum integrated core: identity/authority, current task/approval state, commands/actions, Work Mode controls, records and recovery.
+7. Connect one operating workflow: RECOVER → STATUS → NEXT STEP → CONTINUE → authority/approval checks → permitted work → checkpoint/save → read-back verification → RESUME.
+8. Verify reliability with proportionate, authorised component/integration/acceptance tests; report limitations and seek user acceptance against explicit criteria.
+9. Only after the minimum core is reliable, recommend the next expansion.
+
+The first three source-review tranches are recorded in Roadmap §§35.72–35.74 and Progress Tracker §§68–70. All three remain PARTIAL; the source review did not execute tests.
+
+## 8. Approval and scope controls
+
+This register and the ordered work plan authorise read-only review and documentation only. They do not authorise source-code edits, test execution, builds, downloads, installations, runtime/settings changes, deployments, merges, destructive actions or scope expansion. Each requires separate explicit approval for the exact scope. Planning approval is not implementation approval; implementation approval is not deployment/release approval.
+
+Preserve the accepted MOF, frozen Work Mode interface and paused website/Android decisions. Never represent a specification, simulation, test harness, historical CI result or conversational demonstration as a live integrated capability.
+
+## 9. Immediate next action
+
+Continue with the formal foundation/document-authority reconciliation only within read-only review and documentation scope. Keep test execution and all source/runtime implementation gated pending separate exact-scope approval.
