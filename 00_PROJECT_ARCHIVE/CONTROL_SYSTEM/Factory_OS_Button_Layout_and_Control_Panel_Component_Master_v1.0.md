@@ -748,3 +748,22 @@ The checklist refreshes after any meaningful task, status, evidence, dependency,
 9. Reopening Work Mode reconstructs the panel from authoritative records rather than relying on transient chat state.
 
 **Implementation status:** Workflow and presentation requirements are approved and documented. This specification does not itself implement persistent native rendering, automatic tracker reads, durable state, or executable application handlers. Those capabilities remain NOT IMPLEMENTED / NOT VERIFIED until built and repeatably tested.
+
+
+## 3.20 Screenshot-based cross-interface button and panel visual standard — user-approved 19 December 2026
+
+**Status:** USER-APPROVED — 19 December 2026. This is the latest controlling visual direction for Factory OS interfaces and supersedes conflicting earlier button geometry and colour treatments, including §§2, 3.15 and 3.16 wherever they differ. Earlier entries remain historical decision records.
+
+The user's Work Menu screenshot supplied on 19 December 2026 is the visual reference. Apply its consistent dark-panel presentation and button treatment across Factory OS interfaces, including Work Mode and Main Menu:
+
+- Black overall background and dark/black bordered control panels.
+- Consistent rounded/pill-shaped buttons, dimensions, spacing, typography and alignment; do not mix square-outline, pill-outline and unrelated filled-button styles within the interface family.
+- **NEXT STEP:** bright green filled button with white/silver lettering.
+- **RECOMMENDATIONS:** bright green filled button with white/silver lettering.
+- **REALIGN ROADMAP:** black/dark fill with a subtle grey outline and muted white/silver lettering, matching the screenshot's secondary treatment.
+- Preserve the established labels, order, action semantics, routing, placement hierarchy, approval boundaries and honest state labels. This visual update does not authorise changes to control behaviour or scope.
+- Apply the same component language to other Factory OS interfaces, adapting only layout density and responsive arrangement where required; retain role-appropriate colours and clear readable labels.
+
+Where the screenshot and earlier component specifications conflict on visual styling, this latest user-approved screenshot-based direction controls. Do not claim native application implementation or device-level acceptance solely from this specification update.
+
+**Implementation status:** Design direction approved and recorded. ChatGPT-rendered interfaces should follow it immediately. Persistent native rendering and application-level implementation remain separately subject to implementation and verification.
