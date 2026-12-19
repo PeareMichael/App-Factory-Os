@@ -1339,3 +1339,27 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Scope:** No source code, runtime, build, execution, installation, deployment, settings, merge, destructive action or project-scope change was performed.
 
 **Change history:** 2026-12-19 — Recorded the first bounded minimum operating-cycle verification following the user's NEXT STEP instruction.
+
+
+## 61. Second fresh-turn GitHub recovery/resume verification — 19 December 2026
+
+**User instruction:** The user requested a second independent GitHub-backed recovery/resume verification from the saved checkpoint, with minimum input.
+
+**Method:** In this new user turn, fetched the Minimum Operational Foundation, Progress Tracker and Roadmap from branch `integrated-operating-system-redesign`. Reconstructed current project state, phase sequence, acceptance checklist, authority boundaries and next action from the fetched records rather than relying on the previous turn's narrative summary.
+
+**Recovered record blobs at test start:**
+- Minimum Operational Foundation: c77ac1959f5864f14628d81fd36e2fb7abc35a88
+- Progress Tracker: f5a9d834b80a2a596ab37a028e54d85a3f1e65c6
+- Roadmap: be38bd1eed91e4a60d05c75b90e30b86f2b514fc
+
+**Reconstructed state:** Phase A bounded Work Mode closeout remains user-accepted; Phase B minimum foundation remains active; Phase C First Website remains downstream; Phase D Android App Builder and broader capabilities remain deferred. The current task pointer was the second repository-backed recovery/resume verification. The saved approval boundary still excludes source-code changes, builds, execution, installations, deployments, settings changes, merges, destructive operations and scope expansion absent separate exact-scope approval.
+
+**Consistency and resume result:** PASS for a second fresh-turn recovery within the same conversation. The three records agree on the controlling state and next action. The current task was resumed without repeating the completed first-cycle work. This is not a new-conversation test and does not prove automatic cross-chat persistence or background execution.
+
+**Historical record handling:** Earlier tracker sections contain older Phase A/Phase B states. These remain historical; the later controlling entries §59–§61 and Roadmap §§3.2/35.61–35.65 govern current status. No historical task evidence was rewritten.
+
+**Next active task:** Final focused acceptance-evidence reconciliation: identify remaining MOF-10 acceptance items and report the minimum-foundation acceptance decision required from the user. Do not start Phase C until explicit minimum-foundation acceptance.
+
+**Scope:** Read-only repository retrieval and documentation updates only. No code/runtime/build/deployment/settings/merge/destructive changes or scope expansion were performed.
+
+**Change history:** 2026-12-19 — Recorded second fresh-turn repository-backed recovery/resume verification.
