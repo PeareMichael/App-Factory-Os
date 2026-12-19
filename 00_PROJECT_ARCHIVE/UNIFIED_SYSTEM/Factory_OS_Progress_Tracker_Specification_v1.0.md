@@ -1571,3 +1571,22 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Status:** WAITING FOR EXPLICIT USER APPROVAL. No tests were executed. Passing isolated browser tests will not equal integrated Factory OS acceptance.
 
 **Verified draft commit:** b86a40c73a47f1bb14e4719aae0651a5643385d0. **Read-back blob:** f4be2c30c835abf8352ac0508abf7f5e7caeaded.
+
+### 35.80 Existing CI test run inspected — 19 December 2026
+
+**Result:** The existing Work Menu Runtime Tests workflow has already completed successfully on the active branch through its configured **push** trigger. This was not a manual workflow dispatch. The connected GitHub interface does not expose a workflow-dispatch operation, so no manual dispatch was attempted.
+
+**Run evidence:**
+- Workflow: `.github/workflows/work-menu-runtime-tests.yml` — active, with `workflow_dispatch` enabled.
+- Run: `50453380387` (run number 3), event `push`, branch `integrated-operating-system-redesign`.
+- Tested commit: `b3c1768f6d2cfdea2ff3fa1ac6e2898205e111d3`.
+- Job: `Node.js state-contract tests`, job ID `155676407317`.
+- Runner: Node.js `v22.24.0`; command: `npm test` (`node --test`) in `work-menu-runtime`.
+- Outcome: **12 passed, 0 failed, 0 skipped**; job and workflow conclusion `success`.
+- The fetched job log confirms all 12 named subtests completed successfully, including independent mode toggles, all three foreground action requests, FULL AUTO simulation-only behaviour, safe rejection, FOCUS toggling, truthful no-gateway blocking, registered handler return, and /workauto stop/repeat rules.
+
+**Current-head applicability check:** The active branch head is now `944c7c34219b1361457baefee4959f520996e38c`. The workflow file, package.json, state.js, state.test.js, app.js and ui.test.js have identical blob SHAs at the tested commit and current branch head. The 77 commits between those commits do not change these six tested workflow/runtime inputs. The passing run therefore remains applicable to the current Work Menu runtime test inputs.
+
+**Disposition:** The existing browser-runtime test suite is **TESTED — PASS (12/12)** for the current runtime inputs. This does not establish full integrated Factory OS acceptance: live host gateway integration, end-to-end typed command routing, persistent authoritative automation state, real FULL AUTO control, and the previously identified missing dedicated REALIGN_ROADMAP UI handler/return coverage remain outside this test result. No source/test edits, settings changes, manual dispatch, build, deployment, merge or release were performed in this review.
+
+**Next:** Continue Stage 8 by reviewing the remaining acceptance gaps and separating checks that can be verified from current repository evidence from those that require a separately approved implementation or live host environment.
