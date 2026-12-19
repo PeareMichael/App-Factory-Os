@@ -952,3 +952,18 @@ This clarification changes no menu inventory, action meaning, layout, visual tre
 **Required resolution:** An approved supported UI host/runtime and separately authorised implementation/test scope are required to finish WM-02 and the remaining WM-04 acceptance checks while preserving the frozen design. Further documentation-only updates cannot convert implementation gaps into PASS results.
 
 **Disposition:** Keep the goal open and blocked. Do not claim completion or user acceptance.
+
+
+## 43. Approved host/runtime scope expansion and recovery checkpoint — 19 December 2026
+
+**Approval:** The user explicitly approved expanding scope to identify and implement a supported UI host/runtime and test the frozen Work Menu. This supersedes the earlier §42 prohibition on source-code implementation only to the extent necessary for that approved host/runtime and Work Menu purpose. It does not authorise redesign, approximate visual substitution presented as exact, USER INPUT wiring, unrelated module changes, or silent mode activation. Deployment/public release is not assumed authorised by this approval.
+
+**Frozen visual authority:** The original user-approved Work Menu screenshot remains controlling. Preserve the approved compact theme, menu structure, primary action order and styling, supporting control positions, and USER INPUT RESERVED / NOT WIRED state. Do not redraw or approximate the screenshot and claim fidelity. The actual screenshot asset was not found in the inspected branch tree or accessible project-file search. Exact visual match remains NOT VERIFIED; do not ask the user to upload it again.
+
+**Host investigation:** The repository is public and writable through the connected GitHub integration. Recursive inspection of branch integrated-operating-system-redesign confirms that its tree contains Markdown documentation only; there is no existing UI source, build manifest, executable entry point, test harness, or screenshot asset. Recent commits are documentation-only and do not supply an application runtime. No supported host/runtime is yet identified.
+
+**Prototype evidence correction:** The conversational DIL menu shown after approval is only a response-level demonstration. Its action controls submit conversational requests and its toggle state is local to that rendered response/session. It is not a permanent /work interface, repository implementation, durable store, or cross-chat runtime. It does not complete WM-02 or provide callback/persistence/device acceptance evidence.
+
+**Next work:** Continue host/runtime discovery; assess concrete supported options and their actual access, state, deployment and test capabilities; implement only within the approved host/runtime scope and preserve the frozen design; exercise repeatable interaction and responsive tests; compare against the visual authority if it becomes accessible through existing project sources. Do not wire USER INPUT or activate automation settings. Do not claim a test passed without observable evidence.
+
+**Status:** Host/runtime identification IN PROGRESS; no runtime implementation or deployment yet. WM-02 IN PROGRESS; WM-03 COMPLETE at Stage A response-policy/specification level only; WM-04 PARTIAL; WM-05 BLOCKED; overall goal NOT COMPLETE. Continue within scope without unnecessary user prompts; report only genuine external permission/access/capability blockers.
