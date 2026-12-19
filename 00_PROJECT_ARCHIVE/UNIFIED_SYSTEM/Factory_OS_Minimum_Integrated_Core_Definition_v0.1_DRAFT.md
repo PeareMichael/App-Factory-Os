@@ -201,3 +201,35 @@ No source edits, execution, installation, build, deployment or merge is authoris
 The browser Work Menu prototype is not connected to the ChatGPT response surface, authoritative task store, command gateway or approval service. The current supported minimum can be operated conversationally with GitHub records, but cannot honestly be represented as a single integrated executable runtime.
 
 Before any software integration, prepare and obtain separate exact-scope approval for: (a) target host and supported interaction boundary; (b) exact files/components to change; (c) whether tests may be executed; (d) required dependencies/toolchain and any installation; (e) state and approval interfaces; (f) acceptance tests and rollback; and (g) exclusions. No source changes, tests, builds, installs or deployments are authorised by this draft.
+
+## 12. Reliability test matrix and exact next approval package
+
+### 12.1 Existing test suite — execution not yet authorised
+
+**Target:** existing GitHub Actions workflow .github/workflows/work-menu-runtime-tests.yml on branch integrated-operating-system-redesign. It uses Node.js 22 and runs npm test in work-menu-runtime. package.json maps npm test to node --test; no third-party test dependency is declared.
+
+Existing test-source coverage:
+- State tests: unknown initial automation values; independent AUTO SPEED/FULL AUTO toggles; foreground-only request construction for all three primary actions; FULL AUTO simulation-only preselection; rejection of unknown settings/actions.
+- UI tests: FOCUS default and ON/OFF switching; independent mode controls; NEXT_STEP no-gateway blocked path; RECOMMENDATIONS test-handler return; /workauto no-gateway stop; /workauto status/off; continuation only when a handler confirms another eligible step, with approval stop.
+
+Historical audit notes three successful CI runs for the browser runtime, but this work cycle has not executed the test suite. A current run is needed before reporting a fresh test result.
+
+### 12.2 Known coverage gaps — test design only
+
+- Add a dedicated REALIGN_ROADMAP UI handler/return test.
+- Add connected-handler tests for NEXT_STEP and blocked/approval/input/error/completion outcomes across all primary actions.
+- Assert that selecting FULL AUTO alone dispatches no primary action and leaves execution lifecycle IDLE.
+- Verify FOCUS operational effects rather than only the toggle state: continuation, reduced interruptions, and correct stop conditions.
+- AUTO SPEED route-selection consumer tests cannot be written meaningfully until a real route planner/router consumer exists.
+- Durable state, cross-chat continuity, live approval enforcement and FULL AUTO controller tests require real host services; do not simulate these as integrated acceptance.
+
+### 12.3 Exact approval requested for the next test action
+
+Approval requested is limited to:
+1. Manually dispatch the existing Work Menu Runtime Tests GitHub Actions workflow on integrated-operating-system-redesign.
+2. Execute the workflow's existing npm test command in work-menu-runtime using its configured Node.js 22 runner.
+3. Inspect and record the resulting run status and test output.
+
+This limited approval would NOT include source/test-file edits, adding coverage, dependency installation, builds beyond the existing test workflow, other workflow dispatches, settings changes, deployment, merge, release, destructive actions or live gateway/controller integration. Any such work needs separate exact-scope approval. A passing browser-runtime test run will not constitute integrated Factory OS acceptance.
+
+**Current status:** WAITING FOR EXPLICIT APPROVAL TO EXECUTE THE EXISTING TEST SUITE. No test has been run as part of this work cycle.
