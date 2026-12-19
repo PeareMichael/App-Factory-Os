@@ -1981,3 +1981,20 @@ The user invoked `/workauto`. The assistant re-read the current Progress Tracker
 The current statuses remain unchanged: WM-01 COMPLETE; WM-02 IN PROGRESS; WM-03 COMPLETE at Stage A response-policy/specification level only; WM-04 PARTIAL; WM-05 BLOCKED. Phase A remains ACTIVE; Phase B NEXT; Phase C DOWNSTREAM; Phase D DEFERRED. The typed /workauto continuation path was exercised in this conversation, but this does not verify a rendered-button tap, native callback, device layout, durable cross-chat state or background execution.
 
 The existing approved checklist remains the controlling work plan. Assistant-created acceptance checklists and audits are supporting evidence only. Continue WM-02 using the existing menu-first flow and frozen controls. Do not extend the browser runtime, alter application source, wire USER INPUT, activate automation settings, deploy or change unrelated modules. Preserve NOT TESTED/NOT VERIFIED for evidence that requires user device interaction or an unavailable native host.
+
+### 35.52 ChatGPT Work Mode typed NEXT STEP journey — 19 December 2026
+
+**Observed action:** The user submitted the explicit conversational instruction `Factory OS /work — NEXT STEP`, directing continuation of the existing approved WM-02 task without scope expansion or bypassing approval boundaries.
+
+**Execution performed:** The assistant re-read the authoritative Progress Tracker, Roadmap and Dedicated Work Mode specification from `integrated-operating-system-redesign`; resolved WM-02 — ChatGPT response-surface completion — as the current active task; checked the existing WM-01 to WM-05 sequence and scope restrictions; and continued only within the approved response-surface/documentation boundary. The active task and its dependencies were not replaced by an assistant-created checklist.
+
+**Acceptance interpretation:**
+- Typed conversational NEXT STEP request: OBSERVED WORKING for task recovery and continuation in this chat.
+- WM-02 remains IN PROGRESS. This single typed invocation does not complete the three action journeys or the overall response-surface task.
+- The separately rendered NEXT STEP button, its callback, native UI event delivery and device rendering remain NOT TESTED / NOT VERIFIED. A typed instruction is not evidence of a rendered-control tap.
+- AUTO SPEED and FULL AUTO were not activated or changed. USER INPUT remains RESERVED / NOT WIRED. No source code, build, runtime, deployment or unrelated module was changed.
+
+**Next eligible work:** Continue the existing WM-02 response-surface action journeys within supported conversation interactions. Retain explicit evidence boundaries for any interaction requiring a real rendered-control tap or device observation. Browser runtime remains parked for this Phase A priority.
+
+**Disposition:** Record this as one observed typed NEXT STEP journey only. Do not promote WM-02, WM-04 or WM-05 status on this evidence alone.
+
