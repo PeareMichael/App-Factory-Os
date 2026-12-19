@@ -277,3 +277,15 @@ The accepted `/work` command has one mandatory startup outcome: activate Dedicat
 The Work Menu remains available while Work Mode is active. This command-to-menu binding is part of the `/work` command definition and must be preserved by any future command registry, dispatcher, menu redesign or runtime implementation. A response that only announces activation or status without presenting the menu is non-compliant.
 
 No runtime implementation or persistent native menu is claimed by this documentation clarification.
+
+
+## 16. User-approved /workauto command addition — 19 December 2026
+
+**Status:** USER-APPROVED; runtime implementation added, verification pending.
+
+Add `/workauto` as a Dedicated Work Mode progression command:
+- `/workauto` and `/workauto on` enable session-scoped automatic NEXT STEP progression.
+- `/workauto off` disables it.
+- `/workauto status` reports the current session state.
+
+The command reuses the existing NEXT_STEP Work Action handler. It repeats only when the handler explicitly confirms another eligible step with `continueEligible: true`. Approval/input requirements, blockers, completion, errors or missing eligibility stop the loop. This command does not alter FULL AUTO or AUTO SPEED, grant approval, expand scope, create background execution or claim literal self-clicking of a ChatGPT response button. See `Factory_OS_WorkAuto_Command_Specification_v1.0.md` for the detailed contract.
