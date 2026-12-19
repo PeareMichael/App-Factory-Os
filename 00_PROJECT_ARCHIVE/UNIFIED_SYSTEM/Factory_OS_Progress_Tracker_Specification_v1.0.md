@@ -1561,3 +1561,13 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Verified commit:** b439afea40ae60d2ff8545fa8a663d3620d08364. **Read-back blob:** 34b905437eb258a0d3238e1c524a2687f2776b9b.
 
 **Next:** Prepare reliability test matrix and exact test-execution approval package. No tests executed.
+
+## 75. Reliability test matrix prepared; execution awaits approval — 19 December 2026
+
+**Deliverable:** Section 12 added to Factory_OS_Minimum_Integrated_Core_Definition_v0.1_DRAFT.md. Existing test coverage and known gaps are mapped. Existing GitHub Actions workflow uses Node.js 22 and runs npm test in work-menu-runtime.
+
+**Exact approval requested:** Manually dispatch only the existing Work Menu Runtime Tests workflow on integrated-operating-system-redesign; run its existing npm test command in work-menu-runtime with the configured Node.js 22 runner; inspect and record the result. No source/test edits, dependency installation, additional workflows, build/deploy, settings change, merge, release, destructive action or live integration is included.
+
+**Status:** WAITING FOR EXPLICIT USER APPROVAL. No tests were executed. Passing isolated browser tests will not equal integrated Factory OS acceptance.
+
+**Verified draft commit:** b86a40c73a47f1bb14e4719aae0651a5643385d0. **Read-back blob:** f4be2c30c835abf8352ac0508abf7f5e7caeaded.
