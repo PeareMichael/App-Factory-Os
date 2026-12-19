@@ -952,3 +952,40 @@ The approved USER INPUT presentation/placement remains valid. Its submission beh
 This realignment authorises specification reconciliation, documentation, tracker alignment and read-only discovery/planning only. It does not authorise source-code edits, builds, execution, installation, dependency/toolchain changes, deployment or automation-mode changes. Obtain separate explicit approval for FWI-04 and any gated build/test actions. Do not claim native persistence, executable handlers or completed tests without implementation evidence.
 
 **Change history:** 2026-12-19 — Added the accepted five-stage delivery sequence, FWI task binding, PA-02 historical-reference rule and USER INPUT decision boundary.
+
+
+## 3.33 Current Work Mode presentation and menu-first exchange rule — controlling update
+
+**Status:** USER-APPROVED — 19 December 2026. This section aligns the older Work Mode specification with Roadmap §§35.32, 35.34 and 35.35 and Component Master §9. It does not erase earlier decisions or change their historical record.
+
+### Locked compact visual standard
+- Black background and dark bordered panel.
+- Compact original proportions, rounded/pill control shapes, typography, spacing and menu structure.
+- Three primary controls vertically stacked in this exact order, with black centres and silver lettering:
+  1. **NEXT STEP** — muted forest-green outline (`#426B50`; label reference `#789B80`).
+  2. **RECOMMENDATIONS** — muted slate-blue outline (`#465F7C`; label reference `#8198B5`).
+  3. **REALIGN ROADMAP** — muted amber-orange outline (`#80633E`; label reference `#B99A6D`).
+- USER INPUT and compact mode controls retain their established positions and dark treatment. USER INPUT remains **RESERVED / NOT WIRED**.
+- This locked standard supersedes older square-corner/double-outline, bright-filled, or all-green recommendation descriptions wherever they conflict. Preserve those descriptions as historical records only.
+- No redesign, recolouring, resizing, reinterpretation, additional controls, menus or features unless the user specifically requests a design change.
+
+### Menu-first interaction rule
+1. `/work` silently applies Factory OS context and displays only the Work Mode menu. Do not show an activation preamble or require a second `/menu`.
+2. Show AUTO SPEED and FULL AUTO in the established compact mode-controls area. They are independent settings; showing them does not change either state.
+3. The user selects an existing menu option. Complete that option's exchange without prematurely showing NEXT STEP, RECOMMENDATIONS or REALIGN ROADMAP.
+4. Show the three primary controls only when the exchange reaches a genuine completion, decision point or blocked endpoint, in their approved order and locked theme.
+5. Keep `/menu` independent. Preserve checklist/progress authority, existing command meanings, recovery, approval boundaries and response-surface limitations.
+
+This menu-first rule supersedes older instructions in this specification that require the three primary controls to remain visible on every response or throughout every active Work Mode exchange. Those older statements remain historical and must not govern current response timing.
+
+### Automation and authority boundaries
+- AUTO SPEED and FULL AUTO remain independent. AUTO SPEED affects route efficiency only. FULL AUTO is a pre-selector for the next selected primary action, not a start control; Stage A remains SIMULATION ONLY.
+- Neither setting is silently enabled by startup, navigation, recovery or continuation. Unknown state is NOT VERIFIED.
+- Neither setting bypasses input, approval, safety, scope or authority gates. No background/unattended execution or durable cross-chat state is implied.
+- The checklist is sourced from the canonical Progress Tracker; if current tracker evidence cannot be retrieved, state NOT VERIFIED rather than inventing task state.
+- No USER INPUT submission is accepted or processed until its behaviour is separately defined and approved.
+
+### Delivery and implementation status
+Roadmap §35.35 controls the consolidated WM-01 to WM-05 delivery sequence. The earlier FWI sequence remains relevant as historical specification/approval evidence but does not replace the active WM sequence. This update is documentation reconciliation only: no source-code edits, builds, code execution, installation, dependency/toolchain changes, deployment, Stage B host selection, USER INPUT processing or automation-mode activation is authorised. The verified target remains the ChatGPT response surface; do not claim native runtime, durable UI/state, registered slash commands or background execution.
+
+**Change history:** Added as the current controlling interpretation while preserving earlier Work Mode decisions and their provenance.
