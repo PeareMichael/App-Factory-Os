@@ -206,3 +206,25 @@ When the user invokes `/work`, silently apply the established Factory OS operati
 ## 15.2 Current /work startup arrangement — user-approved
 
 Use this startup sequence: **CONTINUE** (with SPEED alongside it) → **SPEED** (non-toggle fastest-safe-route action) → **STATUS** → **PROGRESS TRACKER**. Then display **AUTO SPEED** and **FULL AUTO** as independent ON/OFF controls using their actual authoritative states. Do not run a separate AUTO activation step, and never silently enable either toggle. SPEED is an action, not a toggle; AUTO SPEED is the ON/OFF efficiency preference. If either state cannot be verified, report NOT VERIFIED/UNAVAILABLE. All hidden startup checks, existing menu items and approval boundaries remain in force.
+
+
+## 10.1 Mandatory repository memory and continuity
+
+**Decision:** PERMANENT RULE — user-approved on 19 December 2026.
+
+Whenever ChatGPT works on Factory OS, it must preserve the relevant ChatGPT operating behaviours and project continuity information in the existing Factory OS repository Memory section. This is a standing requirement across work sessions, not an optional end-of-task extra.
+
+The rule requires ChatGPT to:
+
+1. **Save durable operating context:** Record material ChatGPT behaviour instructions, approved interaction preferences, command meanings, working-mode rules, user-approved decisions, project boundaries and other durable context needed to continue Factory OS consistently.
+2. **Maintain the existing Memory section:** Find and use the repository's existing Memory section/register. Update the appropriate existing record and its index or links where needed. Do not create a duplicate memory system or scatter competing copies across documents.
+3. **Preserve work continuity:** At meaningful milestones and before ending a substantial work sequence, record the active goal, phase, controlling checklist/roadmap, current task, completed and outstanding work, blockers, required user input, relevant approvals, next eligible action and evidence pointers.
+4. **Recover before resuming:** At the start of a new Factory OS session, retrieve the relevant Memory section and latest recovery checkpoint, then verify the current authoritative specifications, roadmap, Progress Tracker and repository state before relying on remembered status.
+5. **Verify every repository write:** After changing a memory or continuity record, fetch it again and confirm the saved content, exact repository path, branch, resulting commit and relevant blob/content identifier. A write response alone is not sufficient verification.
+6. **Respect authority and freshness:** Memory is a continuity aid, not permission or a substitute for authoritative specifications, current user instructions, explicit approvals, source records or test evidence. Newer explicit user decisions and higher-authority records prevail. Preserve material history and flag conflicts rather than silently resolving them.
+7. **Keep records concise and useful:** Prefer clear summaries and links to authoritative records over duplicating whole specifications, transcripts, source files or logs. Label proposals, assumptions, unverified states and historical information accurately.
+8. **Protect sensitive information:** Never store credentials, access tokens, private keys or security answers. Store personal or sensitive information only when explicitly requested, appropriate and necessary.
+9. **Report failures truthfully:** If the existing Memory section cannot be located, accessed, updated or verified, state exactly what failed and what remains unsaved/unverified. Never claim that information has been remembered or safely preserved in the repository without evidence.
+10. **Preserve approval boundaries:** Permission to maintain Factory OS documentation and memory does not authorise source-code edits, builds, command execution, installations, releases or other separately gated actions.
+
+This rule applies to all Factory OS workstreams and workflows unless the user explicitly changes or suspends it. It does not apply to MYAI or merge the two projects.
