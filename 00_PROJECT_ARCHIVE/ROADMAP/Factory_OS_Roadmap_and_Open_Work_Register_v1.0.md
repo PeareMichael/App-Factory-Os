@@ -1763,3 +1763,16 @@ This clarification changes no menu inventory, action meaning, layout, visual tre
 **Completion blocker:** The currently evidenced ChatGPT response surface and repository tools do not provide a verified way in this workstream to reproduce and prove the exact frozen screenshot-level controls, native callback execution, narrow-screen rendering or durable state. The repository branch contains specifications, not an identified standalone UI runtime or test harness. Do not work around this by redesigning the interface, inventing controls, claiming unsupported capabilities or changing the approved scope.
 
 **Safe closeout decision:** Record all supported conversational rule checks and automation boundaries as reviewed; retain NOT VERIFIED/NOT TESTABLE results for unavailable capabilities. Do not mark the consolidated goal COMPLETE or request acceptance until the outstanding WM-02/WM-04 evidence gap is resolved within the approved design and scope.
+
+
+### 35.40 Repository capability audit — Stage A implementation boundary — 19 December 2026
+
+**Inspection result:** Recursive tree inspection of branch `integrated-operating-system-redesign` returned 48 entries: 10 directories and 38 files. All 38 files are Markdown. No source-code files, UI project, build manifest, executable entry point, automated test harness or screenshot asset is present in the inspected branch tree.
+
+**Effect on completion:** WM-02 remains IN PROGRESS because this branch cannot supply an executable interface or prove exact screenshot-level rendering and real control callbacks. WM-04 remains PARTIAL because native callbacks, pixel comparison and device rendering cannot be tested from this repository. WM-03 is complete at Stage A response-policy/specification level only. WM-05 remains BLOCKED. The consolidated goal is NOT COMPLETE.
+
+**Authority boundary:** Current approval covers Stage A response-surface work and conversational checks. It does not authorise creating a new application runtime, source-code implementation, builds, execution, installation, deployment, durable storage or Stage B work. No such work was performed. Expanding the scope to build or select a host requires explicit approval.
+
+**Required resolution:** An approved supported UI host/runtime and separately authorised implementation/test scope are required to finish WM-02 and remaining WM-04 acceptance checks while preserving the frozen visual design. Further documentation-only updates cannot honestly convert these implementation gaps into PASS results.
+
+**Disposition:** Keep the goal open and blocked. Do not claim completion or user acceptance.
