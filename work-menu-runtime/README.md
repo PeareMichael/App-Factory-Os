@@ -54,7 +54,9 @@ When `/workauto` is enabled, the intended operating cycle is continuous NEXT STE
 
 FOCUS ON applies throughout: suppress nonessential narrative and interruptions, make routine decisions within the approved scope, and do not bypass approval boundaries.
 
-**ChatGPT host limitation:** this rule records the required operating behaviour, but the current ChatGPT response surface cannot physically auto-click its own rendered NEXT STEP control or autonomously create another user turn. A continuation therefore requires a user-triggered NEXT STEP control or a new user message. The assistant must not claim that automatic selection, background execution or unattended continuation has occurred. The browser runtime's separate handler-based continuation contract does not remove this ChatGPT host limitation.
+**ChatGPT host limitation:** the assistant cannot physically auto-click a rendered control or create a new user turn after the response ends, and must not claim background execution. Within an active continuation exchange, however, the assistant must continue through successive eligible NEXT STEP tasks from the user's existing approved checklist without asking the user to press NEXT STEP repeatedly. The platform turn boundary is a capability limit, not permission to replace continuous continuation with repeated manual prompts. The browser runtime's separate handler-based continuation contract does not remove this ChatGPT host limitation.
+
+**Approved checklist authority:** the user's existing approved checklist and authoritative Progress Tracker are the controlling work plan. Never replace, reconstruct, reorder or silently alter them. Assistant-created acceptance checklists, audits and test matrices are supporting evidence only; the PA-03 acceptance checklist must not displace the approved work sequence. Re-read the approved tracker state before each continuation cycle. If it cannot be retrieved or verified, report NOT VERIFIED rather than inventing a substitute. See §42 of `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md`.
 
 ## Explicit limitations and verification status
 
