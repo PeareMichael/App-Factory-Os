@@ -7,11 +7,9 @@ Branch: integrated-operating-system-redesign
 
 ## 1. Primary objective
 
-Complete the minimum reliable ChatGPT-based Factory OS rebuild as quickly as practical, using the existing Work Mode and Work Menu as its current operating surface and closing only the remaining supported Work Mode acceptance items needed to proceed. Build and verify one complete operational slice, backed by authoritative GitHub records and repeatable recovery/verification. Once the rebuilt Factory OS is usable and accepted, deliver its first working website as the next downstream product milestone. Keep the immediate rebuild deliberately small; do not expand it into a complete Development OS, comprehensive Website Builder or broad software-development platform.
+Maintain and improve the accepted minimum ChatGPT-based Factory OS foundation without reopening completed work unnecessarily. The minimum foundation (Phase B) is COMPLETE / ACCEPTED. The First Website capability and Android App Builder / Android application development are PAUSED / NOT CURRENT PRIORITIES by the user's explicit decision on 19 December 2026. Their existing specifications, history and records are retained; neither is an active delivery goal. No replacement product-development goal has been selected. Do not infer or introduce a new main goal from assistant recommendations; await the user's direction before establishing one.
 
-Development Mode is a separate Factory OS mode/module from Work Mode. Website Builder is a distinct development capability alongside the planned Android App Builder. They may share essential Factory OS infrastructure but retain separate responsibilities and workflows. For the first website, implement only the minimum necessary slice of Development Mode and Website Builder.
-
-The Android App Builder remains a future capability and is PAUSED / DEFERRED from the active critical path. The prior Android-first delivery assumption is superseded by the accepted First Website Capability decision. MYAI remains a separate future project with independent source, records, approvals and workflows; it is not part of this first-website scope.
+Factory OS and MYAI remain separate projects with independent records, approvals and workflows. Existing Work Mode and repository approval boundaries remain unchanged. Pausing the website and app goals does not authorise cancellation, deletion or rewriting of their historical records, nor does it authorise source-code, runtime, build, deployment or other consequential changes.
 
 ## 2. Guiding principles
 
@@ -26,7 +24,7 @@ The Android App Builder remains a future capability and is PAUSED / DEFERRED fro
 
 ## 3. Delivery roadmap
 
-### Phase A — ChatGPT Work Mode and Work Menu completion (current priority)
+### Phase A — ChatGPT Work Mode and Work Menu completion (CLOSED / ACCEPTED)
 
 Purpose: finish and verify the frozen Factory OS Work Mode and Work Menu as a usable in-conversation control centre.
 
@@ -46,7 +44,7 @@ Scope:
 - Actual evidence and remaining platform limitations are recorded accurately.
 - The interface is frozen after completion; no unapproved redesign or additional controls are introduced.
 
-### Phase B — Rebuild the minimum Factory OS using Work Mode (next priority)
+### Phase B — Rebuild the minimum Factory OS using Work Mode (COMPLETE / ACCEPTED)
 
 Purpose: use the completed Work Mode as the control centre to rebuild and verify the minimum reliable Factory OS operating foundation.
 
@@ -63,7 +61,7 @@ Exit criteria:
 - Essential workflows and the minimum source/repository process have been exercised and verified.
 - Scope, authority and platform limitations are explicit; no unsupported runtime or background capability is claimed.
 
-### Phase C — First Website Capability (downstream milestone)
+### Phase C — First Website Capability (PAUSED / NOT CURRENT PRIORITY)
 
 Purpose: use the rebuilt, running Factory OS environment to produce, test and verify its first working website.
 
@@ -82,7 +80,7 @@ Exit criteria:
 - Reproduction/run instructions, source revision, evidence and known limitations are recorded.
 - The user can review and accept the first website deliverable.
 
-### Phase D — Deferred future development capabilities
+### Phase D — Android App Builder and broader development capabilities (PAUSED / NOT CURRENT PRIORITY)
 
 The Android App Builder remains PAUSED / DEFERRED and is not on the active critical path. Broader Development OS features, a comprehensive Website Builder, additional platforms/languages, package management, advanced terminal/shell capabilities and AI Build Brain remain future work. Reconsider them only after the first website milestone or when a demonstrated essential dependency requires a narrowly scoped addition.
 
@@ -2306,3 +2304,21 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Next required product detail:** The programme purpose is recovered, but the actual subject/audience and what the website should present or let visitors do are not in the saved decisions inspected. Ask one focused question for that missing product brief detail. Phase C remains read-only/planning; implementation and execution remain separately gated.
 
 **Change history:** 2026-12-19 — Recovered the previously stated first-website programme purpose and recorded a read-only feasibility review of the existing static runtime and Node.js 22 test workflow. No source changes, project creation, downloads, installs, builds, tests or deployment performed.
+
+
+### 35.70 User decision — pause website and Android app goals — 19 December 2026
+
+**User decision (explicit):** The user confirmed that the First Website goal and the Android app development goal are to be paused for now. The user clarified that this means the website and app goals specifically, not deletion of all Factory OS goals or records.
+
+**Current goal status:**
+- Minimum Factory OS foundation / Phase B: COMPLETE / ACCEPTED; retain its acceptance and evidence.
+- First Website capability / Phase C: PAUSED / NOT CURRENT PRIORITY. Stop the current website-purpose question and do not continue website-specific planning unless the user reactivates it.
+- Android App Builder / Android app development: PAUSED / NOT CURRENT PRIORITY. Do not resume app-specific planning or development unless the user reactivates it.
+- Replacement goal: NOT SELECTED. Do not adopt the assistant's proposed Intelligent Operating System or other alternative goals; the user has not accepted them.
+- Other existing Factory OS foundations, records, controls and approval boundaries remain unchanged.
+
+**Record handling:** Preserve the existing website/app specifications, roadmap history, evidence and prior decisions. This is a pause, not deletion, cancellation or retrospective rewriting. No source code, runtime, builds, execution, installations, deployments, settings, merges or destructive actions were performed or authorised.
+
+**Next active task:** No replacement development goal is established by this decision. Await the user's direction on what Factory OS should work on next; until then, do not assume website or app work is active.
+
+**Change history:** 2026-12-19 — Recorded the user's explicit decision to pause both website and Android app goals; retained all historical records and existing Factory OS foundation.
