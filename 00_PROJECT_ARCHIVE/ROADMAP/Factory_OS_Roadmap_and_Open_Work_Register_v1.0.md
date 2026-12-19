@@ -1658,3 +1658,28 @@ The approved preview uses subtle outlines and restrained matching label colours 
 **Priority:** This is now the consolidated active Work Mode completion goal. The narrower checklist and post-button flow in §35.33 and the menu-first interaction rule in §35.34 remain detailed controlling requirements within it. No new features or unrelated project work should displace this goal.
 
 **Status:** GOAL ACCEPTED; CONSOLIDATED SCOPE AND DELIVERY SEQUENCE RECORDED; CHATGPT RESPONSE-SURFACE COMPLETION AND MANUAL VERIFICATION TO PROCEED; NATIVE RUNTIME CAPABILITY NOT CLAIMED.
+
+### 35.36 WM-01 specification reconciliation completed — 19 December 2026
+
+**Parent goal:** §35.35 — Complete the Work Mode operating experience.
+
+**Status:** **WM-01 COMPLETE — documentation-only reconciliation and repository read-back verification passed.**
+
+The audit covered the controlling roadmap entries, Button Layout & Control Panel Component Master §9, Dedicated Work Mode Specification, FWI-01/03/04, Progress Tracker and AUTO SPEED/FULL AUTO host-capability contract.
+
+**Records reconciled and verified:**
+- 00_PROJECT_ARCHIVE/CONTROL_SYSTEM/FWI-01_Interface_Specification_Reconciliation_v1.0.md — current-authority correction added in §9.
+- 00_PROJECT_ARCHIVE/CONTROL_SYSTEM/FWI-03_Stage-A_Work-Mode_Interface_Implementation_and_Approval_Package_v1.0.md — current-authority correction added in §10.
+- 00_PROJECT_ARCHIVE/CONTROL_SYSTEM/FWI-04_Stage-A_Interface_Implementation_and_Static_Inspection_v1.0.md — current-authority correction added in §10; earlier static inspection explicitly does not verify the later locked theme/menu-first flow.
+- 00_PROJECT_ARCHIVE/CONTROL_SYSTEM/Factory_OS_Dedicated_Work_Mode_Specification_v1.0.md — current controlling update added in §3.33.
+- 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md — WM-01 completion and current authority recorded in §38.
+
+The Component Master §9 was inspected and already matched the locked compact theme; no change was needed. The toggle host-capability contract was inspected and remained consistent; no state or runtime change was made.
+
+**Current controlling interpretation:** use the locked compact rounded-button theme from §35.32 and Component Master §9; /work silently displays only the Work Mode menu with both independent automation controls visible; complete the selected menu-option exchange without premature primary continuation controls; show the three primary controls only at a genuine completion, decision or blocked endpoint. USER INPUT remains RESERVED / NOT WIRED. Automation states remain NOT VERIFIED unless explicitly confirmed; FULL AUTO remains SIMULATION ONLY in Stage A.
+
+**History and scope:** older square/double-outline, bright-fill, all-green recommendation and always-show-every-response wording remains preserved as historical evidence but is superseded where it conflicts. The accepted WM-01 to WM-05 sequence in §35.35 remains unchanged. The proposed alternative priority realignment was not approved and was not applied. No source-code edits, builds, execution, installation, dependency changes, deployment, automation-mode changes, USER INPUT processing or native-runtime implementation occurred.
+
+**Next task:** WM-02 — ChatGPT response-surface completion. Freshly implement and inspect the menu-first sequence, authoritative checklist and three existing primary journeys in the current conversation surface. The previous FWI-04 static inspection does not prove conformance to the latest visual/timing rules. Native callback execution, persistent state, background execution and device-level rendering remain NOT VERIFIED / unavailable.
+
+**Evidence:** all four specification updates and the tracker update were fetched back and verified against their resulting content SHAs. This status records documentation reconciliation only, not completion of the overall Work Mode goal.
