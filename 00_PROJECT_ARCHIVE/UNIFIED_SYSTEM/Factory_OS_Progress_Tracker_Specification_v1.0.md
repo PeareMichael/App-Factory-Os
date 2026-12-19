@@ -1288,7 +1288,7 @@ Static review identified decorative elements in the initial runtime draft that w
 - MOF-04 bounded Work Mode closeout: USER-ACCEPTED.
 - MOF-05 minimum action surface: SPECIFIED; operational cycle verification pending.
 - MOF-06 recovery: PARTIAL; records retrieved, full repeatable recovery test pending.
-- MOF-07 durable save/read-back: IN PROGRESS; new foundation record and this tracker update require fetch-back verification.
+- MOF-07 durable save/read-back: PASS for this documentation cycle; the foundation specification, Roadmap and Progress Tracker were fetched back from the active branch and their expected sections/decision text were verified. Repeatable cycle evidence remains part of MOF-09.
 - MOF-08 stop conditions: SPECIFIED; scenario evidence pending.
 - MOF-09 full recover-to-resume cycle: NOT YET TESTED.
 - MOF-10 final user acceptance: NOT STARTED.
@@ -1297,4 +1297,6 @@ Static review identified decorative elements in the initial runtime draft that w
 
 **Approval boundary:** The user authorised continuation of the minimum rebuild. This does not authorise source-code changes, builds, execution, installations, deployments, settings changes, repository merges, destructive operations or scope expansion. Obtain separate exact-scope approval before any such action.
 
-**Change history:** 2026-12-19 — Recorded bounded Work Mode acceptance and Phase B activation following the user's explicit instruction.
+**Read-back verification:** The new Minimum Operational Foundation v1.0, Roadmap and Progress Tracker were fetched again from the active branch after saving. Required objective, end-to-end cycle, acceptance checklist, Phase A closeout, Phase B activation and this evidence status were found. This verifies saved documentation content, not runtime implementation.
+
+**Change history:** 2026-12-19 — Recorded bounded Work Mode acceptance and Phase B activation following the user's explicit instruction; updated MOF-07 after successful read-back verification.
