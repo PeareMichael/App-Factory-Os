@@ -2286,3 +2286,23 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Next action:** Ask the user what the first website should do. After that, prepare the minimum purpose/features/acceptance brief and continue read-only repository, environment and dependency planning. Do not implement until the separate exact-scope approval is received.
 
 **Change history:** 2026-12-19 — Recorded the Phase C read-only scope/specification/dependency/approval review; no implementation or execution performed.
+
+
+### 35.69 First Website purpose recovered; read-only feasibility refinement — 19 December 2026
+
+**Recovered user intent:** The user previously defined the first website as Factory OS's practical end-to-end proof of development capability. This means the website milestone must demonstrate a real source-to-working-website workflow, including testing and verification. This is the website's programme purpose, not yet a specific subject/audience/content brief and not implementation approval.
+
+**Repository/toolchain evidence reviewed read-only:**
+- The existing `work-menu-runtime` is a small static browser runtime using HTML, CSS and JavaScript modules. Its README documents local serving over HTTP and Node.js-based tests; package.json declares `node --test`.
+- The existing GitHub Actions workflow runs the Work Menu runtime tests with Node.js 22 on Ubuntu. This is evidence of an existing repository test precedent, not proof that it is the correct or sufficient website toolchain.
+- The existing runtime is not a Website Builder, is not connected to the ChatGPT conversation UI, and does not constitute a website project or deployment.
+- No first-website-specific project, source, tests, hosting target or production environment was found in the inspected repository tree.
+- The Development Rules v1.0 file is explicitly DRAFT / NOT APPROVED and contains legacy Android-first language; it is not a current implementation authority. The accepted Roadmap §§35.26–35.27 govern.
+
+**Read-only feasibility recommendation (not approved):** Start by evaluating a small static HTML/CSS/JavaScript website and reuse the existing Node.js/GitHub Actions test pattern only if it satisfies the eventual website brief. Treat this as a candidate because the exact website subject, user-facing functions and hosting requirement remain unknown. Do not install, execute, create files or select a hosting provider during this review.
+
+**Current minimum acceptance basis:** A website built from an approved source project; it opens and performs its defined essential functions; relevant tests and verification are evidenced against agreed criteria; the user can review and accept the deliverable. The exact content, functions, responsive requirements and hosting/publication criteria must be derived from the product brief rather than invented.
+
+**Next required product detail:** The programme purpose is recovered, but the actual subject/audience and what the website should present or let visitors do are not in the saved decisions inspected. Ask one focused question for that missing product brief detail. Phase C remains read-only/planning; implementation and execution remain separately gated.
+
+**Change history:** 2026-12-19 — Recovered the previously stated first-website programme purpose and recorded a read-only feasibility review of the existing static runtime and Node.js 22 test workflow. No source changes, project creation, downloads, installs, builds, tests or deployment performed.
