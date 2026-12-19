@@ -99,3 +99,37 @@ test("registered handler receives the chosen action and returns the menu", async
   assert.equal(elements["#exchange-status"].textContent, "TEST HANDLER COMPLETE");
   assert.equal(elements[".primary-actions"].hidden, false);
 });
+
+
+test("/workauto starts NEXT STEP and stops safely when no gateway exists", () => {
+  window.FactoryOS.handleWorkAction = undefined;
+  const result = window.FactoryOS.executeCommand("/workauto");
+  assert.match(result.status, /WORKAUTO ON/);
+  assert.equal(events.at(-1).detail.action, "NEXT_STEP");
+  assert.equal(window.FactoryOS.getWorkModeState().workAuto, false);
+  assert.match(elements["#exchange-status"].textContent, /WORKAUTO STOPPED/);
+});
+
+test("/workauto status and off commands report and stop session mode", () => {
+  const status = window.FactoryOS.executeCommand("/workauto status");
+  assert.equal(status.workAuto, false);
+  const off = window.FactoryOS.executeCommand("/workauto off");
+  assert.equal(off.status, "WORKAUTO OFF.");
+  assert.equal(window.FactoryOS.getWorkModeState().workAuto, false);
+});
+
+test("/workauto repeats only when handler confirms another eligible step", async () => {
+  let calls = 0;
+  window.FactoryOS.registerWorkActionHandler(async request => {
+    calls += 1;
+    return calls === 1
+      ? { status: "STEP COMPLETE", continueEligible: true }
+      : { status: "WAITING FOR APPROVAL", requiresApproval: true };
+  });
+  window.FactoryOS.executeCommand("/workauto");
+  await new Promise(resolve => setImmediate(resolve));
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(calls, 2);
+  assert.equal(window.FactoryOS.getWorkModeState().workAuto, false);
+  assert.match(elements["#exchange-status"].textContent, /approval required/i);
+});
