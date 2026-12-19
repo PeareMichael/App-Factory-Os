@@ -2447,3 +2447,17 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Draft update verification:** Commit b439afea40ae60d2ff8545fa8a663d3620d08364; read-back blob 34b905437eb258a0d3238e1c524a2687f2776b9b.
 
 **Next:** Prepare the reliability test matrix and exact test-execution approval package. Do not execute tests until separately approved.
+
+### 35.79 Reliability test matrix prepared — existing test execution awaits exact approval — 19 December 2026
+
+**Deliverable:** Section 12 added to `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Minimum_Integrated_Core_Definition_v0.1_DRAFT.md`.
+
+**Prepared:** Existing test-suite coverage, known test gaps, and a limited exact approval package. The existing GitHub Actions workflow uses Node.js 22 and runs `npm test` in `work-menu-runtime`. No test was executed in this work cycle.
+
+**Approval requested for next action only:** Manually dispatch the existing Work Menu Runtime Tests workflow on `integrated-operating-system-redesign`, run its existing `npm test` command in `work-menu-runtime` using the configured Node.js 22 runner, and inspect/record the result. No source/test edits, dependency installation, additional workflows, build/deploy, settings change, merge, release, destructive action or live integration is included.
+
+**Boundary:** A passing browser-runtime test run will not constitute integrated Factory OS acceptance. Adding missing tests or changing code requires separate exact-scope approval.
+
+**Current status:** Stage 8 is READY FOR LIMITED TEST EXECUTION / WAITING FOR EXPLICIT USER APPROVAL. Do not dispatch the workflow until approval is given.
+
+**Draft verification:** Commit b86a40c73a47f1bb14e4719aae0651a5643385d0; read-back blob f4be2c30c835abf8352ac0508abf7f5e7caeaded.
