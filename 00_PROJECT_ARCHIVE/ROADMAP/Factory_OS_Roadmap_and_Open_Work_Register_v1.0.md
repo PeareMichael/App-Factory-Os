@@ -1683,3 +1683,13 @@ The Component Master §9 was inspected and already matched the locked compact th
 **Next task:** WM-02 — ChatGPT response-surface completion. Freshly implement and inspect the menu-first sequence, authoritative checklist and three existing primary journeys in the current conversation surface. The previous FWI-04 static inspection does not prove conformance to the latest visual/timing rules. Native callback execution, persistent state, background execution and device-level rendering remain NOT VERIFIED / unavailable.
 
 **Evidence:** all four specification updates and the tracker update were fetched back and verified against their resulting content SHAs. This status records documentation reconciliation only, not completion of the overall Work Mode goal.
+
+
+
+### Clarification — primary controls are part of the entry menu
+
+The Work Mode menu displayed by /work includes the existing three primary action controls, USER INPUT in its RESERVED / NOT WIRED presentation, and the two compact independent mode controls. “Display only the Work Mode menu” means do not add an activation preamble, separate status report or second menu; it does **not** mean hide the three primary actions from the entry menu.
+
+The user may select one of the three primary actions from that menu. Once selected, do not repeat the primary controls during the selected action's active multi-step exchange. When that exchange reaches a genuine completion, decision point or blocked endpoint, show the same three controls again in their approved order and locked theme. This preserves both the entry-menu composition and the no-premature-continuation rule in Roadmap §35.34.
+
+This clarification changes no menu inventory, action meaning, layout, visual treatment, mode state, approval boundary or scope. It adds no control or feature.
