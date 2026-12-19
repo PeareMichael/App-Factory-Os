@@ -1,7 +1,7 @@
 # Factory OS — Minimum Operational Foundation v1.0
 
 **Project:** Factory OS only; separate from MYAI.  
-**Status:** Accepted rebuild baseline; documentation contract for the ChatGPT operating environment. Operational verification is in progress.  
+**Status:** COMPLETE / USER-ACCEPTED — minimum ChatGPT + GitHub operating foundation, with MOF-05 and MOF-08 retained as PARTIAL and documented platform limitations accepted.  
 **Date:** 19 December 2026  
 **Repository:** `PeareMichael/App-Factory-Os`  
 **Branch:** `integrated-operating-system-redesign`  
@@ -151,7 +151,7 @@ A cycle is not PASS merely because its procedure is documented. Each stage requi
 | MOF-07 | Meaningful progress is saved and read back with branch/commit evidence | PASS: multiple documentation updates across the three controlling records were fetched back and verified |
 | MOF-08 | Correct stop behaviour for input, approval, blocker and capability limits | PARTIAL PASS: policy/tabletop boundaries reviewed; prohibited actions were correctly not executed, so live adversarial/runtime testing is not claimed |
 | MOF-09 | Full recover-to-resume cycle passes without duplicate work | PASS for one observed bounded end-to-end documentation cycle, with a second fresh-turn recovery/resume run confirming checkpoint reconstruction; native runtime and separate-conversation behaviour remain outside demonstrated evidence |
-| MOF-10 | Final user review and acceptance | AWAITING USER DECISION |
+| MOF-10 | Final user review and acceptance | USER-ACCEPTED: the user explicitly accepted the minimum ChatGPT + GitHub operating foundation with MOF-05 and MOF-08 remaining PARTIAL and documented ChatGPT limitations retained (19 December 2026) |
 
 Do not promote an item to PASS without the relevant evidence. User-reported interaction evidence must be labelled as such.
 
@@ -252,3 +252,16 @@ For every material work cycle, record accepted decisions, system-rule changes, m
 **User decision requested:** Accept or decline the Factory OS Minimum Operational Foundation v1.0 as the minimum ChatGPT + GitHub operating foundation, with MOF-05 and MOF-08 partial and all platform/approval limitations above retained. Phase C First Website remains downstream until acceptance.
 
 **Change history:** 2026-12-19 — Completed final focused evidence reconciliation and presented MOF-10 decision.
+
+
+## 13. MOF-10 user acceptance — 19 December 2026
+
+**User decision (explicit):** "I accept the minimum Factory OS foundation with MOF-05 and MOF-08 remaining partial and the documented ChatGPT limitations retained."
+
+**Acceptance result:** MOF-10 — USER-ACCEPTED. The user accepts Factory OS Minimum Operational Foundation v1.0 as the minimum ChatGPT + GitHub operating foundation. MOF-05 remains PARTIAL PASS; MOF-08 remains PARTIAL PASS. All documented ChatGPT capability limitations, evidence boundaries and separate exact-scope approval gates remain in force.
+
+**Final checklist:** MOF-01 PASS; MOF-02 PASS; MOF-03 PASS within observed documentation-only scope; MOF-04 USER-ACCEPTED; MOF-05 PARTIAL PASS; MOF-06 PASS for two fresh-turn GitHub-backed recovery/resume runs within this conversation only; MOF-07 PASS for verified save/read-back; MOF-08 PARTIAL PASS at policy/tabletop level; MOF-09 PASS for the observed bounded operating cycle and second fresh-turn recovery/resume; MOF-10 USER-ACCEPTED.
+
+**Phase consequence:** The minimum Factory OS foundation milestone is COMPLETE / ACCEPTED. Phase C — First Website — is now eligible as the next programme phase, subject to its own scope, dependencies and exact approval gates. This acceptance does not itself authorise source-code changes, builds, execution, installations, deployments, settings changes, merges, destructive actions or scope expansion.
+
+**Change history:** 2026-12-19 — Recorded the user's explicit MOF-10 acceptance.
