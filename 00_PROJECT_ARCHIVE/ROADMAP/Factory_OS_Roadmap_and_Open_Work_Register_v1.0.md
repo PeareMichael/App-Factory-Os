@@ -2423,3 +2423,15 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Disposition:** Stage 5 PARTIAL. Current work authority is sufficiently clear to proceed with the minimum-core definition, while historical source lineage and master consolidation remain open. No protected source document was edited, promoted or rewritten.
 
 **Next:** Stage 6 — define the minimum integrated core using the controlling records; retain all historical conflicts/provenance gaps and avoid a broad architecture rewrite.
+
+### 35.77 Minimum Integrated Core Definition v0.1 drafted and verified — 19 December 2026
+
+**Deliverable:** 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Minimum_Integrated_Core_Definition_v0.1_DRAFT.md
+
+**Result:** Drafted and fetched back. It defines minimum component ownership, identity/authority resolution, task/context recovery, semantic command/action layer, Work Mode policies, approval gate, records/checkpoint handling, recovery/resume, the single operating workflow, acceptance criteria, exclusions and implementation dependencies.
+
+**Status:** DRAFT / NOT YET USER-ACCEPTED as final architecture. It does not replace the accepted MOF, Roadmap, Progress Tracker, Work Mode specification or component specifications. It does not authorise implementation, test execution or any other gated action.
+
+**Verification:** Commit 03ff0cefabd908b3dcf04fc231e074d0dd96e7b4; read-back blob 815815689ca35ea5deae07bc1fd6f06c61cbeb14.
+
+**Next:** Map the single workflow against existing ChatGPT/GitHub capabilities and the browser prototype. Distinguish the bounded conversational workflow already demonstrated from missing live runtime integration.
