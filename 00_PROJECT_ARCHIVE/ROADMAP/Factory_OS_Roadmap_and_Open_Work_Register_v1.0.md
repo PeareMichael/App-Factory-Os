@@ -2214,3 +2214,18 @@ The user explicitly accepted the bounded ChatGPT Work Mode closeout, including i
 **Next:** Perform final focused MOF acceptance-evidence reconciliation and present the remaining MOF-10 user acceptance decision. Phase C First Website remains downstream until the user accepts the minimum foundation.
 
 **Change history:** 2026-12-19 — Recorded the second fresh-turn GitHub-backed recovery/resume verification.
+
+
+### 35.66 Final minimum-foundation evidence reconciliation — 19 December 2026
+
+**Evidence review:** Reconciled the minimum-foundation checklist against the first bounded end-to-end documentation cycle, second fresh-turn GitHub recovery/resume run and repeated post-save read-back checks.
+
+**Disposition:** MOF-01, MOF-02, MOF-03, MOF-06, MOF-07 and MOF-09 are PASS within their explicitly stated observed-work boundaries. MOF-04 remains USER-ACCEPTED. MOF-05 remains PARTIAL because conversational action routes do not establish a global dispatcher or persistent native UI. MOF-08 remains PARTIAL because stop conditions were reviewed at policy/tabletop level and prohibited actions were not executed. MOF-10 awaits the user's final decision.
+
+**Conclusion:** The evidence is sufficient to present the bounded ChatGPT + GitHub minimum foundation for acceptance. The MOF-05 and MOF-08 limitations are disclosed and do not require native runtime implementation or scope expansion for this minimum rebuild.
+
+**Decision requested:** User acceptance or decline of Factory OS Minimum Operational Foundation v1.0 with the documented partial statuses and platform limitations retained. Phase C First Website remains downstream until acceptance.
+
+**Next:** Await MOF-10 user decision. No Phase C work or other scope expansion is authorised by this reconciliation.
+
+**Change history:** 2026-12-19 — Completed final focused minimum-foundation evidence reconciliation.
