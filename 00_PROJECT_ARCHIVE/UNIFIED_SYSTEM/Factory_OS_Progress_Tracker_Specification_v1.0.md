@@ -1287,13 +1287,15 @@ Static review identified decorative elements in the initial runtime draft that w
 - MOF-03 approval gate: PASS for this bounded documentation cycle; broader scenarios remain to be tested.
 - MOF-04 bounded Work Mode closeout: USER-ACCEPTED.
 - MOF-05 minimum action surface: SPECIFIED; operational cycle verification pending.
-- MOF-06 recovery: PARTIAL; records retrieved, full repeatable recovery test pending.
+- MOF-06 recovery: PASS for one observed GitHub-backed recovery cycle; the Roadmap, Tracker and foundation contract were re-fetched and reconciled to recover project identity, Phase B status, current task, decisions, approval limits, evidence and next action. Repeatability across separate sessions is not established.
 - MOF-07 durable save/read-back: PASS for this documentation cycle; the foundation specification, Roadmap and Progress Tracker were fetched back from the active branch and their expected sections/decision text were verified. Repeatable cycle evidence remains part of MOF-09.
 - MOF-08 stop conditions: SPECIFIED; scenario evidence pending.
 - MOF-09 full recover-to-resume cycle: NOT YET TESTED.
 - MOF-10 final user acceptance: NOT STARTED.
 
-**Next active task:** Complete and verify the first minimum operating cycle (recovery → task selection → authority check → permitted work → correct stop → record → read-back → resume). Use existing records; do not create a parallel task database or broad command framework.
+**Recovery test evidence:** A subsequent recovery pass re-fetched the Roadmap, Progress Tracker and Minimum Operational Foundation from the active branch. It reconstructed the Factory OS project boundary, Phase A bounded acceptance, Phase B active status, Phase C downstream dependency, Phase D deferred status, current MOF acceptance states, approval restrictions and next active task. The recovered state matched the saved records. MOF-06 is therefore PASS for this observed recovery run; no claim of cross-chat live state or background persistence is made.
+
+**Next active task:** Complete the remaining end-to-end operating-cycle verification (task selection → authority check → permitted work → correct stop → record → read-back → resume). Use existing records; do not create a parallel task database or broad command framework.
 
 **Approval boundary:** The user authorised continuation of the minimum rebuild. This does not authorise source-code changes, builds, execution, installations, deployments, settings changes, repository merges, destructive operations or scope expansion. Obtain separate exact-scope approval before any such action.
 
