@@ -1832,3 +1832,9 @@ This clarification changes no menu inventory, action meaning, layout, visual tre
 **Updated test evidence:** Eight tests passed, zero failed: five state-contract tests and three UI control-handler contract tests. The runtime JavaScript syntax check also passed. This remains a Node-based contract harness, not a real browser, screenshot, device or end-to-end project-backend test.
 
 **Status unchanged:** WM-02 IN PROGRESS; WM-04 PARTIAL; WM-05 BLOCKED; overall Work Menu goal NOT COMPLETE. The next evidence gap is real-browser rendering and responsive interaction, followed by a separately verified connection to an authorised Factory OS command gateway.
+
+
+### 35.44 Frozen-menu scope correction — 19 December 2026
+The runtime presentation was tightened after static review to remove the added decorative header, footer/status strip and explanatory mode note. The visible entry menu is now limited to the approved primary action group, USER INPUT reserved presentation, divider and compact AUTO SPEED/FULL AUTO controls. FULL AUTO's simulation-only state is shown within its own toggle label when ON. The action exchange remains a transient response to a selected action, not an added menu control.
+
+This correction preserves the locked menu inventory and avoids introducing unapproved visual elements. It does not establish screenshot pixel fidelity. Browser/device visual acceptance remains NOT TESTED; the local headless-browser attempt did not produce a reliable rendered capture in this environment.
