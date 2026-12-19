@@ -1653,3 +1653,44 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 
 **Next action:** Await explicit approval for the test-only scope already listed in §35.82. After that bounded test work, resume Stage 8 acceptance reconciliation; do not advance to Stage 9 expansion while material Stage 8 gaps remain.
 
+
+
+### 35.84 Stage 8 — approved UI contract tests added and CI verified — 19 December 2026
+
+**Approval:** The user explicitly approved the exact test-only additions in §35.82 to work-menu-runtime/ui.test.js and running the existing npm test command. The approval excluded production code, dependencies, workflow, settings, build, deployment, merge and release changes.
+
+**Change scope verified:** One commit was created on integrated-operating-system-redesign:
+- Commit: 2f3d1bb455a6bd1932ce5cad9977bf40c1a79850
+- Message: Add approved Work Menu UI contract coverage
+- File: work-menu-runtime/ui.test.js
+- Diff: 150 additions, 0 deletions.
+- Compare from prior verified HEAD 55caf26bd17bd6cff335f41fd532ee6f8d2b316f confirms exactly one changed file. No production code, dependencies, workflow, settings, build, deployment, merge or release changes were made.
+
+**Added test coverage:**
+1. REALIGN_ROADMAP handler receives the exact foreground-only request, returns its status and restores the menu.
+2. NEXT_STEP, RECOMMENDATIONS and REALIGN_ROADMAP each stop /workauto for requiresApproval, requiresInput, blocked and completed; each outcome is checked against its stop reason and menu restoration.
+3. A rejected handler displays its error, restores the menu and stops /workauto.
+4. FULL AUTO preselection alone invokes no action and no handler, and leaves no active action.
+5. Primary requests carry FOCUS ON and OFF values.
+6. FOCUS ON and OFF both respect approval, input, blocked and completion stop boundaries.
+
+**Test execution evidence:** The existing GitHub Actions workflow ran the existing npm test command automatically on the commit push:
+- Workflow: Work Menu Runtime Tests
+- Run number: 4
+- Run ID: 50461057502
+- Event: push (not manual workflow_dispatch)
+- Tested commit: 2f3d1bb455a6bd1932ce5cad9977bf40c1a79850
+- Runner Node.js: v22.24.0
+- Job: Node.js state-contract tests, job ID 155700510742
+- Result: **18 passed, 0 failed, 0 skipped**.
+- The complete job log was fetched and checked; all six newly added test cases and all prior tests passed.
+
+**Interpretation and remaining limits:**
+- The added tests close the planned browser-prototype test gaps for the action handler/return, per-action stop outcomes, handler error, FULL AUTO preselection-only, and FOCUS request/stop-boundary contract.
+- FOCUS operational interruption suppression and a complete FOCUS controller remain unproven; these tests verify the current request/handler contract only.
+- AUTO SPEED still has no route planner/router consumer and was correctly not simulated.
+- Live ChatGPT host gateway, canonical command routing, authoritative task/approval services, durable cross-chat controller/state, real FULL AUTO controller, background execution, screenshot-based pixel certification and integrated Factory OS acceptance remain outside this test-only scope and are not established by the passing suite.
+
+**Stage 8 disposition:** Browser-runtime test coverage improved and all 18 tests PASS. Stage 8 remains **PARTIAL** because integrated-system acceptance and the live host/controller gaps remain unresolved. Do not advance to Stage 9 expansion until the remaining Stage 8 acceptance work is reconciled.
+
+**Next action:** Resume Stage 8 acceptance reconciliation using the new 18/18 test evidence, keeping all implementation/integration work behind its own approval boundaries.
