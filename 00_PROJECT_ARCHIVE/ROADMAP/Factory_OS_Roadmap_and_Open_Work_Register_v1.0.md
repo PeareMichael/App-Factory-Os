@@ -1910,10 +1910,11 @@ This correction preserves the locked menu inventory and avoids introducing unapp
 **Verified input revisions:**
 - `work-menu-runtime/package.json` — blob `bd1d01c48e4da02fa71819df8a98b0038d5f4bf2`
 - `work-menu-runtime/ui.test.js` — blob `0cd39eaedc484d86e5a5c963d506bfb9d0198fed`
+- `work-menu-runtime/state.test.js` — blob `b536aec886f9efb26ffe2fc5c54ffafdd8c8487a`
 - `work-menu-runtime/app.js` — blob `2225757d8ea2937c92ba542ffe27d77e68bb05d6`
 - `work-menu-runtime/state.js` — blob `899d4156f979dfab1d2ed91c89e43e4a742b497b`
 
-**Observed result:** Node test runner reported 7 tests, 7 passed, 0 failed, 0 cancelled, 0 skipped, 0 todo. Covered FOCUS default/toggling; independent mode controls; primary action foreground request and truthful blocker; registered handler routing/menu return; `/workauto` safe stop without gateway; `/workauto status` and `off`; and continuation stopping at approval.
+**Observed result (corrected full-suite count):** The repository command `npm test` runs both test files and reported 12 tests, 12 passed, 0 failed, 0 cancelled, 0 skipped, 0 todo. The earlier seven-test count represented only the UI test file and was incomplete as a count of the package's full test suite. PA-03 later identified one UI test that fails when run in isolation because it depends on shared state changed by an earlier test; see §35.48. Covered FOCUS default/toggling; independent mode controls; primary action foreground request and truthful blocker; registered handler routing/menu return; `/workauto` safe stop without gateway; `/workauto status` and `off`; and continuation stopping at approval.
 
 **Scope and limitations:** This is actual Node.js execution evidence for the committed state-contract harness. It is not a real-browser rendering test, screenshot pixel comparison, mobile viewport test, live ChatGPT integration test or end-to-end project-backend test. The temporary workspace was isolated; no application source, tests or repository runtime files were changed by test execution.
 
