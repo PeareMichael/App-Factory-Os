@@ -1535,3 +1535,25 @@ Apply the established Factory OS appearance and approved Work Mode button geomet
 **Completion/exit criteria:** Do not mark this goal complete until the agreed interface exists in its actual target runtime; all in-scope controls perform their defined actions; state and approval boundaries are respected; responsive behaviour is checked; repeatable tests pass with inspected evidence; and user acceptance is recorded.
 
 **Status:** PRIORITY ACCEPTED; DESIGN PARTLY SPECIFIED; CHATGPT CONVERSATIONAL PRESENTATION PARTLY AVAILABLE; NATIVE INTERFACE IMPLEMENTATION NOT EVIDENCED; RUNTIME/HOST NOT IDENTIFIED; IMPLEMENTATION AWAITING EXACT-SCOPE APPROVAL; TESTING AND ACCEPTANCE OUTSTANDING.
+
+
+### 35.31 Approved delivery sequence and priority reconciliation — 19 December 2026
+
+**Decision:** USER-APPROVED — the realignment review recommendations are accepted. This section is the controlling delivery sequence for the Work Mode buttons/interface completion goal in §35.30.
+
+**Five-stage delivery sequence:**
+1. **FWI-01 — Specification reconciliation.** Reconcile the approved Work Mode dashboard, menus, button hierarchy, labels, styling, action meanings, routing, USER INPUT presentation/behaviour boundary and button component master. Identify stale or conflicting descriptions; preserve approved decisions and history. Acceptance: a read-only crosswalk identifies the controlling source for each interface requirement and lists every unresolved conflict without silently changing approved design.
+2. **FWI-02 — Runtime and integration discovery.** Read-only discovery of the actual target host/runtime, executable UI entry points, command dispatcher/gateway, state/persistence services, policy/approval interfaces and test harness. Acceptance: evidence-backed host/dependency map, verified file-level integration points, and explicit missing/unavailable dependencies. Do not invent a framework or host.
+3. **FWI-03 — Minimum implementation plan and approval package.** Define the minimum file-level implementation plan, dependency/change list, security/permission implications, acceptance tests, rollback considerations and exact gated actions. Acceptance: bounded implementation scope and test plan presented to the user for separate explicit approval. No source changes or builds under this stage.
+4. **FWI-04 — Approved interface implementation.** Only after exact-scope approval, implement the agreed controls, menu interactions, command routing, state/persistence integration and USER INPUT functionality only to the extent expressly approved. Acceptance: all approved in-scope interface elements exist in the actual target runtime and are connected to their defined actions; unimplemented elements remain clearly labelled.
+5. **FWI-05 — Verification and user acceptance.** Run only approved tests/builds. Verify responsive mobile/narrow-screen layout, control visibility and order, every in-scope action route, authoritative state accuracy, persistence where required, error/blocker handling and approval boundaries. Acceptance: repeatable tests pass, evidence is inspected and recorded, and user acceptance is explicitly obtained.
+
+**Execution state:** FWI-01 is IN PROGRESS (the realignment review has identified legacy priority references and the need for a requirement crosswalk). FWI-02 to FWI-05 are PLANNED / GATED by their prerequisites. No native runtime, source implementation or test harness is claimed.
+
+**Priority reconciliation:** This goal supersedes PA-02 as the immediate active work priority. Any older roadmap, tracker or Work Mode text that describes PA-02 as the current immediate task is historical context and must be interpreted as PAUSED — PRESERVED — RESUMABLE, not as the active next task. PA-02 is not cancelled. First Website Capability remains downstream of interface completion and applicable foundation exit checks. Android App Builder remains paused/deferred; MYAI remains separate.
+
+**USER INPUT:** Its approved placement/presentation remains in force. Its submission behaviour remains undecided/deferred; do not implement or represent it as functional until the user defines and separately approves the behaviour and implementation scope.
+
+**Authority boundary:** This accepted realignment authorises documentation, tracker alignment and read-only discovery/planning only. It does not authorise source edits, builds, code execution, installation, dependency/toolchain changes, deployment, automation-mode changes or other gated actions. FWI-04 and any gated parts of FWI-05 require separate explicit approval.
+
+**Change history:** 2026-12-19 — user accepted the five-stage interface delivery sequence, explicit tracker tasks/acceptance criteria, PA-02 priority reconciliation and the USER INPUT decision boundary.
