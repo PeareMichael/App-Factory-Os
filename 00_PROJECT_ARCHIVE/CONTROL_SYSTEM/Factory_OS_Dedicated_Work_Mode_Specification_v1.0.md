@@ -823,3 +823,50 @@ This section supersedes earlier Work Mode toggle-placement wording that places A
 ## 12. Change history — secondary Work Menu hierarchy
 
 - 2026-12-18 — user-approved reconciliation — preserved the milestone/checklist → three primary actions → USER INPUT hierarchy and grouped existing secondary controls below it; clarified the distinct recommended-next-action control and retained exactly two independent automation toggles.
+
+
+## 3.29 Professional compact Work Mode checklist dashboard — user-approved
+
+**Status:** USER-APPROVED — 19 December 2026. This section adopts the professional dashboard visual refinement as the standard conversational Work Mode checklist presentation and supplements §§3.22–3.28.
+
+### Required presentation
+
+Render the active milestone as a restrained dark dashboard panel with:
+1. A compact milestone header showing its ID, short title and textual state label.
+2. A subtle divider.
+3. Consistently aligned task rows, each containing a small status icon in a subtly tinted square, a short task label and a concise textual state label.
+4. A divider and dedicated NEXT ACTION footer with a directional icon and the next eligible action.
+
+Use the established black/dark Factory OS surface, subtle border, white/silver primary text, muted secondary labels and restrained status accents. Keep spacing, typography, icon dimensions and row alignment consistent. On narrow screens, wrap state labels rather than squeezing task names. Avoid long progress reports, decorative clutter, oversized headings and unsupported progress percentages.
+
+### Status and evidence rules
+
+Use the exact status semantics in §3.17:
+- ✓ green — completed and evidence-verified.
+- ● amber — in progress or partially tested.
+- ○ grey — not started.
+- ! red — blocked, with a brief reason where relevant.
+- ? NOT VERIFIED — authoritative status/evidence unavailable.
+
+The icon and textual state label must agree. The Progress Tracker remains the sole authority for live task state. Do not invent tasks, progress, percentages, completion or verification. Keep deferred/paused work outside the active checklist.
+
+### Layout and action preservation
+
+The controlling hierarchy remains: active milestone header → compact checklist panel → NEXT STEP → RECOMMENDATIONS → REALIGN ROADMAP → USER INPUT → supporting controls. Preserve all approved button colours, labels, order, action meanings, routing, toggle placement, approval boundaries and hidden startup checks.
+
+### Implementation and verification boundary
+
+The ChatGPT Work Mode response can render this dashboard as a conversational interface immediately. That is not equivalent to native application implementation. The inspected repository currently contains specifications/documentation and no executable Work Mode UI source or persistent handlers. Native rendering, durable tracker synchronisation and executable handlers therefore remain NOT IMPLEMENTED / NOT VERIFIED pending a separately available software runtime and repeatable acceptance tests.
+
+**Acceptance checks for conversational rendering:**
+1. Every Work Mode response displays the verified active milestone and compact checklist when tracker data is available.
+2. Each task row shows the correct marker, short label and matching text state.
+3. The next-action footer names the next eligible action.
+4. Unknown status is explicitly marked NOT VERIFIED.
+5. The three primary actions remain directly below the checklist in the approved order.
+6. The panel remains readable on narrow/mobile screens.
+7. No response claims native persistence or background execution.
+
+## 12. Change history — professional checklist dashboard
+
+- **2026-12-19 — §3.29:** User approved the professional compact checklist dashboard. Added the panel structure, row treatment, next-action footer, responsive behaviour, evidence/status rules and separate conversational/native implementation boundary.
