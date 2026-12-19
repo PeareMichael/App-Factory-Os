@@ -181,3 +181,13 @@ This menu-first timing rule supersedes §6's standing always-show-at-the-end-of-
 The prior static inspection tested the earlier authored presentation, not the later locked compact theme and menu-first sequence. Therefore, visual conformance to the current theme and menu-first timing are **NOT YET VERIFIED** by the earlier static inspection. Host callback execution, mode transitions, mobile/narrow-screen rendering, blocker scenarios and user acceptance retain their existing evidence gaps. Do not claim FWI-04 or FWI-05 complete on the basis of this addendum.
 
 **Scope:** documentation correction and response-level specification only. No native source/runtime changes, builds, installation, deployment, durable settings, background execution, Stage B or USER INPUT processing. No automation setting is changed.
+
+
+
+### Clarification — primary controls are part of the entry menu
+
+The Work Mode menu displayed by /work includes the existing three primary action controls, USER INPUT in its RESERVED / NOT WIRED presentation, and the two compact independent mode controls. “Display only the Work Mode menu” means do not add an activation preamble, separate status report or second menu; it does **not** mean hide the three primary actions from the entry menu.
+
+The user may select one of the three primary actions from that menu. Once selected, do not repeat the primary controls during the selected action's active multi-step exchange. When that exchange reaches a genuine completion, decision point or blocked endpoint, show the same three controls again in their approved order and locked theme. This preserves both the entry-menu composition and the no-premature-continuation rule in Roadmap §35.34.
+
+This clarification changes no menu inventory, action meaning, layout, visual treatment, mode state, approval boundary or scope. It adds no control or feature.
