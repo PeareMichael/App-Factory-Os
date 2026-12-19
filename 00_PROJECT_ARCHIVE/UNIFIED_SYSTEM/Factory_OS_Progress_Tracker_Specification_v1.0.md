@@ -1080,3 +1080,27 @@ Static review identified decorative elements in the initial runtime draft that w
 **Roadmap cross-reference:** Factory OS Roadmap §§1, 3, 7, 35.45 and 35.46. Section 35.46 is the accepted decision record and controls the updated programme sequence.
 
 **Status:** ACCEPTED SEQUENCE — Phase A ACTIVE; Phase B NEXT; Phase C DOWNSTREAM; Phase D DEFERRED. This tracker update records priority and sequencing only; it does not mark Work Mode, the Factory OS rebuild or the first website as implemented, tested, verified or accepted.
+
+
+## 42. Approved checklist authority and continuous NEXT STEP operation — 19 December 2026
+
+**Status:** USER-DIRECTED OPERATING RULE — 19 December 2026.
+
+### Controlling checklist
+- The user's already-approved active Work Mode checklist and its authoritative Progress Tracker records are the controlling work plan. Retrieve and use that existing checklist; do not ask the user to repeat or re-approve it when it is available in the project records.
+- Do not replace, reconstruct, reorder, simplify, expand or silently alter the approved checklist. Preserve its task IDs, order, descriptions, statuses, dependencies, approval gates and next eligible action.
+- Assistant-created acceptance checklists, audits, test matrices and evidence lists are supporting material only. They do not become the controlling work plan and must not displace the approved checklist. In particular, the PA-03 acceptance checklist is supporting evidence only.
+- If the approved checklist cannot be retrieved, or authoritative records conflict, do not invent a substitute or guess task state. Mark the relevant information NOT VERIFIED, inspect the existing authoritative records, and ask the user only if the conflict remains an essential blocker.
+
+### Continuous NEXT STEP behaviour
+- When /workauto is active, complete the current authorised NEXT STEP, then continue by selecting the next eligible task from the same approved checklist and authoritative tracker state. Repeat this cycle without requiring the user to press NEXT STEP again for each routine continuation.
+- FOCUS ON remains in force: make routine decisions and resolve minor issues within the approved scope; minimise narrative and interruptions.
+- Stop only for essential user input, an explicit approval gate, a genuine blocker, a capability limit or verified completion. Never bypass approval, scope, safety or authority boundaries.
+- Do not let routine tests, assistant-created checklists or supporting audits displace the approved task sequence. Run routine tests at the appropriate point in the approved sequence; respect separately gated tests and approvals.
+- ChatGPT host limitation remains explicit: the assistant cannot physically click a rendered control or create a new turn after the response ends. Continue all eligible work within the active response/turn where possible; do not falsely claim background execution or self-generated turns. This platform limitation is not a reason to ask the user to repeatedly select NEXT STEP within an active continuation exchange.
+
+### Recovery and recordkeeping
+- At the start of each continuation cycle, re-read the approved checklist/current tracker state and confirm the next eligible task, rather than relying on an assistant-created list or stale conversational summary.
+- After meaningful progress, record the outcome and evidence in the authoritative project records, read the saved record back, and report the exact path, branch and commit. Recording permission does not authorise source-code changes or any separately gated action.
+
+**Change history:** 2026-12-19 — Added following the user's correction that the approved checklist had been displaced by a supporting PA-03 acceptance checklist and that repeated manual NEXT STEP prompts were contrary to /workauto.
