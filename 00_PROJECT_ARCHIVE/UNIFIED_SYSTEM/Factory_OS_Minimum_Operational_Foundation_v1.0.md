@@ -142,16 +142,16 @@ A cycle is not PASS merely because its procedure is documented. Each stage requi
 
 | ID | Minimum acceptance condition | Current state |
 |---|---|---|
-| MOF-01 | Factory OS identity and project separation are explicit | PASS for this observed recovery/work cycle; Factory OS repository and project boundary were re-established from the controlling records |
-| MOF-02 | Roadmap and Progress Tracker are the sole programme/task authorities | PASS for this observed cycle; current Phase B priority and next task were selected from the Roadmap and Progress Tracker, with the foundation spec used as the component contract |
-| MOF-03 | Scope and exact approval gate are applied before consequential work | PASS for this bounded documentation-only cycle; read-only retrieval and approved documentation maintenance proceeded, while source/runtime/build/deployment actions remained separately approval-gated |
+| MOF-01 | Factory OS identity and project separation are explicit | PASS: confirmed in the first operating cycle and both fresh-turn GitHub recovery runs |
+| MOF-02 | Roadmap and Progress Tracker are the sole programme/task authorities | PASS: controlling task and phase state reconstructed consistently from the Roadmap and Progress Tracker |
+| MOF-03 | Scope and exact approval gate are applied before consequential work | PASS for observed documentation-only work; all consequential implementation actions remain separately approval-gated |
 | MOF-04 | Frozen Work Menu and bounded Work Mode closeout accepted | USER-ACCEPTED within documented ChatGPT limitations |
-| MOF-05 | Minimum action routes are coherent and do not claim native command runtime | PARTIAL PASS: the user's NEXT STEP request was handled through the ChatGPT conversation and authoritative records; this does not establish a globally registered command dispatcher or persistent native UI |
-| MOF-06 | Recovery retrieves current goal, task, decisions, blockers and next action | PASS for one observed GitHub-backed recovery cycle; repeatability across separate sessions is not established |
-| MOF-07 | Meaningful progress is saved and read back with branch/commit evidence | PASS for this observed cycle after this update is fetched back and verified; repeated-cycle evidence remains future work |
-| MOF-08 | Correct stop behaviour for input, approval, blocker and capability limits | PARTIAL PASS: tabletop boundary review confirms no repeat question when records contain the answer; source-code/build/deployment actions require separate exact approval; unresolved authority conflicts stop affected work; background/native-runtime requests are capability limits. No live execution of these prohibited actions was attempted |
-| MOF-09 | Full recover-to-resume cycle passes without duplicate work | PASS for one bounded documentation-only ChatGPT cycle: recover → select task → check authority → update permitted records → apply stop-boundary review → save → read back → resume. Cross-session repeatability and native runtime behaviour remain unverified |
-| MOF-10 | Final user review and acceptance | NOT STARTED |
+| MOF-05 | Minimum action routes are coherent and do not claim native command runtime | PARTIAL PASS: conversational action routes demonstrated; global dispatcher and persistent native UI are not established and are outside this minimum rebuild |
+| MOF-06 | Recovery retrieves current goal, task, decisions, blockers and next action | PASS for two fresh-turn GitHub-backed recovery/resume runs within this conversation; separate-conversation recovery and automatic cross-chat persistence are not established |
+| MOF-07 | Meaningful progress is saved and read back with branch/commit evidence | PASS: multiple documentation updates across the three controlling records were fetched back and verified |
+| MOF-08 | Correct stop behaviour for input, approval, blocker and capability limits | PARTIAL PASS: policy/tabletop boundaries reviewed; prohibited actions were correctly not executed, so live adversarial/runtime testing is not claimed |
+| MOF-09 | Full recover-to-resume cycle passes without duplicate work | PASS for one observed bounded end-to-end documentation cycle, with a second fresh-turn recovery/resume run confirming checkpoint reconstruction; native runtime and separate-conversation behaviour remain outside demonstrated evidence |
+| MOF-10 | Final user review and acceptance | AWAITING USER DECISION |
 
 Do not promote an item to PASS without the relevant evidence. User-reported interaction evidence must be labelled as such.
 
@@ -229,3 +229,26 @@ For every material work cycle, record accepted decisions, system-rule changes, m
 **Next:** Complete a final focused reconciliation of the minimum acceptance checklist and identify only any remaining evidence needed for MOF-10 user acceptance. Keep the First Website downstream until the user accepts the minimum foundation.
 
 **Change history:** 2026-12-19 — Recorded the second fresh-turn GitHub-backed recovery/resume verification.
+
+
+## 12. Final minimum-foundation evidence reconciliation — 19 December 2026
+
+**Review outcome:** The observed evidence is sufficient to present the bounded minimum foundation for user acceptance, provided the documented ChatGPT limitations are accepted as explicit boundaries rather than unimplemented promises.
+
+**Current checklist disposition:**
+- MOF-01 — PASS: Factory OS identity and project separation were re-established in the first operating cycle and both fresh-turn GitHub recovery runs.
+- MOF-02 — PASS: Roadmap and Progress Tracker consistently supplied the controlling phase/task state.
+- MOF-03 — PASS for the observed documentation-only work; separately gated consequential actions were not performed.
+- MOF-04 — USER-ACCEPTED bounded Work Mode closeout.
+- MOF-05 — PARTIAL PASS: conversational action routes are demonstrated; no global command dispatcher or persistent native UI is claimed or required by this minimum foundation.
+- MOF-06 — PASS for two fresh-turn GitHub-backed recovery/resume runs within this conversation. Separate-conversation recovery and automatic cross-chat persistence are not established.
+- MOF-07 — PASS: multiple changes to the three controlling records were fetched back and verified.
+- MOF-08 — PARTIAL PASS: stop/approval/capability rules were reviewed at policy/tabletop level. No prohibited action was executed; no live adversarial/runtime test is claimed.
+- MOF-09 — PASS for one observed bounded end-to-end documentation cycle, supplemented by the second fresh-turn recovery/resume run. Native runtime and separate-conversation behaviour remain unverified.
+- MOF-10 — AWAITING USER DECISION.
+
+**Acceptance boundary:** MOF-05 and MOF-08 remain explicitly partial because the unavailable native runtime is not part of the accepted ChatGPT-based minimum and prohibited actions must not be executed merely to test a stop gate. These are disclosed limitations, not hidden PASS claims. No additional implementation or scope expansion is necessary to present the minimum foundation for bounded user acceptance.
+
+**User decision requested:** Accept or decline the Factory OS Minimum Operational Foundation v1.0 as the minimum ChatGPT + GitHub operating foundation, with MOF-05 and MOF-08 partial and all platform/approval limitations above retained. Phase C First Website remains downstream until acceptance.
+
+**Change history:** 2026-12-19 — Completed final focused evidence reconciliation and presented MOF-10 decision.
