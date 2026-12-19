@@ -147,7 +147,7 @@ A cycle is not PASS merely because its procedure is documented. Each stage requi
 | MOF-03 | Scope and exact approval gate are applied before consequential work | SPECIFIED; end-to-end scenario evidence pending |
 | MOF-04 | Frozen Work Menu and bounded Work Mode closeout accepted | USER-ACCEPTED within documented ChatGPT limitations |
 | MOF-05 | Minimum action routes are coherent and do not claim native command runtime | SPECIFIED; repeatable action-cycle verification pending |
-| MOF-06 | Recovery retrieves current goal, task, decisions, blockers and next action | PARTIAL; repository records retrieved, full repeatable recovery test pending |
+| MOF-06 | Recovery retrieves current goal, task, decisions, blockers and next action | PASS for one observed GitHub-backed recovery cycle; repeatability across separate sessions is not established |
 | MOF-07 | Meaningful progress is saved and read back with branch/commit evidence | DEMONSTRATED for recent roadmap/tracker updates; repeatable cycle pending |
 | MOF-08 | Correct stop behaviour for input, approval, blocker and capability limits | SPECIFIED; full scenario evidence pending |
 | MOF-09 | Full recover-to-resume cycle passes without duplicate work | NOT YET TESTED |
