@@ -967,3 +967,41 @@ This clarification changes no menu inventory, action meaning, layout, visual tre
 **Next work:** Continue host/runtime discovery; assess concrete supported options and their actual access, state, deployment and test capabilities; implement only within the approved host/runtime scope and preserve the frozen design; exercise repeatable interaction and responsive tests; compare against the visual authority if it becomes accessible through existing project sources. Do not wire USER INPUT or activate automation settings. Do not claim a test passed without observable evidence.
 
 **Status:** Host/runtime identification IN PROGRESS; no runtime implementation or deployment yet. WM-02 IN PROGRESS; WM-03 COMPLETE at Stage A response-policy/specification level only; WM-04 PARTIAL; WM-05 BLOCKED; overall goal NOT COMPLETE. Continue within scope without unnecessary user prompts; report only genuine external permission/access/capability blockers.
+
+
+## 44. Work Menu browser runtime implementation checkpoint — 19 December 2026
+**Parent goal:** Roadmap §35.35 / §35.41. **Status:** Initial browser runtime source IMPLEMENTED; integration and visual acceptance PARTIAL / NOT VERIFIED.
+
+### Implementation record
+- Added `work-menu-runtime/index.html`, `styles.css`, `state.js`, `app.js`, `package.json`, `state.test.js`, and `README.md` to branch `integrated-operating-system-redesign`.
+- Static browser host selected for the first executable UI implementation. The source is in GitHub; no Pages setup, hosting, deployment or public release was performed.
+- The interface follows the written frozen compact design: black/dark bordered panel; NEXT STEP, RECOMMENDATIONS, REALIGN ROADMAP in order with muted green, blue and amber outlines; USER INPUT RESERVED / NOT WIRED; compact independent AUTO SPEED and FULL AUTO controls.
+- Unknown mode state is NOT VERIFIED. Explicit state changes are session-scoped in browser sessionStorage. FULL AUTO is SIMULATION ONLY and remains a pre-selector for a foreground primary action.
+- Primary action clicks emit the documented integration event. No command gateway/task handler is connected, so each selection correctly reaches a BLOCKED endpoint and no project operation is claimed.
+- USER INPUT is not wired. No automation mode was silently activated.
+
+### Verification evidence
+| Check | Result | Evidence / limitation |
+|---|---|---|
+| JavaScript syntax | PASS | `app.js` passed Node syntax check. |
+| Initial unknown toggle state | PASS | Automated Node test. |
+| AUTO SPEED / FULL AUTO independence | PASS | Automated Node test. |
+| Three primary action request contracts | PASS | Automated Node test; all foreground-only. |
+| FULL AUTO simulation-only preselection | PASS | Automated Node test. |
+| Unknown action/setting rejection | PASS | Automated Node test. |
+| Test suite | PASS | 5 tests passed; 0 failed. |
+| Screenshot pixel match | NOT VERIFIED | Original screenshot asset unavailable. |
+| Real browser click/keyboard execution | NOT TESTED | No browser automation/runtime was available in this work pass. |
+| Desktop/narrow mobile rendering | NOT TESTED | CSS media rule exists; no device/browser rendering evidence. |
+| Command gateway and real task execution | BLOCKED / NOT IMPLEMENTED | No Factory OS task backend, policy gateway or tracker adapter is connected. |
+| Durable/cross-chat state | NOT IMPLEMENTED | Browser sessionStorage only. |
+| Deployment/public hosting | NOT PERFORMED | Not included in current approval. |
+
+### Milestone reconciliation
+- WM-01 COMPLETE.
+- WM-02 IN PROGRESS: executable menu source now exists; actual browser rendering and interaction acceptance remain open.
+- WM-03 COMPLETE at Stage A response-policy/specification level only.
+- WM-04 PARTIAL: state-contract tests passed; real browser, responsive, action integration and recovery tests remain outstanding.
+- WM-05 BLOCKED: overall goal is NOT COMPLETE and must not be presented for acceptance.
+
+**Next task:** perform real-browser visual and interaction verification at desktop and narrow mobile widths; then connect only an authorised host action handler that revalidates eligibility, scope, dependencies, approvals and evidence. Do not enable deployment, USER INPUT, autonomous execution or background work.
