@@ -1590,3 +1590,22 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Disposition:** The existing browser-runtime test suite is **TESTED — PASS (12/12)** for the current runtime inputs. This does not establish full integrated Factory OS acceptance: live host gateway integration, end-to-end typed command routing, persistent authoritative automation state, real FULL AUTO control, and the previously identified missing dedicated REALIGN_ROADMAP UI handler/return coverage remain outside this test result. No source/test edits, settings changes, manual dispatch, build, deployment, merge or release were performed in this review.
 
 **Next:** Continue Stage 8 by reviewing the remaining acceptance gaps and separating checks that can be verified from current repository evidence from those that require a separately approved implementation or live host environment.
+
+### 35.81 Stage 8 post-run acceptance-gap review — 19 December 2026
+
+**Read-only review:** Re-inspected the current README, app.js, ui.test.js and state.test.js after the successful CI run. No source or test files were edited.
+
+**Confirmed test coverage:** 12/12 tests pass for the current runtime inputs. The suite checks initial unknown mode values, independent AUTO SPEED/FULL AUTO toggles, foreground-only action request construction for all three primary actions, FULL AUTO simulation-only request semantics, safe rejection of unknown settings/actions, FOCUS default/toggle state, truthful NEXT STEP blocking without a gateway, a registered RECOMMENDATIONS handler return, and /workauto start/status/off/stop/repeat behaviour.
+
+**Remaining test/acceptance gaps confirmed:**
+1. No dedicated REALIGN_ROADMAP UI-handler/return test; only state-level request construction covers that action.
+2. No per-action UI-level tests for approval-required, input-required, blocked, completion and handler-error stop/return paths.
+3. No test proves selecting FULL AUTO by itself emits no action or starts no work.
+4. No test proves AUTO SPEED ON/OFF changes an actual route choice; the current runtime has no route-planner consumer.
+5. FOCUS tests verify its default/toggle state, not its full operational effect on interruption suppression and safe continuation.
+6. No live host gateway, authoritative task/approval service, durable cross-chat settings/controller or background execution is connected. The README explicitly describes the runtime as an isolated browser implementation.
+7. No screenshot asset is present for pixel-level visual certification.
+
+**Stage 8 disposition:** **PARTIAL.** The existing browser-runtime suite is tested and passing, but the runtime acceptance criteria are not all covered and integrated Factory OS acceptance is not established. The passing suite does not close the gaps above.
+
+**Next safe action:** Prepare a narrowly scoped proposed test-only change list for the missing browser-runtime cases. Do not edit tests or source, install dependencies, build, deploy or integrate a host gateway without separate explicit approval. Any live host/controller implementation remains a distinct, separately gated scope.
