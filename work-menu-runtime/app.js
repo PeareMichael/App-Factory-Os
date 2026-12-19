@@ -122,6 +122,7 @@ window.FactoryOS.registerWorkActionHandler = handler => {
   window.FactoryOS.handleWorkAction = async request => {
     try {
       const result = await handler(request);
+      state.activeAction = null;
       exchangeStatus.textContent = result?.status || "Handler returned without a status.";
       const stopReason = result?.requiresApproval ? "WORKAUTO STOPPED: approval required."
         : result?.requiresInput ? "WORKAUTO STOPPED: user input required."
@@ -139,7 +140,6 @@ window.FactoryOS.registerWorkActionHandler = handler => {
       stopWorkAuto("WORKAUTO STOPPED: handler error.");
       exchangeStatus.textContent = "Handler error: " + String(error?.message || error);
     } finally {
-      state.activeAction = null;
       document.querySelector(".primary-actions").hidden = false;
     }
   };
