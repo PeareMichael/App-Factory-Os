@@ -2399,3 +2399,13 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Disposition:** **PARTIAL.** Prototype toggle semantics and session-scoped UI state are present. AUTO SPEED route consumption, authoritative durable state, live FULL AUTO controller integration and repeatable integrated acceptance remain unverified/not implemented in the inspected runtime.
 
 **Recommended verification gap:** If/when exact test execution approval is given, verify that selecting either mode alone starts no task; AUTO SPEED ON/OFF changes route selection only; FULL AUTO ON is READY/PRESELECTED while execution remains IDLE until a primary action; and approval/input/blocker/completion outcomes stop continuation. Real host/controller integration requires separate exact-scope approval.
+
+### 35.75 Current-State and Gap Register v1.0 created and verified — 19 December 2026
+
+**Deliverable:** 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Current_State_and_Gap_Register_v1.0.md
+
+**Result:** Created on the active branch and fetched back. The register consolidates the accepted baseline, Work Menu runtime status, FOCUS/command/automation partial findings, wider system gaps, architecture/document reconciliation rules, ordered work and approval boundaries. It explicitly distinguishes specified, implemented, tested, verified, accepted, partial and paused states. The first three verification tranches remain PARTIAL; no tests were executed in the source-review work.
+
+**Verification:** Commit 3124ba8836bc34082ec49aa6a251f42d14189d35; read-back blob 8ed1da895beb643da625bbd6d20d4e0d7e21a90b.
+
+**Next:** Stage 5 — reconcile the foundations and document authority, using the register as a concise gap baseline. Preserve historical documents and accepted decisions; no broad rewrite or source/runtime work.
