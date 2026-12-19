@@ -1610,3 +1610,16 @@ The approved preview uses subtle outlines and restrained matching label colours 
 **Authority boundary and evidence:** This priority decision authorises reprioritisation, documentation and read-only inspection/planning. It does not independently authorise repository source edits, builds, execution, installation, dependency/toolchain changes or deployment. The inspected repository currently has documentation/specification evidence, not an executable native Work Mode runtime or test harness. Distinguish conversational response-surface checks from native runtime implementation and testing.
 
 **Status:** PRIORITY ACCEPTED; CHECKLIST + THREE EXISTING POST-BUTTON FLOWS NEXT; NO NEW UI ELEMENTS AUTHORISED; THEME LOCKED; IMPLEMENTATION/END-TO-END VERIFICATION STATUS MUST BE EVIDENCE-BASED.
+
+
+### 35.34 Work Mode menu-first interaction and end-of-exchange controls — 19 December 2026
+
+**User decision:** ACCEPTED — /work must display only the Work Mode menu at entry. The user then selects an existing menu option. Complete that selected option's exchange without repeatedly displaying the primary continuation controls during the exchange. At the end, once the exchange is genuinely complete, display the three existing primary Work Mode controls again so the user can continue.
+
+**Menu visibility:** The existing AUTO SPEED and FULL AUTO toggle controls must also be visible in the Work Mode menu. They remain independent settings with their existing meanings and approval boundaries. Showing them does not switch either setting on or off, and does not authorise changes to their runtime or state.
+
+**Interaction sequence:** (1) /work silently activates Factory OS and shows only the Work Mode menu, including the two existing toggle controls; (2) the user chooses an existing option; (3) the assistant completes that option's exchange, requesting essential input or exact approval only when required; (4) when that exchange reaches a genuine end/decision point, show NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP in their approved order and locked compact theme. Do not show these continuation controls prematurely or interrupt the selected option's flow with them.
+
+**Preserved constraints:** No new buttons, menus or features are authorised. Preserve the locked theme in §35.32, existing menu structure, established option meanings, checklist/progress continuity and all approval boundaries. This changes response-level presentation timing only; it does not claim a persistent native runtime or toggle implementation.
+
+**Status:** USER-APPROVED PRESENTATION/WORKFLOW RULE; DOCUMENTATION RECORD REQUIRED; NATIVE RUNTIME AND TOGGLE BEHAVIOUR REMAIN SUBJECT TO THEIR EXISTING IMPLEMENTATION AND VERIFICATION STATUS.
