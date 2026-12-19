@@ -31,8 +31,6 @@ const elements = {
   "#exchange-title": new FakeElement("exchange-title"),
   "#exchange-message": new FakeElement("exchange-message"),
   "#exchange-status": new FakeElement("exchange-status"),
-  "#runtime-status": new FakeElement("runtime-status"),
-  "#mode-note": new FakeElement("mode-note"),
   ".primary-actions": new FakeElement("primary-actions")
 };
 const actionButtons = ["NEXT_STEP", "RECOMMENDATIONS", "REALIGN_ROADMAP"].map(action => {
@@ -71,7 +69,7 @@ test("mode controls update only their own session state", () => {
   state = window.FactoryOS.getWorkModeState();
   assert.equal(state.autoSpeed, true);
   assert.equal(state.fullAuto, true);
-  assert.match(elements["#mode-note"].textContent, /SIMULATION ONLY/);
+  assert.equal(elements["#full-auto"].querySelector(".mode-state").textContent, "ON · SIMULATION ONLY");
 });
 
 test("primary action emits foreground request and stops at truthful blocker", () => {
@@ -82,7 +80,7 @@ test("primary action emits foreground request and stops at truthful blocker", ()
   assert.equal(events.at(-1).detail.fullAutoSimulationOnly, true);
   assert.equal(elements[".primary-actions"].hidden, false);
   assert.match(elements["#exchange-message"].textContent, /No project work was executed/);
-  assert.match(elements["#runtime-status"].textContent, /BLOCKED/);
+  assert.match(elements["#exchange-status"].textContent, /BLOCKED/);
 });
 
 test("registered handler receives the chosen action and returns the menu", async () => {
