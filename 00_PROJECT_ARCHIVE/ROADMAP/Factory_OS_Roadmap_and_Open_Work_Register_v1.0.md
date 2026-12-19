@@ -2199,3 +2199,18 @@ The user explicitly accepted the bounded ChatGPT Work Mode closeout, including i
 **Next:** Verify a second repository-backed recovery/resume run from a fresh turn or conversation. Reconstruct from GitHub records and compare with this checkpoint; do not claim automatic cross-chat state.
 
 **Change history:** 2026-12-19 — Recorded the first bounded operating cycle and its evidence classifications.
+
+
+### 35.65 Second fresh-turn GitHub recovery/resume verification — 19 December 2026
+
+**Test:** In a new user turn, re-fetched the Minimum Operational Foundation, Progress Tracker and this Roadmap from branch `integrated-operating-system-redesign`, then independently reconstructed the current Factory OS state, phase sequence, acceptance evidence, approval boundary and next action.
+
+**Result:** The records agreed. The second recovery/resume run is PASS for a fresh turn within the same conversation: the current task was recovered and resumed without repeating the completed first-cycle work. This is not a new-conversation test and does not establish automatic cross-chat persistence or background execution.
+
+**Authority:** The NEXT STEP instruction authorised repository-backed recovery and documentation evidence. No source-code, runtime, build, execution, installation, deployment, settings, merge, destructive or scope-expansion action was performed.
+
+**Historical status reconciliation:** Older tracker entries retain superseded phase statuses. Current status is governed by the later controlling tracker entries §§59–61 and Roadmap §§3.2/35.61–35.65; historical evidence remains intact.
+
+**Next:** Perform final focused MOF acceptance-evidence reconciliation and present the remaining MOF-10 user acceptance decision. Phase C First Website remains downstream until the user accepts the minimum foundation.
+
+**Change history:** 2026-12-19 — Recorded the second fresh-turn GitHub-backed recovery/resume verification.
