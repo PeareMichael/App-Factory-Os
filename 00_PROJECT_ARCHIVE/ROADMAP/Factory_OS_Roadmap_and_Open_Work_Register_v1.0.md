@@ -1945,7 +1945,7 @@ This correction preserves the locked menu inventory and avoids introducing unapp
 | ID | Acceptance check | Evidence required | Current status |
 |---|---|---|---|
 | WM-C01 | NEXT STEP action submits the intended continuation request and the assistant continues only within authorised scope. | User-triggered control interaction and observed response. | NOT TESTED |
-| WM-C02 | RECOMMENDATIONS action produces recommendations relevant to the active Factory OS task without silently changing scope. | User-triggered control interaction and observed response. | PARTIAL — typed /rec exercised; rendered control not independently tapped. |
+| WM-C02 | RECOMMENDATIONS action produces recommendations relevant to the active Factory OS task without silently changing scope. | User-triggered control interaction and observed response. | PARTIAL — user reports tapping rendered control and seeing recommendations; relevance of displayed content and scope adherence not independently verified. |
 | WM-C03 | REALIGN ROADMAP action reviews the current authoritative roadmap and does not treat a recommendation as approval. | User-triggered control interaction and observed response. | NOT TESTED |
 | WM-C04 | AUTO SPEED remains independent and does not grant authority or bypass approvals. | Explicit state-change interaction and observed behaviour. | NOT TESTED |
 | WM-C05 | FULL AUTO remains simulation-only and does not claim background or unattended execution. | Explicit state-change interaction and observed behaviour. | NOT TESTED |
