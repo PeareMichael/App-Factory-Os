@@ -798,3 +798,21 @@ This section refines the screenshot-based cross-interface standard in §3.20 wit
 This compact default is the controlling visual standard and is read together with §3.20. It replaces older conflicting square-corner, outline-only and blue/orange primary-button treatments. Preserve all established labels, order, action routing, toggle independence, state truthfulness, authority boundaries, user-approval requirements and execution permissions. Visual changes do not authorise behavioural or scope changes.
 
 **Implementation status:** Design approved and specified as the permanent default. ChatGPT-rendered interfaces should follow it immediately. This record does not establish persistent native rendering, executable handlers, durable settings or device-level verification; these remain separate implementation and acceptance states.
+
+
+## 9. User-approved Work Mode compact theme refinement — 19 December 2026
+
+**Decision:** ACCEPTED — the user approved the compact presentation shown in the 19 December 2026 conversation as the controlling Work Mode visual reference, with a specific refinement to make the three primary outline colours more subtle.
+
+**Locked presentation:** retain the original screenshot's black background, dark bordered panel, compact proportions, rounded button shapes, typography, spacing and menu structure. Do not redesign or reinterpret unrelated elements.
+
+**Primary controls, in exact order:**
+1. **NEXT STEP** — black centre; thin, muted forest-green outline; silver lettering.
+2. **RECOMMENDATIONS** — black centre; thin, muted slate-blue outline; silver lettering.
+3. **REALIGN ROADMAP** — black centre; thin, muted amber-orange outline; silver lettering.
+
+**Other controls:** preserve USER INPUT and COMPACT MODE CONTROLS in their established positions and restrained dark treatment. This refinement changes only the primary outline colour intensity and colour assignments; it does not add, remove or rename buttons or menus, or change action semantics.
+
+**Lock rule:** this approved theme is the default Factory OS theme. Do not alter its colours, layout, proportions, typography or menu structure unless the user specifically requests a change. This later decision supersedes conflicting earlier Work Mode styling descriptions, including the green RECOMMENDATIONS treatment in §35.28 of the roadmap and the older square/double-outline descriptions in earlier implementation packages, for the current compact Work Mode presentation. Preserve those historical records for traceability.
+
+**Implementation status:** DESIGN APPROVED AND RECORDED. This documentation decision does not establish native runtime implementation or device-level visual verification.
