@@ -1776,3 +1776,26 @@ This clarification changes no menu inventory, action meaning, layout, visual tre
 **Required resolution:** An approved supported UI host/runtime and separately authorised implementation/test scope are required to finish WM-02 and remaining WM-04 acceptance checks while preserving the frozen visual design. Further documentation-only updates cannot honestly convert these implementation gaps into PASS results.
 
 **Disposition:** Keep the goal open and blocked. Do not claim completion or user acceptance.
+
+
+### 35.41 Approved host/runtime scope expansion and recovery checkpoint — 19 December 2026
+
+**User approval:** Following the WM-05 blocker review, the user explicitly approved the proposed scope expansion to identify and implement a supported UI host/runtime and test the frozen Work Menu. This approval supersedes the earlier §35.40 statement that implementation source-code work was not authorised, but only within the stated host/runtime implementation and Work Menu verification purpose. It does not authorise redesign, approximation represented as exact, USER INPUT wiring, changes to unrelated Factory OS modules, or silent automation activation. Deployment/public release and any unrelated consequential integrations are not assumed authorised.
+
+**Frozen design remains controlling:** The user's original Work Menu screenshot remains the visual master. Preserve the approved compact black/dark-panel design, button order, geometry, colours, typography, spacing, USER INPUT reserved state and independent AUTO SPEED/FULL AUTO positions. Do not replace the screenshot with a newly invented approximation. The screenshot asset is not present in the inspected branch tree or the accessible project-file search; do not request re-upload. Until the reference asset or an authoritative pixel-level reference is available, exact visual fidelity cannot be certified.
+
+**Repository/host inspection:** The connected GitHub repository is public and writable. The integrated-operating-system-redesign branch head remains 489e8323341e9f662a28e3b4389adfc3af974f36. Its recursive Git tree contains only Markdown specification/archive files; no application source, UI framework, build manifest, executable entry point, test harness, or screenshot asset was found. Recent repository commits concern Progress Tracker/continuation-menu documentation and do not add a Work Menu runtime. No existing host/runtime has therefore been identified in this repository.
+
+**Prototype correction:** The conversational menu displayed after approval is a response-level demonstration only. Its buttons submit conversational instructions and its toggles use local response state; it is not a repository implementation, permanent /work panel, durable settings store, or cross-chat runtime. It must not be counted as completed native implementation or as proof of exact screenshot match. The approved Stage A semantics and boundaries remain applicable to any response-surface demonstration.
+
+**Delivery sequence under expanded scope:**
+1. Identify a supported host/runtime and verify its actual capabilities and access path.
+2. Map the frozen Work Menu specification to that host without altering the design; stop visual implementation rather than invent missing reference details.
+3. Implement the approved controls/action routing and truthful mode-state behaviour within the host's verified capabilities. USER INPUT remains RESERVED / NOT WIRED.
+4. Run repeatable interaction, state-isolation, approval-boundary and responsive-rendering tests supported by the chosen host.
+5. Compare the rendered interface with the original visual authority; record exact-match evidence or retain NOT VERIFIED.
+6. Update Roadmap and Progress Tracker with commit-backed evidence; close only the criteria actually demonstrated.
+
+**Current checkpoint:** Scope expansion APPROVED. Host/runtime identification IN PROGRESS. Repository currently provides specifications only. Exact screenshot asset NOT AVAILABLE in the inspected sources. No application runtime has been implemented and no deployment has occurred. WM-01 COMPLETE; WM-02 IN PROGRESS; WM-03 COMPLETE at Stage A response-policy/specification level only; WM-04 PARTIAL; WM-05 BLOCKED; overall goal NOT COMPLETE.
+
+**Operating instruction:** Continue autonomously within the approved scope without repeatedly asking the user to select the next step. If a real external permission, inaccessible reference asset, or capability limit prevents a required action, report the concrete blocker and continue with all independent work that remains possible. Never imply background execution after the response ends.
