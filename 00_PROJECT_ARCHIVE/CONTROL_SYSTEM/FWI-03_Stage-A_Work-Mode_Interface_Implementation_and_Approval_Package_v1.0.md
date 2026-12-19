@@ -134,3 +134,29 @@ Approval would NOT authorise:
 
 ---
 **End of FWI-03 Stage A Work Mode Interface Implementation & Approval Package v1.0**
+
+
+## 10. Current-authority correction — approved compact theme and menu-first sequence
+
+**Recorded:** 19 December 2026. This addendum updates the active interpretation of Sections 3, 7 and 9. Earlier square-corner/double-outline and always-on continuation wording remains as historical approval-package content only where it conflicts with this later user-approved direction.
+
+### Controlling visual specification
+Use the locked compact Factory OS theme recorded in Roadmap §35.32 and Component Master §9:
+- Black background and dark bordered panel; compact original proportions, rounded/pill controls, typography, spacing and menu structure.
+- Primary controls vertically stacked, black centres, silver lettering, in this exact order:
+  1. NEXT STEP — muted forest-green outline (`#426B50`, label reference `#789B80`).
+  2. RECOMMENDATIONS — muted slate-blue outline (`#465F7C`, label reference `#8198B5`).
+  3. REALIGN ROADMAP — muted amber-orange outline (`#80633E`, label reference `#B99A6D`).
+- Retain USER INPUT and compact mode controls in their established positions. USER INPUT is RESERVED / NOT WIRED.
+- Do not render square-cornered double outlines, bright filled primary buttons or a different colour assignment.
+
+### Controlling menu-first sequence
+- `/work` silently activates the Factory OS context and displays only the Work Mode menu; no preamble and no second `/menu`.
+- Show AUTO SPEED and FULL AUTO in the existing compact mode-controls area. They remain independent and display-only until explicitly requested; the menu does not change their state.
+- The user selects an existing menu option. Complete its exchange without prematurely showing the three primary continuation controls.
+- Show the three primary controls in the approved order and locked theme only at the genuine end, decision point or blocked endpoint of that exchange.
+- Preserve checklist authority, action semantics, recovery, exact approval boundaries and all Stage A limitations.
+
+This supersedes the contrary layout/timing instructions in Sections 3 and 7 for current presentation. It does not alter the separately recorded FWI-04 approval boundary or expand the approved Stage A scope. Roadmap §35.35's WM-01 to WM-05 delivery sequence remains controlling; no alternative realignment is adopted.
+
+**Scope reminder:** conversational response surface only; no source-code edits, builds, execution, installation, deployment, durable cross-chat state, background execution, Stage B or USER INPUT processing. Automation modes are not switched ON by this documentation update.
