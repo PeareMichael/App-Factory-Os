@@ -1515,3 +1515,13 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Result:** PARTIAL. Prototype semantics exist; route-policy consumption, authoritative durable state, live controller integration and integrated acceptance are not verified/implemented in the inspected runtime.
 
 **Next:** First-three source-review tranche is complete with all three overall statuses PARTIAL. Proceed to the formal current-state/gap register. Test execution and any runtime/code/controller integration require separate exact-scope approval.
+
+## 71. Current-State and Gap Register created — 19 December 2026
+
+**Deliverable:** 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Current_State_and_Gap_Register_v1.0.md
+
+**Status:** Created on the active branch and fetched back. It consolidates accepted baseline, Work Menu runtime, three partial verification results, wider gaps, document-authority rules, ordered work and approval boundaries. The three first-tranche items remain PARTIAL; no tests were executed in the source-review work.
+
+**Verified commit:** 3124ba8836bc34082ec49aa6a251f42d14189d35. **Read-back blob:** 8ed1da895beb643da625bbd6d20d4e0d7e21a90b.
+
+**Next:** Stage 5 — reconcile foundations and document authority through read-only review and bounded documentation only.
