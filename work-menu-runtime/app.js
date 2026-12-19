@@ -9,7 +9,8 @@ const readState = () => {
     return {
       autoSpeed: parsed.autoSpeed === true ? true : parsed.autoSpeed === false ? false : null,
       fullAuto: parsed.fullAuto === true ? true : parsed.fullAuto === false ? false : null,
-      activeAction: null
+      activeAction: null,
+      workAuto: parsed.workAuto === true
     };
   } catch {
     return initialState();
@@ -27,7 +28,8 @@ const exchangeStatus = document.querySelector("#exchange-status");
 function saveState() {
   try { sessionStorage.setItem(STORAGE_KEY, JSON.stringify({
     autoSpeed: state.autoSpeed,
-    fullAuto: state.fullAuto
+    fullAuto: state.fullAuto,
+    workAuto: state.workAuto
   })); } catch { /* Session storage may be unavailable; UI remains session-local. */ }
 }
 
@@ -50,6 +52,14 @@ function setBlockedResult(request, reason) {
   document.querySelector(".primary-actions").hidden = false;
 }
 
+function stopWorkAuto(reason) {
+  if (state.workAuto) {
+    state.workAuto = false;
+    saveState();
+    exchangeStatus.textContent = reason || "WORKAUTO STOPPED.";
+  }
+}
+
 function dispatchAction(action) {
   const request = createActionRequest(state, action);
   state.activeAction = action;
@@ -67,6 +77,7 @@ function dispatchAction(action) {
   // A host may register a real handler. Until then, this is a truthful blocked endpoint.
   if (!window.FactoryOS || typeof window.FactoryOS.handleWorkAction !== "function") {
     setBlockedResult(request, "BLOCKED: runtime shell has no connected command gateway.");
+    stopWorkAuto("WORKAUTO STOPPED: no connected command gateway.");
   } else {
     window.FactoryOS.handleWorkAction(request);
   }
@@ -87,13 +98,45 @@ document.querySelectorAll("[data-action]").forEach(button => {
 
 window.FactoryOS = window.FactoryOS || {};
 window.FactoryOS.getWorkModeState = () => ({ ...state });
+window.FactoryOS.executeCommand = command => {
+  const normalized = String(command || "").trim().toLowerCase();
+  if (normalized === "/workauto" || normalized === "/workauto on") {
+    state.workAuto = true;
+    saveState();
+    if (state.activeAction) return { status: "WORKAUTO ARMED: current action will continue the loop if eligible." };
+    dispatchAction("NEXT_STEP");
+    return { status: "WORKAUTO ON · foreground only." };
+  }
+  if (normalized === "/workauto off") {
+    state.workAuto = false;
+    saveState();
+    return { status: "WORKAUTO OFF." };
+  }
+  if (normalized === "/workauto status") {
+    return { status: state.workAuto ? "WORKAUTO ON · foreground only." : "WORKAUTO OFF.", workAuto: state.workAuto };
+  }
+  return { status: "UNKNOWN COMMAND." };
+};
 window.FactoryOS.registerWorkActionHandler = handler => {
   if (typeof handler !== "function") throw new TypeError("Handler must be a function");
   window.FactoryOS.handleWorkAction = async request => {
     try {
       const result = await handler(request);
       exchangeStatus.textContent = result?.status || "Handler returned without a status.";
+      const stopReason = result?.requiresApproval ? "WORKAUTO STOPPED: approval required."
+        : result?.requiresInput ? "WORKAUTO STOPPED: user input required."
+        : result?.blocked ? "WORKAUTO STOPPED: work is blocked."
+        : result?.completed ? "WORKAUTO STOPPED: goal/workflow completed."
+        : result?.continueEligible !== true ? "WORKAUTO STOPPED: handler did not confirm another eligible step."
+        : null;
+      if (state.workAuto && stopReason) stopWorkAuto(stopReason);
+      else if (state.workAuto) {
+        state.activeAction = null;
+        document.querySelector(".primary-actions").hidden = false;
+        dispatchAction("NEXT_STEP");
+      }
     } catch (error) {
+      stopWorkAuto("WORKAUTO STOPPED: handler error.");
       exchangeStatus.textContent = "Handler error: " + String(error?.message || error);
     } finally {
       state.activeAction = null;
