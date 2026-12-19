@@ -1633,3 +1633,23 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 
 **Next gated action:** Obtain approval for the exact test-only additions above in `work-menu-runtime/ui.test.js`, followed by the existing `npm test` command. If not approved, continue only with read-only evidence reconciliation and documentation within the approved roadmap.
 
+### 35.83 Stage 8 — acceptance evidence classification and safe boundary review — 19 December 2026
+
+**Read-only source review:** Re-fetched the current README, app.js, ui.test.js, state.js and state.test.js from the active branch. Blob SHAs match the tested runtime inputs previously recorded in §35.80. No source/test files were edited and no tests were executed.
+
+**Evidence classification:**
+- **Verified by existing CI:** The six workflow/runtime/test inputs at the previously checked tested commit match the current branch inputs; the recorded run passed 12/12. This is repeatable browser-runtime test evidence for that isolated suite, not a new run in this step.
+- **Implemented in browser prototype (source evidence):** primary-action event dispatch; optional registered host handler; truthful no-gateway blocked result; handler outcomes that stop /workauto for approval, input, blocked, completion, lack of continuation eligibility or error; foreground-only continuation when the handler explicitly confirms eligibility; session-scoped mode state.
+- **Tested only in part:** FOCUS toggle/default and request propagation; NEXT_STEP no-gateway block; RECOMMENDATIONS handler return; /workauto start/status/off/repeat and approval stop; independent automation toggle state; primary action request construction.
+- **Not yet tested adequately:** dedicated REALIGN_ROADMAP handler/return; per-action approval/input/blocked/completion/error UI outcomes; FULL AUTO preselection alone produces no action; full FOCUS operating effect.
+- **Not implemented/evidenced in inspected runtime:** AUTO SPEED route planner consumer; live ChatGPT/Factory OS gateway; authoritative task and approval services; durable cross-chat settings/controller; live FULL AUTO controller; background execution.
+- **Not evidenced:** screenshot asset for pixel-level visual certification.
+
+**Important interpretation:** Source code that contains a branch or handler contract is not equivalent to a test proving that branch, and a mock handler test is not evidence of a live host integration. The successful 12/12 CI result must remain scoped to the tests actually run.
+
+**Safe next-step disposition:** The proposed test-only additions in §35.82 remain the smallest useful route to close browser-prototype test gaps, but user approval for edits to `work-menu-runtime/ui.test.js` and the post-edit `npm test` run is still outstanding. This NEXT STEP did not interpret a general request to continue as permission to cross that explicit gate. No tests, code changes, workflow dispatches, settings changes, installs, builds, deployments or merges were performed.
+
+**Stage 8 status:** PARTIAL — evidence classified; missing prototype tests await exact approval; integrated acceptance remains blocked by absent live host services and controller capabilities.
+
+**Next action:** Await explicit approval for the test-only scope already listed in §35.82. After that bounded test work, resume Stage 8 acceptance reconciliation; do not advance to Stage 9 expansion while material Stage 8 gaps remain.
+
