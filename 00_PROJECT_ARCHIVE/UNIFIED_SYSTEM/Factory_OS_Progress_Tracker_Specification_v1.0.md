@@ -1405,3 +1405,24 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Next active task:** Recover and review the Phase C First Website scope, dependencies and approval package. Begin with read-only planning; do not perform gated implementation without separate exact-scope approval.
 
 **Change history:** 2026-12-19 — Recorded explicit MOF-10 user acceptance and Phase B completion.
+
+
+## 64. Phase C First Website — read-only scope and dependency review — 19 December 2026
+
+**User instruction:** Begin Phase C with read-only scope, specification, dependency and approval review; minimum input; no gated implementation.
+
+**Authority:** MOF-10 is USER-ACCEPTED and Phase B is COMPLETE / ACCEPTED (see §63 and Roadmap §§3.2/35.67). The accepted First Website milestone is Roadmap §§35.26–35.27. Older Android-first passages in architecture/development documents are historical/superseded for current delivery order; Development Rules v1.0 is a draft, not an approved implementation permission.
+
+**Scope:** One real working website, using only the minimum Development Mode workflow, Website Builder capability, development environment/toolchain, source workflow and test/verification route needed to produce and verify it. No comprehensive Development OS/Website Builder, Android App Builder, AI Build Brain, Goal 3 expansion or MYAI work.
+
+**Read-only findings:** The inspected repository tree contains the Work Menu runtime and its tests but no first-website source project, dedicated website specification, Website Builder implementation or website-specific test suite. The controlling records do not yet specify the website's purpose/audience, essential pages/features/content or measurable acceptance criteria. No website repository/branch, environment/toolchain, run/build route, hosting target or verification environment has been selected.
+
+**Dependency map:** (1) confirm website purpose and acceptance criteria; (2) select project/repository and minimum structure; (3) complete PA-06 proportionate environment/toolchain feasibility review; (4) define PA-05 minimum source workflow; (5) define PA-07 production/run/hosting and verification route; (6) present exact-scope implementation/execution approval before any gated action. Roadmap §29.1/§29.2 lists PA-07 dependencies PA-02, PA-05 and PA-06. Their statuses are preserved; this review does not mark them complete. Do not assume all PA-01/PA-02 master-document work is essential; resolve only demonstrated dependencies and keep Goal 3 off the critical path unless separately justified/approved.
+
+**Approval boundary:** This turn authorises read-only review and documentation only. No website source edits, project creation, downloads, dependency/toolchain changes, installations, builds, execution, tests requiring execution, deployment/public hosting, paid services, merges or destructive actions are authorised. Each requires separate explicit exact-scope approval. Planning approval is not implementation approval.
+
+**Result:** Phase C is ACTIVE for read-only discovery/planning only. Product brief and technical prerequisites are not yet baselined. Implementation remains NOT AUTHORISED / NOT STARTED. One essential user input is needed: what the first website should do.
+
+**Next active task:** Ask for the first website's intended purpose; then prepare the minimum purpose/features/acceptance brief and continue read-only dependency planning. No implementation until separate exact-scope approval.
+
+**Change history:** 2026-12-19 — Recorded Phase C read-only scope/dependency/approval review; no gated work performed.
