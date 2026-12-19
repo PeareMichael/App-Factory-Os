@@ -120,9 +120,9 @@ window.FactoryOS.executeCommand = command => {
 window.FactoryOS.registerWorkActionHandler = handler => {
   if (typeof handler !== "function") throw new TypeError("Handler must be a function");
   window.FactoryOS.handleWorkAction = async request => {
+    let continueLoop = false;
     try {
       const result = await handler(request);
-      state.activeAction = null;
       exchangeStatus.textContent = result?.status || "Handler returned without a status.";
       const stopReason = result?.requiresApproval ? "WORKAUTO STOPPED: approval required."
         : result?.requiresInput ? "WORKAUTO STOPPED: user input required."
@@ -131,17 +131,15 @@ window.FactoryOS.registerWorkActionHandler = handler => {
         : result?.continueEligible !== true ? "WORKAUTO STOPPED: handler did not confirm another eligible step."
         : null;
       if (state.workAuto && stopReason) stopWorkAuto(stopReason);
-      else if (state.workAuto) {
-        state.activeAction = null;
-        document.querySelector(".primary-actions").hidden = false;
-        dispatchAction("NEXT_STEP");
-      }
+      else if (state.workAuto) continueLoop = true;
     } catch (error) {
       stopWorkAuto("WORKAUTO STOPPED: handler error.");
       exchangeStatus.textContent = "Handler error: " + String(error?.message || error);
     } finally {
+      state.activeAction = null;
       document.querySelector(".primary-actions").hidden = false;
     }
+    if (continueLoop && state.workAuto) dispatchAction("NEXT_STEP");
   };
 };
 
