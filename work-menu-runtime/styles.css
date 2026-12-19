@@ -1,0 +1,177 @@
+:root {
+  color-scheme: dark;
+  --background: #050607;
+  --panel: #0b0d0f;
+  --panel-border: #292d31;
+  --text: #c5c9cc;
+  --muted: #777e84;
+  --green: #426b50;
+  --green-label: #789b80;
+  --blue: #465f7c;
+  --blue-label: #8198b5;
+  --amber: #80633e;
+  --amber-label: #b99a6d;
+  --active: #365d43;
+  font-family: Arial, Helvetica, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
+  margin: 0;
+  padding: 18px 12px;
+  background: var(--background);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+.work-panel {
+  width: min(100%, 430px);
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 15px;
+  padding: 17px 16px 13px;
+  box-shadow: 0 8px 28px rgba(0,0,0,.22);
+}
+.panel-heading { margin: 0 0 15px; }
+.eyebrow {
+  color: #858c91;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.45px;
+}
+h1 {
+  margin: 4px 0 0;
+  color: #c5c9cc;
+  font-size: 16px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: .65px;
+}
+.primary-actions { display: grid; gap: 9px; }
+button { font: inherit; }
+.primary {
+  width: 100%;
+  min-height: 43px;
+  border: 1px solid;
+  border-radius: 999px;
+  background: #070809;
+  color: #c5c9cc;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .55px;
+  cursor: pointer;
+  transition: background-color .12s ease, border-color .12s ease;
+}
+.primary:focus-visible, .mode-toggle:focus-visible {
+  outline: 2px solid #aab3b8;
+  outline-offset: 3px;
+}
+.primary:hover { background: #101315; }
+.next-step { border-color: var(--green); color: var(--green-label); }
+.recommendations { border-color: var(--blue); color: var(--blue-label); }
+.realign-roadmap { border-color: var(--amber); color: var(--amber-label); }
+.user-input { margin-top: 13px; }
+.field-label {
+  color: #858c91;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.15px;
+  margin-bottom: 7px;
+}
+.reserved-field {
+  min-height: 37px;
+  border: 1px solid #30353a;
+  border-radius: 10px;
+  background: #080a0b;
+  color: #737a80;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  font-size: 10px;
+  letter-spacing: .35px;
+}
+.lock-mark { color: #555d63; }
+.section-divider {
+  height: 1px;
+  background: #24292d;
+  margin: 13px 0 12px;
+}
+.mode-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.mode-toggle {
+  min-width: 0;
+  min-height: 43px;
+  border: 1px solid #353b40;
+  border-radius: 10px;
+  background: #080a0b;
+  color: #c0c5c8;
+  padding: 7px 9px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 4px;
+  cursor: pointer;
+}
+.mode-toggle > span:first-child {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .45px;
+}
+.mode-state {
+  font-size: 8px;
+  color: #858d93;
+  letter-spacing: .3px;
+}
+.mode-toggle[aria-pressed="true"] {
+  border-color: var(--active);
+  background: #0b110d;
+}
+.mode-toggle[aria-pressed="true"] .mode-state { color: var(--green-label); }
+.mode-note {
+  margin: 8px 1px 0;
+  color: #70777d;
+  font-size: 9px;
+  line-height: 1.45;
+}
+.exchange {
+  margin-top: 13px;
+  padding: 11px 12px;
+  border: 1px solid #30363b;
+  border-radius: 10px;
+  background: #080a0b;
+}
+.exchange p {
+  margin: 6px 0 0;
+  color: #b8bec2;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.exchange .exchange-status { color: #b99a6d; font-size: 9px; }
+.panel-footer {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 13px;
+  padding-top: 10px;
+  border-top: 1px solid #24292d;
+  color: #7d858a;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .7px;
+}
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #64716a;
+  flex: 0 0 auto;
+}
+@media (max-width: 340px) {
+  body { padding: 10px 8px; }
+  .work-panel { padding: 14px 12px 11px; }
+  .primary { min-height: 41px; }
+  .mode-row { gap: 6px; }
+  .mode-toggle { padding-inline: 7px; }
+}
