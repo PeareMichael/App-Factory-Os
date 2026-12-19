@@ -1768,3 +1768,16 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Disposition:** The free monitor is useful for periodic repository integrity checks, but autonomous task selection/checkpoint automation is not yet safe or sufficiently specified. The minimum Factory OS roadmap still explicitly excludes background automation from its critical path. No new service or permission is recommended now. Continue the core through the approved foreground ChatGPT + GitHub workflow.
 
 **Next action:** Recheck the first scheduled event run. In parallel, continue the approved minimum-core Stage 8 acceptance reconciliation; do not reopen paused website/Android work or advance Stage 9 expansion.
+
+
+### 35.88 Scheduled monitor trigger diagnosis — first cron window pending — 19 December 2026
+
+**Review type:** Read-only verification and official GitHub Actions schedule-behaviour review. No workflow, source, settings, permission or repository changes were made.
+
+**Observed status:** The monitor workflow (ID 460159478) remains active on the default branch. Its only run in the repository Actions history remains run 50462258725, event=`push`, conclusion SUCCESS. A repository-wide event=`schedule` query returned no runs after the 08:00 UTC cron opportunity. Therefore scheduled execution remains NOT VERIFIED; no push/manual run is being counted as schedule evidence.
+
+**Official platform guidance:** GitHub documents that scheduled events can be delayed during high Actions load and may be dropped if load is sufficiently high. GitHub specifically identifies the start of each hour as a high-load period and recommends scheduling at a different minute. Scheduled workflows must exist on the default branch and run against that branch. The current workflow satisfies the default-branch location/active-state checks, but the 08:00 UTC trigger coincided with the documented high-load window.
+
+**Diagnostic disposition:** No evidence currently justifies changing the workflow or permissions. Allow the next offset-free quarter-hour opportunity (08:15 UTC) to pass, then recheck the complete Actions run history for event=`schedule`. If repeated scheduled opportunities fail to create a run, prepare a narrowly scoped schedule-only adjustment to an off-hour minute (for example 7, 22, 37, 52) for explicit approval. Do not change cron configuration, dispatch manually as a substitute for schedule evidence, or broaden workflow permissions during diagnosis.
+
+**Next action:** Verify the 08:15 UTC scheduled run and inspect its job/logs if present. The monitor remains a read-only repository-health check, not an AI task executor or background /workauto worker.
