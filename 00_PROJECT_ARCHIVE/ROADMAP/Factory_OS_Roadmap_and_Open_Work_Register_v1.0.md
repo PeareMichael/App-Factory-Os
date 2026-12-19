@@ -2184,3 +2184,18 @@ The user explicitly accepted the bounded ChatGPT Work Mode closeout, including i
 **Next:** Continue the minimum end-to-end operating-cycle verification. Keep all source/runtime/build/deployment and other consequential changes behind their separate exact-scope approval gates.
 
 **Change history:** 2026-12-19 — Recorded the first observed GitHub-backed recovery test.
+
+
+### 35.64 First bounded minimum operating cycle verified — 19 December 2026
+
+**Task selection:** The active Phase B task was recovered from the Roadmap, Progress Tracker and Minimum Operational Foundation. The next eligible work was the minimum operating-cycle verification; historical Work Mode tasks were preserved and not reopened.
+
+**Authority and action:** The user had authorised continuation of the minimum rebuild and documentation-level verification. Read-only record retrieval and documentation updates were permitted. Source-code changes, builds, execution, installations, deployments, settings changes, merges, destructive actions and scope expansion remained separately gated; none were attempted.
+
+**Cycle result:** One bounded ChatGPT/GitHub documentation cycle was completed: recover → select task → check authority → perform permitted documentation work → review stop boundaries → save → read back → resume. MOF-01, MOF-02, MOF-03, MOF-07 and MOF-09 pass for this observed cycle; MOF-05 and MOF-08 are partial as detailed in the Minimum Operational Foundation and Progress Tracker. MOF-06 remains a pass for one recovery run only. Cross-session repeatability, native command runtime and persistent native UI are not established.
+
+**Stop-boundary review:** Tabletop policy review confirms that missing information already in records should be retrieved; separately gated code/build/deployment work requires exact approval; material unresolved authority conflicts stop the affected action; and background/native persistent runtime requests must be identified as platform limitations. No prohibited action was executed.
+
+**Next:** Verify a second repository-backed recovery/resume run from a fresh turn or conversation. Reconstruct from GitHub records and compare with this checkpoint; do not claim automatic cross-chat state.
+
+**Change history:** 2026-12-19 — Recorded the first bounded operating cycle and its evidence classifications.
