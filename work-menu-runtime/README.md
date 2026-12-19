@@ -1,10 +1,10 @@
 # Factory OS Work Menu Runtime — Stage 1
 
-This folder contains a small, static browser runtime for the frozen Work Menu. It is an implementation source, not a deployment.
+This folder contains a small, static browser runtime for the approved Factory OS Work Menu. It is an implementation source, not a deployment or a live connection to the ChatGPT conversation UI.
 
 ## Run locally
 
-Serve this folder with any static HTTP server (ES modules require HTTP rather than opening index.html as a file). For example:
+Serve this folder with any static HTTP server (ES modules require HTTP rather than opening `index.html` as a file). For example:
 
 ```sh
 python -m http.server 8000
@@ -18,27 +18,42 @@ Run the state-contract tests with Node.js:
 npm test
 ```
 
-## Implemented
+## Approved menu and implemented controls
 
-- Compact black/dark bordered panel.
-- Three primary actions in the approved order and muted green/blue/amber outline colours.
-- USER INPUT shown as RESERVED / NOT WIRED; no input is accepted.
-- AUTO SPEED and FULL AUTO are independent, initially NOT VERIFIED, session-scoped toggles.
-- FULL AUTO is explicitly SIMULATION ONLY and only accompanies the next foreground action request.
-- Primary action selection hides the primary group during the action exchange; it returns at the blocked endpoint.
-- An integration event is emitted as `factoryos:work-action`.
-- A host can attach a task handler with `window.FactoryOS.registerWorkActionHandler(handler)`.
+- Compact dark panel with three primary actions stacked vertically in this exact order: NEXT STEP, RECOMMENDATIONS, REALIGN ROADMAP.
+- Primary actions use the frozen muted green, blue and amber treatments respectively. The approved visual design, labels and order are not changed by this runtime description.
+- USER INPUT is displayed as RESERVED / NOT WIRED. It does not accept input.
+- Three compact mode controls appear together: AUTO SPEED, FULL AUTO and FOCUS.
+- AUTO SPEED and FULL AUTO are independent toggles. Both initialise as NOT VERIFIED until selected; their values are stored in browser `sessionStorage` for the current tab session.
+- FULL AUTO is explicitly SIMULATION ONLY. It does not grant permission, bypass approval gates or create background execution.
+- FOCUS initialises ON and can be switched independently. Its value is stored in the same tab-session storage.
+- The primary action group is hidden during an action exchange and restored when the registered handler finishes, or immediately at the truthful blocked endpoint when no handler is connected.
+- Selecting a primary action emits the `factoryos:work-action` event. A host may register a handler with `window.FactoryOS.registerWorkActionHandler(handler)`.
+- The handler is the only route for host-side action execution. A button selection is a request, not approval or evidence of completed work.
 
-## Explicit limitations
+## /workauto command API
 
-- No command gateway, project/task backend, authoritative progress tracker, approval service or persistent controller is connected.
+The browser runtime exposes `window.FactoryOS.executeCommand(command)` for:
+
+- `/workauto` or `/workauto on` — enable session-scoped foreground continuation and start NEXT STEP, or arm continuation if an action is already active.
+- `/workauto off` — disable further continuation.
+- `/workauto status` — report the current state.
+
+When a registered handler returns, the runtime requests another NEXT STEP only when that handler explicitly returns `continueEligible: true`. It stops on approval required, input required, blocked work, completion, handler error or missing continuation eligibility. With no connected handler, it reports BLOCKED and stops.
+
+This is a browser-runtime command API, not a globally registered ChatGPT slash command. It cannot physically click a ChatGPT-rendered response button or create another ChatGPT turn. It is foreground-only and does not run while the browser session is inactive. `/workauto` is separate from AUTO SPEED and FULL AUTO.
+
+## Explicit limitations and verification status
+
+- No live ChatGPT conversation integration, canonical Factory OS command gateway, project/task backend, authoritative progress tracker, approval service or persistent cross-chat controller is connected.
+- Browser `sessionStorage` is limited to the current tab session. It is not durable account storage, cross-chat state or a substitute for the GitHub project records.
 - Without a registered handler, selecting a primary action reaches a truthful BLOCKED endpoint; no project operation is performed.
 - USER INPUT is intentionally not wired.
-- State is session-scoped only. It is not cross-chat, cross-device or durable account state.
 - No background execution or unattended FULL AUTO exists.
+- Automated state-contract tests are present in `ui.test.js`; their existence does not mean they have passed. Execute `npm test` in this folder and record the observed result before claiming a test pass.
 - Exact screenshot pixel-match is NOT VERIFIED because the original screenshot asset is not in the repository. The implementation follows the written frozen visual contract; it must not be represented as pixel-certified.
 - No deployment or public release is included.
 
 ## Host integration contract
 
-A host integration must register a handler that revalidates task eligibility, scope, dependencies, permissions and approval requirements before acting. A UI request is never an approval. Handler success must be based on verified work evidence, not on the click event itself.
+A host integration must register a handler that revalidates task eligibility, scope, dependencies, permissions and approval requirements before acting. The handler may return `continueEligible: true` only after verifying that another step is eligible within the already-approved scope. UI requests and mode settings are never approvals. Handler success must be based on verified work evidence, not on the click event itself.
