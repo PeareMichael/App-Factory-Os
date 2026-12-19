@@ -1824,3 +1824,11 @@ This clarification changes no menu inventory, action meaning, layout, visual tre
 **Authority:** This implementation is within the user's approved host/runtime and frozen Work Menu scope. No redesign, USER INPUT wiring, unrelated module work, automation activation, deployment or public release occurred.
 
 **Current milestone status:** WM-01 COMPLETE; WM-02 IN PROGRESS; WM-03 COMPLETE at Stage A response-policy/specification level only; WM-04 PARTIAL; WM-05 BLOCKED; consolidated Work Menu goal NOT COMPLETE. Next implementation work is to verify the actual rendered UI in a browser at desktop and narrow mobile widths, then implement/verify the permitted action-host integration without bypassing policy or approval gates.
+
+
+### 35.43 Work Menu control-handler contract verification — 19 December 2026
+**Additive verification:** Added `work-menu-runtime/ui.test.js`, a dependency-free DOM contract harness for the actual browser `app.js` control wiring. The harness verifies independent mode control updates, action event payload and foreground-only routing, truthful blocked behaviour when no command gateway is registered, and successful return to the menu after a registered test handler responds.
+
+**Updated test evidence:** Eight tests passed, zero failed: five state-contract tests and three UI control-handler contract tests. The runtime JavaScript syntax check also passed. This remains a Node-based contract harness, not a real browser, screenshot, device or end-to-end project-backend test.
+
+**Status unchanged:** WM-02 IN PROGRESS; WM-04 PARTIAL; WM-05 BLOCKED; overall Work Menu goal NOT COMPLETE. The next evidence gap is real-browser rendering and responsive interaction, followed by a separately verified connection to an authorised Factory OS command gateway.
