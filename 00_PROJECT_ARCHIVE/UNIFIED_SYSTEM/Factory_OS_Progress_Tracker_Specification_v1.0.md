@@ -855,3 +855,13 @@ The Work Mode checklist is a presentation of this programme's current goal and t
 **WM-02 starting evidence limitation:** the previous FWI-04 static inspection assessed a superseded visual/timing specification. Current locked-theme conformance, menu-only startup and menu-option exchange timing require fresh response-level checks. Native callback execution, durable state, background execution and device-level rendering remain unavailable/not verified.
 
 **Change history:** 2026-12-19 — Recorded WM-01 completion and made the latest user-approved theme/menu-first rules explicit for current tracker use while preserving §§30–37 as historical records.
+
+
+
+### Clarification — primary controls are part of the entry menu
+
+The Work Mode menu displayed by /work includes the existing three primary action controls, USER INPUT in its RESERVED / NOT WIRED presentation, and the two compact independent mode controls. “Display only the Work Mode menu” means do not add an activation preamble, separate status report or second menu; it does **not** mean hide the three primary actions from the entry menu.
+
+The user may select one of the three primary actions from that menu. Once selected, do not repeat the primary controls during the selected action's active multi-step exchange. When that exchange reaches a genuine completion, decision point or blocked endpoint, show the same three controls again in their approved order and locked theme. This preserves both the entry-menu composition and the no-premature-continuation rule in Roadmap §35.34.
+
+This clarification changes no menu inventory, action meaning, layout, visual treatment, mode state, approval boundary or scope. It adds no control or feature.
