@@ -2322,3 +2322,31 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Next active task:** No replacement development goal is established by this decision. Await the user's direction on what Factory OS should work on next; until then, do not assume website or app work is active.
 
 **Change history:** 2026-12-19 — Recorded the user's explicit decision to pause both website and Android app goals; retained all historical records and existing Factory OS foundation.
+
+### 35.71 User-approved Factory OS stabilisation and core-integration work order — 19 December 2026
+
+**User instruction:** The user approved starting with the three identified operating problems, then placing the remaining stabilisation/core-integration work on the Roadmap as an ordered work sequence.
+
+**Work order — complete these first, in this exact order:**
+1. **FOCUS verification.** Verify that FOCUS ON keeps authorised work moving with minimum interruption, handles routine decisions, and stops for essential input, genuine decisions, explicit approval, material blockers or capability limits. Preserve every approval/safety boundary.
+2. **Work Mode command verification.** Verify NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP individually: correct action, shared policy/authority checks, truthful blocked/approval handling, and return to the Work Menu. Do not claim live integration where a host handler is absent.
+3. **Automation verification.** Verify AUTO SPEED and FULL AUTO as independent controls; confirm AUTO SPEED changes route preference only; confirm FULL AUTO preselection does not itself start work; and distinguish session/demo simulation from a real controller, durable state or background execution.
+
+**Initial evidence review — 19 December 2026 (source review; no tests executed in this review):**
+- **FOCUS:** browser UI test source verifies default-ON state and ON/OFF switching. It does not test the full operating effect (continuation, interruption suppression and safe stops). The current ChatGPT work exchange has followed the minimum-interruption approach and retained the explicit action-approval boundary, which is bounded conversational evidence only. **Status: PARTIAL — further behavioural/host verification required.**
+- **Work Mode commands:** the browser runtime dispatches primary-action requests and supports a registered host handler; its UI test source covers a test handler and return path. The runtime README and application source state that without a connected handler the action reaches a truthful BLOCKED endpoint and no project operation is executed. No live Factory OS host handler/integrated command gateway was evidenced in this review. **Status: PARTIAL — prototype routing specified/test-covered; live integration not verified.**
+- **Automation:** source and test review show independent AUTO SPEED/FULL AUTO controls, session-scoped browser storage and FULL AUTO marked SIMULATION ONLY. AUTO SPEED route-selection effects and a real FULL AUTO controller/background orchestration are not established; authoritative actual setting states remain NOT VERIFIED. No tests were executed in this review. **Status: PARTIAL — prototype semantics documented; real controller/state integration not verified.**
+
+**After the first three problems, continue in this dependency order:**
+4. **Complete the formal current-state and gap register.** Consolidate the existing audit evidence into one concise register distinguishing specified, approved, implemented, tested, verified, accepted, deferred and blocked items. Do not repeat the full audit unnecessarily.
+5. **Reconcile the foundations.** Resolve only material conflicts in objectives, authority, architecture and document ownership; designate controlling records and preserve historical documents without silent rewriting or deletion.
+6. **Define the minimum integrated core.** Produce an implementation-ready, minimum-scope contract for identity/authority, current task and approval state, commands/actions, Work Mode controls, durable records and recovery.
+7. **Connect the operating workflow.** Prove one coherent route: RECOVER → STATUS → NEXT STEP → CONTINUE → authority/approval checks → permitted work → checkpoint/save → read-back verification → RESUME. Reuse existing records and components; do not create duplicate stores or a broad command catalogue.
+8. **Verify reliability and acceptance.** Run proportionate authorised tests for command routing, FOCUS behaviour, automation semantics, stop/approval boundaries, recovery, record consistency and failure handling. Keep browser-prototype tests separate from integrated-system acceptance. Record evidence and remaining limits; seek user acceptance only against explicit criteria.
+9. **Decide expansion.** Only after the minimum core is reliable, present an evidence-based recommendation for the next capability. Website and Android app work remain PAUSED unless the user reactivates them.
+
+**Operating safeguards:** This is an approved planning and documentation work order. Read-only review and roadmap/tracker recording are authorised. It does not authorise source-code changes, builds, test execution, installations, downloads, runtime/settings changes, deployments, merges, destructive actions or scope expansion. Obtain separate explicit approval for each exact gated scope. Preserve the accepted MOF and frozen Work Mode theme; do not redesign or rebuild accepted components without approval. Never claim browser simulation, test-harness behaviour or conversational demonstration as a live integrated capability.
+
+**Current active task:** Complete the first verification tranche in the order above, beginning with FOCUS. The evidence review recorded here is preliminary and does not mark any of the three problems fully resolved.
+
+**Change history:** 2026-12-19 — Recorded the user's approved order: FOCUS verification → Work Mode command verification → automation verification → formal current-state/gap register → foundation reconciliation → minimum core definition → workflow integration → reliability/acceptance → expansion decision.
