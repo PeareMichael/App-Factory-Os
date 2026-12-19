@@ -1799,3 +1799,28 @@ This clarification changes no menu inventory, action meaning, layout, visual tre
 **Current checkpoint:** Scope expansion APPROVED. Host/runtime identification IN PROGRESS. Repository currently provides specifications only. Exact screenshot asset NOT AVAILABLE in the inspected sources. No application runtime has been implemented and no deployment has occurred. WM-01 COMPLETE; WM-02 IN PROGRESS; WM-03 COMPLETE at Stage A response-policy/specification level only; WM-04 PARTIAL; WM-05 BLOCKED; overall goal NOT COMPLETE.
 
 **Operating instruction:** Continue autonomously within the approved scope without repeatedly asking the user to select the next step. If a real external permission, inaccessible reference asset, or capability limit prevents a required action, report the concrete blocker and continue with all independent work that remains possible. Never imply background execution after the response ends.
+
+
+### 35.42 Work Menu browser runtime — first implementation checkpoint — 19 December 2026
+**Implementation status:** A bounded static browser runtime has been added under `work-menu-runtime/` on `integrated-operating-system-redesign`. This is the first executable Work Menu host implementation, not a deployment or public release.
+
+**Host decision:** Use a static browser runtime served locally or by a future explicitly authorised static host. GitHub currently holds the source only. No GitHub Pages activation, hosting workflow, domain, public deployment or release was performed. The browser runtime is independent of the ChatGPT response surface and does not create a permanent `/work` panel inside ChatGPT.
+
+**Files added:** `index.html`, `styles.css`, `state.js`, `app.js`, `package.json`, `state.test.js`, and `README.md` in `work-menu-runtime/`.
+
+**Implemented behaviour:**
+- Compact black/dark bordered panel with three primary controls in the frozen order and written muted green/blue/amber colour references.
+- USER INPUT is displayed as RESERVED / NOT WIRED; no text input or submission path is implemented.
+- AUTO SPEED and FULL AUTO are separate controls. New/unknown state displays NOT VERIFIED. Explicit selections update only that setting and are held in sessionStorage for the current browser tab/session.
+- FULL AUTO is explicitly SIMULATION ONLY and is carried only as a pre-selector on the next primary action request; it never starts background or autonomous work.
+- Selecting a primary action hides the primary group during the exchange. The controls return at the blocked endpoint or after a registered host handler returns.
+- Each primary action emits a `factoryos:work-action` event and has a documented host-handler registration contract.
+- If no command gateway is connected, the runtime clearly reports BLOCKED and confirms that no project work was executed.
+
+**Test evidence:** Five Node.js state-contract tests passed: initial unknown state, independent toggles, all three foreground-only action requests, FULL AUTO simulation-only preselection, and rejection of unknown settings/actions. The runtime JavaScript passed Node syntax checking. These checks do not constitute browser interaction, screenshot pixel-comparison, device viewport, task-backend or end-to-end integration tests.
+
+**Known limitations:** No project/task command gateway, authoritative tracker adapter, policy/approval service or real task handler is connected. Primary actions therefore reach a truthful blocked endpoint. No screenshot asset was available for pixel comparison; visual fidelity is based on the written frozen contract only and is NOT PIXEL-VERIFIED. Browser/device responsive behaviour has not yet been exercised in a real browser. SessionStorage is not durable account state or cross-device/cross-chat persistence.
+
+**Authority:** This implementation is within the user's approved host/runtime and frozen Work Menu scope. No redesign, USER INPUT wiring, unrelated module work, automation activation, deployment or public release occurred.
+
+**Current milestone status:** WM-01 COMPLETE; WM-02 IN PROGRESS; WM-03 COMPLETE at Stage A response-policy/specification level only; WM-04 PARTIAL; WM-05 BLOCKED; consolidated Work Menu goal NOT COMPLETE. Next implementation work is to verify the actual rendered UI in a browser at desktop and narrow mobile widths, then implement/verify the permitted action-host integration without bypassing policy or approval gates.
