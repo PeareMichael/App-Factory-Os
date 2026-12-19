@@ -934,7 +934,7 @@ This priority decision authorises documentation and read-only discovery/planning
 **Status:** USER-APPROVED REALIGNMENT — 19 December 2026. This section aligns Dedicated Work Mode with the approved five-stage delivery sequence and the canonical tracker tasks FWI-01 to FWI-05.
 
 ### Controlling task sequence
-- **FWI-01 — Specification reconciliation:** IN PROGRESS. Reconcile approved interface requirements against the roadmap, this specification and Button Component Master. Identify stale/conflicting text and preserve the approved design.
+- **FWI-01 — Specification reconciliation:** VERIFIED. Crosswalk saved and read-back verified at `../CONTROL_SYSTEM/FWI-01_Interface_Specification_Reconciliation_v1.0.md`; approved interface hierarchy, button treatment, Main Menu, supporting controls, stale references, USER INPUT boundary and runtime limitations reconciled.
 - **FWI-02 — Runtime and integration discovery:** PLANNED; depends on FWI-01. Read-only identification of the actual host/runtime, UI entry points, command routing, state/persistence, policy/approval interfaces and test harness.
 - **FWI-03 — Minimum implementation plan and approval package:** PLANNED; depends on FWI-02. Produce a file-level change map, dependencies, safety/permission implications, repeatable test plan and exact-scope approval request.
 - **FWI-04 — Approved interface implementation:** AWAITING SEPARATE EXACT-SCOPE APPROVAL; depends on FWI-03. No source changes or builds are authorised by this roadmap acceptance.
