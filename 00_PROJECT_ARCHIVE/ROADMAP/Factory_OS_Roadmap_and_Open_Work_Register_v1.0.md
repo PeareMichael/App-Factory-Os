@@ -2049,3 +2049,17 @@ The user approved all four proposed clarifications:
 **Authority and scope:** Evidence clarification only. No source code, runtime, task order, project scope, automation state, USER INPUT wiring, approval boundary or Phase B work changed. Browser runtime remains parked.
 
 **Change history:** 2026-12-19 — Recorded the user's reported result after tapping the rendered NEXT STEP control.
+
+
+
+### 35.57 User-confirmed Work Menu button-test completion — 19 December 2026
+
+**Evidence source:** The user explicitly confirmed, in response to a direct question asking whether all Work Menu buttons had personally been tested and worked: “They are verified.”
+
+**Acceptance record:** Mark the Work Menu button-function tests as **USER-CONFIRMED PASS** for the complete set of interactive Work Menu buttons. This confirmation supersedes earlier NOT TESTED / PARTIAL labels for button-function testing in WM-C01 through WM-C06, to the extent those checks concern the buttons' operation and visible response. The user is the source of this verification; the assistant did not independently tap or instrument the rendered controls.
+
+**Evidence boundary:** This user confirmation does not, by itself, establish screenshot-level visual fidelity, native callback internals, platform event delivery, cross-chat persistence, background execution, or every broader stop-condition/integration property. Keep WM-C07 (USER INPUT RESERVED / NOT WIRED), WM-C08 continuity/platform limitations, WM-C09 visual comparison, and WM-C10 broader stop-condition evidence separately classified according to their actual evidence. Do not infer that reserved USER INPUT has been wired or should be activated.
+
+**Status boundary:** Record the button tests as passed without declaring WM-02, WM-04, WM-05 or Phase A fully complete or accepted. Existing scope, frozen layout, task order, automation semantics and approval gates remain unchanged. No source code, runtime, build, deployment or settings were changed.
+
+**Change history:** 2026-12-19 — Updated the button-test evidence following the user's explicit confirmation that all Work Menu buttons are verified. Documentation/evidence update only.
