@@ -267,6 +267,9 @@ Design approval is recorded. Implementation, repeatable tests, verification and 
 
 ## 8. Change history
 
+- **2026-12-19 — §3.17:** Added the user-approved compact Work Mode checklist colour-marker key and precedence rule; retained the existing checklist layout and Progress Tracker authority.
+
+
 - **2026-12-18 — v1.0:** Created as the canonical Button Layout & Control Panel Component Master. Consolidates the approved permanent appearance profile, Main Menu, SESSION layout, Current Goal editing, goal-driven task recommendation refresh, accept-recommendation behaviour and session controls.
 - **2026-12-18 — additive menu design update:** Added the DECISIONS & APPROVALS Main Menu entry and reusable Decision Checklist view. Added the nine-item URE Interface Decision Checklist as its initial proposed checklist. Selections remain distinct from implementation approval; runtime persistence and execution remain unverified.
 
@@ -638,3 +641,24 @@ Change the **NEXT STEP** primary action from a filled/solid green button treatme
 Keep the existing order, labels, dimensions, placement, action routing and all other semantics unchanged. This is the permanent default Work Menu appearance from this decision onward. AUTO SPEED and FULL AUTO remain independent compact toggles; the separate green FACTORY OS RECOMMENDATION component within SESSION is unaffected.
 
 **Implementation status:** Permanent default presentation specification recorded. Native persistent rendering and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED unless independently implemented and tested.
+
+
+## 3.17 Compact Work Mode checklist — approved colour-marker system
+
+**Status:** USER-APPROVED — 19 December 2026. This section is the current controlling colour-marker definition for the compact Work Mode checklist and supersedes conflicting marker meanings in earlier checklist wording. It changes presentation semantics only; it does not change task state, milestone scope, Progress Tracker authority, action controls or approval boundaries.
+
+Keep the Work Mode checklist compact and scannable: one short task label per line, with its status marker at the start. Avoid long progress reports or explanatory paragraphs. Show supporting detail only where needed to explain a blocker, dependency, failed check or required user input/approval.
+
+**Colour-marker key:**
+- **✓ Green tick** — completed and verified against the required evidence/acceptance criteria.
+- **● Amber marker** — in progress or partially tested; work is not yet fully verified.
+- **○ Grey circle** — not started.
+- **! Red marker** — blocked; give the brief reason where relevant.
+
+Use **? NOT VERIFIED** when the authoritative status/evidence cannot be checked. Never guess a status or use green without verification. A failed check must not be presented as complete; use the red blocked marker only when that failure actually blocks progress, otherwise retain the appropriate in-progress/partially-tested state and explain the failed check briefly.
+
+Populate and refresh the checklist only from the authoritative Progress Tracker after meaningful task, status or evidence changes. Keep deferred/paused work outside the active checklist. Show the active milestone and concise next action; do not turn the checklist into a long status report.
+
+The checklist remains part of the Work Mode interface, alongside the existing primary actions and supporting controls in their already-approved hierarchy. All established button labels, order, colours, placement, command routing and approval boundaries remain unchanged.
+
+**Implementation status:** Approved presentation specification recorded. This documentation change does not establish native persistent UI, executable handlers or automatic Progress Tracker synchronisation; those remain separately subject to implementation and verification.
