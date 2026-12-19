@@ -64,12 +64,14 @@ test("mode controls update only their own session state", () => {
   assert.equal(state.autoSpeed, true);
   assert.equal(state.fullAuto, null);
   assert.equal(elements["#auto-speed"].querySelector(".mode-state").textContent, "ON");
+  assert.equal(elements["#auto-speed"].querySelector(".mode-action").textContent, "TURN OFF");
 
   elements["#full-auto"].click();
   state = window.FactoryOS.getWorkModeState();
   assert.equal(state.autoSpeed, true);
   assert.equal(state.fullAuto, true);
   assert.equal(elements["#full-auto"].querySelector(".mode-state").textContent, "ON · SIMULATION ONLY");
+  assert.equal(elements["#full-auto"].querySelector(".mode-action").textContent, "TURN OFF");
 });
 
 test("primary action emits foreground request and stops at truthful blocker", () => {
