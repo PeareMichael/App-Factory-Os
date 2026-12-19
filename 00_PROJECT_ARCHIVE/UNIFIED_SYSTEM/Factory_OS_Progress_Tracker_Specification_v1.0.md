@@ -1549,3 +1549,15 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Verified commit:** 03ff0cefabd908b3dcf04fc231e074d0dd96e7b4. **Read-back blob:** 815815689ca35ea5deae07bc1fd6f06c61cbeb14.
 
 **Next:** Map the single workflow against current conversational/GitHub capabilities and the isolated browser prototype.
+
+## 74. Minimum workflow capability map — 19 December 2026
+
+**Deliverable:** Sections 10–11 added to Factory_OS_Minimum_Integrated_Core_Definition_v0.1_DRAFT.md. The single workflow is mapped against existing ChatGPT/GitHub and browser prototype capabilities.
+
+**Result:** This bounded work cycle demonstrated recovery of authoritative records, task selection from the approved order, scope/approval checks, read-only work, GitHub record updates, fetch-back and commit verification. This is not a live integrated runtime. Browser host gateway/task-state/approval services are not connected; background and automatic future-turn execution remain unavailable.
+
+**Status:** Stage 7 PARTIAL — bounded conversational documentation workflow demonstrated; executable integrated workflow NOT IMPLEMENTED / NOT VERIFIED.
+
+**Verified commit:** b439afea40ae60d2ff8545fa8a663d3620d08364. **Read-back blob:** 34b905437eb258a0d3238e1c524a2687f2776b9b.
+
+**Next:** Prepare reliability test matrix and exact test-execution approval package. No tests executed.
