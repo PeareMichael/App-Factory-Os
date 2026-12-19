@@ -1,0 +1,34 @@
+name: Work Menu Runtime Tests
+
+on:
+  push:
+    branches:
+      - integrated-operating-system-redesign
+    paths:
+      - "work-menu-runtime/**"
+      - ".github/workflows/work-menu-runtime-tests.yml"
+  pull_request:
+    paths:
+      - "work-menu-runtime/**"
+      - ".github/workflows/work-menu-runtime-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Node.js state-contract tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: work-menu-runtime
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run tests
+        run: npm test
