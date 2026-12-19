@@ -156,3 +156,28 @@ The preview also retains USER INPUT and COMPACT MODE CONTROLS beneath the primar
 **Lock rule:** do not change this approved theme again unless the user specifically requests a change.
 
 **Status:** DESIGN APPROVED; conversational preview shown; repository documentation update is the record of this decision. Native runtime implementation and mobile/device acceptance remain unverified.
+
+
+## 10. Current-authority correction — locked compact theme and menu-first interaction
+
+**Recorded:** 19 December 2026. This addendum is the current controlling interpretation of this report's visual and response-timing requirements. Sections 1, 3, 6, 8 and 9 retain their original inspection/history evidence; conflicting square/double-outline, bright-fill and always-show statements are superseded for current Work Mode presentation by Roadmap §§35.32 and 35.34, Component Master §9 and this addendum.
+
+### Required current presentation
+- Black background and dark bordered panel; compact original proportions, rounded/pill controls, typography, spacing and menu structure.
+- NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP remain vertically stacked in that order, with black centres and silver lettering.
+- Use muted forest-green NEXT STEP outline (`#426B50` / label `#789B80`), muted slate-blue RECOMMENDATIONS outline (`#465F7C` / label `#8198B5`), and muted amber-orange REALIGN ROADMAP outline (`#80633E` / label `#B99A6D`).
+- Preserve USER INPUT and compact mode controls in their established positions. USER INPUT is RESERVED / NOT WIRED.
+- Do not use square corners, double-line outlines, bright filled buttons or the earlier all-green recommendation treatment.
+
+### Required current response sequence
+1. `/work` silently applies Factory OS context and displays only the Work Mode menu, including AUTO SPEED and FULL AUTO in the established compact controls area.
+2. The menu does not change either automation setting. They remain independent; state is NOT VERIFIED unless explicitly selected and confirmed in the current conversational context.
+3. The user selects an existing menu option. Complete that option's exchange without showing the three primary continuation controls during intermediate steps.
+4. At a genuine completion, decision point or blocked endpoint, show NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP in the approved order and locked compact theme.
+
+This menu-first timing rule supersedes §6's standing always-show-at-the-end-of-every-response instruction for intermediate responses. It also supersedes the square/double-outline descriptions in §§1 and 3 and the bright-fill descriptions in §§8–9. Preserve those sections as historical inspection records; do not rewrite their original evidence or falsely upgrade their PASS results.
+
+### Verification status correction
+The prior static inspection tested the earlier authored presentation, not the later locked compact theme and menu-first sequence. Therefore, visual conformance to the current theme and menu-first timing are **NOT YET VERIFIED** by the earlier static inspection. Host callback execution, mode transitions, mobile/narrow-screen rendering, blocker scenarios and user acceptance retain their existing evidence gaps. Do not claim FWI-04 or FWI-05 complete on the basis of this addendum.
+
+**Scope:** documentation correction and response-level specification only. No native source/runtime changes, builds, installation, deployment, durable settings, background execution, Stage B or USER INPUT processing. No automation setting is changed.
