@@ -1973,3 +1973,11 @@ This correction preserves the locked menu inventory and avoids introducing unapp
 **Limits:** These observations do not verify the rendered button callbacks, mobile layout, persistence, or unattended continuation. No screenshot, device-level interaction or cross-chat restoration test is claimed. Other checklist items retain their prior statuses.
 
 **Disposition:** Two typed command paths observed working; PA-03 remains OPEN. The next practical acceptance evidence requires a user tap on the rendered NEXT STEP control and observation of its resulting turn. If that interaction is not performed, keep the button-path check NOT TESTED rather than infer success from typed input.
+
+### 35.51 /workauto approved-sequence recovery checkpoint — 19 December 2026
+
+The user invoked `/workauto`. The assistant re-read the current Progress Tracker and Roadmap on `integrated-operating-system-redesign`, recovered the accepted Phase A → Phase B → Phase C → Phase D sequence, and selected the existing next eligible task: **WM-02 — ChatGPT response-surface completion**.
+
+The current statuses remain unchanged: WM-01 COMPLETE; WM-02 IN PROGRESS; WM-03 COMPLETE at Stage A response-policy/specification level only; WM-04 PARTIAL; WM-05 BLOCKED. Phase A remains ACTIVE; Phase B NEXT; Phase C DOWNSTREAM; Phase D DEFERRED. The typed /workauto continuation path was exercised in this conversation, but this does not verify a rendered-button tap, native callback, device layout, durable cross-chat state or background execution.
+
+The existing approved checklist remains the controlling work plan. Assistant-created acceptance checklists and audits are supporting evidence only. Continue WM-02 using the existing menu-first flow and frozen controls. Do not extend the browser runtime, alter application source, wire USER INPUT, activate automation settings, deploy or change unrelated modules. Preserve NOT TESTED/NOT VERIFIED for evidence that requires user device interaction or an unavailable native host.
