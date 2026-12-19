@@ -796,3 +796,28 @@ The Work Mode checklist is a presentation of this programme's current goal and t
 ## 36. Change history — Work Mode interface priority
 
 - **2026-12-19 — §35:** User approved Work Mode buttons and interface completion as the next priority goal, ahead of PA-02 and First Website Capability. PA-02 is paused, not cancelled; implementation remains subject to separate exact-scope approval.
+
+
+## 37. Work Mode interface completion — approved delivery tasks and acceptance criteria
+
+**Status:** USER-APPROVED REALIGNMENT — 19 December 2026. This section expands the active goal in §35 into stable tracker task records. It does not create a second tracker; these IDs are the canonical task references for the goal.
+
+**Active goal:** Complete Factory OS buttons and Work Mode interface.
+
+| Task ID | Task | Status | Dependency | Acceptance criteria |
+|---|---|---|---|---|
+| FWI-01 | Specification reconciliation | In Progress | None | Read-only crosswalk maps every approved interface requirement to its controlling roadmap/specification/component-master record; identifies conflicts, stale PA-02 references, omissions and unresolved USER INPUT behaviour; no approved design silently altered. |
+| FWI-02 | Runtime and integration discovery | Planned | FWI-01 | Evidence-backed host/runtime and dependency map identifies actual UI entry points, command routing, state/persistence, policy/approval interfaces and test harness; missing dependencies explicitly recorded. |
+| FWI-03 | Minimum implementation plan and approval package | Planned | FWI-02 | File-level implementation map, bounded change list, dependencies, security/permission considerations, repeatable test plan and rollback considerations prepared; exact scope presented for separate user approval. |
+| FWI-04 | Approved interface implementation | Awaiting Approval (future gate) | FWI-03 and separate exact-scope approval | Approved in-scope controls and interactions implemented in the actual target runtime; action routing and state integration match specifications; USER INPUT only implemented if its behaviour is defined and approved. |
+| FWI-05 | Verification and user acceptance | Planned (gated) | FWI-04 and separate approval for gated test/build actions | Repeatable approved tests pass for mobile/narrow-screen layout, visibility/order, action routing, state accuracy, persistence where required, errors/blockers and approval boundaries; evidence inspected; user acceptance recorded. |
+
+**Next eligible task:** Continue FWI-01 specification reconciliation, including the legacy references that still call PA-02 the immediate task. Do not advance to FWI-02 until the crosswalk and conflicts are recorded.
+
+**Priority/state reconciliation:** FWI-01 through FWI-05 are the active goal's canonical task sequence. PA-02 is PAUSED — PRESERVED — RESUMABLE and excluded from the active checklist until this goal is completed or the user explicitly reprioritises it. First Website Capability remains future/downstream. Older tracker sections that identify PA-02 as immediate are historical records superseded by the later approved decision in §35 and this §37; retain them for history, but do not use them to select the current active task.
+
+**USER INPUT boundary:** Presentation/placement is approved; submission behaviour remains UNDECIDED / DEFERRED. Do not mark it functional or implement submission until the user defines and separately approves it.
+
+**Approval boundary:** FWI-01 to FWI-03 allow documentation and read-only discovery/planning only. FWI-04 requires separate explicit approval for exact source changes. Builds, code execution, installations, dependency/toolchain changes, deployment and gated tests also require their applicable explicit approvals. AUTO SPEED and FULL AUTO remain independent and must not be enabled by this goal.
+
+**Change history:** 2026-12-19 — Added FWI-01 to FWI-05 as the canonical task sequence for the accepted Work Mode interface completion goal.
