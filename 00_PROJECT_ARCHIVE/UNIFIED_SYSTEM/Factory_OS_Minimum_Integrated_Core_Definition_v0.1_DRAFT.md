@@ -177,3 +177,27 @@ No source edits, execution, installation, build, deployment or merge is authoris
 ## 9. Change history
 
 - 2026-12-19 — v0.1 DRAFT created under the approved stabilisation/core-integration work order. It defines a minimum ChatGPT + GitHub operating core and explicit acceptance boundaries. Not yet user-accepted as final architecture; no source/runtime changes or tests executed.
+
+## 10. Current workflow capability map — source-review baseline
+
+| Workflow step | Current ChatGPT + GitHub documentation capability | Browser prototype / integrated runtime state | Disposition |
+|---|---|---|---|
+| RECOVER | Can retrieve Roadmap, Progress Tracker and checkpoint evidence through available GitHub tools when accessible. | No implemented Universal Recovery Engine or persistent manifest service. | Bounded conversational recovery demonstrated; integrated URE NOT IMPLEMENTED. |
+| STATUS | Can read authoritative records and report their recorded task/status. | No connected live task-state service or global command dispatcher. | Documentation-based STATUS possible; runtime command NOT VERIFIED. |
+| NEXT STEP | Can select the next authorised Roadmap/Tracker task in the active conversation. | Browser button emits a request; no live host gateway was evidenced. | Conversational task selection possible; software integration PARTIAL. |
+| CONTINUE | Can continue eligible authorised documentation work during an active response/continuation exchange. | Browser /workauto repeats only through a registered handler and stops without one; no connected host handler. ChatGPT cannot create a future turn or work after the chat becomes inactive. | Foreground bounded continuation only; no background automation. |
+| Authority / approval check | Can apply explicit user decisions and stop before separately gated actions. | No integrated executable approval service was evidenced. | Conversational policy application demonstrated; runtime enforcement NOT VERIFIED. |
+| Permitted work | Read-only repository review and approved documentation updates are available. | No project-operation gateway connected. | Bounded documentation work demonstrated. |
+| Checkpoint / save | Can update the Roadmap/Tracker and create a verified record in GitHub. | Browser sessionStorage is not a replacement for durable programme records. | GitHub-backed document checkpoint verified. |
+| Read-back verification | Can fetch saved records and compare expected content/commit evidence. | No integrated automated record-verification service. | Manual tool-backed read-back verified. |
+| RESUME | Can re-read verified Roadmap/Tracker/checkpoint records and continue within available context. | No persistent cross-chat URE or automatic resume service. | Earlier same-conversation recovery runs are recorded; automatic cross-chat resume NOT VERIFIED. |
+
+**Bounded workflow evidence:** This work cycle recovered the active Roadmap/Tracker, selected the approved work order, checked scope/approval boundaries, performed read-only reviews, saved material findings, fetched records back and verified commits. This is evidence of a bounded ChatGPT + GitHub documentation workflow, not proof of a connected runtime or all nine steps operating through one executable controller.
+
+## 11. Stage 7 integration disposition and approval boundary
+
+**Stage 7 status:** PARTIAL / conversational documentation workflow demonstrated; integrated software workflow NOT IMPLEMENTED / NOT VERIFIED.
+
+The browser Work Menu prototype is not connected to the ChatGPT response surface, authoritative task store, command gateway or approval service. The current supported minimum can be operated conversationally with GitHub records, but cannot honestly be represented as a single integrated executable runtime.
+
+Before any software integration, prepare and obtain separate exact-scope approval for: (a) target host and supported interaction boundary; (b) exact files/components to change; (c) whether tests may be executed; (d) required dependencies/toolchain and any installation; (e) state and approval interfaces; (f) acceptance tests and rollback; and (g) exclusions. No source changes, tests, builds, installs or deployments are authorised by this draft.
