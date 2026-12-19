@@ -7,12 +7,13 @@ export const ACTIONS = Object.freeze({
 export const initialState = () => ({
   autoSpeed: null,
   fullAuto: null,
+  focus: true,
   activeAction: null,
   workAuto: false
 });
 
 export function toggleMode(state, mode) {
-  if (mode !== "autoSpeed" && mode !== "fullAuto") {
+  if (!["autoSpeed", "fullAuto", "focus"].includes(mode)) {
     throw new TypeError("Unknown Work Mode setting");
   }
   return { ...state, [mode]: state[mode] === true ? false : true };
@@ -25,6 +26,7 @@ export function createActionRequest(state, action) {
     label: ACTIONS[action],
     autoSpeed: state.autoSpeed,
     fullAuto: state.fullAuto,
+    focus: state.focus === true,
     fullAutoSimulationOnly: state.fullAuto === true,
     executionMode: "FOREGROUND_ONLY"
   });
