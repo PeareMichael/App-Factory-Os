@@ -2077,3 +2077,16 @@ The user approved all four proposed clarifications:
 **Disposition:** WM-C03 REALIGN ROADMAP review completed with NO CHANGE RECOMMENDED. This is a review outcome, not approval for a different roadmap, scope expansion, implementation or source change. WM-02 remains IN PROGRESS pending remaining response-surface/host limitations and acceptance closeout; WM-04 remains PARTIAL; WM-05 remains BLOCKED. No source code, runtime, build, deployment, task order or approval boundary changed.
 
 **Change history:** 2026-12-19 — Recorded the completed roadmap review and no-change recommendation following the user's /workauto request.
+
+
+### 35.59 Work Menu visibility at Work Mode endpoints — 19 December 2026
+
+**User-approved rule:** The user approved saving the recommendation that the Work Menu should be shown whenever a Work Mode action completes or cannot continue, rather than leaving the user without the available next-action controls.
+
+**Required behaviour:** At the end of every completed Work Mode action/exchange, show the existing frozen Work Menu controls: NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP, alongside the established USER INPUT (RESERVED / NOT WIRED) and AUTO SPEED, FULL AUTO and FOCUS controls. If work is blocked by an essential input, approval gate, genuine blocker or capability limit, state the reason briefly and show the same menu so the user can choose the next action or provide required input.
+
+**Boundaries:** Preserve the approved compact master theme, exact control inventory/order and independent mode semantics. Do not silently change settings, add controls, wire USER INPUT, bypass approvals, imply background execution or claim durable cross-chat/native UI persistence. This is a response-surface behaviour/documentation rule only; it authorises no source-code, runtime, build, deployment or settings changes.
+
+**Status impact:** This rule does not close WM-02 or any outstanding evidence item and does not change Phase A–D status or task order. The menu must be displayed in the current response when a Work Mode action reaches its endpoint; it is not a promise of automatic work after the response ends.
+
+**Change history:** 2026-12-19 — Recorded the user's explicit approval to save the Work Menu endpoint-visibility recommendation into Factory OS.
