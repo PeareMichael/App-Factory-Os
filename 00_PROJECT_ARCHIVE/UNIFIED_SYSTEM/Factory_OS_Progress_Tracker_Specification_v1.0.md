@@ -1152,3 +1152,26 @@ Static review identified decorative elements in the initial runtime draft that w
 **Status and authority:** WM-C02 remains PARTIAL — typed conversational path observed; separately rendered control not independently tapped. WM-02 remains IN PROGRESS; WM-04 remains PARTIAL; WM-05 remains BLOCKED. No task order, approval, implementation permission, mode state or scope was changed. No user acceptance of any further implementation is inferred from selecting RECOMMENDATIONS.
 
 **Decision boundary:** The recommendation has been presented for consideration. Any later action requiring a different primary menu selection or separate approval must be explicitly selected/approved by the user. Other work may continue only where already authorised by the controlling checklist.
+
+
+## 52. Approved REALIGN ROADMAP clarifications — 19 December 2026
+
+**Decision:** The user approved all four documentation-only proposals from the Work Mode REALIGN ROADMAP review. See Roadmap §35.54 for the central decision record. No source-code change, runtime work, scope expansion, task resequencing or implementation permission was granted.
+
+### Recorded clarifications
+- **Browser runtime:** The existing implementation and Node-based test records in Roadmap §§35.41–35.44 remain valid historical records. Further browser-runtime development remains PARKED FOR FUTURE under §§35.45–35.46; the existing runtime is not a current Phase A task or prerequisite.
+- **RECOMMENDATIONS evidence:** The user reported tapping the separately rendered RECOMMENDATIONS control. The actual on-screen result is not yet known from the available report. Record USER-REPORTED TAP / OUTCOME UNKNOWN. WM-C02 remains PARTIAL; do not infer a successful callback, native UI event, device rendering, persistence or acceptance.
+- **Phase A blocker:** WM-02 remains IN PROGRESS; WM-04 remains PARTIAL; WM-05 remains BLOCKED. Preserve NOT VERIFIED / NOT TESTABLE for screenshot-level fidelity, native callback/device behaviour and durable cross-chat state where the current host cannot provide evidence. No assistant-created checklist replaces the approved task sequence.
+- **Phase B dependency:** Phase A remains ACTIVE; Phase B remains NEXT and must not begin until Phase A's evidence-backed exit/acceptance conditions are met. Phase C remains DOWNSTREAM; Phase D remains DEFERRED.
+
+### Unchanged authoritative status
+- WM-01: COMPLETE.
+- WM-02: IN PROGRESS.
+- WM-03: COMPLETE at Stage A response-policy/specification level only.
+- WM-04: PARTIAL.
+- WM-05: BLOCKED.
+- Overall Work Mode goal: NOT COMPLETE / NOT ACCEPTED.
+
+**Authority and scope:** The approved checklist, WM-01 to WM-05 order, frozen menu, automation settings, USER INPUT RESERVED / NOT WIRED status, project boundaries and all approval gates remain unchanged. This is a documentation clarification only; it does not close the evidence blocker or authorise implementation.
+
+**Change history:** 2026-12-19 — Recorded the user's approval of all four REALIGN ROADMAP proposals. Roadmap §35.54 is the central decision record.
