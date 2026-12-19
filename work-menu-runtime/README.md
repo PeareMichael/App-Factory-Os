@@ -43,6 +43,19 @@ When a registered handler returns, the runtime requests another NEXT STEP only w
 
 This is a browser-runtime command API, not a globally registered ChatGPT slash command. It cannot physically click a ChatGPT-rendered response button or create another ChatGPT turn. It is foreground-only and does not run while the browser session is inactive. `/workauto` is separate from AUTO SPEED and FULL AUTO.
 
+### Continuous foreground NEXT STEP rule
+
+When `/workauto` is enabled, the intended operating cycle is continuous NEXT STEP continuation:
+
+1. Complete the current authorised NEXT STEP.
+2. At the end of that response, expose the NEXT STEP continuation action.
+3. Continue with the next eligible authorised step, repeating the cycle.
+4. Stop only when essential user input, explicit approval, a genuine blocker, a capability limit or verified completion requires a stop.
+
+FOCUS ON applies throughout: suppress nonessential narrative and interruptions, make routine decisions within the approved scope, and do not bypass approval boundaries.
+
+**ChatGPT host limitation:** this rule records the required operating behaviour, but the current ChatGPT response surface cannot physically auto-click its own rendered NEXT STEP control or autonomously create another user turn. A continuation therefore requires a user-triggered NEXT STEP control or a new user message. The assistant must not claim that automatic selection, background execution or unattended continuation has occurred. The browser runtime's separate handler-based continuation contract does not remove this ChatGPT host limitation.
+
 ## Explicit limitations and verification status
 
 - No live ChatGPT conversation integration, canonical Factory OS command gateway, project/task backend, authoritative progress tracker, approval service or persistent cross-chat controller is connected.
