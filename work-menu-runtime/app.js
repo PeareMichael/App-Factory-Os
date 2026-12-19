@@ -9,6 +9,7 @@ const readState = () => {
     return {
       autoSpeed: parsed.autoSpeed === true ? true : parsed.autoSpeed === false ? false : null,
       fullAuto: parsed.fullAuto === true ? true : parsed.fullAuto === false ? false : null,
+      focus: parsed.focus === false ? false : true,
       activeAction: null,
       workAuto: parsed.workAuto === true
     };
@@ -20,6 +21,7 @@ let state = readState();
 
 const autoSpeedButton = document.querySelector("#auto-speed");
 const fullAutoButton = document.querySelector("#full-auto");
+const focusButton = document.querySelector("#focus");
 const exchange = document.querySelector("#exchange");
 const exchangeTitle = document.querySelector("#exchange-title");
 const exchangeMessage = document.querySelector("#exchange-message");
@@ -29,14 +31,20 @@ function saveState() {
   try { sessionStorage.setItem(STORAGE_KEY, JSON.stringify({
     autoSpeed: state.autoSpeed,
     fullAuto: state.fullAuto,
+    focus: state.focus,
     workAuto: state.workAuto
   })); } catch { /* Session storage may be unavailable; UI remains session-local. */ }
 }
 
 function renderModes() {
-  for (const [button, key] of [[autoSpeedButton, "autoSpeed"], [fullAutoButton, "fullAuto"]]) {
+  for (const [button, key] of [
+    [autoSpeedButton, "autoSpeed"],
+    [fullAutoButton, "fullAuto"],
+    [focusButton, "focus"]
+  ]) {
     const value = state[key];
-    button.querySelector(".mode-state").textContent = key === "fullAuto" && value === true ? "ON · SIMULATION ONLY" : modeLabel(value);
+    button.querySelector(".mode-state").textContent =
+      key === "fullAuto" && value === true ? "ON · SIMULATION ONLY" : modeLabel(value);
     button.querySelector(".mode-action").textContent = value === true ? "TURN OFF" : "TURN ON";
     button.setAttribute("aria-pressed", value === true ? "true" : "false");
     button.setAttribute("data-mode", value === true ? "on" : value === false ? "off" : "unknown");
@@ -74,7 +82,6 @@ function dispatchAction(action) {
   const event = new CustomEvent("factoryos:work-action", { detail: request });
   window.dispatchEvent(event);
 
-  // A host may register a real handler. Until then, this is a truthful blocked endpoint.
   if (!window.FactoryOS || typeof window.FactoryOS.handleWorkAction !== "function") {
     setBlockedResult(request, "BLOCKED: runtime shell has no connected command gateway.");
     stopWorkAuto("WORKAUTO STOPPED: no connected command gateway.");
@@ -91,6 +98,7 @@ function setMode(key) {
 
 autoSpeedButton.addEventListener("click", () => setMode("autoSpeed"));
 fullAutoButton.addEventListener("click", () => setMode("fullAuto"));
+focusButton.addEventListener("click", () => setMode("focus"));
 
 document.querySelectorAll("[data-action]").forEach(button => {
   button.addEventListener("click", () => dispatchAction(button.dataset.action));
