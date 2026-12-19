@@ -1716,3 +1716,23 @@ This clarification changes no menu inventory, action meaning, layout, visual tre
 **Scope:** No visual redesign, new control, repository source-code change, build, execution, installation, deployment, automation-state change or USER INPUT processing. These scenario results are not represented as live UI tests.
 
 **Next:** Complete WM-02 only to the extent the supported ChatGPT response surface can demonstrate without altering the frozen design; then WM-03 safe-routing review and WM-04 evidence-labelled scenario verification. WM-05 must retain any unresolved host limitations and must not claim full acceptance without evidence.
+
+
+### 35.38 WM-03 automation safe-routing review — 19 December 2026
+
+**Status:** WM-03 COMPLETE at the Stage A response-policy/specification level. No setting was changed and no runtime implementation is claimed.
+
+**Checks:**
+- AUTO SPEED and FULL AUTO remain independent: PASS.
+- AUTO SPEED affects route efficiency only; it does not start work or enable FULL AUTO: PASS.
+- FULL AUTO is only a pre-selector for the next chosen primary action; it is not a start button: PASS.
+- FULL AUTO remains SIMULATION ONLY in Stage A: PASS.
+- Unknown setting state is NOT VERIFIED; no inferred ON/OFF state: PASS.
+- Opening /work, navigation, /rec or /continue does not silently change either setting: PASS.
+- Neither setting bypasses required input, approval, safety, dependency, scope or authority gates: PASS.
+- No background/unattended execution or durable cross-chat state is claimed: PASS.
+- USER INPUT remains RESERVED / NOT WIRED: PASS.
+
+**Evidence boundary:** These are specification and conversational-routing checks only. Durable setting storage, actual toggle callbacks and controller execution are unavailable/not verified in Stage A. No toggle was activated.
+
+**Next:** WM-04 scenario verification. Native callbacks, persistence and device-level presentation remain NOT TESTABLE on the currently evidenced host.
