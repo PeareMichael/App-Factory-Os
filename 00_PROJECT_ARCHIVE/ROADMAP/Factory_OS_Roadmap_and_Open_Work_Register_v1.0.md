@@ -7,7 +7,7 @@ Branch: integrated-operating-system-redesign
 
 ## 1. Primary objective
 
-Complete and verify the Factory OS Work Mode and Work Menu inside ChatGPT first, then use that working control centre to rebuild the minimum reliable Factory OS foundation. Once the rebuilt Factory OS is usable, deliver its first working website as the next downstream product milestone. Keep each stage limited to what is necessary for the agreed outcome; do not expand the immediate work into a complete Development OS, comprehensive Website Builder or broad software-development platform.
+Complete the minimum reliable ChatGPT-based Factory OS rebuild as quickly as practical, using the existing Work Mode and Work Menu as its current operating surface and closing only the remaining supported Work Mode acceptance items needed to proceed. Build and verify one complete operational slice, backed by authoritative GitHub records and repeatable recovery/verification. Once the rebuilt Factory OS is usable and accepted, deliver its first working website as the next downstream product milestone. Keep the immediate rebuild deliberately small; do not expand it into a complete Development OS, comprehensive Website Builder or broad software-development platform.
 
 Development Mode is a separate Factory OS mode/module from Work Mode. Website Builder is a distinct development capability alongside the planned Android App Builder. They may share essential Factory OS infrastructure but retain separate responsibilities and workflows. For the first website, implement only the minimum necessary slice of Development Mode and Website Builder.
 
@@ -89,6 +89,24 @@ The Android App Builder remains PAUSED / DEFERRED and is not on the active criti
 ### Project separation
 
 MYAI remains an independent future project. The first-website milestone does not authorise MYAI development, merging project records or source, or changing MYAI's separate approvals and workflows.
+
+
+### 3.1 Controlling minimum-rebuild route — accepted 19 December 2026
+
+This subsection is the controlling delivery sequence for the current rebuild. Where earlier Phase descriptions, open-work entries or historical checkpoints imply a longer prerequisite chain, use this minimum route instead. Preserve the earlier records, task IDs, evidence and blockers as history; do not delete them or silently mark them complete.
+
+1. **Close Work Mode proportionately.** Use the user's confirmation that all interactive Work Menu buttons work as USER-CONFIRMED PASS. Complete only the remaining supported ChatGPT response-surface checks that materially affect safe operation. Record host limitations honestly as NOT TESTABLE / NOT IMPLEMENTED / NOT VERIFIED where appropriate. Do not let unavailable native UI, pixel-perfect screenshot, durable cross-chat state or background-execution evidence block the ChatGPT-based rebuild indefinitely. Obtain the required Work Mode closeout/acceptance; do not claim unsupported capabilities.
+2. **Lock the minimum completion definition and dependency-led plan.** Define the smallest Factory OS that can reliably operate inside ChatGPT, identify its authoritative records and dependencies, and order the work by prerequisite. Resolve only document/authority conflicts that affect that minimum build. Keep the Goal 3/Goal Model and broad architecture catalogues out of the active build unless a demonstrated essential dependency requires them.
+3. **Build the minimum operating foundation.** Establish and verify: (a) Factory OS identity, scope and authority; (b) one current goal/task/approval state sourced from the approved roadmap and tracker; (c) a coherent small set of operational commands/actions; (d) Work Mode operating controls and stop conditions; (e) authoritative records and evidence; and (f) progress selection and next-action handling. Reuse existing records and specifications; do not create duplicate state stores or parallel checklists.
+4. **Integrate recovery and continuity.** Use the GitHub project records as the durable source of truth. Verify recovery of current goal, task, decisions, approvals, blockers, evidence and next action; checkpoint meaningful progress; read back saved records before claiming persistence. Do not claim native cross-chat live state or background execution.
+5. **Verify one complete operational cycle.** Exercise recovery → identify current goal and next task → check authority → perform permitted work → stop correctly for essential input/approval → record progress → retrieve and verify the record → resume from the checkpoint. Record actual evidence and limitations.
+6. **Final review and user acceptance.** Confirm the minimum completion criteria are met, list any explicitly deferred capabilities and host limitations, and obtain the user's acceptance before starting Phase C.
+
+**Minimum completion condition:** Factory OS can reliably recover its authoritative project state, select the next eligible task, respect scope and approval gates, carry out permitted conversational work, stop correctly when input/approval is required, and durably record/read back meaningful progress. It must do this without depending on a standalone runtime, browser runtime, native persistent ChatGPT UI or background process.
+
+**Explicitly outside the rebuild critical path:** first website implementation (Phase C); Android App Builder; browser-runtime development; standalone/native runtime; impossible background automation; the full command catalogue; speculative services/modules; and broad Development OS or Website Builder expansion. These remain downstream, deferred or parked as already recorded, not cancelled.
+
+**Minimum-input operating rule:** The assistant should retrieve existing records, make routine decisions, resolve minor issues and continue authorised work without repeated prompts. Interrupt the user only for essential information, a genuine decision, explicit approval, a material blocker or a capability limit. This does not weaken approval boundaries or imply work can continue after the active response ends.
 
 ## 4. Testing rule — relevance-led testing as work proceeds
 
@@ -2090,3 +2108,22 @@ The user approved all four proposed clarifications:
 **Status impact:** This rule does not close WM-02 or any outstanding evidence item and does not change Phase A–D status or task order. The menu must be displayed in the current response when a Work Mode action reaches its endpoint; it is not a promise of automatic work after the response ends.
 
 **Change history:** 2026-12-19 — Recorded the user's explicit approval to save the Work Menu endpoint-visibility recommendation into Factory OS.
+
+
+### 35.60 Accepted minimum-rebuild realignment and minimum-input operating rule — 19 December 2026
+
+**Decision category:** PROJECT DECISION / SYSTEM RULE. **Status:** ACCEPTED by the user. **Change type:** Controlling roadmap realignment and operating rule; documentation-only.
+
+The user approved replacing the previous detailed delivery sequence with the minimum-rebuild route in Roadmap §3.1 as the controlling plan. The goal is the quickest practical completion of a minimum reliable ChatGPT-based Factory OS, not expansion into a full platform.
+
+**Controlling route:** (1) proportionately close Work Mode, using the user's button-test confirmation and recording genuine ChatGPT host limitations without allowing impossible native/runtime evidence to block the rebuild; (2) define minimum completion criteria and a dependency-led plan; (3) build the minimum operating foundation; (4) integrate recovery/continuity using authoritative GitHub records; (5) verify one complete operational cycle; and (6) conduct final review and obtain user acceptance.
+
+**Minimum-input rule:** Retrieve known project context and records; make routine decisions; resolve minor issues; continue authorised work; and avoid asking the user to repeat known information or repeatedly select NEXT STEP. Stop only for essential information, a genuine decision, explicit approval, a material blocker or a capability limit. This rule never bypasses approval or scope boundaries and does not imply background execution or self-generated future turns.
+
+**Preserved sequencing and exclusions:** Phase C — First Website remains downstream of an accepted minimum rebuild. Android App Builder remains PAUSED / DEFERRED. Browser-runtime development remains PARKED FOR FUTURE. Standalone/native runtime, persistent native ChatGPT UI, background execution, full command catalogue, speculative services/modules and broad Development OS expansion are not rebuild prerequisites. These are deferred/parked, not cancelled.
+
+**Historical preservation:** Earlier Phase A–D descriptions, accepted decisions, task IDs, checklists, evidence, blockers and previous sequencing records are retained as history. §3.1 is now the controlling sequence where earlier detailed descriptions conflict. No historical task is automatically marked complete, and no evidence or acceptance is inferred from this realignment.
+
+**Current status:** Work Mode closeout remains the immediate first step; minimum Factory OS rebuild follows that proportionate closeout. No implementation, source-code change, build, execution, deployment, settings change or merge is authorised by this roadmap approval.
+
+**Change history:** 2026-12-19 — User approved the minimum-rebuild route and minimum-input operating approach; recorded here as the central decision and in Progress Tracker §58.
