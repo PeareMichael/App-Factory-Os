@@ -686,3 +686,65 @@ Render the checklist as a compact professional dashboard panel using the establi
 Use only the authoritative Progress Tracker state. A status icon and its text label must agree. Use **? NOT VERIFIED** if the underlying status cannot be confirmed. The professional styling must not imply that tracker synchronisation, native persistence or executable handlers exist when they have not been implemented and tested.
 
 **Implementation status:** Visual design approved and specified. ChatGPT conversational rendering may implement this presentation within the response; native persistent UI and application-level rendering/handlers remain separate implementation work.
+
+## 3.19 Progress Tracker-driven Work Mode workflow — user-approved 19 December 2026
+
+**Status:** USER-APPROVED WORKFLOW INTEGRATION — 19 December 2026. This section makes the professional checklist dashboard in §3.18 an integral part of the normal Work Mode workflow. It clarifies that the checklist is a live presentation of the authoritative programme Progress Tracker, not an independent task list or a separate milestone-only register.
+
+### Work Mode data relationship
+
+The checklist must represent the current programme and goal through this hierarchy:
+
+**Programme → Current Programme Goal → Active Phase/Milestone → Tracker Tasks → Next Eligible Action.**
+
+- Read the current programme, current goal, active phase/milestone, task records, dependencies, blockers, acceptance criteria, evidence and next eligible action from the authoritative Progress Tracker and its referenced authoritative records.
+- The Progress Tracker remains the sole authority for progress state. The Work Mode checklist is a read-only presentation/projection of that state; it must not create, own, independently edit or silently override task records.
+- Show the current programme goal at the top of the checklist panel, followed by the active milestone and its compact task rows.
+- Show only the active milestone's task rows in the compact Work Mode panel by default. Keep other milestones represented in programme-level progress/roadmap views, not mixed into the active task list.
+- Derive the next-action footer from the next eligible tracker task, respecting dependencies, blockers, priority and approval requirements. Never invent a next action when the tracker cannot establish one.
+- Deferred or paused work stays outside the active checklist unless the Progress Tracker explicitly makes it relevant to the current goal or active milestone.
+
+### Required Work Mode sequence
+
+Whenever Work Mode is opened, and whenever a Work Mode action returns control to the Work Menu:
+
+1. Resolve and read the authoritative current programme and current goal.
+2. Read the current Progress Tracker state and identify the active phase/milestone.
+3. Read the active milestone's task states, dependencies, blockers and verification evidence.
+4. Determine the next eligible action using tracker order and existing authority/approval rules.
+5. Render the compact professional checklist dashboard defined in §3.18, showing the programme goal, active milestone, tracker-derived task rows and next-action footer.
+6. Place the existing primary action controls immediately below the checklist, preserving their current approved order, colours, labels, routing and behaviour: NEXT STEP → RECOMMENDATIONS → REALIGN ROADMAP.
+7. Preserve USER INPUT and supporting controls in their existing approved positions below the primary action group.
+
+The checklist refreshes after any meaningful task, status, evidence, dependency, blocker, goal or milestone change, and whenever Work Mode is reopened. The refresh must re-read the authoritative tracker rather than relying on stale conversational display state.
+
+### Data unavailable, stale or inconsistent
+
+- If the Progress Tracker cannot be accessed or its current version cannot be verified, show **? NOT VERIFIED** and state briefly that the tracker could not be checked. Do not substitute remembered or illustrative task states as live facts.
+- If the current goal or active milestone cannot be established from authoritative records, label that field **NOT VERIFIED** rather than guessing.
+- If tracker records conflict, preserve the conflict as unresolved and do not choose a value by assumption.
+- Never display a green completion tick without the required tracker status and verification evidence.
+- Do not report a successful refresh until the authoritative read succeeds.
+- A failed tracker read must not prevent the user from using available navigation or requesting a recovery/repair action, but it must prevent the interface from presenting stale data as current.
+
+### Command and action integration
+
+- `/work` silently activates Factory OS context and displays the Work Menu only; the tracker-driven checklist is part of that Work Menu and is not a separate report or preamble.
+- NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP must use the same current goal and tracker state displayed in the checklist. Each action revalidates relevant tracker state and eligibility before acting.
+- STATUS and PROGRESS TRACKER remain separately callable views; their existence does not justify omitting the compact tracker-driven checklist from Work Mode.
+- Work Mode must not independently mark tasks complete. Completion and verification updates must be made through the authorised Progress Tracker workflow and only on supporting evidence.
+- Preserve all existing scope, permissions, user-approval, safety and protected-document boundaries.
+
+### Acceptance criteria
+
+1. Opening `/work` displays the current programme goal and active milestone checklist as part of the Work Menu, without an introductory status preamble.
+2. The programme goal, milestone, task rows, statuses and next action are sourced from the authoritative Progress Tracker.
+3. The checklist is a read-only presentation, not a duplicate task register.
+4. The compact professional styling and colour-marker meanings in §§3.17–3.18 are preserved.
+5. The primary action controls remain directly below the checklist in their currently approved order and styling.
+6. A meaningful tracker change is reflected on the next refresh/re-entry; stale display data is not presented as current.
+7. Missing, stale or conflicting tracker data is explicitly labelled NOT VERIFIED; no status or percentage is fabricated.
+8. Action buttons operate against the same current goal and tracker state shown in the panel, with all existing approval boundaries intact.
+9. Reopening Work Mode reconstructs the panel from authoritative records rather than relying on transient chat state.
+
+**Implementation status:** Workflow and presentation requirements are approved and documented. This specification does not itself implement persistent native rendering, automatic tracker reads, durable state, or executable application handlers. Those capabilities remain NOT IMPLEMENTED / NOT VERIFIED until built and repeatably tested.
