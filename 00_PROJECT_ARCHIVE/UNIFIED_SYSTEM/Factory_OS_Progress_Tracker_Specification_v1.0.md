@@ -939,3 +939,16 @@ This clarification changes no menu inventory, action meaning, layout, visual tre
 **Platform blocker:** The currently evidenced ChatGPT response surface and repository contain no verified native UI renderer/test harness for proving the frozen screenshot-level controls, actual callback execution, narrow-screen rendering or durable state. The repository branch contains Markdown specifications, not an identified standalone application runtime. Do not resolve this by redesigning the interface, inventing controls, claiming unsupported capabilities or expanding approved scope.
 
 **Closeout decision:** Keep the supported conversational rule checks recorded as PASS and unavailable capabilities as NOT VERIFIED/NOT TESTABLE. Do not mark the consolidated goal COMPLETE or request acceptance until the WM-02/WM-04 evidence gap is resolved within the approved design and scope.
+
+
+## 42. Repository capability audit — implementation boundary — 19 December 2026
+
+**Inspection result:** Recursive tree inspection of branch `integrated-operating-system-redesign` returned 48 entries: 10 directories and 38 files. All 38 files are Markdown. No source-code files, UI project, build manifest, executable entry point, automated test harness or screenshot asset is present in this branch tree.
+
+**Current statuses:** WM-02 IN PROGRESS; WM-03 COMPLETE at Stage A response-policy/specification level only; WM-04 PARTIAL; WM-05 BLOCKED. The consolidated Work Mode goal is NOT COMPLETE.
+
+**Authority boundary:** Current approval covers Stage A response-surface work and conversational checks. It does not authorise creating a new application runtime, source-code implementation, builds, execution, installation, deployment, durable storage or Stage B work. No such work was performed.
+
+**Required resolution:** An approved supported UI host/runtime and separately authorised implementation/test scope are required to finish WM-02 and the remaining WM-04 acceptance checks while preserving the frozen design. Further documentation-only updates cannot convert implementation gaps into PASS results.
+
+**Disposition:** Keep the goal open and blocked. Do not claim completion or user acceptance.
