@@ -1746,3 +1746,25 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Capability boundary unchanged:** This remains a free, read-only repository monitor. A successful workflow run does not make it an AI agent, task selector, code editor or between-chat worker. It does not establish autonomous development or persistent /workauto execution.
 
 **Next action:** Verify the first event=`schedule` run when GitHub creates it. After scheduled execution is verified, assess a separately scoped, safe task-selection/checkpoint design without granting the monitor write permissions or treating it as an AI worker.
+
+
+### 35.87 Free automation — task-selection and checkpoint feasibility assessment — 19 December 2026
+
+**Review type:** Read-only assessment of the controlling Roadmap, Current-State and Gap Register, /workauto specification, and Minimum Integrated Core Definition. No source/runtime/workflow changes, test runs, dispatches, settings changes or permission changes were made.
+
+**Scheduled-trigger status at review:** The workflow is active, but the repository Actions run list contained only the successful push-triggered monitor run (50462258725). No event=`schedule` run was present. The cron trigger remains unverified; the next scheduled opportunity must be checked in GitHub Actions. Do not infer that a schedule ran from the workflow being enabled.
+
+**Task-selection finding:** The controlling Roadmap and Progress Tracker are authoritative but are not a machine-readable task queue. The Roadmap contains historical and superseded sequences, narrative checkpoints and pause decisions; the Progress Tracker contains evidence/status records. A simple keyword or heading parser could select stale, paused, superseded or approval-gated work. No deterministic parser should be allowed to choose or execute tasks from these records without an explicitly maintained structured task schema and a human-authorised active-task pointer.
+
+**Checkpoint finding:** GitHub-backed save/read-back is already demonstrable as a conversational process. The current monitor has read-only contents permission and only checks that four authoritative files exist and are non-empty. It cannot write checkpoints, select work, evaluate approvals or perform AI reasoning. Giving it write permission would not solve those missing decision services and is not justified by this assessment.
+
+**Recommended free architecture (planning recommendation only; not implemented):**
+1. Keep the existing scheduled workflow read-only as a repository-health monitor.
+2. Keep task selection, approval interpretation and work execution in the foreground ChatGPT conversation using the Roadmap and Progress Tracker.
+3. If deterministic automation is later justified, first define a small explicit machine-readable task manifest with stable task ID, active/paused/superseded status, dependencies, permitted action class, approval requirement and evidence/checkpoint pointer. It must be derived from and subordinate to the controlling records; it must not silently replace them.
+4. Initially have any future selector produce a report-only candidate and validation errors. It must not execute tasks, change records, infer approvals or promote a candidate to active without an explicit user-authorised process.
+5. Only consider checkpoint writing after exact scope approval, with least-privilege permissions, append-only or narrowly constrained writes, and read-back verification. Keep this separate from AI task reasoning.
+
+**Disposition:** The free monitor is useful for periodic repository integrity checks, but autonomous task selection/checkpoint automation is not yet safe or sufficiently specified. The minimum Factory OS roadmap still explicitly excludes background automation from its critical path. No new service or permission is recommended now. Continue the core through the approved foreground ChatGPT + GitHub workflow.
+
+**Next action:** Recheck the first scheduled event run. In parallel, continue the approved minimum-core Stage 8 acceptance reconciliation; do not reopen paused website/Android work or advance Stage 9 expansion.
