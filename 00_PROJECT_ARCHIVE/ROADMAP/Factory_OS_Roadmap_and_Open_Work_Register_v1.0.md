@@ -2409,3 +2409,17 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Verification:** Commit 3124ba8836bc34082ec49aa6a251f42d14189d35; read-back blob 8ed1da895beb643da625bbd6d20d4e0d7e21a90b.
 
 **Next:** Stage 5 — reconcile the foundations and document authority, using the register as a concise gap baseline. Preserve historical documents and accepted decisions; no broad rewrite or source/runtime work.
+
+### 35.76 Foundation/document-authority reconciliation — bounded read-only result — 19 December 2026
+
+**Review:** Read-only comparison of the current Roadmap, Progress Tracker, MOF, Work Mode specification, Unified Operating System Specification v1.1, Master Technical Architecture v1.1, Integrated Operating Architecture v2.0, Command System Minimum Operational Map, Specification Index/Register and Requirements-to-Document Crosswalk.
+
+**Current authority resolution:** Roadmap controls current delivery order and the user's latest pause decisions; Progress Tracker governs evidence/status discipline; accepted MOF defines the bounded ChatGPT + GitHub foundation; Dedicated Work Mode specification and frozen theme govern Work Mode; named component specifications govern their own component scope. The new Current-State and Gap Register is supporting evidence, not a replacement master.
+
+**Conflicts identified:** Integrated Operating Architecture v2.0 still contains Android-first direction; Master Technical Architecture v1.1 contains an older Android-first objective alongside ChatGPT-first direction; Unified OS v1.1 treats Android as downstream; Command System Minimum Operational Map retains an older Android-first priority sentence. The latest Roadmap/user decision pauses both website and Android app work and selects the stabilisation/core-integration sequence. The older product-priority statements are therefore historical for current delivery order and must not reactivate paused work.
+
+**Unresolved provenance:** Specification Index/Register states that the protected original Master Specification v1.0 is not located and must not be inferred/recreated; the reconstructed working specification is not its substitute. Technical Architecture Addendum lineage remains unresolved. The accepted System Master/Component Master structure is planned, but a canonical System Master and complete component inventory are not established.
+
+**Disposition:** Stage 5 PARTIAL. Current work authority is sufficiently clear to proceed with the minimum-core definition, while historical source lineage and master consolidation remain open. No protected source document was edited, promoted or rewritten.
+
+**Next:** Stage 6 — define the minimum integrated core using the controlling records; retain all historical conflicts/provenance gaps and avoid a broad architecture rewrite.
