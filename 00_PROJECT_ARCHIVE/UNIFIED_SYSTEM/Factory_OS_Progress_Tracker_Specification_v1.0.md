@@ -1805,3 +1805,15 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 - No workflow, source, permission, secret, deployment, or project-record content other than this progress entry was changed. The monitor remains read-only and free.
 
 **Verification boundary:** This checkpoint records a pre-trigger integrity check, not completion of scheduled automation.
+
+
+### 35.91 — Scheduled monitor next-step recommendation
+
+**Date:** 19 December 2026 (UTC)  
+**Decision status:** Recommendation only; no workflow change authorised or applied.
+
+**Recommendation:** Preserve the current free, read-only monitor configuration through the next two scheduled opportunities (08:30 and 08:45 UTC), allowing a reasonable queue delay after each. Inspect the full workflow run history and distinguish `schedule` from `push` or `workflow_dispatch` events. If either scheduled run appears, inspect its job and logs and record the result. If neither appears after reasonable delay, verify the default branch and workflow state once more, then propose a schedule-only cron change to an off-hour minute pattern (for example `7,22,37,52 * * * *`) for explicit approval. Keep the workflow logic, checked-out branch, read-only permissions, and other triggers unchanged.
+
+**Rationale:** The workflow is active, the workflow file is present on the default branch, the push-triggered execution passed, and all four target records were independently confirmed present and non-empty. These facts establish configuration and repository-input integrity but do not prove the scheduled event is firing. GitHub documents that scheduled events may be delayed or dropped during periods of high load; changing the cron immediately would therefore be premature. A bounded two-opportunity observation is the least disruptive diagnostic next step.
+
+**Approval boundary:** Do not edit the workflow or dispatch a manual run to represent schedule evidence. A cron-only change remains a proposed change requiring explicit approval.
