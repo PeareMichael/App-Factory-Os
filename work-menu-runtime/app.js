@@ -37,6 +37,7 @@ function renderModes() {
     button.querySelector(".mode-state").textContent = key === "fullAuto" && value === true ? "ON · SIMULATION ONLY" : modeLabel(value);
     button.querySelector(".mode-action").textContent = value === true ? "TURN OFF" : "TURN ON";
     button.setAttribute("aria-pressed", value === true ? "true" : "false");
+    button.setAttribute("data-mode", value === true ? "on" : value === false ? "off" : "unknown");
   }
 }
 

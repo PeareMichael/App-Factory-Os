@@ -113,12 +113,15 @@ button { font: inherit; }
   font-weight: 700;
   letter-spacing: .2px;
 }
-.auto-speed { border-color: #426b50; }
-.auto-speed .mode-action { color: #159447; }
-.full-auto { border-color: #465f7c; }
-.full-auto .mode-action { color: #1674c9; }
+.mode-toggle[data-mode="on"] { border-color: #426b50; }
+.mode-toggle[data-mode="on"] .mode-action { color: #159447; }
+.mode-toggle[data-mode="on"] .mode-state { color: #789b80; }
+.mode-toggle[data-mode="off"] { border-color: #465f7c; }
+.mode-toggle[data-mode="off"] .mode-action { color: #1674c9; }
+.mode-toggle[data-mode="off"] .mode-state { color: #8198b5; }
+.mode-toggle[data-mode="unknown"] { border-color: #353b40; }
+.mode-toggle[data-mode="unknown"] .mode-action { color: #858d93; }
 .mode-toggle:focus-visible { outline: 2px solid #aab3b8; outline-offset: 3px; }
-.mode-toggle[aria-pressed="true"] .mode-state { color: #aab4bc; }
 .exchange {
   margin-top: 13px;
   padding: 11px 12px;
