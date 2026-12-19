@@ -1960,3 +1960,16 @@ This correction preserves the locked menu inventory and avoids introducing unapp
 **Out of scope for this checklist:** browser-runtime implementation, source-code changes, test-suite correction, deployment, merge, and Factory OS rebuild. These remain separate tasks subject to their existing scope and approval boundaries.
 
 **Disposition:** Acceptance checklist defined; PA-03 remains OPEN. No acceptance milestone is declared complete by this entry.
+
+### 35.50 ChatGPT response-surface command-path observation — 19 December 2026
+
+**Observed in the active conversation:** The user submitted the typed `/rec` command and the assistant returned Factory OS recommendations. The user then submitted a typed `/workauto — NEXT STEP` continuation request and the assistant resumed PA-03 work. This demonstrates that these typed conversational requests can be interpreted and handled in this chat.
+
+**Acceptance interpretation:**
+- WM-C02: typed `/rec` path OBSERVED WORKING; the separately rendered RECOMMENDATIONS control remains NOT TESTED because it has not been independently tapped.
+- WM-C01: typed NEXT STEP continuation request OBSERVED WORKING in this conversation; the separately rendered NEXT STEP control remains NOT TESTED because it has not been independently tapped.
+- WM-C08: the assistant has explicitly disclosed that it cannot self-click controls, create another user turn, or run in the background after the response ends. This is a truthful capability statement observed in the interaction, not evidence of durable cross-chat continuity.
+
+**Limits:** These observations do not verify the rendered button callbacks, mobile layout, persistence, or unattended continuation. No screenshot, device-level interaction or cross-chat restoration test is claimed. Other checklist items retain their prior statuses.
+
+**Disposition:** Two typed command paths observed working; PA-03 remains OPEN. The next practical acceptance evidence requires a user tap on the rendered NEXT STEP control and observation of its resulting turn. If that interaction is not performed, keep the button-path check NOT TESTED rather than infer success from typed input.
