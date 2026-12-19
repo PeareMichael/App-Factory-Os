@@ -767,3 +767,34 @@ The user's Work Menu screenshot supplied on 19 December 2026 is the visual refer
 Where the screenshot and earlier component specifications conflict on visual styling, this latest user-approved screenshot-based direction controls. Do not claim native application implementation or device-level acceptance solely from this specification update.
 
 **Implementation status:** Design direction approved and recorded. ChatGPT-rendered interfaces should follow it immediately. Persistent native rendering and application-level implementation remain separately subject to implementation and verification.
+
+
+## 3.21 Compact screenshot-matched theme — permanent default refinement
+
+**Status:** USER-APPROVED DEFAULT THEME — 19 December 2026.
+
+This section refines the screenshot-based cross-interface standard in §3.20 with the compact proportions subsequently shown to and approved by the user. It is the current default for Factory OS menus and interfaces. It supersedes conflicting earlier size, density and button-colour instructions while preserving the established action semantics and approval boundaries.
+
+### Compact layout proportions
+
+- Keep the black overall background and dark, subtly bordered rounded panel.
+- Use compact panel padding, button heights, text sizing, vertical gaps and divider spacing, following the user's approved compact preview.
+- The result must be compact but not cramped; maintain readable labels, clear touch targets and consistent alignment.
+- Keep the three primary actions full-width and vertically stacked in their established order.
+- Keep USER INPUT as a compact full-width rounded field directly beneath the primary actions.
+- Place a restrained divider after USER INPUT, then the COMPACT MODE CONTROLS label.
+- Place AUTO SPEED and FULL AUTO side by side as compact controls beneath that label.
+- Apply the same compact component scale, typography, spacing and panel treatment across Factory OS menus and interfaces. Adapt arrangement responsively where necessary without changing visual hierarchy.
+
+### Controlling button colours
+
+1. **NEXT STEP** — bright green filled pill button; white/silver lettering.
+2. **RECOMMENDATIONS** — bright green filled pill button; white/silver lettering.
+3. **REALIGN ROADMAP** — black/dark fill; subtle grey outline; muted white/silver lettering.
+4. **AUTO SPEED / FULL AUTO** — dark fill; subtle grey outline; muted white/silver lettering in OFF state. ON state must be clearly labelled and use the established green active treatment without implying that work has started.
+
+### Precedence and behaviour
+
+This compact default is the controlling visual standard and is read together with §3.20. It replaces older conflicting square-corner, outline-only and blue/orange primary-button treatments. Preserve all established labels, order, action routing, toggle independence, state truthfulness, authority boundaries, user-approval requirements and execution permissions. Visual changes do not authorise behavioural or scope changes.
+
+**Implementation status:** Design approved and specified as the permanent default. ChatGPT-rendered interfaces should follow it immediately. This record does not establish persistent native rendering, executable handlers, durable settings or device-level verification; these remain separate implementation and acceptance states.
