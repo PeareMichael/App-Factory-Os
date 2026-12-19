@@ -1509,3 +1509,29 @@ Apply the established Factory OS appearance and approved Work Mode button geomet
 **Unchanged exclusions:** Native URE implementation, general background execution, cross-device synchronisation, Android App Builder, First Website Capability, MYAI and unrelated modules are not reactivated by this decision. The current foundation milestone and PA-02 immediate task remain unchanged; this toggle workstream is a separately reactivated planning stream and does not displace PA-02.
 
 **Status:** PLANNING REACTIVATED; MINIMUM PLAN RECORDED; HOST/DEPENDENCY DISCOVERY NEXT; IMPLEMENTATION AWAITING EXACT-SCOPE APPROVAL; NO SOURCE CHANGES OR BUILDS AUTHORISED OR PERFORMED.
+
+
+### 35.30 Work Mode buttons and interface completion — new next-priority goal — 19 December 2026
+
+**User decision:** ACCEPTED — the next priority goal is to finish the Factory OS buttons and Work Mode interface. This takes priority over continuing PA-02 and over progressing to First Website Capability.
+
+**Goal:** Complete the approved Factory OS Work Mode interface so its visible controls, menus, state indicators and user interactions are implemented, connected to their intended behaviour, and verified against the approved specifications.
+
+**Scope includes:**
+- Complete the Work Mode dashboard and menu presentation using the approved black/square-control visual system and current three-primary-button hierarchy.
+- Ensure NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP retain their approved order, styling, meanings, routing and approval boundaries.
+- Resolve and implement the remaining button/menu interaction and command-routing requirements.
+- Resolve the USER INPUT field's intended submission behaviour; do not represent a reserved or unwired field as functional.
+- Identify the actual supported runtime/host and the persistence/state mechanism required for any native or durable interface.
+- Verify mobile/narrow-screen layout, button actions, state accuracy, error/blocker handling, and that controls remain available through progress and approval responses.
+- Provide repeatable tests and evidence for the agreed acceptance criteria.
+
+**Priority and sequencing:** This is the immediate active priority within the Factory OS foundation. PA-02 remains recorded and resumable but is paused while this goal is advanced. First Website Capability remains downstream and must not be started ahead of this priority goal and the applicable foundation exit checks.
+
+**Current evidence and constraints:** The approved visual design and Work Mode behaviour are partly specified; conversational controls have been displayed in ChatGPT. The inspected repository branch contains specification/documentation only, with no executable Work Mode UI source, persistent button renderer, runtime host, command dispatcher, durable state store or test harness evidenced. Therefore native implementation and end-to-end interaction are NOT IMPLEMENTED / NOT VERIFIED. The runtime host and integration points must be identified before any implementation plan can be made executable.
+
+**Approval boundary:** This priority decision authorises goal reprioritisation, documentation and read-only discovery/planning. It does not authorise source-code edits, builds, code execution, installations, dependency/toolchain changes, deployment, or changes to automation settings. Present exact implementation scope for separate explicit approval before performing gated actions.
+
+**Completion/exit criteria:** Do not mark this goal complete until the agreed interface exists in its actual target runtime; all in-scope controls perform their defined actions; state and approval boundaries are respected; responsive behaviour is checked; repeatable tests pass with inspected evidence; and user acceptance is recorded.
+
+**Status:** PRIORITY ACCEPTED; DESIGN PARTLY SPECIFIED; CHATGPT CONVERSATIONAL PRESENTATION PARTLY AVAILABLE; NATIVE INTERFACE IMPLEMENTATION NOT EVIDENCED; RUNTIME/HOST NOT IDENTIFIED; IMPLEMENTATION AWAITING EXACT-SCOPE APPROVAL; TESTING AND ACCEPTANCE OUTSTANDING.
