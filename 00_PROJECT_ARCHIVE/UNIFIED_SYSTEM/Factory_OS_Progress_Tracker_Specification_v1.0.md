@@ -1188,3 +1188,16 @@ Static review identified decorative elements in the initial runtime draft that w
 **Authority and scope:** No source code, runtime, task order, project scope, automation state, USER INPUT wiring or approval boundary changed. This is an evidence update only. See Roadmap §35.55.
 
 **Change history:** 2026-12-19 — Recorded the user's reported visible result for the rendered RECOMMENDATIONS control.
+
+
+## 54. User-reported NEXT STEP control outcome — 19 December 2026
+
+**Observed report:** The user reported that after tapping the separately rendered NEXT STEP control, “It went to next step.” This is recorded as a user-reported control interaction with the expected navigation/continuation response.
+
+**WM-C01 interpretation:** Mark the observed visible NEXT STEP journey as USER-REPORTED PARTIAL PASS. The report indicates that the control led to the next step, but does not identify the exact task entered or independently verify that subsequent execution remained within authorised scope. Native callback implementation, device fidelity, persistent state and cross-chat continuity remain NOT VERIFIED.
+
+**Status and remaining evidence:** WM-C01 is PARTIAL, not fully passed. WM-C02 remains PARTIAL pending confirmation of recommendation relevance and scope adherence. WM-02 remains IN PROGRESS; WM-04 PARTIAL; WM-05 BLOCKED. WM-01 remains COMPLETE; WM-03 remains COMPLETE at Stage A response-policy/specification level only. Phase A remains ACTIVE; Work Mode remains NOT COMPLETE / NOT ACCEPTED.
+
+**Authority and scope:** This is an evidence update only. No source code, runtime, task order, project scope, automation state, USER INPUT wiring, approval boundary or Phase B work changed. See Roadmap §35.56.
+
+**Change history:** 2026-12-19 — Recorded the user's reported visible result for the rendered NEXT STEP control.
