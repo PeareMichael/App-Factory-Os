@@ -1052,3 +1052,31 @@ Static review identified decorative elements in the initial runtime draft that w
 **Execution rule:** Continue autonomously without repeating approval questions or asking the user to select obvious next tasks. Stop only for a genuine essential decision, external permission or access blocker. No claim of completion until the menu and its action cycle have been exercised.
 
 **Status:** PRIORITY GOAL ACTIVE — NOT COMPLETE. Browser runtime PARKED. Factory OS rebuild is downstream and begins using the completed Work Mode.
+
+
+## 48. Accepted roadmap realignment — Work Mode → Factory OS rebuild → First Website — 19 December 2026
+
+**Decision category:** PROJECT DECISION. **Status:** ACCEPTED by the user. **Implementation status:** ROADMAP AND TRACKER RECORDS UPDATED AND READ-BACK VERIFIED.
+
+### Controlling delivery sequence
+
+| Order | Phase | Goal | Current status |
+|---|---|---|---|
+| 1 | Phase A | Finish and verify ChatGPT Work Mode and the frozen Work Menu | ACTIVE |
+| 2 | Phase B | Rebuild and verify the minimum Factory OS using the completed Work Mode | NEXT |
+| 3 | Phase C | Deliver, test and verify the first working website using the rebuilt Factory OS | DOWNSTREAM |
+| 4 | Phase D | Broader future development capabilities; Android App Builder remains paused | DEFERRED |
+
+### Tracker interpretation and status rules
+
+- Phase A is the only immediate active priority. Its scope remains the frozen Work Menu, the three existing action exchanges, independent AUTO SPEED/FULL AUTO semantics, correct exchange/return sequencing, manual exercise and evidence-backed closeout.
+- Phase B must not be treated as complete or active ahead of Phase A. It begins after Work Mode completion and uses Work Mode as the control centre to rebuild the minimum reliable Factory OS operating foundation.
+- Phase C remains an approved milestone but is downstream of Phase B. First-website planning and implementation must not displace the active Work Mode or Factory OS rebuild priorities.
+- Phase D remains deferred. The Android App Builder remains PAUSED / DEFERRED. Browser-based Work Menu runtime development remains PARKED FOR FUTURE and is not a prerequisite for Phase A.
+- Preserve prior task IDs, evidence, test results, blockers and historical decisions. Reclassify sequencing without erasing or falsely completing existing work.
+- Do not infer completion from this decision or from the record update. Each phase advances only when its own evidence and acceptance criteria are met.
+- Preserve all existing approval boundaries, the frozen menu design, USER INPUT RESERVED / NOT WIRED, and truthful platform limitations.
+
+**Roadmap cross-reference:** Factory OS Roadmap §§1, 3, 7, 35.45 and 35.46. Section 35.46 is the accepted decision record and controls the updated programme sequence.
+
+**Status:** ACCEPTED SEQUENCE — Phase A ACTIVE; Phase B NEXT; Phase C DOWNSTREAM; Phase D DEFERRED. This tracker update records priority and sequencing only; it does not mark Work Mode, the Factory OS rebuild or the first website as implemented, tested, verified or accepted.
