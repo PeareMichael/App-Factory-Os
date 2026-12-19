@@ -1781,3 +1781,12 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Diagnostic disposition:** No evidence currently justifies changing the workflow or permissions. Allow the next offset-free quarter-hour opportunity (08:15 UTC) to pass, then recheck the complete Actions run history for event=`schedule`. If repeated scheduled opportunities fail to create a run, prepare a narrowly scoped schedule-only adjustment to an off-hour minute (for example 7, 22, 37, 52) for explicit approval. Do not change cron configuration, dispatch manually as a substitute for schedule evidence, or broaden workflow permissions during diagnosis.
 
 **Next action:** Verify the 08:15 UTC scheduled run and inspect its job/logs if present. The monitor remains a read-only repository-health check, not an AI task executor or background /workauto worker.
+
+
+### 35.89 Scheduled monitor — 08:15 UTC opportunity not observed — 19 December 2026
+
+**Verification:** Rechecked the complete repository Actions run history after the 08:15 UTC cron opportunity and again at 08:17 UTC. The monitor still has only its successful push-triggered run 50462258725; the event=`schedule` query remains empty. The scheduled trigger is therefore still NOT VERIFIED. The workflow remains active, its YAML was fetched again from main, and the cron expression remains `*/15 * * * *`.
+
+**Interpretation:** The first scheduled opportunity at 08:00 UTC coincided with GitHub's documented high-load period; the 08:15 UTC opportunity has not appeared by the follow-up check. This is not yet enough evidence to attribute the issue to a bad cron expression or to change the workflow. GitHub may delay scheduled events; do not claim a successful schedule run or treat a manual/push run as a substitute.
+
+**Next action:** Check the full Actions history after the 08:30 UTC opportunity. If no schedule event appears after that opportunity and a reasonable queue delay, prepare a schedule-only change to an off-hour minute for exact approval; keep all job logic, branch checkout, permissions and other triggers unchanged. No workflow changes or manual dispatch were made.
