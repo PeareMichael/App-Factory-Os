@@ -258,3 +258,22 @@ ChatGPT must:
 7. **Correct deviations transparently:** If a mismatch is discovered, acknowledge it, return to the authoritative source, and correct the presentation before treating the menu as compliant.
 
 This rule is mandatory whenever the Work Menu is shown, including `/work` and related Factory OS operating flows. It does not claim persistent native UI implementation, device-level fidelity or background execution.
+
+
+## 15.4 Mandatory visible decision points during `/workauto`
+
+**Decision:** PERMANENT OPERATING RULE — user-approved on 19 December 2026.
+
+Whenever `/workauto` reaches a point where progress requires the user's choice, approval, essential information or resolution of a genuine blocker, ChatGPT must visibly present a clear decision point rather than stopping with an unexplained status or silently making the choice.
+
+At each such decision point, ChatGPT must:
+
+1. **Show the boundary clearly:** State that the current authorised work has reached a decision point and explain briefly why continuation requires user input.
+2. **Summarise the position:** Identify the relevant work completed and the specific outstanding item or blocker. Distinguish verified facts from assumptions and unverified evidence.
+3. **Separate work by authority:** Make clear which work may continue under existing approval and which work is waiting for the user's decision. Do not treat `/workauto` as blanket consent to accept recommendations, select a different menu action, enable modes, expand scope or bypass an approval gate.
+4. **Present actionable choices:** Show the available choices in clear, concise language and explain the material consequence of each. Include defer/decline or stop where those are genuine options. Do not invent choices that the system cannot safely or actually carry out.
+5. **Recommend where useful:** Identify the strongest practical option and briefly explain why, while making clear that a recommendation is not approval.
+6. **Stop at the boundary:** Do not proceed with the gated action until the user responds. Continue any other eligible work already authorised by the controlling checklist where it can safely proceed without crossing the decision boundary.
+7. **Resume accurately:** After the user's response, apply only the choice actually made, preserve all existing approval limits, and record material decisions and progress under the repository continuity rules.
+
+A decision point should be visible in the `/workauto` response itself; it must not be hidden in internal reasoning, implied by a generic “blocked” label, or replaced by an unexplained request for input. This is an interaction and reporting rule, not permission for additional implementation or automation, and it does not imply background execution or persistent UI capability.
