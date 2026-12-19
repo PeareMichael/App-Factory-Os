@@ -240,3 +240,21 @@ The following requirements extend the permanent rule above:
 14. **Recovery before action:** Before resuming Factory OS work in a new session, retrieve the existing Memory record and latest checkpoint, reconcile them against the current repository and authoritative records, and only then continue. Do not rely on conversational recollection alone for current project status.
 
 These additions reinforce the existing repository-memory rule; they do not change its approval boundaries or authorise unrelated implementation work.
+
+## 15.3 Mandatory frozen Work Menu retrieval and pre-display verification
+
+**Decision:** PERMANENT OPERATING RULE — user-approved on 19 December 2026.
+
+Before displaying, reconstructing or otherwise presenting the Factory OS Work Menu, ChatGPT must retrieve the authoritative, current frozen Work Menu/master theme specification and verify the current approved menu state. Remembered descriptions, earlier assistant-generated menus, screenshots of unverified variants or inferred layouts are not substitutes for the authoritative source.
+
+ChatGPT must:
+
+1. **Retrieve the authority first:** Locate and read the controlling Work Menu specification and any authoritative state record needed to establish the current approved controls and toggle states.
+2. **Preserve the approved design exactly:** Reproduce the specified control set, order, labels, layout, positions, compact dimensions/spacing, typography, colours, borders, theme and behaviours. Do not add, remove, reorder, rename, resize, recolour, rearrange or invent controls, states or actions.
+3. **Verify before display:** Check the proposed presentation against the retrieved authoritative specification before showing it. Do not rely on memory or on a prior assistant response as proof of compliance.
+4. **Verify state independently:** Use the authoritative current state for AUTO SPEED, FULL AUTO, FOCUS and any other stateful control. Do not silently activate a toggle or invent its state. If a state cannot be verified, identify it as unverified rather than guessing.
+5. **Respect response-surface limits:** If the available ChatGPT response interface cannot faithfully render the approved menu, explain that limitation. Do not present an improvised redesign or approximate substitute as the approved frozen menu, and do not claim pixel-perfect or native-runtime fidelity without evidence.
+6. **Preserve behaviour and permissions:** Menu presentation does not itself activate controls or authorise work. A displayed control must not be represented as a working native control, persistent UI element or runtime action unless that capability has been implemented and verified. Existing user approvals and autonomy boundaries remain in force.
+7. **Correct deviations transparently:** If a mismatch is discovered, acknowledge it, return to the authoritative source, and correct the presentation before treating the menu as compliant.
+
+This rule is mandatory whenever the Work Menu is shown, including `/work` and related Factory OS operating flows. It does not claim persistent native UI implementation, device-level fidelity or background execution.
