@@ -96,3 +96,23 @@ This is a standing conversational presentation rule for the Stage A ChatGPT Work
 
 ---
 **End of FWI-04 Stage A Interface Implementation and Static Inspection v1.0**
+
+
+## 8. Screenshot-based cross-interface visual correction — user-approved 19 December 2026
+
+**Status:** USER-APPROVED DESIGN UPDATE — 19 December 2026.
+
+The user supplied a Work Menu screenshot and directed that the Work Menu should match its button colours and consistent format across all Factory OS interfaces. This newer direction supersedes the conflicting earlier nested-outline/square-button descriptions in this report and in older visual records.
+
+Required visual reference:
+- Black background and dark bordered panel.
+- Consistent rounded/pill-shaped buttons, sizing, spacing and typography across interfaces.
+- NEXT STEP — bright green filled button.
+- RECOMMENDATIONS — bright green filled button.
+- REALIGN ROADMAP — dark/black fill with subtle grey outline and muted lettering.
+- Preserve control order, labels, action semantics, routing and all approval/scope boundaries.
+
+The user-facing ChatGPT Work Mode response should use this styling immediately. This documentation update does not establish native app rendering, persistent UI implementation or device-level verification. Existing FWI-04 callback-origin and mobile-viewport evidence gaps remain open; do not mark FWI-04 complete on the basis of this visual decision.
+
+---
+**End of screenshot-based visual correction record**
