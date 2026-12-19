@@ -1575,3 +1575,38 @@ The approved preview uses subtle outlines and restrained matching label colours 
 **Supersession:** this entry supersedes conflicting earlier Work Mode button colour/style descriptions, including the green RECOMMENDATIONS treatment in §35.28 and older square/double-outline descriptions, for the current compact Work Mode presentation. Earlier records remain as historical evidence and are not deleted.
 
 **Status:** DESIGN APPROVED. Repository documentation update only; native runtime implementation, responsive device testing and user acceptance of a running application remain separate and unverified.
+
+
+
+### 35.33 Work Mode checklist and post-button continuation flow — new immediate priority — 19 December 2026
+
+**User decision:** ACCEPTED — the immediate priority is now to finish the existing Work Mode checklist and the complete continuation flow that follows when the user selects an existing Work Mode primary button. This refines and narrows the broader interface-completion priority in §§35.30–35.31; it does not cancel the wider goal.
+
+**Goal:** Make the existing Work Mode journey coherent from the checklist through button selection, the resulting screen/action, any required input or approval, continuation, progress update and return to the checklist.
+
+**In-scope existing controls only:**
+- **NEXT STEP:** define and complete the exact next-action flow, including dependency/blocker checks and any required user input or approval before proceeding.
+- **RECOMMENDATIONS:** define and complete the advisory recommendation view, selection/decline path and return/continuation behaviour. A recommendation remains advisory and does not itself authorise execution.
+- **REALIGN ROADMAP:** define and complete the review-first roadmap assessment and proposed changes flow; do not apply consequential realignment without the required user approval.
+- Preserve the existing checklist and its authoritative task/progress state across these journeys. After a completed action or confirmed decision, refresh the checklist accurately and identify the next outstanding item.
+- Ensure Back/return/continue behaviour is consistent and does not lose the user's place, duplicate actions, skip approval gates or falsely mark work complete.
+
+**Required end-to-end flow definition and acceptance checks:**
+1. Work Mode opens with the correct active goal, milestone, checklist and outstanding items.
+2. The user selects one of the three existing primary buttons.
+3. The selected button opens the correct follow-on view or action, with a clear explanation of purpose and expected outcome.
+4. The view presents the relevant options, recommendation or proposed change, with dependencies and consequences made clear.
+5. Required user input is requested explicitly; no reserved/unwired input control is represented as functional.
+6. Where approval is required, show the exact scope and wait for explicit approval. Never infer approval from button navigation or silence.
+7. On approval/selection, continue through the authorised action; on decline/cancel/blocker, preserve state and explain the available safe continuation.
+8. Return to Work Mode with the checklist, progress and outstanding items refreshed from authoritative records.
+9. Verify each path for repeat entry, return navigation, interruption/recovery and narrow-screen presentation. Prevent accidental duplicate submissions or repeated consequential actions.
+10. Record each acceptance check as PASS, FAIL or NOT TESTABLE with evidence; do not claim completion from a static mock-up.
+
+**Scope exclusions:** Do not create new buttons, menus, modules or features. Do not redesign or recolour the interface. The locked compact theme in §35.32 remains mandatory and unchanged. Do not begin unrelated runtime/toggle, First Website Capability, Android App Builder or MYAI work as part of this priority.
+
+**Priority and sequencing:** This is the immediate active task within the existing Work Mode interface-completion goal. It takes precedence over remaining general interface polish until the checklist and all three post-button continuation paths are specified, implemented to the approved target surface, and verified. The broader FWI-04/FWI-05 sequence remains applicable; no gated native implementation or build is authorised by this priority clarification alone.
+
+**Authority boundary and evidence:** This priority decision authorises reprioritisation, documentation and read-only inspection/planning. It does not independently authorise repository source edits, builds, execution, installation, dependency/toolchain changes or deployment. The inspected repository currently has documentation/specification evidence, not an executable native Work Mode runtime or test harness. Distinguish conversational response-surface checks from native runtime implementation and testing.
+
+**Status:** PRIORITY ACCEPTED; CHECKLIST + THREE EXISTING POST-BUTTON FLOWS NEXT; NO NEW UI ELEMENTS AUTHORISED; THEME LOCKED; IMPLEMENTATION/END-TO-END VERIFICATION STATUS MUST BE EVIDENCE-BASED.
