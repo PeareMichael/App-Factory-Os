@@ -901,3 +901,29 @@ Show the wider programme goal context sufficiently to make clear what the active
 ## 12. Change history — programme-goal-linked Work Mode checklist
 
 - **2026-12-19 — §3.30:** Clarified that the Work Mode checklist must be sourced from the current programme goal and canonical Progress Tracker, with goal → active milestone → tracker tasks → next eligible action context. Prohibited standalone/illustrative checklists and mixing future/deferred work into the active list.
+
+
+## 3.31 Work Mode buttons and interface completion — priority goal alignment
+
+**Status:** USER-APPROVED — 19 December 2026.
+
+The next priority goal is to finish the Factory OS buttons and Work Mode interface. This is the immediate active priority within the Factory OS foundation and takes precedence over PA-02 and First Website Capability. PA-02 is paused, preserved and resumable; it is not cancelled.
+
+### Required completion scope
+- Complete the approved Work Mode dashboard/menu presentation and preserve the approved button component design.
+- Keep NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP in their approved order, styling, action meanings and routing.
+- Resolve and implement the remaining in-scope button, menu and command interactions.
+- Identify the actual runtime/host and required state/persistence integration before planning native implementation.
+- Define and separately approve the exact source implementation scope before changing source code or performing builds/execution.
+- Resolve USER INPUT behaviour; show it as reserved/not wired until actual submission functionality exists.
+- Verify responsive mobile layout, visibility, action routing, state accuracy, blocker/error handling and approval boundaries through repeatable tests.
+
+### Current implementation truth
+The approved design and behaviour are partly specified and conversational controls have been displayed in ChatGPT. The inspected repository branch contains documentation/specifications only; no executable Work Mode UI, persistent button renderer, runtime host, command dispatcher, durable state store or test harness has been evidenced. Native interface implementation and end-to-end interaction testing therefore remain NOT IMPLEMENTED / NOT VERIFIED.
+
+### Approval and acceptance boundaries
+This priority decision authorises documentation and read-only discovery/planning only. It does not authorise source-code edits, builds, execution, installation, dependency/toolchain changes, deployment or automation-mode changes. Obtain separate explicit approval for the exact implementation scope. Do not mark the interface complete until the actual target runtime has the working controls, agreed responsive and state behaviour, passing repeatable tests with inspected evidence, and recorded user acceptance.
+
+## 12. Change history — Work Mode interface priority
+
+- **2026-12-19 — §3.31:** User approved completion of the Work Mode buttons and interface as the next priority goal; PA-02 is paused/resumable and First Website Capability remains downstream.
