@@ -889,3 +889,24 @@ This clarification changes no menu inventory, action meaning, layout, visual tre
 **Scope preserved:** No redesign, new controls, source-code edits, builds, execution, installation, deployment, automation setting changes or USER INPUT processing.
 
 **Next:** WM-03 safe-routing inspection, then WM-04 scenario verification. WM-05 closeout must state any host limitations and must not claim unsupported capabilities.
+
+
+## 40. WM-03 automation safe-routing review — 19 December 2026
+
+**Status:** **WM-03 COMPLETE — Stage A response-policy/specification review only.** No automation state was changed.
+
+| Check | Result |
+|---|---|
+| AUTO SPEED and FULL AUTO are independent | PASS |
+| AUTO SPEED changes route efficiency only; does not start work or enable FULL AUTO | PASS |
+| FULL AUTO is a pre-selector for the next chosen primary action, not a start button | PASS |
+| FULL AUTO remains SIMULATION ONLY in Stage A | PASS |
+| Unknown mode state remains NOT VERIFIED | PASS |
+| Startup, navigation, recovery and continuation do not silently change settings | PASS |
+| Neither mode bypasses input, approval, safety, dependency, scope or authority gates | PASS |
+| No background/unattended execution or durable cross-chat state is claimed | PASS |
+| USER INPUT remains RESERVED / NOT WIRED | PASS |
+
+**Evidence boundary:** Rule-level review only. Actual toggle callbacks, durable settings and controller execution remain NOT IMPLEMENTED / NOT VERIFIED. No setting was activated.
+
+**Next:** WM-04 scenario verification; retain native/device checks as NOT TESTABLE unless a supported runtime and evidence become available.
