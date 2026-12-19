@@ -1388,3 +1388,20 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Next active task:** Await the user's MOF-10 acceptance decision. Do not begin First Website work or broaden scope before acceptance.
 
 **Change history:** 2026-12-19 — Completed final focused minimum-foundation evidence reconciliation.
+
+
+## 63. MOF-10 minimum Factory OS foundation accepted — 19 December 2026
+
+**User decision (explicit):** The user stated: "I accept the minimum Factory OS foundation with MOF-05 and MOF-08 remaining partial and the documented ChatGPT limitations retained."
+
+**Acceptance:** MOF-10 — USER-ACCEPTED. Factory OS Minimum Operational Foundation v1.0 is accepted as the minimum ChatGPT + GitHub operating foundation. MOF-05 and MOF-08 remain PARTIAL; documented ChatGPT limitations, evidence boundaries and separate exact-scope approval gates remain unchanged.
+
+**Final checklist disposition:** MOF-01 PASS; MOF-02 PASS; MOF-03 PASS within observed documentation-only scope; MOF-04 USER-ACCEPTED; MOF-05 PARTIAL PASS; MOF-06 PASS for two fresh-turn GitHub-backed recovery/resume runs within this conversation only; MOF-07 PASS for verified save/read-back; MOF-08 PARTIAL PASS at policy/tabletop level; MOF-09 PASS for the observed bounded operating cycle supplemented by the second fresh-turn recovery/resume run; MOF-10 USER-ACCEPTED.
+
+**Phase transition:** Phase B — Minimum Factory OS foundation — COMPLETE / ACCEPTED. Phase C — First Website — becomes the next eligible programme phase. Phase D — Android App Builder and broader capabilities — remains DEFERRED / PAUSED.
+
+**Authority boundary:** Acceptance of the minimum foundation does not authorise source-code changes, builds, execution, installations, deployments, settings changes, merges, destructive actions or scope expansion. Any such action still requires separate exact-scope approval. The user has accepted the minimum foundation, not approved a specific website implementation.
+
+**Next active task:** Recover and review the Phase C First Website scope, dependencies and approval package. Begin with read-only planning; do not perform gated implementation without separate exact-scope approval.
+
+**Change history:** 2026-12-19 — Recorded explicit MOF-10 user acceptance and Phase B completion.
