@@ -1557,3 +1557,21 @@ Apply the established Factory OS appearance and approved Work Mode button geomet
 **Authority boundary:** This accepted realignment authorises documentation, tracker alignment and read-only discovery/planning only. It does not authorise source edits, builds, code execution, installation, dependency/toolchain changes, deployment, automation-mode changes or other gated actions. FWI-04 and any gated parts of FWI-05 require separate explicit approval.
 
 **Change history:** 2026-12-19 — user accepted the five-stage interface delivery sequence, explicit tracker tasks/acceptance criteria, PA-02 priority reconciliation and the USER INPUT decision boundary.
+
+
+### 35.32 User-approved locked compact Work Mode theme — 19 December 2026
+
+**Decision:** ACCEPTED — the user approved the compact Work Menu preview and requested that its design change be saved as the default Factory OS theme.
+
+**Controlling visual specification:** preserve the original screenshot's black background and dark bordered panel, compact proportions, rounded button shapes, typography, spacing and menu structure. The three primary actions remain vertically stacked, with black centres and silver lettering:
+1. **NEXT STEP** — muted forest-green outline.
+2. **RECOMMENDATIONS** — muted slate-blue outline.
+3. **REALIGN ROADMAP** — muted amber-orange outline.
+
+The approved preview uses subtle outlines and restrained matching label colours (reference values: green border `#426B50` / label `#789B80`; blue border `#465F7C` / label `#8198B5`; orange border `#80633E` / label `#B99A6D`). Retain USER INPUT and COMPACT MODE CONTROLS in their existing positions and dark treatment.
+
+**Strict change-control rule:** this is the locked default Factory OS theme. Do not change, reinterpret, recolour, resize or redesign it unless the user specifically asks for a change. No new buttons, menus or features are authorised by this decision. Preserve existing button meanings, routing and approval boundaries.
+
+**Supersession:** this entry supersedes conflicting earlier Work Mode button colour/style descriptions, including the green RECOMMENDATIONS treatment in §35.28 and older square/double-outline descriptions, for the current compact Work Mode presentation. Earlier records remain as historical evidence and are not deleted.
+
+**Status:** DESIGN APPROVED. Repository documentation update only; native runtime implementation, responsive device testing and user acceptance of a running application remain separate and unverified.
