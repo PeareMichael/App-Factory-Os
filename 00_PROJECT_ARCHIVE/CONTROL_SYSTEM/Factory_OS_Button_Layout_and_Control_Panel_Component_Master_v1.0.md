@@ -608,3 +608,18 @@ The command may apply the Factory OS operating context silently, but activation 
 This changes only the visible output of /work. It does not remove or disable the separately callable status, progress, continuation, or recovery commands; it does not change mode states, activate either toggle, start work, or grant additional permissions.
 
 **Runtime status:** Command-presentation specification recorded. The ChatGPT response must follow this rule; this record alone does not establish implementation of a persistent native application runtime.
+
+
+## 3.15 Work Menu primary-action colour update — user-approved 19 December 2026
+
+**Status:** USER-APPROVED — 19 December 2026. This section is the latest colour decision and supersedes conflicting earlier Work Mode primary-action colour descriptions, including the prior green RECOMMENDATIONS styling in §3.9 and §3.12. Preserve those earlier entries as historical decision records; this section controls the current presentation.
+
+The three primary Work Menu action buttons retain their existing order, geometry, labels, placement and behaviour. Their current colours are:
+
+1. **NEXT STEP** — green outline, black centre, white/silver lettering; unchanged.
+2. **RECOMMENDATIONS** — blue outline, black centre, white/silver lettering.
+3. **REALIGN ROADMAP** — subtle-orange outline, black centre, white/silver lettering.
+
+This colour-only update does not change the compact AUTO SPEED and FULL AUTO toggle design, USER INPUT placement, action routing, mode semantics, or any authority, safety, approval or execution boundary. The separate green FACTORY OS RECOMMENDATION component within SESSION remains unchanged.
+
+**Implementation status:** Approved colour specification recorded. Native persistent rendering and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED unless independently implemented and tested.
