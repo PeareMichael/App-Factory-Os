@@ -2365,3 +2365,21 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Result:** **PASS for this bounded ChatGPT conversational operating check.** Overall FOCUS remains **PARTIAL**, because this does not prove a connected runtime's continuous task handling, interruption suppression or live stop enforcement. The browser UI test source verifies the FOCUS toggle state only; no connected host handler or full FOCUS controller was evidenced.
 
 **Next:** Continue the approved first-three verification tranche with Work Mode command behaviour, then automation. Do not claim full FOCUS implementation or runtime acceptance from this bounded conversational check.
+
+### 35.73 Work Mode command verification — source and test-contract review — 19 December 2026
+
+**Review performed:** Read-only inspection of work-menu-runtime/app.js, state.js, ui.test.js, state.test.js, index.html and README against the approved Work Mode action contract. No tests were executed and no source files were changed.
+
+**Findings:**
+- The action model recognises NEXT_STEP, RECOMMENDATIONS and REALIGN_ROADMAP and creates foreground-only requests for all three.
+- The UI binds the three visible buttons to the same dispatchAction function. Requests include the selected action, current mode values, FOCUS flag and foreground-only execution mode.
+- Without window.FactoryOS.handleWorkAction, the runtime displays a truthful BLOCKED message, states that no project work was executed, restores the primary action area and stops /workauto.
+- A test handler is supported through registerWorkActionHandler. The existing UI test covers a RECOMMENDATIONS handler return path. Another test covers NEXT_STEP's no-gateway blocked path.
+- The state-contract test iterates all three action identifiers, but that verifies request construction, not each button's live UI dispatch/handler path.
+- No dedicated REALIGN_ROADMAP UI-handler/return test was found. No connected live Factory OS host handler or canonical command gateway was evidenced.
+- The inspected runtime exposes /workauto commands, but no equivalent typed command routes for NEXT STEP, RECOMMENDATIONS or REALIGN ROADMAP were found in app.js. Event dispatch is not itself a connected gateway.
+- The test suite is present and earlier CI successes are recorded in the audit, but no test was executed in this review. No live project operation was performed.
+
+**Disposition:** PARTIAL. Prototype action construction and limited handler/blocked-path coverage exist. Full per-action interaction coverage, common typed/button routing and live host integration remain unverified/not implemented in the inspected runtime.
+
+**Required next verification:** With separate approval for test execution, run the existing test suite and add/verify a REALIGN_ROADMAP UI-handler case plus explicit per-action blocked/approval/return cases. Live gateway integration remains a separate implementation scope and requires its own exact approval.
