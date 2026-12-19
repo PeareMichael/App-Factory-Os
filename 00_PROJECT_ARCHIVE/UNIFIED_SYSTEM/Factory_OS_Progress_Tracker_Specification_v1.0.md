@@ -749,3 +749,25 @@ The two booleans must remain independent in one authoritative persistent store. 
 **Programme alignment:** The minimum running Factory OS foundation remains the active milestone and PA-02 remains the immediate foundation task. This reactivated toggle workstream is separately authorised for planning and does not displace PA-02 or activate First Website Capability. Native URE implementation, general background execution, cross-device synchronisation, Android App Builder, MYAI and unrelated work remain deferred/out of scope.
 
 **Completion rule:** Do not mark the toggle runtime implemented, tested, verified or accepted until the exact implementation scope has been approved, the real runtime changes exist, all agreed tests pass with inspected evidence, and user acceptance is recorded.
+
+## 34. Work Mode checklist binding to programme goal — accepted clarification
+
+**Status:** USER-APPROVED — 19 December 2026.
+
+The Work Mode checklist is a presentation of this programme's current goal and the authoritative Progress Tracker, not a separate checklist or competing task store.
+
+- The programme/roadmap is authoritative for programme identity, goal scope and milestone sequence.
+- The Progress Tracker is authoritative for the active goal's milestones, task IDs, task descriptions, dependencies, blockers, statuses, acceptance criteria and evidence.
+- Work Mode must show the programme and current active goal first, then the active milestone/workstream, then the relevant tracker task rows and the next eligible action.
+- The displayed checklist must be populated from the current active goal's tracker records. Do not generate illustrative task rows, substitute generic tasks or maintain a second task list.
+- Keep future, upcoming, paused and deferred milestones separate from the active goal checklist.
+- If the current goal or corresponding tracker task records cannot be retrieved and verified, mark the relevant display **? NOT VERIFIED** and do not infer status.
+- The approved compact dashboard presentation and status-marker rules remain unchanged.
+
+**Current alignment:** Factory OS programme; active goal — complete the minimum running Factory OS foundation; current immediate task focus — PA-02 read-only specification and decision crosswalk. First Website Capability is the next major milestone after the foundation exit gate; Android App Builder remains paused/deferred; MYAI remains separate.
+
+**Runtime boundary:** This is an accepted tracker/display rule. It does not itself implement persistent tracker storage, automatic synchronisation or native UI handlers.
+
+## 35. Change history — Work Mode checklist goal binding
+
+- **2026-12-19 — §34:** Bound the Work Mode checklist to the current programme goal and canonical Progress Tracker; clarified authority, selection, separation of future/deferred work and unverified-state handling.
