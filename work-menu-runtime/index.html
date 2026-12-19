@@ -9,11 +9,6 @@
 </head>
 <body>
   <main class="work-panel" aria-label="Factory OS Work Menu">
-    <header class="panel-heading">
-      <div class="eyebrow">FACTORY OS</div>
-      <h1>WORK MODE</h1>
-    </header>
-
     <section class="primary-actions" aria-label="Work Mode actions">
       <button class="primary next-step" type="button" data-action="NEXT_STEP">NEXT STEP</button>
       <button class="primary recommendations" type="button" data-action="RECOMMENDATIONS">RECOMMENDATIONS</button>
@@ -40,7 +35,6 @@
           <span>FULL AUTO</span><span class="mode-state">NOT VERIFIED</span>
         </button>
       </div>
-      <p class="mode-note" id="mode-note">States are session-only. FULL AUTO is SIMULATION ONLY and never starts work.</p>
     </section>
 
     <section class="exchange" id="exchange" aria-live="polite" hidden>
@@ -49,10 +43,6 @@
       <p class="exchange-status" id="exchange-status"></p>
     </section>
 
-    <footer class="panel-footer">
-      <span class="status-dot" aria-hidden="true"></span>
-      <span id="runtime-status">READY · NO ACTION RUNNING</span>
-    </footer>
   </main>
   <script type="module" src="./app.js"></script>
 </body>
