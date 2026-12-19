@@ -1426,3 +1426,18 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Next active task:** Ask for the first website's intended purpose; then prepare the minimum purpose/features/acceptance brief and continue read-only dependency planning. No implementation until separate exact-scope approval.
 
 **Change history:** 2026-12-19 — Recorded Phase C read-only scope/dependency/approval review; no gated work performed.
+
+
+## 65. First Website purpose recovered and feasibility review — 19 December 2026
+
+**Recovered user intent:** The first website is Factory OS's practical end-to-end proof of development capability. This is the programme purpose, not a complete website product brief and not implementation approval.
+
+**Read-only repository evidence:** Existing `work-menu-runtime` is a static HTML/CSS/JavaScript browser runtime. Its README documents HTTP local serving and Node.js tests; package.json uses `node --test`; the repository GitHub Actions workflow uses Node.js 22 on Ubuntu. These are existing technical precedents only. The runtime is not a Website Builder or first-website project. No first-website source, tests, hosting target or production environment was found in the inspected repository tree. Development Rules v1.0 is DRAFT / NOT APPROVED and its Android-first language is superseded by Roadmap §§35.26–35.27 for current delivery direction.
+
+**Unapproved feasibility recommendation:** Evaluate a small static HTML/CSS/JavaScript website first; reuse the existing Node.js/GitHub Actions test pattern only if the actual brief supports it. No toolchain, hosting provider or project structure is selected. No code, files, installs, builds, execution, tests or deployment were performed.
+
+**Minimum acceptance basis:** Approved source project; website opens and performs its agreed essential functions; relevant tests/verification evidence against agreed criteria; user review and acceptance. Exact content, features, audience, responsive requirements and hosting/publication criteria require the actual product brief.
+
+**Remaining input:** The programme purpose is known, but the website subject/audience and what visitors should see or do remain unspecified in the inspected saved decisions. Next step is one focused product-brief question. Phase C remains read-only/planning only; all implementation/execution gates remain intact.
+
+**Change history:** 2026-12-19 — Recorded recovered purpose and read-only feasibility review of existing static runtime/test workflow; no gated activity performed.
