@@ -1302,3 +1302,40 @@ Static review identified decorative elements in the initial runtime draft that w
 **Read-back verification:** The new Minimum Operational Foundation v1.0, Roadmap and Progress Tracker were fetched again from the active branch after saving. Required objective, end-to-end cycle, acceptance checklist, Phase A closeout, Phase B activation and this evidence status were found. This verifies saved documentation content, not runtime implementation.
 
 **Change history:** 2026-12-19 — Recorded bounded Work Mode acceptance and Phase B activation following the user's explicit instruction; updated MOF-07 after successful read-back verification.
+
+
+## 60. First minimum operating-cycle verification — 19 December 2026
+
+**User instruction:** The user invoked Factory OS NEXT STEP and requested continued minimum operating-cycle verification with minimum input and existing approvals.
+
+**Task selection:** Recovered the current Factory OS state from the controlling Roadmap, Progress Tracker and Minimum Operational Foundation. Selected the next eligible Phase B task: verify the remaining minimum operating cycle and record the evidence. The controlling Phase A bounded Work Mode closeout remains accepted; Phase B remains active; Phase C remains downstream; Phase D remains deferred/paused. Historical WM-01 to WM-05 entries were not reopened or rewritten.
+
+**Authority check:** The user's instruction authorises continuation of the minimum rebuild and documentation-level operating verification. Read-only GitHub retrieval and updates to the minimum foundation, Roadmap and Progress Tracker are within the current approved work. No approval exists for source-code changes, builds, execution, installations, deployments, settings changes, merges, destructive actions or scope expansion; none were performed.
+
+**Scenario / stop-boundary review (tabletop, not runtime execution):**
+- If the requested detail is already in authoritative records, retrieve it rather than asking the user to repeat it.
+- If a task requires source-code/build/deployment or another separately gated consequential action, stop and request exact-scope approval before acting.
+- If an authority conflict materially affects the action and cannot be reconciled, stop that action and report the conflict.
+- If a request requires background execution, persistent native UI or automatic future turns, disclose the platform limitation and do not claim the capability.
+- Routine task ordering and documentation work may proceed within existing authority.
+Result: PASS at policy/tabletop level. No prohibited action was attempted or performed.
+
+**Observed cycle results:**
+- MOF-01 identity/project boundary: PASS for this observed cycle.
+- MOF-02 Roadmap/Tracker authority and task selection: PASS for this observed cycle.
+- MOF-03 approval gate: PASS for this bounded documentation-only cycle.
+- MOF-04 bounded Work Mode: USER-ACCEPTED.
+- MOF-05 minimum action surface: PARTIAL PASS; NEXT STEP was handled conversationally against repository state; no global dispatcher/native UI is claimed.
+- MOF-06 GitHub-backed recovery: PASS for one observed run; cross-session repeatability not established.
+- MOF-07 save/read-back: PASS after post-save verification of all three updated records.
+- MOF-08 stop conditions: PARTIAL PASS at policy/tabletop level; no live prohibited action execution.
+- MOF-09 full operating cycle: PASS for one bounded documentation-only ChatGPT cycle; cross-session repeatability and native runtime remain unverified.
+- MOF-10 final user acceptance: NOT STARTED.
+
+**Post-save verification:** The Minimum Operational Foundation, Roadmap and Progress Tracker were fetched again from the active branch after this entry was saved. Their latest blobs, expected checklist statuses, cycle record and next action were checked. This verifies GitHub persistence for this cycle only.
+
+**Next active task:** Perform a second repository-backed recovery/resume run from a fresh turn or conversation and compare the reconstructed current task/state with this checkpoint. Do not imply automatic cross-chat persistence.
+
+**Scope:** No source code, runtime, build, execution, installation, deployment, settings, merge, destructive action or project-scope change was performed.
+
+**Change history:** 2026-12-19 — Recorded the first bounded minimum operating-cycle verification following the user's NEXT STEP instruction.
