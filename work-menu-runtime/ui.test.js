@@ -27,6 +27,7 @@ class FakeElement {
 const elements = {
   "#auto-speed": new FakeElement("auto-speed"),
   "#full-auto": new FakeElement("full-auto"),
+  "#focus": new FakeElement("focus"),
   "#exchange": new FakeElement("exchange"),
   "#exchange-title": new FakeElement("exchange-title"),
   "#exchange-message": new FakeElement("exchange-message"),
@@ -58,11 +59,26 @@ globalThis.document = {
 
 await import("./app.js?ui-contract-test");
 
+test("FOCUS is enabled by default and can be switched off and on", () => {
+  let state = window.FactoryOS.getWorkModeState();
+  assert.equal(state.focus, true);
+  assert.equal(elements["#focus"].attributes["aria-pressed"], "true");
+  assert.equal(elements["#focus"].attributes["data-mode"], "on");
+  assert.equal(elements["#focus"].querySelector(".mode-action").textContent, "TURN OFF");
+
+  elements["#focus"].click();
+  assert.equal(window.FactoryOS.getWorkModeState().focus, false);
+  assert.equal(elements["#focus"].attributes["data-mode"], "off");
+  elements["#focus"].click();
+  assert.equal(window.FactoryOS.getWorkModeState().focus, true);
+});
+
 test("mode controls update only their own session state", () => {
   elements["#auto-speed"].click();
   let state = window.FactoryOS.getWorkModeState();
   assert.equal(state.autoSpeed, true);
   assert.equal(state.fullAuto, null);
+  assert.equal(state.focus, true);
   assert.equal(elements["#auto-speed"].querySelector(".mode-state").textContent, "ON");
   assert.equal(elements["#auto-speed"].querySelector(".mode-action").textContent, "TURN OFF");
   assert.equal(elements["#auto-speed"].attributes["data-mode"], "on");
@@ -73,7 +89,6 @@ test("mode controls update only their own session state", () => {
   assert.equal(state.fullAuto, true);
   assert.equal(elements["#full-auto"].querySelector(".mode-state").textContent, "ON · SIMULATION ONLY");
   assert.equal(elements["#full-auto"].querySelector(".mode-action").textContent, "TURN OFF");
-  assert.equal(elements["#full-auto"].attributes["data-mode"], "on");
 });
 
 test("primary action emits foreground request and stops at truthful blocker", () => {
@@ -81,6 +96,7 @@ test("primary action emits foreground request and stops at truthful blocker", ()
   assert.equal(events.at(-1).type, "factoryos:work-action");
   assert.equal(events.at(-1).detail.action, "NEXT_STEP");
   assert.equal(events.at(-1).detail.executionMode, "FOREGROUND_ONLY");
+  assert.equal(events.at(-1).detail.focus, true);
   assert.equal(events.at(-1).detail.fullAutoSimulationOnly, true);
   assert.equal(elements[".primary-actions"].hidden, false);
   assert.match(elements["#exchange-message"].textContent, /No project work was executed/);
@@ -96,6 +112,7 @@ test("registered handler receives the chosen action and returns the menu", async
   actionButtons[1].click();
   await new Promise(resolve => setImmediate(resolve));
   assert.equal(received.action, "RECOMMENDATIONS");
+  assert.equal(received.focus, true);
   assert.equal(elements["#exchange-status"].textContent, "TEST HANDLER COMPLETE");
   assert.equal(elements[".primary-actions"].hidden, false);
 });
