@@ -1,4 +1,4 @@
-import { ACTIONS, initialState, toggleMode, createActionRequest, modeLabel } from "./state.js";
+import { initialState, toggleMode, createActionRequest, modeLabel } from "./state.js";
 
 const STORAGE_KEY = "factory-os-work-menu-session-v1";
 const readState = () => {
@@ -72,6 +72,8 @@ function dispatchAction(action) {
   // A host may register a real handler. Until then, this is a truthful blocked endpoint.
   if (!window.FactoryOS || typeof window.FactoryOS.handleWorkAction !== "function") {
     setBlockedResult(request, "BLOCKED: runtime shell has no connected command gateway.");
+  } else {
+    window.FactoryOS.handleWorkAction(request);
   }
 }
 
