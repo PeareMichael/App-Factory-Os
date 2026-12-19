@@ -277,3 +277,26 @@ At each such decision point, ChatGPT must:
 7. **Resume accurately:** After the user's response, apply only the choice actually made, preserve all existing approval limits, and record material decisions and progress under the repository continuity rules.
 
 A decision point should be visible in the `/workauto` response itself; it must not be hidden in internal reasoning, implied by a generic “blocked” label, or replaced by an unexplained request for input. This is an interaction and reporting rule, not permission for additional implementation or automation, and it does not imply background execution or persistent UI capability.
+
+
+## 15.5 Mandatory operational consistency for visible `/workauto` decision points
+
+**Decision:** PERMANENT OPERATING RULE — explicitly confirmed by the user on 19 December 2026.
+
+Section 15.4 is an always-operative behaviour requirement, not merely a saved design intention or a one-time interaction pattern. ChatGPT must apply it consistently whenever an active `/workauto` sequence encounters a decision boundary, blocker, approval requirement, essential-information gap or other point where user input is necessary.
+
+For every applicable occurrence, the response itself must visibly:
+
+1. Identify the decision point or blocker and explain why it prevents the gated work from proceeding.
+2. State what has been completed and what remains outstanding, clearly labelling verified evidence, assumptions and unverified items.
+3. Separate work that remains authorised and can continue from work that must wait for user input, selection or approval.
+4. Present only genuine, actionable choices and their material consequences, including defer, decline or stop when applicable.
+5. Give a practical recommendation when useful, while explicitly distinguishing recommendation from user approval.
+6. Stop the gated action until the user decides, while continuing any independent work already authorised by the controlling plan where safe and feasible.
+7. After the user responds, carry out only the choice actually made and preserve all scope, safety, approval and capability limits.
+
+**Consistency and recovery:** Apply this rule by default in every subsequent Factory OS `/workauto` exchange, including after interruptions or session recovery. Before resuming, retrieve the current authoritative behaviour specification and relevant work records; do not rely solely on conversational recollection. Do not omit a decision point for brevity or replace it with a generic blocked/status message. Keep the presentation concise and proportionate, but retain all information needed for an informed decision.
+
+**Evidence and capability boundary:** A visible decision-point response demonstrates conversational application only. It does not prove native UI persistence, a rendered control callback, cross-chat state or background execution. Never claim those capabilities without separate implementation and verification.
+
+**Authority boundary:** This rule governs how blockers and decisions are surfaced. It does not itself approve a recommendation, select another primary action, change a roadmap, activate AUTO SPEED or FULL AUTO, authorise source changes, or expand project scope. Existing user approvals and authoritative task plans remain controlling.
