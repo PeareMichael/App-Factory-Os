@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050607">
+  <title>Factory OS — Work Mode</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="work-panel" aria-label="Factory OS Work Menu">
+    <header class="panel-heading">
+      <div class="eyebrow">FACTORY OS</div>
+      <h1>WORK MODE</h1>
+    </header>
+
+    <section class="primary-actions" aria-label="Work Mode actions">
+      <button class="primary next-step" type="button" data-action="NEXT_STEP">NEXT STEP</button>
+      <button class="primary recommendations" type="button" data-action="RECOMMENDATIONS">RECOMMENDATIONS</button>
+      <button class="primary realign-roadmap" type="button" data-action="REALIGN_ROADMAP">REALIGN ROADMAP</button>
+    </section>
+
+    <section class="user-input" aria-label="User input reserved">
+      <div class="field-label">USER INPUT</div>
+      <div class="reserved-field" aria-disabled="true">
+        <span>RESERVED / NOT WIRED</span>
+        <span class="lock-mark" aria-hidden="true">—</span>
+      </div>
+    </section>
+
+    <div class="section-divider" role="separator"></div>
+
+    <section class="mode-controls" aria-label="Compact mode controls">
+      <div class="field-label">COMPACT MODE CONTROLS</div>
+      <div class="mode-row">
+        <button class="mode-toggle" id="auto-speed" type="button" aria-pressed="false">
+          <span>AUTO SPEED</span><span class="mode-state">NOT VERIFIED</span>
+        </button>
+        <button class="mode-toggle" id="full-auto" type="button" aria-pressed="false">
+          <span>FULL AUTO</span><span class="mode-state">NOT VERIFIED</span>
+        </button>
+      </div>
+      <p class="mode-note" id="mode-note">States are session-only. FULL AUTO is SIMULATION ONLY and never starts work.</p>
+    </section>
+
+    <section class="exchange" id="exchange" aria-live="polite" hidden>
+      <div class="field-label" id="exchange-title">ACTION</div>
+      <p id="exchange-message"></p>
+      <p class="exchange-status" id="exchange-status"></p>
+    </section>
+
+    <footer class="panel-footer">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span id="runtime-status">READY · NO ACTION RUNNING</span>
+    </footer>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
