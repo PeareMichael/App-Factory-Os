@@ -821,3 +821,37 @@ The Work Mode checklist is a presentation of this programme's current goal and t
 **Approval boundary:** FWI-01 to FWI-03 allow documentation and read-only discovery/planning only. FWI-04 requires separate explicit approval for exact source changes. Builds, code execution, installations, dependency/toolchain changes, deployment and gated tests also require their applicable explicit approvals. AUTO SPEED and FULL AUTO remain independent and must not be enabled by this goal.
 
 **Change history:** 2026-12-19 — Added FWI-01 to FWI-05 as the canonical task sequence for the accepted Work Mode interface completion goal.
+
+## 38. WM-01 completion and current Work Mode authority — 19 December 2026
+
+**Parent goal:** Roadmap §35.35 — Complete the Work Mode operating experience.
+
+**WM-01 status:** **COMPLETE — documentation reconciliation performed and read-back verified.** The audit covered the controlling roadmap entries, Component Master §9, Dedicated Work Mode Specification, FWI-01/03/04, this Progress Tracker and the AUTO SPEED/FULL AUTO host-capability contract.
+
+### Reconciled records
+- CONTROL_SYSTEM/FWI-01_Interface_Specification_Reconciliation_v1.0.md — §9 added.
+- CONTROL_SYSTEM/FWI-03_Stage-A_Work-Mode_Interface_Implementation_and_Approval_Package_v1.0.md — §10 added.
+- CONTROL_SYSTEM/FWI-04_Stage-A_Interface_Implementation_and_Static_Inspection_v1.0.md — §10 added; previous static inspection is explicitly not evidence of conformance to the latest theme/menu-first flow.
+- CONTROL_SYSTEM/Factory_OS_Dedicated_Work_Mode_Specification_v1.0.md — §3.33 added.
+- CONTROL_SYSTEM/Factory_OS_Button_Layout_and_Control_Panel_Component_Master_v1.0.md — inspected; §9 already matches the locked compact theme and remains controlling. No change required.
+- UNIFIED_SYSTEM/Factory_OS_Toggle_Runtime_Host_Capability_and_Integration_Map_v1.0.md — inspected; independence, session-state limitations and NOT VERIFIED handling remain consistent. No state or runtime change made.
+- Roadmap §35.35 — accepted WM-01 to WM-05 sequence retained; no proposed alternative priority realignment adopted.
+
+### Current controlling rules
+1. Locked compact theme: black background/dark bordered panel; rounded controls; original compact proportions, typography and spacing; vertically stacked primary controls with black centres and silver lettering. NEXT STEP muted forest green (#426B50 / #789B80); RECOMMENDATIONS muted slate blue (#465F7C / #8198B5); REALIGN ROADMAP muted amber orange (#80633E / #B99A6D).
+2. /work silently applies Factory OS context and displays only the Work Mode menu. AUTO SPEED and FULL AUTO appear in their established compact controls area without either setting being changed. /menu remains independent.
+3. The user selects an existing menu option; the exchange completes without premature continuation controls. The three primary controls appear only at a genuine completion, decision or blocked endpoint.
+4. USER INPUT remains RESERVED / NOT WIRED. Automation settings remain independent; unknown state is NOT VERIFIED; FULL AUTO remains SIMULATION ONLY in Stage A. No approval, safety or authority gate is bypassed.
+5. Earlier conflicting square/double-outline, bright-filled, all-green recommendation and always-show-every-response wording is historical/superseded, not deleted.
+
+### WM-01 acceptance evidence
+- Four affected specification files updated and fetched back; each update's content SHA matched the verified read-back.
+- Component Master and toggle contract inspected; no change was required.
+- Historical decision text preserved; no source code, build, runtime, installation, deployment, dependency, automation-state or USER INPUT change performed.
+- No standalone/native runtime or test harness was identified; no such capability is claimed.
+
+**Next eligible task:** **WM-02 — ChatGPT response-surface completion.** Apply the reconciled menu-first sequence, accurate checklist and three existing primary journeys in conversation, within supported interactions and truthful session/context limitations. Do not treat the proposed alternative WM priority order as approved. WM-03 to WM-05 remain pending.
+
+**WM-02 starting evidence limitation:** the previous FWI-04 static inspection assessed a superseded visual/timing specification. Current locked-theme conformance, menu-only startup and menu-option exchange timing require fresh response-level checks. Native callback execution, durable state, background execution and device-level rendering remain unavailable/not verified.
+
+**Change history:** 2026-12-19 — Recorded WM-01 completion and made the latest user-approved theme/menu-first rules explicit for current tracker use while preserving §§30–37 as historical records.
