@@ -1918,3 +1918,20 @@ This correction preserves the locked menu inventory and avoids introducing unapp
 **Scope and limitations:** This is actual Node.js execution evidence for the committed state-contract harness. It is not a real-browser rendering test, screenshot pixel comparison, mobile viewport test, live ChatGPT integration test or end-to-end project-backend test. The temporary workspace was isolated; no application source, tests or repository runtime files were changed by test execution.
 
 **Phase A status:** PA-01 README reconciliation — VERIFIED. PA-02 Node state-contract tests — EXECUTED / PASS. PA-03 integration and remaining acceptance checks — OPEN. Phase A and the overall Factory OS goal remain NOT COMPLETE pending remaining evidence and explicit user acceptance.
+
+
+### 35.48 PA-03 integration audit — 19 December 2026
+
+**Scope:** Read-only inspection of the current Work Menu runtime, its specifications, test harness and workflow. No application source, test or workflow files were changed.
+
+**Test-suite clarification:** The package command `npm test` executes both `state.test.js` and `ui.test.js`. An isolated local workspace was assembled from the repository file contents retrieved from this branch. Node.js v22.16.0 / npm 10.9.2 executed the full command: **12 tests passed, 0 failed, 0 skipped**. Both JavaScript source modules also passed `node --check`.
+
+**Test-quality defect found:** Running the UI test named `primary action emits foreground request and stops at truthful blocker` by itself fails. It expects `fullAutoSimulationOnly === true`, but its setup does not enable FULL AUTO; the full suite passes only because an earlier test mutates shared module state. This is an order-dependent test isolation defect. It does not by itself prove a runtime action failure, but it weakens the reliability of the suite. A source/test correction is not included in this read-only audit and remains a follow-up requiring controlled scope.
+
+**Browser verification:** A local headless Chromium render attempt did not complete in this execution environment. No screenshot or browser interaction result is claimed. Responsive rendering, real-browser callbacks, visual comparison and mobile viewport acceptance remain NOT VERIFIED.
+
+**Scope alignment:** The roadmap's current priority keeps the browser runtime PARKED FOR FUTURE and prioritises the ChatGPT Work Mode response interface. The repository browser runtime must not displace that active deliverable. Repository records also explicitly state that the browser runtime has no connected canonical Factory OS task gateway, policy/approval service, authoritative tracker adapter or live ChatGPT integration.
+
+**PA-03 disposition:** PARTIAL — static integration audit completed; one order-dependent test defect identified; browser/device and live ChatGPT interaction acceptance remain open. No code fix, deployment, merge or expansion of scope was performed.
+
+**Next eligible work:** Keep the browser runtime parked. Continue the active ChatGPT Work Mode acceptance checks within the approved response-surface scope. Separately, present the isolated-test defect for a narrowly scoped test-only correction before changing repository test code. Phase A and overall Factory OS acceptance remain OPEN.
