@@ -989,3 +989,13 @@ This menu-first rule supersedes older instructions in this specification that re
 Roadmap §35.35 controls the consolidated WM-01 to WM-05 delivery sequence. The earlier FWI sequence remains relevant as historical specification/approval evidence but does not replace the active WM sequence. This update is documentation reconciliation only: no source-code edits, builds, code execution, installation, dependency/toolchain changes, deployment, Stage B host selection, USER INPUT processing or automation-mode activation is authorised. The verified target remains the ChatGPT response surface; do not claim native runtime, durable UI/state, registered slash commands or background execution.
 
 **Change history:** Added as the current controlling interpretation while preserving earlier Work Mode decisions and their provenance.
+
+
+
+### Clarification — primary controls are part of the entry menu
+
+The Work Mode menu displayed by /work includes the existing three primary action controls, USER INPUT in its RESERVED / NOT WIRED presentation, and the two compact independent mode controls. “Display only the Work Mode menu” means do not add an activation preamble, separate status report or second menu; it does **not** mean hide the three primary actions from the entry menu.
+
+The user may select one of the three primary actions from that menu. Once selected, do not repeat the primary controls during the selected action's active multi-step exchange. When that exchange reaches a genuine completion, decision point or blocked endpoint, show the same three controls again in their approved order and locked theme. This preserves both the entry-menu composition and the no-premature-continuation rule in Roadmap §35.34.
+
+This clarification changes no menu inventory, action meaning, layout, visual treatment, mode state, approval boundary or scope. It adds no control or feature.
