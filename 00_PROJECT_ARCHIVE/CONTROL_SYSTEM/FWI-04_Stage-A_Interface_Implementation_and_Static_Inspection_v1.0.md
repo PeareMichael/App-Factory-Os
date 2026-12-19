@@ -116,3 +116,25 @@ The user-facing ChatGPT Work Mode response should use this styling immediately. 
 
 ---
 **End of screenshot-based visual correction record**
+
+
+## 9. Compact default theme confirmation — user-approved 19 December 2026
+
+**Status:** USER-APPROVED DEFAULT THEME — 19 December 2026.
+
+The user approved the compact version of the screenshot-based Work Menu layout as the default Factory OS interface theme, subject to using the correct screenshot-matched button colours. This section refines §8 and does not change control behaviour, routing, approval boundaries or scope.
+
+**Default visual standard:**
+- Retain the black background and dark, subtly bordered rounded panel.
+- Use compact panel padding, button heights, typography, gaps and vertical spacing, matching the proportions of the user's compact preview. The layout must be compact but not cramped.
+- **NEXT STEP:** bright green filled pill button with white lettering.
+- **RECOMMENDATIONS:** bright green filled pill button with white lettering.
+- **REALIGN ROADMAP:** black/dark filled pill button with a subtle grey outline and muted grey lettering.
+- **USER INPUT:** compact full-width rounded input area immediately below the three primary actions.
+- Place a subtle divider below USER INPUT, followed by **COMPACT MODE CONTROLS**.
+- Present **AUTO SPEED** and **FULL AUTO** side by side as compact dark controls with subtle grey outlines and muted lettering. Preserve their independent OFF/ON state semantics and do not imply a state change unless confirmed.
+- Keep the same visual language, compact density, typography and component proportions across Factory OS menus and interfaces, adapting only where responsive layout requires it.
+
+**Precedence:** This user-approved compact default and the screenshot colour treatment control over conflicting older visual descriptions in this report and earlier records. Preserve older entries as history; do not treat them as current styling requirements.
+
+**Implementation status:** The default design is approved and recorded. This documentation update does not establish persistent native UI implementation, runtime handlers, durable settings or device-level acceptance. FWI-04 remains subject to its existing verification gaps and FWI-05 gate.
