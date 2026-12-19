@@ -870,3 +870,34 @@ The ChatGPT Work Mode response can render this dashboard as a conversational int
 ## 12. Change history — professional checklist dashboard
 
 - **2026-12-19 — §3.29:** User approved the professional compact checklist dashboard. Added the panel structure, row treatment, next-action footer, responsive behaviour, evidence/status rules and separate conversational/native implementation boundary.
+
+
+## 3.30 Work Mode checklist must reflect the current programme goal and Progress Tracker — user-approved clarification
+
+**Status:** USER-APPROVED — 19 December 2026. This clarification defines what the Work Mode checklist represents. It corrects any interpretation that the checklist is a standalone or locally invented task list.
+
+### Source and relationship
+
+The Work Mode checklist is a live, concise view of the **current active programme goal and its authoritative Progress Tracker**. It is not an independent checklist, a generic example, or a substitute for the programme plan.
+
+At the top, identify the current programme/project and its active goal. Under that, identify the active milestone/workstream that advances that goal. Populate the task rows directly from the corresponding active-goal/milestone/task records in the canonical Progress Tracker, preserving task IDs, short descriptions, dependencies and actual statuses. The next-action footer must name the next eligible tracker task/action for the current goal.
+
+Show the wider programme goal context sufficiently to make clear what the active milestone is contributing to. Do not confuse the active milestone with the overall programme goal, and do not show a milestone in isolation from its goal.
+
+### Selection and display rules
+
+1. Resolve the current programme and current goal from the authoritative programme/roadmap and Progress Tracker records.
+2. Resolve the active milestone/workstream and its tasks from the Progress Tracker; do not invent, paraphrase into new tasks, or substitute illustrative examples.
+3. Display only the relevant active-goal task list in the compact panel. Include material dependencies/blockers where they affect the next action.
+4. Keep upcoming goals/milestones visibly distinct from the active goal; do not mix future or deferred tasks into the active checklist.
+5. If the programme goal, tracker, milestone or task-level records cannot be retrieved or reconciled, state **? NOT VERIFIED** and do not fabricate a checklist or progress.
+6. Refresh the display after meaningful tracker changes. The Progress Tracker remains the sole authority for task state and evidence; the programme/roadmap remains authoritative for goal identity, scope and sequence.
+7. Retain the approved professional dashboard design, marker semantics, compactness, and placement of the three primary actions. This clarification changes the checklist's source/context, not its visual design or action hierarchy.
+
+**Current programme context at approval:** Factory OS is the programme. The active programme goal is to complete the minimum running Factory OS foundation. PA-02 — read-only specification and decision crosswalk — is the current immediate task/milestone focus. First Website Capability is the next major milestone after the foundation exit gate, not part of the current active checklist. Android App Builder remains paused/deferred; MYAI remains a separate programme.
+
+**Implementation boundary:** The conversational Work Mode display must follow this rule immediately when the authoritative records are available. Persistent native tracker integration and automatic synchronisation remain NOT IMPLEMENTED / NOT VERIFIED until a runtime is implemented and acceptance-tested.
+
+## 12. Change history — programme-goal-linked Work Mode checklist
+
+- **2026-12-19 — §3.30:** Clarified that the Work Mode checklist must be sourced from the current programme goal and canonical Progress Tracker, with goal → active milestone → tracker tasks → next eligible action context. Prohibited standalone/illustrative checklists and mixing future/deferred work into the active list.
