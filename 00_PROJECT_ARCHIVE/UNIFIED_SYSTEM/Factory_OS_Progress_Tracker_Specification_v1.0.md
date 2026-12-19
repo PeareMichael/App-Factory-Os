@@ -1005,3 +1005,23 @@ This clarification changes no menu inventory, action meaning, layout, visual tre
 - WM-05 BLOCKED: overall goal is NOT COMPLETE and must not be presented for acceptance.
 
 **Next task:** perform real-browser visual and interaction verification at desktop and narrow mobile widths; then connect only an authorised host action handler that revalidates eligibility, scope, dependencies, approvals and evidence. Do not enable deployment, USER INPUT, autonomous execution or background work.
+
+
+## 45. Work Menu control-handler contract test update — 19 December 2026
+Added `work-menu-runtime/ui.test.js` and reran the full Node test suite against the runtime state and control-handler contract.
+
+| Check | Result | Evidence |
+|---|---|---|
+| Initial unknown state and independent mode toggles | PASS | Automated state tests |
+| Three primary action payloads are foreground-only | PASS | Automated state tests |
+| FULL AUTO preselection remains SIMULATION ONLY | PASS | Automated state test |
+| Unknown mode/action rejection | PASS | Automated state test |
+| Actual app.js mode-button event wiring | PASS | Fake-DOM interaction test |
+| Primary action event payload and blocked endpoint | PASS | Fake-DOM interaction test |
+| Registered handler invocation and menu return | PASS | Fake-DOM interaction test |
+| Full Node test suite | PASS | 8 passed, 0 failed |
+| Real browser rendering/device viewport | NOT TESTED | No browser execution evidence |
+| Screenshot pixel comparison | NOT VERIFIED | Original screenshot asset unavailable |
+| Real Factory OS command gateway | NOT IMPLEMENTED | No project backend connected |
+
+**Interpretation:** The runtime control wiring and state contract now have repeatable Node-based test evidence. The test harness does not substitute for browser/device acceptance or real project action integration. WM-02 remains IN PROGRESS, WM-04 remains PARTIAL, WM-05 remains BLOCKED, and the consolidated goal remains NOT COMPLETE.
