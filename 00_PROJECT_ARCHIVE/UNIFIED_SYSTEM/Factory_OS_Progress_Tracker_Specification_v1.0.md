@@ -1031,3 +1031,24 @@ Added `work-menu-runtime/ui.test.js` and reran the full Node test suite against 
 Static review identified decorative elements in the initial runtime draft that were not part of the frozen menu inventory. The runtime source was corrected to remove the extra header, footer/status strip and explanatory mode note. The entry view now contains only the approved primary controls, USER INPUT reserved presentation, divider and the two compact mode controls. FULL AUTO shows SIMULATION ONLY within its own ON label. The transient action-exchange region appears only after a primary action is selected.
 
 **Verification:** source read-back confirms the extra decorative elements are absent. The eight Node state/control-contract tests remain the available repeatable evidence. A real browser screenshot/device viewport check remains NOT TESTED; the local headless-browser attempt did not complete reliably and is not counted as a pass. Screenshot pixel match remains NOT VERIFIED.
+
+
+## 47. Priority goal reset — ChatGPT Work Mode completion — 19 December 2026
+
+**Priority:** ACTIVE — finish the Factory OS Work Mode and Work Menu inside ChatGPT. This is the immediate top priority because the user intends to use the completed Work Mode to rebuild Factory OS.
+
+**Scope of current goal:**
+- Frozen Work Menu rendered in the ChatGPT conversation, preserving the approved layout, menu inventory, order, colours and control positions.
+- NEXT STEP, RECOMMENDATIONS and REALIGN ROADMAP each produce the correct action exchange.
+- AUTO SPEED and FULL AUTO remain independent and follow their approved semantics; FULL AUTO remains SIMULATION ONLY and does not bypass approval, scope, dependency or safety gates.
+- USER INPUT remains RESERVED / NOT WIRED.
+- Action exchange sequencing is correct: do not redisplay primary controls during intermediate steps; return to the menu at genuine completion, decision or blocked endpoints.
+- Exercise the full interaction cycle and record only observed results. Freeze the interface after completion.
+
+**Explicit priority correction:** Browser-based runtime work is PARKED FOR FUTURE. It is not the current delivery target and must not be treated as a prerequisite for finishing the ChatGPT Work Mode. Do not continue extending the browser prototype while this goal remains open.
+
+**Platform truth:** /work is currently a conversational command convention, not a globally registered native ChatGPT slash command. A response-rendered menu can provide an in-chat working surface, but must not be described as a permanently pinned interface, durable cross-chat state or background execution unless those capabilities are actually implemented and verified.
+
+**Execution rule:** Continue autonomously without repeating approval questions or asking the user to select obvious next tasks. Stop only for a genuine essential decision, external permission or access blocker. No claim of completion until the menu and its action cycle have been exercised.
+
+**Status:** PRIORITY GOAL ACTIVE — NOT COMPLETE. Browser runtime PARKED. Factory OS rebuild is downstream and begins using the completed Work Mode.
