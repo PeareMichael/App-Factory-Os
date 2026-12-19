@@ -623,3 +623,18 @@ The three primary Work Menu action buttons retain their existing order, geometry
 This colour-only update does not change the compact AUTO SPEED and FULL AUTO toggle design, USER INPUT placement, action routing, mode semantics, or any authority, safety, approval or execution boundary. The separate green FACTORY OS RECOMMENDATION component within SESSION remains unchanged.
 
 **Implementation status:** Approved colour specification recorded. Native persistent rendering and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED unless independently implemented and tested.
+
+
+## 3.16 Work Menu NEXT STEP outline-style update — user-approved 19 December 2026
+
+**Status:** USER-APPROVED — 19 December 2026. This section updates the current Work Menu presentation defined in §3.15.
+
+Change the **NEXT STEP** primary action from a filled/solid green button treatment to the same outlined button style used by RECOMMENDATIONS and REALIGN ROADMAP. Its outline remains green; its centre remains black; its lettering remains white/silver. The three primary actions therefore share the same outlined visual treatment while retaining their distinct approved outline colours:
+
+1. **NEXT STEP** — green outline, black centre, white/silver lettering.
+2. **RECOMMENDATIONS** — blue outline, black centre, white/silver lettering.
+3. **REALIGN ROADMAP** — subtle-orange outline, black centre, white/silver lettering.
+
+Keep the existing order, labels, dimensions, placement, action routing and all other semantics unchanged. This is the permanent default Work Menu appearance from this decision onward. AUTO SPEED and FULL AUTO remain independent compact toggles; the separate green FACTORY OS RECOMMENDATION component within SESSION is unaffected.
+
+**Implementation status:** Permanent default presentation specification recorded. Native persistent rendering and executable handlers remain NOT IMPLEMENTED / NOT VERIFIED unless independently implemented and tested.
