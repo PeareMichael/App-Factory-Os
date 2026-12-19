@@ -126,3 +126,38 @@ Preserve the accepted MOF, frozen Work Mode interface and paused website/Android
 ## 9. Immediate next action
 
 Continue with the formal foundation/document-authority reconciliation only within read-only review and documentation scope. Keep test execution and all source/runtime implementation gated pending separate exact-scope approval.
+
+## 10. Foundation and document-authority reconciliation — read-only findings
+
+**Review date:** 19 December 2026. The following resolves the authority needed for the current stabilisation programme without pretending that all historical architecture conflicts or missing source provenance have been settled.
+
+### 10.1 Controlling records for current work
+
+| Record | Current role for this programme | Boundary |
+|---|---|---|
+| Current Roadmap and Open Work Register | Controls current approved delivery order, active task and pause decisions. | Does not replace component specifications or grant implementation approval. |
+| Progress Tracker Specification | Defines evidence/status discipline and the programme's task/progress record model. | Does not prove a persistent live runtime exists. |
+| Minimum Operational Foundation v1.0 | Accepted bounded ChatGPT + GitHub operating foundation. | MOF-05 and MOF-08 remain partial; no full OS/runtime acceptance implied. |
+| Dedicated Work Mode Specification and frozen theme decision | Governs Work Mode labels, order, semantics, controls and protected appearance. | Does not prove a connected host handler, native UI or durable mode state. |
+| Current-State and Gap Register v1.0 | Concise evidence snapshot and gap map. | Supporting register; it does not replace the Roadmap, Progress Tracker or component authorities. |
+| Named component specifications | Govern their respective component contracts, subject to current explicit user decisions and the Roadmap's active scope. | Specification does not imply implementation or test completion. |
+
+### 10.2 Conflicts and unresolved provenance
+
+1. The Roadmap's latest explicit user decision pauses both website and Android app goals and selects the stabilisation/core-integration work order. This controls current delivery priority. Older statements naming Android App Builder or First Website as the next product are historical for current execution and must not reactivate either paused goal.
+2. Integrated Operating Architecture v2.0 still describes an Android-first product direction. It is not a current delivery-order authority and must not override the later Roadmap/user decision.
+3. Master Technical Architecture v1.1 contains an older FACTORY-DEC-OBJECTIVE-004 Android-first statement alongside a later ChatGPT-first product-direction section. Treat the objective statement as stale for current delivery order; preserve the document and do not silently rewrite it.
+4. Unified Operating System Specification v1.1 establishes the ChatGPT-first Factory OS foundation and treats Android App Builder as downstream. The Roadmap's later explicit pause decision further controls whether that downstream work is active.
+5. The Command System Minimum Operational Map retains an older Android-first delivery-priority sentence. Its command/CONTINUE/RESUME contracts remain useful design material, but that sentence is superseded for current delivery priority by the Roadmap.
+6. The Specification Index/Register states that the protected original Master Specification v1.0 was not located and must not be inferred, recreated or replaced. Its provenance remains unresolved. The reconstructed working specification is not the original.
+7. The index/register also records unresolved lineage/authority for the Technical Architecture Addendum. Do not assume the existing Integrated Operating Architecture v2.0 is identical to the separately referenced/planned addendum.
+8. The accepted System Master / Component Master structure is recorded as planned, but a canonical System Master and complete component-master inventory/consolidation are not yet established. Do not promote an existing draft or architecture document to System Master by assumption.
+
+### 10.3 Reconciliation disposition
+
+- **Resolved for current work:** Roadmap controls active priorities and pause decisions; Progress Tracker controls the evidence/status model; MOF acceptance and frozen Work Mode remain protected; component specifications retain their named scopes.
+- **Superseded for current delivery order (historical text preserved):** Android-first priority statements in older architecture/command documents and the earlier website-next sequencing while those goals remain paused.
+- **Still unresolved:** location/provenance of protected original Master Specification v1.0; lineage of the Technical Architecture Addendum; canonical System Master creation/authority; complete Component Master inventory; detailed reconciliation of every historical source specification.
+- **Recommended approach:** do not undertake a broad rewrite. Establish the minimum integrated core using the controlling records above, and only reconcile specific conflicting source passages when needed for that core and when their provenance/approval is clear.
+
+**Stage 5 status:** PARTIAL / bounded reconciliation sufficient to guide current planning. Historical document lineage and master consolidation remain open; no protected document was edited or promoted.
