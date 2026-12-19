@@ -1128,3 +1128,16 @@ Static review identified decorative elements in the initial runtime draft that w
 **Scope and approvals:** No repository application source, build, test harness, deployment, automation setting, USER INPUT path or unrelated module was changed. Browser runtime remains PARKED FOR FUTURE. Existing approval and authority boundaries remain in force.
 
 **Change history:** 2026-12-19 — Recorded the user's /workauto invocation and successful recovery of the approved active work sequence; no task status was promoted based on conversational reasoning alone.
+
+## 50. ChatGPT Work Mode typed NEXT STEP journey — 19 December 2026
+
+**Observed:** User submitted `Factory OS /work — NEXT STEP` and explicitly instructed continuation of the approved WM-02 task without scope expansion or bypassing approval boundaries.
+
+**Verified recovery:** The assistant re-read the current Roadmap, Progress Tracker and Dedicated Work Mode specification on `integrated-operating-system-redesign`, confirmed WM-02 — ChatGPT response-surface completion — as the active task, and continued within the existing scope. No task order, dependency, approval gate or task status was changed.
+
+**Evidence boundary:** The typed conversational NEXT STEP path is OBSERVED WORKING for this turn. It does not verify a tap on the separately rendered button, callback execution, native UI, mobile rendering, persistent state or background continuation. Those remain NOT TESTED / NOT VERIFIED. AUTO SPEED and FULL AUTO were not changed; USER INPUT remains RESERVED / NOT WIRED. No source code, build, deployment or unrelated work was performed.
+
+**Status unchanged:** WM-01 COMPLETE; WM-02 IN PROGRESS; WM-03 COMPLETE at Stage A response-policy/specification level only; WM-04 PARTIAL; WM-05 BLOCKED. Phase A remains ACTIVE.
+
+**Next eligible work:** Continue the existing WM-02 response-surface action journeys. Do not replace the approved sequence with assistant-created tests or expand scope.
+
