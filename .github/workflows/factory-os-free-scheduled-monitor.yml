@@ -1,0 +1,63 @@
+name: Factory OS Free Scheduled Monitor
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/factory-os-free-scheduled-monitor.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: factory-os-free-scheduled-monitor
+  cancel-in-progress: true
+
+jobs:
+  repository-health:
+    name: Check Factory OS repository records
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check out active Factory OS development branch
+        uses: actions/checkout@v4
+        with:
+          ref: integrated-operating-system-redesign
+          path: factory-os
+
+      - name: Verify authoritative records are present
+        shell: bash
+        run: |
+          set -euo pipefail
+          required_files=(
+            "00_PROJECT_ARCHIVE/ROADMAP/Factory_OS_Roadmap_and_Open_Work_Register_v1.0.md"
+            "00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Progress_Tracker_Specification_v1.0.md"
+            "00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Current_State_and_Gap_Register_v1.0.md"
+            "00_PROJECT_ARCHIVE/COMMAND_SYSTEM/Factory_OS_WorkAuto_Command_Specification_v1.0.md"
+          )
+          for file in "${required_files[@]}"; do
+            if [[ ! -s "factory-os/$file" ]]; then
+              echo "::error::Missing or empty authoritative record: $file"
+              exit 1
+            fi
+            echo "OK: $file"
+          done
+          echo "Active branch: integrated-operating-system-redesign"
+          echo "Checked commit: $(git -C factory-os rev-parse HEAD)"
+          echo "Factory OS repository health check passed."
+
+      - name: Record runner execution summary
+        shell: bash
+        run: |
+          {
+            echo "## Factory OS scheduled monitor"
+            echo "- Result: repository records present"
+            echo "- Scope: read-only"
+            echo "- Branch checked: integrated-operating-system-redesign"
+            echo "- No project files changed."
+            echo "- This monitor does not run AI tasks or claim autonomous development."
+          } >> "$GITHUB_STEP_SUMMARY"
