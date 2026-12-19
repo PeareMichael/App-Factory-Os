@@ -207,3 +207,25 @@ For every material work cycle, record accepted decisions, system-rule changes, m
 **Next task:** Verify a second recovery/resume run from a fresh turn or conversation using the saved records, and check whether the same task and state are restored without relying on this exchange's working context. Do not claim cross-chat persistence; explicitly test repository-backed reconstruction.
 
 **Change history:** 2026-12-19 — Recorded the first bounded minimum operating-cycle verification.
+
+
+## 11. Second turn-based GitHub recovery and resume verification — 19 December 2026
+
+**Test boundary:** This was a new user turn in the same conversation, not a new conversation/session. The assistant independently fetched the three authoritative records again and reconstructed state from their saved content. This tests fresh-turn repository-backed recovery; it does not test cross-conversation persistence or automatic memory.
+
+**Recovery sources and verified blobs at test start:**
+- Minimum Operational Foundation: c77ac1959f5864f14628d81fd36e2fb7abc35a88
+- Progress Tracker: f5a9d834b80a2a596ab37a028e54d85a3f1e65c6
+- Roadmap: be38bd1eed91e4a60d05c75b90e30b86f2b514fc
+
+**Recovered state:** Factory OS project boundary; Phase A bounded Work Mode closeout accepted; Phase B minimum foundation active; Phase C First Website downstream; Phase D Android App Builder/broader capabilities deferred; MOF-01 to MOF-10 evidence states; documentation-only work authority and separate exact-scope approval gates; current task to run a second recovery/resume check.
+
+**Consistency result:** The three records agreed on the controlling phase state, current acceptance evidence, approval boundary and next action. Older historical tracker entries still contain superseded Phase A/Phase B statuses; the later controlling entries (§59–§61) and Roadmap §§3.2/35.61–35.65 govern. Historical entries were preserved.
+
+**Task selection and authority:** Selected this second repository-backed recovery/resume verification from the next-action pointer in the controlling records. The user's NEXT STEP instruction authorised this documentation-level verification. No source-code, runtime, build, execution, installation, deployment, settings, merge, destructive or scope-expansion action was authorised or performed.
+
+**Resume result:** The task and state were reconstructed without repeating the completed first-cycle work. This is PASS for a second fresh-turn recovery within the same conversation. It is not evidence of recovery in a separate conversation, automatic cross-chat persistence or background execution.
+
+**Next:** Complete a final focused reconciliation of the minimum acceptance checklist and identify only any remaining evidence needed for MOF-10 user acceptance. Keep the First Website downstream until the user accepts the minimum foundation.
+
+**Change history:** 2026-12-19 — Recorded the second fresh-turn GitHub-backed recovery/resume verification.
