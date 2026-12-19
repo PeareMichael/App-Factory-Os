@@ -23,8 +23,6 @@ const exchange = document.querySelector("#exchange");
 const exchangeTitle = document.querySelector("#exchange-title");
 const exchangeMessage = document.querySelector("#exchange-message");
 const exchangeStatus = document.querySelector("#exchange-status");
-const runtimeStatus = document.querySelector("#runtime-status");
-const modeNote = document.querySelector("#mode-note");
 
 function saveState() {
   try { sessionStorage.setItem(STORAGE_KEY, JSON.stringify({
@@ -36,12 +34,9 @@ function saveState() {
 function renderModes() {
   for (const [button, key] of [[autoSpeedButton, "autoSpeed"], [fullAutoButton, "fullAuto"]]) {
     const value = state[key];
-    button.querySelector(".mode-state").textContent = modeLabel(value);
+    button.querySelector(".mode-state").textContent = key === "fullAuto" && value === true ? "ON · SIMULATION ONLY" : modeLabel(value);
     button.setAttribute("aria-pressed", value === true ? "true" : "false");
   }
-  modeNote.textContent = state.fullAuto === true
-    ? "FULL AUTO: SIMULATION ONLY · PRESELECTED FOR THE NEXT primary action. No autonomous or background work is started."
-    : "States are session-only. FULL AUTO is SIMULATION ONLY and never starts work.";
 }
 
 function setBlockedResult(request, reason) {
@@ -50,7 +45,6 @@ function setBlockedResult(request, reason) {
   exchangeTitle.textContent = request.label;
   exchangeMessage.textContent = "The action was selected, but no Factory OS task handler is connected to this runtime. No project work was executed.";
   exchangeStatus.textContent = reason;
-  runtimeStatus.textContent = "BLOCKED · ACTION HANDLER UNAVAILABLE";
   document.querySelector(".primary-actions").hidden = false;
 }
 
@@ -64,7 +58,6 @@ function dispatchAction(action) {
   exchangeStatus.textContent = request.fullAutoSimulationOnly
     ? "FULL AUTO preselected · SIMULATION ONLY · foreground action only."
     : "Foreground action only · existing approval boundaries remain in force.";
-  runtimeStatus.textContent = "ACTION REQUESTED · WAITING FOR HANDLER";
 
   const event = new CustomEvent("factoryos:work-action", { detail: request });
   window.dispatchEvent(event);
@@ -98,10 +91,8 @@ window.FactoryOS.registerWorkActionHandler = handler => {
     try {
       const result = await handler(request);
       exchangeStatus.textContent = result?.status || "Handler returned without a status.";
-      runtimeStatus.textContent = "ACTION HANDLER RETURNED";
     } catch (error) {
       exchangeStatus.textContent = "Handler error: " + String(error?.message || error);
-      runtimeStatus.textContent = "BLOCKED · HANDLER ERROR";
     } finally {
       state.activeAction = null;
       document.querySelector(".primary-actions").hidden = false;
