@@ -1693,3 +1693,26 @@ The Work Mode menu displayed by /work includes the existing three primary action
 The user may select one of the three primary actions from that menu. Once selected, do not repeat the primary controls during the selected action's active multi-step exchange. When that exchange reaches a genuine completion, decision point or blocked endpoint, show the same three controls again in their approved order and locked theme. This preserves both the entry-menu composition and the no-premature-continuation rule in Roadmap §35.34.
 
 This clarification changes no menu inventory, action meaning, layout, visual treatment, mode state, approval boundary or scope. It adds no control or feature.
+
+
+### 35.37 Work Mode completion checkpoint — WM-02 response-flow inspection — 19 December 2026
+
+**Parent goal:** §35.35. **Checkpoint status:** WM-02 IN PROGRESS; response-flow rules inspected, full response-surface acceptance not yet demonstrated.
+
+**Response-logic scenario results (specification/conversation reasoning only):**
+- Entry/menu inventory and menu-first rule: PASS against the controlling requirements. The entry menu includes the three existing primary actions, USER INPUT (RESERVED / NOT WIRED), AUTO SPEED and FULL AUTO; no activation preamble or second menu.
+- NEXT STEP journey: PASS at rule level — identify the next eligible task, check dependencies/blockers, request essential input and exact approval when required, then report the outcome and refreshed progress.
+- RECOMMENDATIONS journey: PASS at rule level — present advisory choices and rationale; selection/decline does not itself authorise gated work.
+- REALIGN ROADMAP journey: PASS at rule level — review first, present consequences, and wait for explicit approval before consequential changes.
+- Decline/cancel/blocker and end-of-exchange routing: PASS at rule level — preserve the current place and show the three existing primary actions only at a genuine endpoint.
+- Checklist authority: PASS — Roadmap defines goal/sequence; Progress Tracker defines task status/evidence. No illustrative task rows may replace tracker records.
+
+**Not demonstrated / not testable in this conversation checkpoint:**
+- Exact screenshot-level rendering and pixel/layout fidelity: NOT VERIFIED.
+- Actual native button callback execution or repeatable UI event handling: NOT VERIFIED.
+- Durable/cross-chat checklist state and interruption recovery: NOT VERIFIED.
+- Device-level narrow-screen rendering: NOT VERIFIED.
+
+**Scope:** No visual redesign, new control, repository source-code change, build, execution, installation, deployment, automation-state change or USER INPUT processing. These scenario results are not represented as live UI tests.
+
+**Next:** Complete WM-02 only to the extent the supported ChatGPT response surface can demonstrate without altering the frozen design; then WM-03 safe-routing review and WM-04 evidence-labelled scenario verification. WM-05 must retain any unresolved host limitations and must not claim full acceptance without evidence.
