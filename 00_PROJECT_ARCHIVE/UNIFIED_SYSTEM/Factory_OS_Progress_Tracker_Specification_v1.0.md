@@ -806,7 +806,7 @@ The Work Mode checklist is a presentation of this programme's current goal and t
 
 | Task ID | Task | Status | Dependency | Acceptance criteria |
 |---|---|---|---|---|
-| FWI-01 | Specification reconciliation | In Progress | None | Read-only crosswalk maps every approved interface requirement to its controlling roadmap/specification/component-master record; identifies conflicts, stale PA-02 references, omissions and unresolved USER INPUT behaviour; no approved design silently altered. |
+| FWI-01 | Specification reconciliation | Verified | None | Crosswalk saved and read-back verified at `00_PROJECT_ARCHIVE/CONTROL_SYSTEM/FWI-01_Interface_Specification_Reconciliation_v1.0.md`; approved hierarchy, button treatment, Main Menu, supporting controls, stale PA-02 references, USER INPUT boundary and runtime limitations reconciled. |
 | FWI-02 | Runtime and integration discovery | Planned | FWI-01 | Evidence-backed host/runtime and dependency map identifies actual UI entry points, command routing, state/persistence, policy/approval interfaces and test harness; missing dependencies explicitly recorded. |
 | FWI-03 | Minimum implementation plan and approval package | Planned | FWI-02 | File-level implementation map, bounded change list, dependencies, security/permission considerations, repeatable test plan and rollback considerations prepared; exact scope presented for separate user approval. |
 | FWI-04 | Approved interface implementation | Awaiting Approval (future gate) | FWI-03 and separate exact-scope approval | Approved in-scope controls and interactions implemented in the actual target runtime; action routing and state integration match specifications; USER INPUT only implemented if its behaviour is defined and approved. |
