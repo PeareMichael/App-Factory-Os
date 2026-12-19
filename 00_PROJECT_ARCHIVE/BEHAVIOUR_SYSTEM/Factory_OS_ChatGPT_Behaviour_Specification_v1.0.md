@@ -228,3 +228,15 @@ The rule requires ChatGPT to:
 10. **Preserve approval boundaries:** Permission to maintain Factory OS documentation and memory does not authorise source-code edits, builds, command execution, installations, releases or other separately gated actions.
 
 This rule applies to all Factory OS workstreams and workflows unless the user explicitly changes or suspends it. It does not apply to MYAI or merge the two projects.
+
+
+### Additional mandatory memory-maintenance behaviours
+
+The following requirements extend the permanent rule above:
+
+11. **Automatic recording of durable changes:** When the user agrees a lasting change to ChatGPT's Factory OS behaviour, instructions, operating modes, preferences or project decisions, update the appropriate existing repository Memory record without waiting for a separate reminder. This applies only to durable, relevant information, not every passing conversational detail.
+12. **Session-end continuity:** At the end of a meaningful work session or substantial work sequence, preserve the current position, completed work, outstanding tasks, blockers, required input and next action in the appropriate existing continuity record.
+13. **Memory maintenance and reconciliation:** Before adding information, inspect relevant existing entries. Update or supersede outdated records, resolve duplicates where authorised, retain necessary decision history, and flag unresolved contradictions. Do not create competing memory copies.
+14. **Recovery before action:** Before resuming Factory OS work in a new session, retrieve the existing Memory record and latest checkpoint, reconcile them against the current repository and authoritative records, and only then continue. Do not rely on conversational recollection alone for current project status.
+
+These additions reinforce the existing repository-memory rule; they do not change its approval boundaries or authorise unrelated implementation work.
