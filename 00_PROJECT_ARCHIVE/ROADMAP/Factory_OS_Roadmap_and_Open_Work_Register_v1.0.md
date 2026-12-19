@@ -2124,6 +2124,36 @@ The user approved replacing the previous detailed delivery sequence with the min
 
 **Historical preservation:** Earlier Phase A–D descriptions, accepted decisions, task IDs, checklists, evidence, blockers and previous sequencing records are retained as history. §3.1 is now the controlling sequence where earlier detailed descriptions conflict. No historical task is automatically marked complete, and no evidence or acceptance is inferred from this realignment.
 
-**Current status:** Work Mode closeout remains the immediate first step; minimum Factory OS rebuild follows that proportionate closeout. No implementation, source-code change, build, execution, deployment, settings change or merge is authorised by this roadmap approval.
+**Status at decision time (19 December 2026):** Work Mode closeout was still pending user acceptance when this entry was first written. Its later bounded acceptance and Phase B activation are recorded in §35.61 and §3.2. No implementation, source-code change, build, execution, deployment, settings change or merge is authorised by this roadmap approval.
 
 **Change history:** 2026-12-19 — User approved the minimum-rebuild route and minimum-input operating approach; recorded here as the central decision and in Progress Tracker §58.
+
+
+### 35.61 Bounded Work Mode closeout accepted; minimum Factory OS rebuild activated — 19 December 2026
+
+**User decision:** The user explicitly accepted the bounded ChatGPT Work Mode closeout with its documented platform limitations and instructed: "Continue with the minimum Factory OS rebuild."
+
+**Programme status:** Phase A is CLOSED / ACCEPTED WITH DOCUMENTED CHATGPT LIMITATIONS for the supported ChatGPT response-surface scope. Phase B — Minimum Factory OS foundation — is now ACTIVE. Phase C First Website remains downstream of Phase B acceptance. Phase D Android App Builder and broader capabilities remain deferred/paused.
+
+**Evidence boundary:** This programme-level acceptance does not rewrite historical WM-01 to WM-05 task statuses or convert unverified native UI, screenshot fidelity, persistent cross-chat state, global command registration or background execution into PASS. Preserve all earlier evidence and limitations as recorded.
+
+**Minimum foundation baseline:** Created 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Minimum_Operational_Foundation_v1.0.md as the controlling minimum completion definition and operating contract. It defines identity/authority, one authoritative work state, the minimum conversational action surface, permission gates, minimum-input policy, GitHub-backed recovery/checkpoints, an end-to-end cycle and acceptance checklist.
+
+**Immediate active work:** Verify the minimum operating cycle using existing authoritative records. Do not build a broad command runtime or expand the architecture catalogue. Source-code changes, builds, execution, installations, deployments, settings changes, merges and destructive actions remain separately approval-gated.
+
+**Change history:** 2026-12-19 — Recorded the user's bounded Work Mode acceptance and activation of Phase B; see Progress Tracker §59 and Minimum Operational Foundation v1.0.
+
+
+### 3.2 Work Mode bounded closeout and Phase B activation — accepted 19 December 2026
+
+The user explicitly accepted the bounded ChatGPT Work Mode closeout, including its documented platform limitations, and instructed continuation with the minimum Factory OS rebuild. Therefore, for the controlling minimum-rebuild route in §3.1:
+
+- **Phase A — Work Mode:** CLOSED / ACCEPTED WITH DOCUMENTED CHATGPT LIMITATIONS for the current supported response-surface scope. This is the user's bounded acceptance; it is not a claim of native UI, screenshot-perfect fidelity, persistent cross-chat state, global command registration or background execution.
+- **Historical WM-01 to WM-05 evidence:** Retain each prior task status and evidence classification as recorded. Do not rewrite historical WM-02/WM-04/WM-05 states or infer that unavailable native/runtime checks passed. The bounded Phase A closeout is a programme-level acceptance of the supported ChatGPT scope, not retroactive evidence for every historical checklist item.
+- **Phase B — Minimum Factory OS foundation:** ACTIVE. The controlling foundation contract is 00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Minimum_Operational_Foundation_v1.0.md. The next work is to verify its end-to-end operating cycle using existing GitHub records and the ChatGPT response surface.
+- **Phase C — First Website:** DOWNSTREAM; do not start before Phase B minimum-foundation acceptance.
+- **Phase D — Android App Builder and broader capabilities:** DEFERRED / PAUSED as already recorded.
+
+**Scope:** This transition authorises the approved minimum rebuild work and documentation-level operating verification. It does not authorise source-code changes, builds, execution, installation, deployment, settings changes, merges or destructive actions. Those still require separate exact-scope approval.
+
+**Minimum-input rule:** Continue eligible authorised tasks without repeatedly asking the user to select NEXT STEP. Ask only for essential information, genuine decisions, explicit approvals, material blockers or capability limits.
