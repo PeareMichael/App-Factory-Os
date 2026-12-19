@@ -1694,3 +1694,38 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Stage 8 disposition:** Browser-runtime test coverage improved and all 18 tests PASS. Stage 8 remains **PARTIAL** because integrated-system acceptance and the live host/controller gaps remain unresolved. Do not advance to Stage 9 expansion until the remaining Stage 8 acceptance work is reconciled.
 
 **Next action:** Resume Stage 8 acceptance reconciliation using the new 18/18 test evidence, keeping all implementation/integration work behind its own approval boundaries.
+
+
+
+### 35.85 Free GitHub scheduled-monitor trial — installed, execution pending — 19 December 2026
+
+**User direction:** The user required the continual-operation route to be free and approved trying the GitHub-based approach.
+
+**Repository/runner facts verified:**
+- Repository: PeareMichael/App-Factory-Os.
+- Repository visibility: public.
+- Default branch: main.
+- Active development branch: integrated-operating-system-redesign.
+- The existing Work Menu test workflow is on the active development branch; the new scheduled monitor must reside on the default branch for GitHub scheduled events.
+
+**Bounded implementation installed:**
+- File: .github/workflows/factory-os-free-scheduled-monitor.yml
+- Branch: main.
+- Commit: b5f7248697f0631ecfde4483a19e404f09f76221
+- Commit message: Add free scheduled Factory OS repository monitor
+- Schedule: every 15 minutes.
+- Manual trigger: workflow_dispatch is enabled.
+- Push trigger: changes to this workflow file on main.
+- Runner: GitHub-hosted ubuntu-latest.
+- Permissions: contents: read only.
+- Execution: checks out integrated-operating-system-redesign and verifies that the Roadmap, Progress Tracker, Current-State/Gap Register and /workauto specification are present and non-empty.
+- Output: runner summary only; no project records or source files are modified by the monitor.
+- No secrets, paid services, AI API calls, deployment or write permissions are used.
+
+**Verification:** The newly created workflow file was fetched from main after the write and its content matched the intended implementation. The workflow run lookup for the creation commit returned no push-triggered run. Therefore the scheduled monitor is **installed and read-back verified, but execution is NOT YET VERIFIED**. No successful scheduled run is claimed.
+
+**Capability boundary:** This is a free scheduled repository-health monitor, not an always-on AI agent and not autonomous development. It can periodically verify repository record availability; it cannot reason through roadmap tasks, edit code, make approvals or continue AI work between ChatGPT turns. GitHub schedule timing is best-effort and may be delayed.
+
+**Scope protection:** No changes were made to the active development branch's application/runtime source, existing test workflow, repository settings, secrets, permissions or deployment. No paid service was enabled.
+
+**Next action:** Verify the first scheduled execution and its job result. Only after that succeeds, assess the next separately scoped step for safe task selection/checkpoint automation; do not present the monitor as /workauto background execution.
