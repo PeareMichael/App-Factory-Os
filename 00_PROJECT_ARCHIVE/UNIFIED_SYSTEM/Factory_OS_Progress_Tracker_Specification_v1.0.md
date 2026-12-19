@@ -1729,3 +1729,20 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Scope protection:** No changes were made to the active development branch's application/runtime source, existing test workflow, repository settings, secrets, permissions or deployment. No paid service was enabled.
 
 **Next action:** Verify the first scheduled execution and its job result. Only after that succeeds, assess the next separately scoped step for safe task selection/checkpoint automation; do not present the monitor as /workauto background execution.
+
+
+### 35.86 Free GitHub repository monitor — first execution verified (push trigger) — 19 December 2026
+
+**Execution evidence:** The first run of the new Factory OS Free Scheduled Monitor workflow was located and inspected:
+- Workflow: Factory OS Free Scheduled Monitor (workflow ID 460159478).
+- Run: 50462258725 (run number 1).
+- Trigger: **push**, on the workflow-installation commit `b5f7248697f0631ecfde4483a19e404f09f76221`.
+- Job: Check Factory OS repository records; job ID 155704298724.
+- Conclusion: **SUCCESS**.
+- All relevant steps completed successfully: runner setup, checkout of the active Factory OS development branch, verification of authoritative records, and runner summary.
+
+**Interpretation:** The workflow is now verified to execute successfully and complete its four-file presence/non-empty checks on a push-triggered run. This does **not** yet verify the scheduled cron trigger: a lookup for the same commit with event `schedule` returned no scheduled runs. The scheduled trigger remains pending separate evidence. No manual dispatch was performed.
+
+**Capability boundary unchanged:** This remains a free, read-only repository monitor. A successful workflow run does not make it an AI agent, task selector, code editor or between-chat worker. It does not establish autonomous development or persistent /workauto execution.
+
+**Next action:** Verify the first event=`schedule` run when GitHub creates it. After scheduled execution is verified, assess a separately scoped, safe task-selection/checkpoint design without granting the monitor write permissions or treating it as an AI worker.
