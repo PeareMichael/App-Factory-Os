@@ -160,3 +160,13 @@ Use the locked compact Factory OS theme recorded in Roadmap §35.32 and Componen
 This supersedes the contrary layout/timing instructions in Sections 3 and 7 for current presentation. It does not alter the separately recorded FWI-04 approval boundary or expand the approved Stage A scope. Roadmap §35.35's WM-01 to WM-05 delivery sequence remains controlling; no alternative realignment is adopted.
 
 **Scope reminder:** conversational response surface only; no source-code edits, builds, execution, installation, deployment, durable cross-chat state, background execution, Stage B or USER INPUT processing. Automation modes are not switched ON by this documentation update.
+
+
+
+### Clarification — primary controls are part of the entry menu
+
+The Work Mode menu displayed by /work includes the existing three primary action controls, USER INPUT in its RESERVED / NOT WIRED presentation, and the two compact independent mode controls. “Display only the Work Mode menu” means do not add an activation preamble, separate status report or second menu; it does **not** mean hide the three primary actions from the entry menu.
+
+The user may select one of the three primary actions from that menu. Once selected, do not repeat the primary controls during the selected action's active multi-step exchange. When that exchange reaches a genuine completion, decision point or blocked endpoint, show the same three controls again in their approved order and locked theme. This preserves both the entry-menu composition and the no-premature-continuation rule in Roadmap §35.34.
+
+This clarification changes no menu inventory, action meaning, layout, visual treatment, mode state, approval boundary or scope. It adds no control or feature.
