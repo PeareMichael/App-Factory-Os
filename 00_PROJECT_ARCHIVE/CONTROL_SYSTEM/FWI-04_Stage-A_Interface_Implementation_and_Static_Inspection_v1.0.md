@@ -138,3 +138,21 @@ The user approved the compact version of the screenshot-based Work Menu layout a
 **Precedence:** This user-approved compact default and the screenshot colour treatment control over conflicting older visual descriptions in this report and earlier records. Preserve older entries as history; do not treat them as current styling requirements.
 
 **Implementation status:** The default design is approved and recorded. This documentation update does not establish persistent native UI implementation, runtime handlers, durable settings or device-level acceptance. FWI-04 remains subject to its existing verification gaps and FWI-05 gate.
+
+
+## 9. User-approved compact theme colour refinement — 19 December 2026
+
+**Decision:** ACCEPTED — the user approved the compact Work Menu preview with muted, subtle primary-button outline colours.
+
+**Controlling appearance:** black background and dark bordered panel; compact layout; retain the original rounded control shapes, typography, spacing, proportions and menu structure. The three primary controls remain vertically stacked in the established order, with black centres and silver lettering:
+- NEXT STEP — muted forest-green outline (`#426B50` border; muted green label approximately `#789B80`).
+- RECOMMENDATIONS — muted slate-blue outline (`#465F7C` border; muted blue label approximately `#8198B5`).
+- REALIGN ROADMAP — muted amber-orange outline (`#80633E` border; muted amber label approximately `#B99A6D`).
+
+The preview also retains USER INPUT and COMPACT MODE CONTROLS beneath the primary actions. The palette is a visual reference; preserve subtle contrast and do not brighten the colours into neon treatments.
+
+**Supersession:** This user-approved refinement supersedes conflicting earlier Work Mode primary-button colour descriptions, including the green RECOMMENDATIONS treatment in roadmap §35.28 and the earlier bright-outline renderings. It does not change any button's action, order, routing, approval boundary or menu inventory. No new buttons, menus or features are authorised by this design change.
+
+**Lock rule:** do not change this approved theme again unless the user specifically requests a change.
+
+**Status:** DESIGN APPROVED; conversational preview shown; repository documentation update is the record of this decision. Native runtime implementation and mobile/device acceptance remain unverified.
