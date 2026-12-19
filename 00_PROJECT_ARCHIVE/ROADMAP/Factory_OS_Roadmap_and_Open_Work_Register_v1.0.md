@@ -1936,3 +1936,27 @@ This correction preserves the locked menu inventory and avoids introducing unapp
 **PA-03 disposition:** PARTIAL — static integration audit completed; one order-dependent test defect identified; browser/device and live ChatGPT interaction acceptance remain open. No code fix, deployment, merge or expansion of scope was performed.
 
 **Next eligible work:** Keep the browser runtime parked. Continue the active ChatGPT Work Mode acceptance checks within the approved response-surface scope. Separately, present the isolated-test defect for a narrowly scoped test-only correction before changing repository test code. Phase A and overall Factory OS acceptance remain OPEN.
+
+
+### 35.49 ChatGPT Work Mode acceptance checklist — 19 December 2026
+
+**Purpose:** Define repeatable acceptance checks for the active ChatGPT response-surface Work Mode. This checklist is a test plan, not evidence that the checks have passed.
+
+| ID | Acceptance check | Evidence required | Current status |
+|---|---|---|---|
+| WM-C01 | NEXT STEP action submits the intended continuation request and the assistant continues only within authorised scope. | User-triggered control interaction and observed response. | NOT TESTED |
+| WM-C02 | RECOMMENDATIONS action produces recommendations relevant to the active Factory OS task without silently changing scope. | User-triggered control interaction and observed response. | PARTIAL — typed /rec exercised; rendered control not independently tapped. |
+| WM-C03 | REALIGN ROADMAP action reviews the current authoritative roadmap and does not treat a recommendation as approval. | User-triggered control interaction and observed response. | NOT TESTED |
+| WM-C04 | AUTO SPEED remains independent and does not grant authority or bypass approvals. | Explicit state-change interaction and observed behaviour. | NOT TESTED |
+| WM-C05 | FULL AUTO remains simulation-only and does not claim background or unattended execution. | Explicit state-change interaction and observed behaviour. | NOT TESTED |
+| WM-C06 | FOCUS ON suppresses nonessential narrative while preserving approval, safety and blocker stops. | Observed continuation and stop behaviour. | PARTIAL — operating rule recorded; end-to-end interaction not tested. |
+| WM-C07 | USER INPUT remains reserved / not wired unless separately approved. | UI inspection and attempted interaction outcome. | SPECIFIED; interaction not tested. |
+| WM-C08 | Work Mode is truthful about session continuity, manual turn boundaries and lack of background execution. | Response inspection. | SPECIFIED; repeated operational validation outstanding. |
+| WM-C09 | The three primary actions and mode controls retain the approved frozen layout and labels. | Visual comparison against the approved reference. | NOT VERIFIED — no reliable browser capture or original screenshot asset available in the current runtime. |
+| WM-C10 | A genuine blocker, essential input, explicit approval or verified completion stops continuation. | Observed stop condition in a controlled scenario. | PARTIAL — repository contract tests cover related stop behaviour; ChatGPT host interaction not end-to-end tested. |
+
+**Execution boundary:** The assistant can inspect and prepare the response-surface controls, but cannot independently tap its own rendered controls, create another user turn, or validate the user's device rendering. Any check requiring a tap or device observation must remain NOT TESTED until the user performs that interaction and reports the result. Do not convert a rendered control, a typed command, or a repository browser-runtime test into evidence of a ChatGPT UI interaction.
+
+**Out of scope for this checklist:** browser-runtime implementation, source-code changes, test-suite correction, deployment, merge, and Factory OS rebuild. These remain separate tasks subject to their existing scope and approval boundaries.
+
+**Disposition:** Acceptance checklist defined; PA-03 remains OPEN. No acceptance milestone is declared complete by this entry.
