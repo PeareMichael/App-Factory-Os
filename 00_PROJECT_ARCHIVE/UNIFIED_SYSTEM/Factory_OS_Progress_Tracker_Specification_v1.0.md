@@ -1104,3 +1104,27 @@ Static review identified decorative elements in the initial runtime draft that w
 - After meaningful progress, record the outcome and evidence in the authoritative project records, read the saved record back, and report the exact path, branch and commit. Recording permission does not authorise source-code changes or any separately gated action.
 
 **Change history:** 2026-12-19 — Added following the user's correction that the approved checklist had been displaced by a supporting PA-03 acceptance checklist and that repeated manual NEXT STEP prompts were contrary to /workauto.
+
+
+## 49. /workauto continuation and approved-checklist recovery checkpoint — 19 December 2026
+
+**Observed action:** The user invoked `/workauto`. The assistant re-read the current Progress Tracker and Roadmap from the active GitHub branch, recovered the accepted Phase A priority and WM-01 to WM-05 delivery sequence, and identified WM-02 as the next active task. This follows §42: the existing approved sequence remains controlling; assistant-created acceptance matrices remain supporting evidence only.
+
+**Recovered authoritative state:**
+- Phase A — Finish and verify ChatGPT Work Mode and the frozen Work Menu: ACTIVE.
+- Phase B — Minimum Factory OS rebuild: NEXT, downstream of Phase A.
+- Phase C — First Website Capability: DOWNSTREAM.
+- Phase D — Deferred future capabilities: DEFERRED; Android App Builder remains paused.
+- WM-01: COMPLETE.
+- WM-02: IN PROGRESS — ChatGPT response-surface completion.
+- WM-03: COMPLETE at Stage A response-policy/specification level only.
+- WM-04: PARTIAL — conversational scenario review done; actual rendered-control/device acceptance remains unverified/not testable on the evidenced host.
+- WM-05: BLOCKED pending WM-02/WM-04 evidence and honest closeout.
+
+**Current task:** Continue WM-02 using the user's existing menu-first and frozen Work Mode rules. The typed `/workauto` request was handled in this conversation and the approved tracker state was recovered. This is evidence of the typed conversational continuation path only; it is not evidence that a rendered control was tapped, that UI callbacks ran, or that background execution exists.
+
+**Next eligible work:** Continue the existing WM-02 response-surface action journeys within supported conversation interactions. Do not displace the approved sequence with PA-03 or any assistant-created test list. Do not claim native UI, persistent cross-chat state, physical self-clicking or autonomous new turns. At any point where a test requires the user to tap a rendered control or inspect device rendering, retain NOT TESTED/NOT VERIFIED rather than simulating that evidence.
+
+**Scope and approvals:** No repository application source, build, test harness, deployment, automation setting, USER INPUT path or unrelated module was changed. Browser runtime remains PARKED FOR FUTURE. Existing approval and authority boundaries remain in force.
+
+**Change history:** 2026-12-19 — Recorded the user's /workauto invocation and successful recovery of the approved active work sequence; no task status was promoted based on conversational reasoning alone.
