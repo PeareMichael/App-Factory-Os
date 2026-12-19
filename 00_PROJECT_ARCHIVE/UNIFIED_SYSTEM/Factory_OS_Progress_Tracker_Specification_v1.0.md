@@ -865,3 +865,27 @@ The Work Mode menu displayed by /work includes the existing three primary action
 The user may select one of the three primary actions from that menu. Once selected, do not repeat the primary controls during the selected action's active multi-step exchange. When that exchange reaches a genuine completion, decision point or blocked endpoint, show the same three controls again in their approved order and locked theme. This preserves both the entry-menu composition and the no-premature-continuation rule in Roadmap §35.34.
 
 This clarification changes no menu inventory, action meaning, layout, visual treatment, mode state, approval boundary or scope. It adds no control or feature.
+
+
+## 39. WM-02 response-flow inspection checkpoint — 19 December 2026
+
+**Parent goal:** Roadmap §35.35. **Status:** WM-02 IN PROGRESS — response-logic inspection recorded; end-to-end response-surface acceptance is not yet established.
+
+| Check | Result | Evidence boundary |
+|---|---|---|
+| Entry menu inventory and menu-first sequence | PASS | Checked against Roadmap §§35.34–35.35 and Dedicated Work Mode Specification §3.33. This is a rule-level check, not a rendered UI test. |
+| NEXT STEP journey | PASS | Rule-level path includes next eligible task, dependency/blocker check, essential input/exact approval, authorised continuation and progress refresh. |
+| RECOMMENDATIONS journey | PASS | Rule-level path preserves advisory status; selection/decline is not approval for gated work. |
+| REALIGN ROADMAP journey | PASS | Rule-level path is review-first; consequential realignment waits for explicit approval. |
+| Decline/cancel/blocker and end-of-exchange sequence | PASS | Rule-level path preserves position and returns the existing three primary actions only at a genuine endpoint. |
+| Checklist authority | PASS | Roadmap owns goal/milestone sequence; this tracker owns task status, dependencies and evidence. |
+| Exact screenshot-level rendering | NOT VERIFIED | No pixel-level comparison or verified rendered UI evidence in this checkpoint. |
+| Actual button callback execution | NOT VERIFIED | No native callback/test harness evidence. |
+| Durable/cross-chat checklist and recovery state | NOT VERIFIED | Stage A has no guaranteed durable cross-chat state. |
+| Narrow-screen/device rendering | NOT VERIFIED | No device-level viewport evidence. |
+
+**Interpretation:** PASS entries above mean the conversational rules are internally consistent with the current approved specification. They do not establish that clickable controls or a persistent/native interface work. Do not promote WM-02 to COMPLETE until the supported response-surface presentation has been demonstrated and the remaining in-scope acceptance checks are either evidenced or explicitly dispositioned.
+
+**Scope preserved:** No redesign, new controls, source-code edits, builds, execution, installation, deployment, automation setting changes or USER INPUT processing.
+
+**Next:** WM-03 safe-routing inspection, then WM-04 scenario verification. WM-05 closeout must state any host limitations and must not claim unsupported capabilities.
