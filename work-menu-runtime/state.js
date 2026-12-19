@@ -7,7 +7,8 @@ export const ACTIONS = Object.freeze({
 export const initialState = () => ({
   autoSpeed: null,
   fullAuto: null,
-  activeAction: null
+  activeAction: null,
+  workAuto: false
 });
 
 export function toggleMode(state, mode) {
