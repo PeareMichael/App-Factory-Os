@@ -8,10 +8,11 @@ const readState = () => {
     const parsed = JSON.parse(saved);
     return {
       autoSpeed: parsed.autoSpeed === true ? true : parsed.autoSpeed === false ? false : null,
-      fullAuto: parsed.fullAuto === true ? true : parsed.fullAuto === false ? false : null,
+      fullAuto: parsed.fullAuto === false ? false : true,
       focus: parsed.focus === false ? false : true,
       activeAction: null,
-      workAuto: parsed.workAuto === true
+      workAuto: parsed.workAuto === true,
+      autoPaused: false
     };
   } catch {
     return initialState();
@@ -44,7 +45,7 @@ function renderModes() {
   ]) {
     const value = state[key];
     button.querySelector(".mode-state").textContent =
-      key === "fullAuto" && value === true ? "ON · SIMULATION ONLY" : modeLabel(value);
+      key === "fullAuto" && value === true ? "ON · FULL AUTO" : modeLabel(value);
     button.querySelector(".mode-action").textContent = value === true ? "TURN OFF" : "TURN ON";
     button.setAttribute("aria-pressed", value === true ? "true" : "false");
     button.setAttribute("data-mode", value === true ? "on" : value === false ? "off" : "unknown");
@@ -61,8 +62,9 @@ function setBlockedResult(request, reason) {
 }
 
 function stopWorkAuto(reason) {
-  if (state.workAuto) {
+  if (state.workAuto || state.fullAuto) {
     state.workAuto = false;
+    state.autoPaused = true;
     saveState();
     exchangeStatus.textContent = reason || "WORKAUTO STOPPED.";
   }
@@ -72,11 +74,13 @@ function dispatchAction(action) {
   const request = createActionRequest(state, action);
   state.activeAction = action;
   document.querySelector(".primary-actions").hidden = true;
-  exchange.hidden = false;
+  exchange.hidden = state.fullAuto === true;
   exchangeTitle.textContent = request.label;
-  exchangeMessage.textContent = "Requesting the selected Factory OS action.";
-  exchangeStatus.textContent = request.fullAutoSimulationOnly
-    ? "FULL AUTO preselected · SIMULATION ONLY · foreground action only."
+  exchangeMessage.textContent = state.fullAuto === true
+    ? ""
+    : "Requesting the selected Factory OS action.";
+  exchangeStatus.textContent = state.fullAuto === true
+    ? ""
     : "Foreground action only · existing approval boundaries remain in force.";
 
   const event = new CustomEvent("factoryos:work-action", { detail: request });
@@ -92,6 +96,7 @@ function dispatchAction(action) {
 
 function setMode(key) {
   state = toggleMode(state, key);
+  if (key === "fullAuto") state.autoPaused = false;
   saveState();
   renderModes();
 }
@@ -138,10 +143,21 @@ window.FactoryOS.registerWorkActionHandler = handler => {
         : result?.completed ? "WORKAUTO STOPPED: goal/workflow completed."
         : result?.continueEligible !== true ? "WORKAUTO STOPPED: handler did not confirm another eligible step."
         : null;
-      if (state.workAuto && stopReason) stopWorkAuto(stopReason);
-      else if (state.workAuto) continueLoop = true;
+      const autoEnabled = (state.fullAuto || state.workAuto) && !state.autoPaused;
+      if (autoEnabled && stopReason) {
+        stopWorkAuto(stopReason);
+        exchange.hidden = false;
+        exchangeStatus.textContent = stopReason;
+      } else if (autoEnabled && result?.continueEligible === true) {
+        continueLoop = true;
+        if (state.fullAuto) exchange.hidden = true;
+      } else if (state.fullAuto) {
+        exchange.hidden = false;
+        exchangeStatus.textContent = "FULL AUTO paused: handler did not verify another eligible step.";
+      }
     } catch (error) {
-      stopWorkAuto("WORKAUTO STOPPED: handler error.");
+      stopWorkAuto("AUTOMATION STOPPED: handler error.");
+      exchange.hidden = false;
       exchangeStatus.textContent = "Handler error: " + String(error?.message || error);
     } finally {
       state.activeAction = null;
