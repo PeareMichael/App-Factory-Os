@@ -67,7 +67,7 @@ FOCUS ON applies throughout: suppress nonessential narrative and interruptions, 
 - USER INPUT is intentionally not wired.
 - FULL AUTO continuation is foreground-only and depends on a connected host handler; no background execution or unattended operation exists.
 - The browser runtime cannot itself control ChatGPT's response narration or cause a new ChatGPT turn. The `silentRoutineUpdates` request flag communicates the no-report policy to a connected host; actual ChatGPT-side silence is governed by the assistant's DEVELOPMENT workflow.
-- Automated state-contract tests are present in `ui.test.js`; their existence does not mean they have passed. Execute `npm test` in this folder and record the observed result before claiming a test pass.
+- Automated state-contract tests are present in `state.test.js` and `ui.test.js`. The latest verified CI evidence for the current source/test implementation is GitHub Actions run [52006146250](https://github.com/PeareMichael/App-Factory-Os/actions/runs/52006146250), on exact source/test head `1358ea4bf2ad5ca260962a780f565cf717435082`: **19 passed, 0 failed**. This run verifies the browser-runtime test suite at that commit; it does not prove a live host integration or that tests were rerun on later documentation-only commits.
 - Exact screenshot pixel-match is NOT VERIFIED because the original screenshot asset is not in the repository. The implementation follows the written frozen visual contract; it must not be represented as pixel-certified.
 - No deployment or public release is included.
 
