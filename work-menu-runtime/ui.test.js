@@ -73,7 +73,9 @@ test("FOCUS is enabled by default and can be switched off and on", () => {
   assert.equal(window.FactoryOS.getWorkModeState().focus, true);
 });
 
-test("mode controls update only their own session state", () => {
+test("FULL AUTO defaults ON; mode controls update only their own session state", () => {
+  assert.equal(window.FactoryOS.getWorkModeState().fullAuto, true);
+  assert.equal(elements["#full-auto"].querySelector(".mode-state").textContent, "ON · FULL AUTO");
   elements["#auto-speed"].click();
   let state = window.FactoryOS.getWorkModeState();
   assert.equal(state.autoSpeed, true);
@@ -86,9 +88,9 @@ test("mode controls update only their own session state", () => {
   elements["#full-auto"].click();
   state = window.FactoryOS.getWorkModeState();
   assert.equal(state.autoSpeed, true);
-  assert.equal(state.fullAuto, true);
-  assert.equal(elements["#full-auto"].querySelector(".mode-state").textContent, "ON · FULL AUTO");
-  assert.equal(elements["#full-auto"].querySelector(".mode-action").textContent, "TURN OFF");
+  assert.equal(state.fullAuto, false);
+  assert.equal(elements["#full-auto"].querySelector(".mode-state").textContent, "OFF");
+  assert.equal(elements["#full-auto"].querySelector(".mode-action").textContent, "TURN ON");
 });
 
 test("primary action emits foreground request and stops at truthful blocker", () => {
