@@ -155,7 +155,7 @@ test("/workauto repeats only when handler confirms another eligible step", async
 
 
 let isolatedFixtureId = 0;
-async function createIsolatedFixture({ focus = true, workAuto = true } = {}) {
+async function createIsolatedFixture({ focus = true, workAuto = true, fullAuto = false } = {}) {
   const fixtureElements = {
     "#auto-speed": new FakeElement("auto-speed"),
     "#full-auto": new FakeElement("full-auto"),
@@ -174,7 +174,7 @@ async function createIsolatedFixture({ focus = true, workAuto = true } = {}) {
   const fixtureEvents = [];
   const fixtureSession = new Map([[
     "factory-os-work-menu-session-v1",
-    JSON.stringify({ autoSpeed: null, fullAuto: false, focus, workAuto })
+    JSON.stringify({ autoSpeed: null, fullAuto, focus, workAuto })
   ]]);
   globalThis.sessionStorage = {
     getItem: key => fixtureSession.has(key) ? fixtureSession.get(key) : null,
@@ -207,6 +207,27 @@ test("REALIGN_ROADMAP handler receives the exact foreground request and restores
   assert.equal(received.action, "REALIGN_ROADMAP");
   assert.equal(received.executionMode, "FOREGROUND_ONLY");
   assert.equal(fixture.elements["#exchange-status"].textContent, "ROADMAP REVIEW RETURNED");
+  assert.equal(fixture.elements[".primary-actions"].hidden, false);
+});
+
+
+test("FULL AUTO alone continues NEXT STEP and stops at an approval boundary", async () => {
+  const fixture = await createIsolatedFixture({ fullAuto: true, workAuto: false });
+  let calls = 0;
+  window.FactoryOS.registerWorkActionHandler(async request => {
+    calls += 1;
+    assert.equal(request.action, "NEXT_STEP");
+    return calls === 1
+      ? { status: "STEP COMPLETE", continueEligible: true }
+      : { status: "APPROVAL REQUIRED", requiresApproval: true };
+  });
+  fixture.buttons[0].click();
+  await new Promise(resolve => setImmediate(resolve));
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(calls, 2);
+  assert.equal(window.FactoryOS.getWorkModeState().fullAuto, true);
+  assert.equal(window.FactoryOS.getWorkModeState().workAuto, false);
+  assert.match(fixture.elements["#exchange-status"].textContent, /approval required/i);
   assert.equal(fixture.elements[".primary-actions"].hidden, false);
 });
 
