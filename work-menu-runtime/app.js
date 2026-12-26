@@ -164,7 +164,7 @@ window.FactoryOS.registerWorkActionHandler = handler => {
       state.activeAction = null;
       document.querySelector(".primary-actions").hidden = false;
     }
-    if (continueLoop && state.workAuto) dispatchAction("NEXT_STEP");
+    if (continueLoop && (state.fullAuto || state.workAuto) && !state.autoPaused) dispatchAction("NEXT_STEP");
   };
 };
 
