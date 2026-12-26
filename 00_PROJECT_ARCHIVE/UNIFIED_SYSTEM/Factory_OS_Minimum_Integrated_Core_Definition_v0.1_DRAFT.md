@@ -233,3 +233,16 @@ Approval requested is limited to:
 This limited approval would NOT include source/test-file edits, adding coverage, dependency installation, builds beyond the existing test workflow, other workflow dispatches, settings changes, deployment, merge, release, destructive actions or live gateway/controller integration. Any such work needs separate exact-scope approval. A passing browser-runtime test run will not constitute integrated Factory OS acceptance.
 
 **Current status:** WAITING FOR EXPLICIT APPROVAL TO EXECUTE THE EXISTING TEST SUITE. No test has been run as part of this work cycle.
+
+
+## 13. Stage 8 post-run acceptance reconciliation — 26 December 2026
+
+**Execution approval and evidence:** The user explicitly approved the test-only additions to `work-menu-runtime/ui.test.js` and execution of the existing `npm test` workflow, excluding production-code changes, dependencies, workflow/settings changes, builds, deployment, merge and release. That bounded test work was performed. A subsequent user request explicitly authorised implementing FULL AUTO as an addition to DEVELOPMENT; the browser runtime changes remained within that requested feature scope.
+
+**Current browser-prototype result:** FULL AUTO defaults ON, emits the silent-routine/continue-until-boundary request flags, and the registered-handler runtime continues only on explicit `continueEligible: true`. A source audit found and repaired a continuation condition that had required /workauto to be ON as well; the added test now proves FULL AUTO alone continues and stops at an approval requirement. GitHub Actions run [52006146250](https://github.com/PeareMichael/App-Factory-Os/actions/runs/52006146250) passed **19/19 tests** on exact source/test head `1358ea4bf2ad5ca260962a780f565cf717435082`.
+
+**Integrated acceptance remains PARTIAL:** The passing suite covers only the isolated browser Work Menu runtime and registered-handler contract. It does not provide a live ChatGPT host gateway, canonical command dispatcher, authoritative live task/approval service, durable cross-chat state, real assistant-side no-report enforcement, background execution, or AUTO SPEED route consumer. The browser runtime cannot itself create a future ChatGPT turn or suppress the ChatGPT response surface. No mock or prototype result is counted as integrated-system acceptance.
+
+**Disposition:** The approved browser test tranche is complete and verified. Stage 8 overall remains PARTIAL because the integrated services/host connection are absent. The next safe action is to maintain the evidence and prepare an exact-scope host-integration feasibility/approval package only if that is within the user's current direction. No new host/service implementation, dependency/toolchain changes, settings/permission changes, builds, deployment, merge or release are authorised by the test approval or FULL AUTO preference alone.
+
+**Change history:** 2026-12-26 — Recorded 19/19 browser-runtime test evidence, FULL AUTO-only continuation repair, and the remaining integrated acceptance boundary.
