@@ -2481,3 +2481,14 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Boundaries / acceptance:** This verifies the browser Work Menu runtime contract only. The runtime still has no connected ChatGPT host gateway, authoritative live task/approval service, durable cross-chat controller or background worker. It cannot suppress ChatGPT-side narration by itself or continue after a response/session ends. The in-chat DEVELOPMENT workflow must apply the no-routine-report policy during active turns. AUTO SPEED still has no route-planner consumer. Integrated Factory OS Stage 8 remains PARTIAL; these gaps are not satisfied by the passing browser tests.
 
 **Next:** Continue Stage 8 acceptance reconciliation only within the approved documentation/read-only scope. Any new host integration, runtime/service implementation, settings/permission changes, build/deployment or merge requires its own exact-scope approval. Stage 9 expansion remains gated; website and Android goals remain paused.
+
+
+### 35.93 Stage 8 documentation evidence reconciliation — 26 December 2026
+
+**Scope:** Continued the existing Stage 8 acceptance reconciliation within the approved read-only/documentation boundary. No host integration, source/runtime implementation, dependency/toolchain change, settings/permission change, build, deployment, merge or release was attempted.
+
+**Finding and correction:** The Work Menu Runtime README still described the test suite as merely present and instructed readers to run it before claiming a pass. That wording was stale against the verified 19/19 CI evidence already recorded in §§35.92 and Progress Tracker §76. Updated work-menu-runtime/README.md to identify GitHub Actions run [52006146250](https://github.com/PeareMichael/App-Factory-Os/actions/runs/52006146250), exact source/test head 1358ea4bf2ad5ca260962a780f565cf717435082, and **19 passed, 0 failed**, while explicitly stating that the evidence applies to that source/test commit and does not imply a rerun on later documentation-only commits or live host integration.
+
+**Save/read-back evidence:** README update commit 08c8dd003df014416ec401af4a2cb21d48725dc6; fetched back successfully with new blob d19cf9369f102a193829a116e9f236f4d6278f9a. The updated evidence text was present and the stale wording absent.
+
+**Disposition:** Documentation consistency correction COMPLETE. Stage 8 integrated acceptance remains PARTIAL. The remaining live host/gateway, authoritative task/approval state, durable cross-chat continuation and AUTO SPEED route-consumer gaps cannot be closed by documentation or isolated browser tests. Stage 9 remains gated; website and Android goals remain paused. Any host/service implementation or other separately gated action requires exact-scope approval.
