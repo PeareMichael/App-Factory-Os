@@ -79,7 +79,7 @@ test("FULL AUTO defaults ON; mode controls update only their own session state",
   elements["#auto-speed"].click();
   let state = window.FactoryOS.getWorkModeState();
   assert.equal(state.autoSpeed, true);
-  assert.equal(state.fullAuto, null);
+  assert.equal(state.fullAuto, true);
   assert.equal(state.focus, true);
   assert.equal(elements["#auto-speed"].querySelector(".mode-state").textContent, "ON");
   assert.equal(elements["#auto-speed"].querySelector(".mode-action").textContent, "TURN OFF");
@@ -106,6 +106,7 @@ test("primary action emits foreground request and stops at truthful blocker", ()
 });
 
 test("registered handler receives the chosen action and returns the menu", async () => {
+  elements["#full-auto"].click(); // Turn default FULL AUTO off for this non-auto handler contract.
   let received;
   window.FactoryOS.registerWorkActionHandler(async request => {
     received = request;
