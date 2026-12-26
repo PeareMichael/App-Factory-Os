@@ -1836,3 +1836,12 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Disposition:** Browser prototype FULL AUTO default/continuation contract: IMPLEMENTED and TESTED. The new test proves only the registered-handler browser contract. Live ChatGPT host integration, assistant-side no-report execution enforcement, authoritative live task/approval services, durable cross-chat state and background execution remain NOT IMPLEMENTED / NOT VERIFIED. AUTO SPEED route selection remains NOT IMPLEMENTED. Integrated Stage 8 remains PARTIAL; this is not full Factory OS acceptance.
 
 **Next action:** Continue Stage 8 evidence/acceptance reconciliation within documentation/read-only authority. Do not advance to Stage 9 or reactivate paused website/Android work. Obtain exact approval before any new host/service integration or other separately gated action.
+
+
+## 77. Stage 8 documentation evidence reconciliation — 26 December 2026
+
+The Work Menu Runtime README's test-status paragraph was stale: it described tests as merely present despite the verified 19/19 browser-runtime CI run already recorded in §76. Updated the README to record run [52006146250](https://github.com/PeareMichael/App-Factory-Os/actions/runs/52006146250), exact source/test head 1358ea4bf2ad5ca260962a780f565cf717435082, and **19 passed, 0 failed**. The wording explicitly limits the evidence to that source/test revision and does not imply a rerun on later documentation-only commits or live integration.
+
+README save/read-back verified: commit 08c8dd003df014416ec401af4a2cb21d48725dc6; blob d19cf9369f102a193829a116e9f236f4d6278f9a.
+
+**Status:** Documentation consistency correction COMPLETE. Stage 8 integrated acceptance remains PARTIAL; host/gateway, live task/approval services, durable cross-chat control and AUTO SPEED routing remain unimplemented/unverified. Stage 9 and paused website/Android work remain gated. No new implementation authority is inferred.
