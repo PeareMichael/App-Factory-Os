@@ -6,7 +6,7 @@ export const ACTIONS = Object.freeze({
 
 export const initialState = () => ({
   autoSpeed: null,
-  fullAuto: null,
+  fullAuto: true,
   focus: true,
   activeAction: null,
   workAuto: false
@@ -27,7 +27,9 @@ export function createActionRequest(state, action) {
     autoSpeed: state.autoSpeed,
     fullAuto: state.fullAuto,
     focus: state.focus === true,
-    fullAutoSimulationOnly: state.fullAuto === true,
+    fullAutoSimulationOnly: false,
+    silentRoutineUpdates: state.fullAuto === true,
+    continueUntilBoundary: state.fullAuto === true,
     executionMode: "FOREGROUND_ONLY"
   });
 }
