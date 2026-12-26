@@ -14,7 +14,7 @@ test("AUTO SPEED and FULL AUTO toggle independently", () => {
   const start = initialState();
   const speedOn = toggleMode(start, "autoSpeed");
   assert.equal(speedOn.autoSpeed, true);
-  assert.equal(speedOn.fullAuto, null);
+  assert.equal(speedOn.fullAuto, true);
   const fullOff = toggleMode(speedOn, "fullAuto");
   assert.equal(fullOff.autoSpeed, true);
   assert.equal(fullOff.fullAuto, false);
@@ -35,7 +35,7 @@ test("all three primary actions create foreground-only requests", () => {
 });
 
 test("FULL AUTO request enables silent continuation without bypassing foreground boundaries", () => {
-  const state = toggleMode(initialState(), "fullAuto");
+  const state = initialState();
   const request = createActionRequest(state, "NEXT_STEP");
   assert.equal(request.fullAuto, true);
   assert.equal(request.fullAutoSimulationOnly, false);
