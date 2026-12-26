@@ -1845,3 +1845,14 @@ The Work Menu Runtime README's test-status paragraph was stale: it described tes
 README save/read-back verified: commit 08c8dd003df014416ec401af4a2cb21d48725dc6; blob d19cf9369f102a193829a116e9f236f4d6278f9a.
 
 **Status:** Documentation consistency correction COMPLETE. Stage 8 integrated acceptance remains PARTIAL; host/gateway, live task/approval services, durable cross-chat control and AUTO SPEED routing remain unimplemented/unverified. Stage 9 and paused website/Android work remain gated. No new implementation authority is inferred.
+
+
+## 78. Stage 8 host-integration feasibility and exact-scope planning — 26 December 2026
+
+User approved read-only host-integration feasibility and exact-scope implementation planning only. Inspected current branch `integrated-operating-system-redesign` at baseline `da54dd94397408298e040868b587cd90155c9385`. The 66-entry tree includes the separate static browser prototype under `work-menu-runtime/`; its handler registration is same-page JavaScript only and its mode state uses tab-scoped sessionStorage. No ChatGPT UI bridge, remote API/backend, durable task/approval service, standalone application host, or external controller was evidenced.
+
+**Conclusion:** ChatGPT is available as the Stage A conversational host; the repository browser page is a separate prototype and cannot control the ChatGPT response surface. GitHub repository operations are not a live task/approval backend. Direct repository-JavaScript-to-ChatGPT UI integration is not feasible through an evidenced current interface. A persistent software integration is blocked until the user selects/provides an actual standalone host and read-only file-level discovery is repeated.
+
+Created `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Stage_8_Host_Integration_Feasibility_and_Exact_Scope_Plan_v1.0.md` with feasible routes, minimum architecture, conditional implementation scope, dependencies, acceptance gates, rollback, exclusions and the required host-selection decision.
+
+**Status:** Read-only feasibility COMPLETE. Implementation host NOT SELECTED; implementation files NOT IDENTIFIABLE; exact implementation scope NOT READY FOR APPROVAL. No code/test edits, test execution, installation, build, dependency/toolchain, settings/permission, connector, deployment, merge or release action was performed. Stage 8 remains PARTIAL; Stage 9 and paused website/Android goals remain gated.
