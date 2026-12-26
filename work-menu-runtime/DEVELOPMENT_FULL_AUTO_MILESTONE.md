@@ -1,6 +1,6 @@
 # DEVELOPMENT Button — FULL AUTO Milestone
 
-**Status:** COMPLETE — implementation saved and automated tests passed.
+**Status:** COMPLETE for the browser Work Menu contract; continuation defect subsequently found and repaired, with 19/19 tests passing.
 **Branch:** `integrated-operating-system-redesign`
 **Date:** 26 December 2026
 
@@ -38,6 +38,13 @@ FULL AUTO is now the default DEVELOPMENT mode, added on top of the existing Work
 - Final CI run #16: **success** on exact head `abffa5f4d0310f5b4e68ae55abd6fd36875b1f56`; all 18 tests passed. [View GitHub Actions run](https://github.com/PeareMichael/App-Factory-Os/actions/runs/52005944070).
 - Host integration is not connected in this repository runtime. Therefore the browser demo can verify its contract and report a truthful blocker, but cannot execute actual ChatGPT development work or suppress ChatGPT-side narration by itself. The assistant-side DEVELOPMENT workflow must honour the same FULL AUTO/no-report policy.
 
+## Post-completion continuation repair — 26 December 2026
+
+A focused review found the final NEXT STEP dispatch condition only checked `/workauto`, so FULL AUTO alone did not continue. Fixed `app.js` in commit `0fe357448e5c3339770c5dd21149fd77627a19e2` and added a dedicated UI test in `1358ea4bf2ad5ca260962a780f565cf717435082`. CI run [52006146250](https://github.com/PeareMichael/App-Factory-Os/actions/runs/52006146250) passed **19/19 tests** on the exact branch head. Read-back confirmed the branch head and source/test blobs.
+
 ## Completion
 
-The FULL AUTO button/runtime milestone is complete for the repository's browser Work Menu contract. The separate ChatGPT host limitation remains explicit: the repository runtime does not itself connect to ChatGPT's conversation UI or control the assistant's response narration. The assistant-side DEVELOPMENT button shown in ChatGPT must apply the same saved operating rule during its own turns. No deployment or release was performed.
+The FULL AUTO button/runtime milestone is complete for the repository's browser Work Menu contract, including default-on behaviour and FULL AUTO-only handler continuation with safe approval stops. The separate ChatGPT host limitation remains explicit: the repository runtime does not itself connect to ChatGPT's conversation UI or control the assistant's response narration. The assistant-side DEVELOPMENT button shown in ChatGPT must apply the same saved operating rule during its own turns. No deployment or release was performed.
+
+
+**Latest verified implementation head:** `1358ea4bf2ad5ca260962a780f565cf717435082` (26 December 2026). The browser runtime remains a prototype without a connected ChatGPT host gateway; integrated Factory OS acceptance is not claimed.
