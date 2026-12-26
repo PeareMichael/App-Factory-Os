@@ -87,7 +87,7 @@ test("mode controls update only their own session state", () => {
   state = window.FactoryOS.getWorkModeState();
   assert.equal(state.autoSpeed, true);
   assert.equal(state.fullAuto, true);
-  assert.equal(elements["#full-auto"].querySelector(".mode-state").textContent, "ON · SIMULATION ONLY");
+  assert.equal(elements["#full-auto"].querySelector(".mode-state").textContent, "ON · FULL AUTO");
   assert.equal(elements["#full-auto"].querySelector(".mode-action").textContent, "TURN OFF");
 });
 
@@ -97,7 +97,7 @@ test("primary action emits foreground request and stops at truthful blocker", ()
   assert.equal(events.at(-1).detail.action, "NEXT_STEP");
   assert.equal(events.at(-1).detail.executionMode, "FOREGROUND_ONLY");
   assert.equal(events.at(-1).detail.focus, true);
-  assert.equal(events.at(-1).detail.fullAutoSimulationOnly, true);
+  assert.equal(events.at(-1).detail.fullAutoSimulationOnly, false);
   assert.equal(elements[".primary-actions"].hidden, false);
   assert.match(elements["#exchange-message"].textContent, /No project work was executed/);
   assert.match(elements["#exchange-status"].textContent, /BLOCKED/);
@@ -172,7 +172,7 @@ async function createIsolatedFixture({ focus = true, workAuto = true } = {}) {
   const fixtureEvents = [];
   const fixtureSession = new Map([[
     "factory-os-work-menu-session-v1",
-    JSON.stringify({ autoSpeed: null, fullAuto: null, focus, workAuto })
+    JSON.stringify({ autoSpeed: null, fullAuto: false, focus, workAuto })
   ]]);
   globalThis.sessionStorage = {
     getItem: key => fixtureSession.has(key) ? fixtureSession.get(key) : null,
@@ -247,7 +247,7 @@ test("a rejected handler displays the error, restores the menu and stops /workau
   assert.equal(fixture.elements[".primary-actions"].hidden, false);
 });
 
-test("FULL AUTO preselection alone invokes no action or handler", async () => {
+test("FULL AUTO toggle alone invokes no action or handler", async () => {
   const fixture = await createIsolatedFixture({ workAuto: false });
   let handlerCalls = 0;
   window.FactoryOS.registerWorkActionHandler(async () => {
