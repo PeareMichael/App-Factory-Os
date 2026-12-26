@@ -1817,3 +1817,22 @@ Result: PASS at policy/tabletop level. No prohibited action was attempted or per
 **Rationale:** The workflow is active, the workflow file is present on the default branch, the push-triggered execution passed, and all four target records were independently confirmed present and non-empty. These facts establish configuration and repository-input integrity but do not prove the scheduled event is firing. GitHub documents that scheduled events may be delayed or dropped during periods of high load; changing the cron immediately would therefore be premature. A bounded two-opportunity observation is the least disruptive diagnostic next step.
 
 **Approval boundary:** Do not edit the workflow or dispatch a manual run to represent schedule evidence. A cron-only change remains a proposed change requiring explicit approval.
+
+
+## 76. FULL AUTO-only continuation defect repaired and verified — 26 December 2026
+
+**User instruction:** Continue the next milestone in FULL AUTO mode, preserve existing capabilities, avoid routine reports and stop only at genuine approval/input/safety boundaries.
+
+**Source review:** After the initial 18/18 browser-runtime pass, a focused review found that the handler's final dispatch condition required `state.workAuto`. Therefore FULL AUTO alone could set `continueLoop` but would not actually dispatch the next NEXT STEP. This was a real continuation defect not covered by the earlier suite.
+
+**Repair:** Updated `work-menu-runtime/app.js` so verified continuation dispatches when either FULL AUTO or /workauto is active and the session is not paused. Added a UI test where FULL AUTO is ON, /workauto is OFF, the handler confirms one more eligible step, and the subsequent step requires approval; the test asserts the second step occurs and stops at the approval boundary.
+
+**Evidence:**
+- Fix commit: `0fe357448e5c3339770c5dd21149fd77627a19e2`.
+- Test commit / verified branch head: `1358ea4bf2ad5ca260962a780f565cf717435082`.
+- CI run [52006146250](https://github.com/PeareMichael/App-Factory-Os/actions/runs/52006146250): SUCCESS; `npm test` 19 passed, 0 failed.
+- Read-back verified `app.js` blob `915cd4afbf1c87cb50b99c6d6d6768c65cd3d3aa` and `ui.test.js` blob `bd06fd641bb0452ad6f86c5bd15dfd436d2ea9a6`; branch head matched CI SHA.
+
+**Disposition:** Browser prototype FULL AUTO default/continuation contract: IMPLEMENTED and TESTED. The new test proves only the registered-handler browser contract. Live ChatGPT host integration, assistant-side no-report execution enforcement, authoritative live task/approval services, durable cross-chat state and background execution remain NOT IMPLEMENTED / NOT VERIFIED. AUTO SPEED route selection remains NOT IMPLEMENTED. Integrated Stage 8 remains PARTIAL; this is not full Factory OS acceptance.
+
+**Next action:** Continue Stage 8 evidence/acceptance reconciliation within documentation/read-only authority. Do not advance to Stage 9 or reactivate paused website/Android work. Obtain exact approval before any new host/service integration or other separately gated action.
