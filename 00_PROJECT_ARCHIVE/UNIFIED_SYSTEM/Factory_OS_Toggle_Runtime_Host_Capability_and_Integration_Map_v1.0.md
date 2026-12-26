@@ -235,3 +235,12 @@ It does not authorise source-code changes, builds, arbitrary code execution, she
 - Factory_OS_Integrated_Operating_Architecture_v2.0.md
 - Factory_OS_Dedicated_Work_Mode_Specification_v1.0.md
 - Factory_OS_Button_Layout_and_Control_Panel_Component_Master_v1.0.md
+
+
+## 12. Current-branch correction and Stage 8 host feasibility — 26 December 2026
+
+The Stage A/Stage B capability distinction and approval boundaries above remain valid, but the earlier repository snapshot stating that the active branch contains Markdown specifications only is historical and no longer describes the current branch. The current `integrated-operating-system-redesign` tree contains a separate browser prototype under `work-menu-runtime/` (HTML/CSS/JavaScript, sessionStorage, local browser event dispatch and an optional same-page handler). This does not establish a standalone Factory OS application host or a ChatGPT integration bridge.
+
+The current read-only feasibility review is recorded in `Factory_OS_Stage_8_Host_Integration_Feasibility_and_Exact_Scope_Plan_v1.0.md`. It finds that ChatGPT response surface and repository browser prototype are separate hosts with no evidenced bridge. Stage A conversational operation remains feasible; persistent host integration is not ready for implementation approval until an actual standalone host is selected and inspected. No framework, database, backend or platform is inferred. No source/test changes, test execution, installation, build, deployment, connector change or permission change is authorised by this review.
+
+**Corrected current status:** Stage A ChatGPT conversational host: AVAILABLE WITH DOCUMENTED LIMITS. Repository browser prototype: IMPLEMENTED AS A SEPARATE LOCAL DEMONSTRATION. Standalone Stage B host: NOT SELECTED. Live ChatGPT bridge / durable task and approval services: NOT IMPLEMENTED / NOT VERIFIED.
