@@ -1,6 +1,6 @@
 # DEVELOPMENT Button — FULL AUTO Milestone
 
-**Status:** Implementation committed; automated verification pending.
+**Status:** Implementation committed; first CI run exposed six test expectation/continuation issues. Repairs committed; final verification rerun pending.
 **Branch:** `integrated-operating-system-redesign`
 **Date:** 26 December 2026
 
@@ -34,5 +34,6 @@ FULL AUTO is now the default DEVELOPMENT mode, added on top of the existing Work
   - `a0677341e39b625998b57e2734f99513e39178ec` — UI continuation tests.
   - `2fbfc9b3a1d6fa28a94413bf6b1a86b4cfb3832d` — default UI state test.
   - `ce19b8c388addf657340a85732c3160ca86e7931` — runtime documentation.
-- Automated CI result: pending at the time this milestone record was written.
+- Initial CI run #11 (commit `a89ad3da7cb704c6ee6666c479b6ccc4bdce99c1`) ran 18 tests: 12 passed, 6 failed. The failures exposed test assumptions that FULL AUTO was initially unknown/off and a continuation pause-state issue; these were repaired in commits `ce76499dd36c1881a24cf796bc580cc7dc103943`, `b44fd69693a12929d3b7e947d2ad00419dea688d` and `ef4aafdb4062e33f2b6f6c5743dea525ef725fed`.
+- Final CI verification on the repaired head: pending.
 - Host integration is not connected in this repository runtime. Therefore the browser demo can verify its contract and report a truthful blocker, but cannot execute actual ChatGPT development work or suppress ChatGPT-side narration by itself. The assistant-side DEVELOPMENT workflow must honour the same FULL AUTO/no-report policy.
