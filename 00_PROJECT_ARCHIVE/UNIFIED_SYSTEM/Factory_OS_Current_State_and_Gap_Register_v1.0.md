@@ -69,16 +69,17 @@ The repository contains a small static browser runtime under work-menu-runtime u
 
 ### 4.3 AUTO SPEED / FULL AUTO — PARTIAL
 
-**Evidence:** The controls are independent. Browser values are stored in sessionStorage for the current tab. FULL AUTO is explicitly labelled SIMULATION ONLY. Selecting it preselects a mode; the runtime still requires a subsequent primary action request.
+**Evidence (26 December 2026):** The browser controls are independent; FULL AUTO defaults ON and AUTO SPEED remains NOT VERIFIED until selected. Browser mode values are stored in sessionStorage for the current tab. FULL AUTO request flags communicate silent routine updates and boundary-limited continuation. A registered handler can continue NEXT STEP only when it explicitly returns `continueEligible: true`; the runtime stops for approval, input, blocker, error, missing eligibility evidence or completion. A dedicated test proves FULL AUTO alone (without /workauto) dispatches the next eligible NEXT STEP and then stops when the handler requires approval.
 
-**Gaps:**
-- AUTO SPEED is carried in action requests but no route planner/router consumer exists in the inspected runtime; actual route-selection effect is not implemented/evidenced.
-- FULL AUTO has no real controller, task orchestrator, policy/approval service, durable state store or background worker in the inspected runtime.
-- Existing UI tests cover independent values and the simulation label, but not authoritative persistence, real route effects or controller operation.
-- The test source does not explicitly assert that selecting FULL AUTO alone dispatches no action event.
-- Actual AUTO SPEED and FULL AUTO authoritative states remain NOT VERIFIED.
+**Verified test evidence:** GitHub Actions run [52006146250](https://github.com/PeareMichael/App-Factory-Os/actions/runs/52006146250), exact head `1358ea4bf2ad5ca260962a780f565cf717435082`: 19 passed, 0 failed.
 
-**Next verification:** With separate test-execution approval, verify that selecting either mode alone starts no task; AUTO SPEED changes route preference only; FULL AUTO remains READY/PRESELECTED with execution IDLE until a primary action; and approval/input/blocker/completion outcomes stop continuation. Real controller integration is a separate exact-scope approval.
+**Remaining gaps:**
+- AUTO SPEED has no route planner/router consumer; actual route-selection effect is not implemented/evidenced.
+- No connected ChatGPT host gateway, authoritative live task/approval service, durable cross-chat controller or background worker exists in this browser runtime.
+- The browser runtime cannot itself control ChatGPT response narration or create subsequent ChatGPT turns; assistant-side DEVELOPMENT behaviour is separate.
+- Session storage is not durable account/project state. These tests verify the browser handler contract only, not integrated Factory OS acceptance.
+
+**Disposition:** Browser FULL AUTO default and handler-based foreground continuation are IMPLEMENTED / TESTED. Integrated automation and overall Factory OS acceptance remain PARTIAL / NOT VERIFIED. No host integration, settings/permission changes, deployment or merge is authorised by this evidence.
 
 ## 5. Wider system gaps
 
