@@ -2461,3 +2461,23 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Current status:** Stage 8 is READY FOR LIMITED TEST EXECUTION / WAITING FOR EXPLICIT USER APPROVAL. Do not dispatch the workflow until approval is given.
 
 **Draft verification:** Commit b86a40c73a47f1bb14e4719aae0651a5643385d0; read-back blob f4be2c30c835abf8352ac0508abf7f5e7caeaded.
+
+
+### 35.92 FULL AUTO DEVELOPMENT continuation — implementation and acceptance reconciliation — 26 December 2026
+
+**User instruction:** Continue the next milestone in FULL AUTO mode, preserve existing capabilities, avoid routine reports, and work through safe authorised tasks until a genuine approval/input/safety boundary.
+
+**Scope/authority:** Continue the already approved stabilisation/core-integration work order and the user's explicit request to implement FULL AUTO as an addition to DEVELOPMENT. Preserve the frozen Work Menu layout, existing action order and capabilities, project separation, and all approval gates. No website/Android goal was reactivated. No merge, deployment, release, background worker or permission expansion was attempted.
+
+**Implementation finding and repair:** A focused post-implementation review found that the browser runtime's continuation dispatch still checked only `workAuto`, so FULL AUTO by itself could not start the next NEXT STEP even though it was enabled. Fixed the dispatch condition to continue when either FULL AUTO or /workauto is enabled, provided the session has not been paused. Added a dedicated UI contract test proving FULL AUTO alone performs a verified next-step continuation and stops at an approval boundary. This is a real defect caught by source review despite the earlier 18-test pass.
+
+**Verified source:**
+- `work-menu-runtime/app.js` blob `915cd4afbf1c87cb50b99c6d6d6768c65cd3d3aa`.
+- `work-menu-runtime/ui.test.js` blob `bd06fd641bb0452ad6f86c5bd15dfd436d2ea9a6`.
+- Fix commit `0fe357448e5c3339770c5dd21149fd77627a19e2`; test commit `1358ea4bf2ad5ca260962a780f565cf717435082`.
+
+**Test evidence:** GitHub Actions run [52006146250](https://github.com/PeareMichael/App-Factory-Os/actions/runs/52006146250) completed SUCCESS on exact head `1358ea4bf2ad5ca260962a780f565cf717435082`. Existing `npm test` suite: **19 passed, 0 failed**. New test explicitly covers FULL AUTO-only continuation and approval stop. The latest branch head was fetched and matched the run's head SHA.
+
+**Boundaries / acceptance:** This verifies the browser Work Menu runtime contract only. The runtime still has no connected ChatGPT host gateway, authoritative live task/approval service, durable cross-chat controller or background worker. It cannot suppress ChatGPT-side narration by itself or continue after a response/session ends. The in-chat DEVELOPMENT workflow must apply the no-routine-report policy during active turns. AUTO SPEED still has no route-planner consumer. Integrated Factory OS Stage 8 remains PARTIAL; these gaps are not satisfied by the passing browser tests.
+
+**Next:** Continue Stage 8 acceptance reconciliation only within the approved documentation/read-only scope. Any new host integration, runtime/service implementation, settings/permission changes, build/deployment or merge requires its own exact-scope approval. Stage 9 expansion remains gated; website and Android goals remain paused.
