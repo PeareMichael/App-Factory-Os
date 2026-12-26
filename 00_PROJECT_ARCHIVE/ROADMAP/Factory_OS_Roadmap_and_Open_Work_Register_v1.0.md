@@ -2492,3 +2492,18 @@ The user accepted the bounded ChatGPT Work Mode closeout and subsequently explic
 **Save/read-back evidence:** README update commit 08c8dd003df014416ec401af4a2cb21d48725dc6; fetched back successfully with new blob d19cf9369f102a193829a116e9f236f4d6278f9a. The updated evidence text was present and the stale wording absent.
 
 **Disposition:** Documentation consistency correction COMPLETE. Stage 8 integrated acceptance remains PARTIAL. The remaining live host/gateway, authoritative task/approval state, durable cross-chat continuation and AUTO SPEED route-consumer gaps cannot be closed by documentation or isolated browser tests. Stage 9 remains gated; website and Android goals remain paused. Any host/service implementation or other separately gated action requires exact-scope approval.
+
+
+### 35.94 Stage 8 host-integration feasibility and conditional exact-scope plan — 26 December 2026
+
+**User authority:** The user explicitly approved read-only host-integration feasibility and exact-scope implementation planning only. This does not authorise implementation, test execution, installation, builds, deployment, permission changes, connector/account changes, or scope expansion.
+
+**Inspection baseline:** Branch `integrated-operating-system-redesign`, head `da54dd94397408298e040868b587cd90155c9385`; repository tree contained 66 entries. The browser runtime is under `work-menu-runtime/` and consists of static HTML/CSS/JavaScript, sessionStorage, local CustomEvent dispatch and an optional same-page `window.FactoryOS.registerWorkActionHandler` callback. No ChatGPT host bridge, remote API/backend, durable task/approval service, standalone app source tree or external controller was found. The only workflow found was the Work Menu Runtime test workflow. No tests were run.
+
+**Feasibility:** ChatGPT response controls and assistant-side conversational orchestration are available as Stage A, but the repository browser page cannot access or control the ChatGPT response surface. Its handler hook is local to its own page. The GitHub connector can operate authorised repository records but is not a live Factory OS task database, policy engine or approval service. Thus a direct repository-JavaScript-to-ChatGPT UI integration is NOT FEASIBLE through any evidenced current interface.
+
+**Plan:** Added `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Stage_8_Host_Integration_Feasibility_and_Exact_Scope_Plan_v1.0.md`. It distinguishes the ChatGPT Stage A host from the separate browser prototype, assesses feasible routes, defines minimum logical services, proposes conditional implementation deliverables/acceptance/rollback, and lists exclusions. A genuine persistent software integration requires the user to select/provide a standalone host and then undergo another read-only file-level discovery.
+
+**Decision boundary:** Implementation host NOT SELECTED; implementation file list NOT IDENTIFIABLE; exact implementation scope NOT READY FOR APPROVAL. Continue the bounded ChatGPT Stage A workflow unless the user explicitly selects a separate Stage B host. Do not invent a platform/framework/database or activate Stage B. Website and Android goals remain paused; Stage 9 remains gated.
+
+**Work performed:** Documentation planning only. No source/test edits, tests, installations, builds, dependencies, settings/permissions, connector connections, deployments, merges or releases.
