@@ -162,3 +162,14 @@ Continue Stage 8 evidence/acceptance reconciliation within the approved read-onl
 - **Recommended approach:** do not undertake a broad rewrite. Establish the minimum integrated core using the controlling records above, and only reconcile specific conflicting source passages when needed for that core and when their provenance/approval is clear.
 
 **Stage 5 status:** PARTIAL / bounded reconciliation sufficient to guide current planning. Historical document lineage and master consolidation remain open; no protected document was edited or promoted.
+
+
+## 11. Stage 8 host-integration feasibility — 26 December 2026
+
+**Read-only review completed** against branch `integrated-operating-system-redesign`, baseline head `da54dd94397408298e040868b587cd90155c9385`. The current branch contains a separate static browser Work Menu prototype. Its `app.js` uses tab-scoped `sessionStorage`, local browser CustomEvent dispatch and a same-page `window.FactoryOS.registerWorkActionHandler` hook. It does not expose a ChatGPT UI bridge, remote API, persistent task/approval service or standalone app host.
+
+**Host distinction:** ChatGPT response surface = Stage A conversational host; `work-menu-runtime/` = independent browser prototype. The latter cannot access/control the former through any evidenced current interface. GitHub connector access to project records is not a live Factory OS backend.
+
+**Plan:** See `00_PROJECT_ARCHIVE/UNIFIED_SYSTEM/Factory_OS_Stage_8_Host_Integration_Feasibility_and_Exact_Scope_Plan_v1.0.md`. It records feasible routes and a conditional implementation proposal. Actual standalone host NOT SELECTED; exact implementation file list NOT IDENTIFIABLE; implementation NOT READY FOR APPROVAL.
+
+**Boundary:** Continue Stage A conversational operation within current limits. Do not create/select a standalone host, backend, database, API, plugin, connector or deployment target without a separate user decision and approval. No code, tests, builds, installs, permission changes or deployments were performed. Stage 8 remains PARTIAL; Stage 9 and paused website/Android goals remain gated.
