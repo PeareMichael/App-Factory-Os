@@ -88,7 +88,7 @@ function dispatchAction(action) {
 
   if (!window.FactoryOS || typeof window.FactoryOS.handleWorkAction !== "function") {
     setBlockedResult(request, "BLOCKED: runtime shell has no connected command gateway.");
-    stopWorkAuto("WORKAUTO STOPPED: no connected command gateway.");
+    stopWorkAuto("WORKAUTO STOPPED: BLOCKED — no connected command gateway.");
   } else {
     window.FactoryOS.handleWorkAction(request);
   }
@@ -115,6 +115,7 @@ window.FactoryOS.executeCommand = command => {
   const normalized = String(command || "").trim().toLowerCase();
   if (normalized === "/workauto" || normalized === "/workauto on") {
     state.workAuto = true;
+    state.autoPaused = false;
     saveState();
     if (state.activeAction) return { status: "WORKAUTO ARMED: current action will continue the loop if eligible." };
     dispatchAction("NEXT_STEP");
