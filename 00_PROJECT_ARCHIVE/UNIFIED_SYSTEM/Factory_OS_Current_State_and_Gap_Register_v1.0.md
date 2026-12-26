@@ -37,7 +37,7 @@ The repository contains a small static browser runtime under work-menu-runtime u
 |---|---|---|
 | Work Menu browser UI | IMPLEMENTED | index.html, styles.css and app.js render the compact menu and controls. |
 | State model and action request construction | IMPLEMENTED; test contracts exist | state.js defines three primary actions and foreground-only request objects. Test-source presence is not itself a test pass. |
-| Browser UI/state tests | TESTS PRESENT; historical CI successes recorded separately | Existing test suite and GitHub Actions workflow exist. No tests were executed during the 19 December source-review tranche. |
+| Browser UI/state tests | TESTED — 19/19 on source/test head 1358ea4bf2ad5ca260962a780f565cf717435082 | GitHub Actions run [52006146250](https://github.com/PeareMichael/App-Factory-Os/actions/runs/52006146250) passed 19 tests. This is isolated browser-runtime evidence, not live integration or a claim that tests reran on later documentation-only commits. |
 | Live ChatGPT UI integration | NOT IMPLEMENTED / NOT VERIFIED | Runtime README explicitly says it is not connected to the ChatGPT conversation UI. |
 | Canonical Factory OS command gateway | NOT IMPLEMENTED / NOT VERIFIED | No connected live host handler was evidenced. |
 | Durable/cross-chat runtime state | NOT IMPLEMENTED | Browser sessionStorage is tab-session scoped; GitHub records remain the authoritative project records. |
@@ -126,7 +126,7 @@ Preserve the accepted MOF, frozen Work Mode interface and paused website/Android
 
 ## 9. Immediate next action
 
-Continue with the formal foundation/document-authority reconciliation only within read-only review and documentation scope. Keep test execution and all source/runtime implementation gated pending separate exact-scope approval.
+Continue Stage 8 evidence/acceptance reconciliation within the approved read-only/documentation scope. The runtime README now reflects the verified 19/19 browser test evidence. Keep live host/gateway, task/approval services, durable cross-chat controller, AUTO SPEED route consumer and all source/runtime implementation behind separate exact-scope approval. Do not advance Stage 9 or reactivate paused website/Android goals.
 
 ## 10. Foundation and document-authority reconciliation — read-only findings
 
