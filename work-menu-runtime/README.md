@@ -24,8 +24,9 @@ npm test
 - Primary actions use the frozen muted green, blue and amber treatments respectively. The approved visual design, labels and order are not changed by this runtime description.
 - USER INPUT is displayed as RESERVED / NOT WIRED. It does not accept input.
 - Three compact mode controls appear together: AUTO SPEED, FULL AUTO and FOCUS.
-- AUTO SPEED and FULL AUTO are independent toggles. Both initialise as NOT VERIFIED until selected; their values are stored in browser `sessionStorage` for the current tab session.
-- FULL AUTO is explicitly SIMULATION ONLY. It does not grant permission, bypass approval gates or create background execution.
+- AUTO SPEED and FULL AUTO are independent toggles. FULL AUTO initialises ON by default; AUTO SPEED remains NOT VERIFIED until selected. Their values are stored in browser `sessionStorage` for the current tab session.
+- FULL AUTO adds silent routine execution and automatic NEXT STEP continuation to the existing DEVELOPMENT action flow. It suppresses routine status narration, continues only when the registered host handler explicitly verifies `continueEligible: true`, and stops for approval, essential input, blockers, errors or verified completion.
+- FULL AUTO does not grant permission, bypass approval gates, create background execution or remove the foreground-only execution boundary.
 - FOCUS initialises ON and can be switched independently. Its value is stored in the same tab-session storage.
 - The primary action group is hidden during an action exchange and restored when the registered handler finishes, or immediately at the truthful blocked endpoint when no handler is connected.
 - Selecting a primary action emits the `factoryos:work-action` event. A host may register a handler with `window.FactoryOS.registerWorkActionHandler(handler)`.
@@ -39,7 +40,7 @@ The browser runtime exposes `window.FactoryOS.executeCommand(command)` for:
 - `/workauto off` — disable further continuation.
 - `/workauto status` — report the current state.
 
-When a registered handler returns, the runtime requests another NEXT STEP only when that handler explicitly returns `continueEligible: true`. It stops on approval required, input required, blocked work, completion, handler error or missing continuation eligibility. With no connected handler, it reports BLOCKED and stops.
+When FULL AUTO or `/workauto` is enabled, a registered handler returning `continueEligible: true` triggers another NEXT STEP automatically. Routine handler status is suppressed in FULL AUTO. It stops and surfaces an essential boundary when approval or input is required, work is blocked, an error occurs, the goal is complete, or the handler does not verify another eligible step. With no connected handler, it reports BLOCKED and stops.
 
 This is a browser-runtime command API, not a globally registered ChatGPT slash command. It cannot physically click a ChatGPT-rendered response button or create another ChatGPT turn. It is foreground-only and does not run while the browser session is inactive. `/workauto` is separate from AUTO SPEED and FULL AUTO.
 
@@ -64,7 +65,8 @@ FOCUS ON applies throughout: suppress nonessential narrative and interruptions, 
 - Browser `sessionStorage` is limited to the current tab session. It is not durable account storage, cross-chat state or a substitute for the GitHub project records.
 - Without a registered handler, selecting a primary action reaches a truthful BLOCKED endpoint; no project operation is performed.
 - USER INPUT is intentionally not wired.
-- No background execution or unattended FULL AUTO exists.
+- FULL AUTO continuation is foreground-only and depends on a connected host handler; no background execution or unattended operation exists.
+- The browser runtime cannot itself control ChatGPT's response narration or cause a new ChatGPT turn. The `silentRoutineUpdates` request flag communicates the no-report policy to a connected host; actual ChatGPT-side silence is governed by the assistant's DEVELOPMENT workflow.
 - Automated state-contract tests are present in `ui.test.js`; their existence does not mean they have passed. Execute `npm test` in this folder and record the observed result before claiming a test pass.
 - Exact screenshot pixel-match is NOT VERIFIED because the original screenshot asset is not in the repository. The implementation follows the written frozen visual contract; it must not be represented as pixel-certified.
 - No deployment or public release is included.
